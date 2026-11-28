@@ -594,3 +594,25 @@ gir standardteksten. Sakene i båndet kommer fra kildeovervåkingen (hentes hver
 Gaute vil kunne redigere all tekst på nettsida i Pages CMS. Fast tekst som fortsatt ligger i koden: knapper og
 merkelapper i `src/components/` (f.eks. «Se alle karuseller», «Utkast», tegnforklaringen i tavla,
 «Dette er en kommentar …», påmeldingsskjemaet, Forrige/Neste). Flytt dem til Pages CMS side for side når han ber om det.
+
+### Tavla utvidet til 27 saker (28. november 2026, ettermiddag)
+
+Gaute spurte hvorfor Posten og andre punkter sto under «Dette står også i avtalen» og ikke i tavla. Grunnen var
+at kravene deres ikke var sjekket mot partienes budsjetter. Nå er de sjekket, og ni saker er lagt til i tavla:
+Posten og lørdagsavisen, Jernbane, Hurtigbåt, Engangsstønad ved fødsel, Sykepenger for uføre i jobb,
+Egenandeler på helse, Folkehøgskole, Toll på klær, Skogvern og natur.
+
+- **Kilder for kravene:** Rødts alternative budsjett (PDF lastet opp av Gaute, lest i sin helhet med søk),
+  SVs alternative budsjett (sv.no, lest via WebFetch i to deler), Sp bare fra partiets nyhetssak om budsjettet
+  (PDF-en har for lang adresse til å hentes). Sp-kravene om lørdagsavis, hurtigbåt og folkehøgskole bygger derfor
+  på nyhetssaken. Be Gaute laste opp Sps PDF for å fylle ut Sp-kolonnen (fiskeflåten, landbruk, diesel).
+- **Sykepenger for uføre i jobb:** Gaute vil ha den som sak der Ap fikk viljen sin. SV (19 mill.) og Rødt
+  (38 mill.) ville stanse kuttet. Forliket har bare 4 mill. til VTA-ansatte, et unntak regjeringen selv varslet
+  rundt 6. november. Derfor «fikk ikke» på begge. Tallet 34 mill. og beskrivelsen av kuttet (16 dager,
+  foreldrepenger, pleiepenger) er Gautes egne, fra ingressen han skrev 13.42. Rødt hadde også egen post for VTA (5 mill.).
+- **Rettet:** Rødts minstesatskrav er 4,4 mrd. (ikke 3,9). Engangsstønaden «øker» ikke, regjeringens kutt er fjernet.
+  Kuttet for unge på AAP (SV 680 mill., Rødt 487 mill.) er lagt inn i kravene under minstepensjon. Hva kuttet består
+  i, er ikke sjekket.
+- Gaute har selv skrevet ny ingress og ny metodetekst på sida om avtalen (13.42 og 13.45). Ikke overskriv dem.
+  Skrivefeilen «billiege» ble rettet til «billigere».
+- Fila skrives nå ut med PyYAML etter endringer (annen stil enn Pages CMS, men samme innhold).
