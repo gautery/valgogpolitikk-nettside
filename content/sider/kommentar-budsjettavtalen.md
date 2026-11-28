@@ -74,7 +74,7 @@ seksjoner:
       sikt den beste strategien for å vise at venstresida faktisk kan skape
       endring. En stor endring av samfunnet er uansett ikke mulig når
       venstresidas partier fikk 5,6% og 5,3% av stemmene i forrige valg. Da er
-      det viktigere å finne rett strategi for å bygge oppslutning og partiet
+      det viktigere å finne rett strategi for å bygge oppslutning og partiene
       over tid.
 
 
