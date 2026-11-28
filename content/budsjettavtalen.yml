@@ -34,6 +34,14 @@ viktigste:
       blant annet 1,1 mrd. kroner i høyere utbytte fra Statkraft. Resten, 7,4 mrd. kroner, er mer oljepenger
       enn i regjeringens forslag. Arbeiderpartiet oppgir at uttaket fra oljefondet likevel blir 2,7 prosent,
       som i forslaget.
+oppdatering:
+  tittel: Få beskjed når sida oppdateres
+  tekst: Vil du ikke gå glipp av oppdateringen hvis MDG blir enige med regjeringen? Meld deg på nyhetsbrevet
+    her.
+  feilTittel: Finner du feil i gjennomgangen?
+  feilTekst: Send meg en e-post, så retter jeg det.
+  feilKnapp: Send meg en e-post
+  epost: valgogpolitikk@proton.me
 saker:
   overskrift: Sak for sak
   liste:

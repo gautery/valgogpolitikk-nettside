@@ -730,3 +730,11 @@ fornying av jernbanen 7 853,6 → 7 249,3, posttjenester 2 012,0 → 1 520,7 (�
 - Datafilene ligger som `gulbok2027.json` og `blaabok2026.json` i tekstmappa når skriptet kjøres. Skriptet kontrollerer
   tallparene. Blå bok leses fra PDF med et lite skript, så poster med uvanlig oppsett kan mangle.
 - Saldert budsjett 2026 inneholder ikke endringene fra revidert budsjett 2026.
+
+### Nyhetsbrev og «meld fra om feil» på sida om avtalen (28. november 2026, kl. 17.40)
+
+Under «Det viktigste» står nå to bokser: påmelding til nyhetsbrevet (rosa) og «Finner du feil i gjennomgangen?»
+med knapp som åpner e-post til valgogpolitikk@proton.me. Tekstene ligger i `oppdatering` i
+`content/budsjettavtalen.yml` og kan redigeres i Pages CMS. `NewsletterForm` tar nå `tittel` og `tekst`.
+Påmeldingen virker først når `BEEHIIV_API_KEY` og `BEEHIIV_PUBLICATION_ID` ligger i Vercel (Settings →
+Environment Variables) og sida er rullet ut på nytt. Gaute må legge inn nøklene selv. Claude skal ikke håndtere dem.

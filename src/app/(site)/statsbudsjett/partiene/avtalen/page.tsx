@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import NewsletterForm from "@/components/NewsletterForm";
 import { DEMO, SKJULT_FOR_SOK, UTKAST } from "@/lib/utkast";
 import { tilknyttetSide, utenMerke } from "@/lib/sider";
 import { AAR, TYPETILFELLE_AAR } from "@/lib/partibudsjett";
@@ -96,6 +97,31 @@ export default function AvtaleSide() {
           </div>
         </div>
       </section>
+
+      {d.oppdatering && (
+        <section className="border-b border-black bg-white px-6 py-10">
+          <div className="mx-auto grid max-w-[1100px] grid-cols-1 gap-5 md:grid-cols-2 md:gap-8">
+            <NewsletterForm tittel={d.oppdatering.tittel} tekst={d.oppdatering.tekst} />
+            {d.oppdatering.epost && (
+              <div className="flex flex-col justify-between rounded-[10px] border border-black p-5">
+                <div>
+                  <div className="mb-1 text-[17px] font-extrabold text-black">{d.oppdatering.feilTittel}</div>
+                  {d.oppdatering.feilTekst && (
+                    <p className="mb-4 text-[14px] leading-relaxed text-text-secondary">{d.oppdatering.feilTekst}</p>
+                  )}
+                </div>
+                <a
+                  href={`mailto:${d.oppdatering.epost}?subject=${encodeURIComponent("Feil i gjennomgangen av budsjettavtalen")}`}
+                  className="inline-block self-start rounded-md bg-black px-4 py-2.5 text-[14px] font-semibold text-white hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black"
+                  data-umami-event="avtalen-meld-feil"
+                >
+                  {d.oppdatering.feilKnapp || "Send meg en e-post"}
+                </a>
+              </div>
+            )}
+          </div>
+        </section>
+      )}
 
       {(d.ogsaa?.punkter ?? []).length > 0 && (
         <section className="border-b border-black bg-white px-6 py-12">

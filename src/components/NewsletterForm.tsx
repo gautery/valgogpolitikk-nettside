@@ -2,7 +2,13 @@
 
 import { useState } from "react";
 
-export default function NewsletterForm() {
+export default function NewsletterForm({
+  tittel = "Nyhetsbrev",
+  tekst = "Få nye analyser rett i innboksen.",
+}: {
+  tittel?: string;
+  tekst?: string;
+}) {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [errorMsg, setErrorMsg] = useState("");
@@ -48,12 +54,8 @@ export default function NewsletterForm() {
       onSubmit={handleSubmit}
       className="rounded-[10px] bg-rosa p-5"
     >
-      <div className="mb-1 text-[17px] font-extrabold text-black">
-        Nyhetsbrev
-      </div>
-      <div className="mb-4 text-[14px] leading-relaxed text-black">
-        Få nye analyser rett i innboksen.
-      </div>
+      <div className="mb-1 text-[17px] font-extrabold text-black">{tittel}</div>
+      <div className="mb-4 text-[14px] leading-relaxed text-black">{tekst}</div>
       <div className="flex gap-2">
         <input
           type="email"

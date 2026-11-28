@@ -20,6 +20,15 @@ export type AvtaleInnhold = {
   };
   viktigste: { overskrift: string; punkter: { tittel: string; tekst: string }[] };
   saker: { overskrift: string; liste: AvtaleSak[] };
+  /** Påmelding til nyhetsbrevet og «meld fra om feil», under «Det viktigste». */
+  oppdatering?: {
+    tittel?: string;
+    tekst?: string;
+    feilTittel?: string;
+    feilTekst?: string;
+    feilKnapp?: string;
+    epost?: string;
+  };
   /** Andre punkter i avtalen, som ikke er sammenlignet med partienes budsjetter. */
   ogsaa?: { overskrift?: string; ingress?: string; punkter?: { tittel: string; tekst: string }[] };
   metode: { overskrift: string; tekst: string };

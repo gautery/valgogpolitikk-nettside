@@ -242,6 +242,17 @@ content:
             fields:
               - { name: tittel, label: Uthevet start på punktet, type: string }
               - { name: tekst, label: Tekst, type: text }
+      - name: oppdatering
+        label: Nyhetsbrev og «meld fra om feil»
+        description: Vises under «Det viktigste». Til venstre påmelding til nyhetsbrevet, til høyre knapp for å melde fra om feil.
+        type: object
+        fields:
+          - { name: tittel, label: Nyhetsbrev – overskrift, type: string }
+          - { name: tekst, label: Nyhetsbrev – tekst, type: text }
+          - { name: feilTittel, label: Meld fra om feil – overskrift, type: string }
+          - { name: feilTekst, label: Meld fra om feil – tekst, type: string }
+          - { name: feilKnapp, label: Meld fra om feil – tekst på knappen, type: string }
+          - { name: epost, label: E-postadressen knappen sender til, type: string }
       - name: ogsaa
         label: Dette står også i avtalen
         description: Punkter som ikke er sammenlignet med partienes egne budsjetter. Vises under «Det viktigste».
