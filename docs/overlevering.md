@@ -669,3 +669,7 @@ forlikstabellen linje for linje, og kravene mot partienes tabeller.
   avtaleteksten og partienes omtale. Tallet 34 mill. og beskrivelsen av sykepengekuttet er Gautes.
 - **Kommentaren** sier fortsatt «Dette inkluderer blant annet avgiftskutt på diesel» om de 10,8 milliardene.
   Det er feil (dieselkuttet ligger utenfor). Gaute er minnet på det to ganger.
+
+SFO og barnehage (28.11 kl. 15.20): Rødts krav på 1 317 mill. var to poster: 800 mill. til bemanning i barnehager og
+517 mill. til 700 årsverk i SFO. De er nå delt på hver sin rad. Rødt står med «fikk ikke» på SFO (avtalen har ingen
+penger til SFO-bemanning, og Rødt krevde ikke gratis SFO). SV hadde også 500 mill. til SFO-bemanning, lagt inn i SVs krav.
