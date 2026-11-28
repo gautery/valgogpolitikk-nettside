@@ -37,32 +37,6 @@ viktigste:
 saker:
   overskrift: Sak for sak
   liste:
-  - tittel: Skatt på lønn
-    avtalen: Trygdeavgiften blir 7,5 prosent, ikke 7,4. Personfradraget øker med 975 kroner, og trinn
-      4 og 5 øker med 0,1 prosentenhet. Samlet er det 1,9 mrd. kroner mer i skatt på lønn enn regjeringen
-      foreslo. Alle med lønn over om lag 215 000 kroner betaler litt mer, og mest på toppen.
-    regjeringen: Trygdeavgiften ned fra 7,6 til 7,4 prosent.
-    krav:
-    - parti: Sp
-      krav: Litt mindre kutt i trygdeavgiften (1,2 mrd. kroner), 4 900 kroner høyere personfradrag og
-        4,7 mrd. kroner mer i skatt på høye inntekter.
-      utfall: fikk noe
-    - parti: SV
-      krav: Fjerne trinn 1, flytte trinn 2 og øke skatten på inntekter over 800 000 kroner.
-      utfall: fikk noe
-    - parti: Rødt
-      krav: Fjerne trinn 1, øke personfradraget med 3 000 kroner og øke skatten over 800 000 kroner.
-      utfall: fikk noe
-  - tittel: Skatt på formue, utbytte og oppdrett
-    avtalen: Ingen endring.
-    regjeringen: Som i dag.
-    krav:
-    - parti: SV
-      krav: 16,1 mrd. kroner mer i formuesskatt, høyere utbytteskatt og 3,5 mrd. kroner mer fra oppdrett.
-      utfall: fikk ikke
-    - parti: Rødt
-      krav: Om lag 16 mrd. kroner mer i formuesskatt og 8,6 mrd. kroner mer i utbytteskatt.
-      utfall: fikk ikke
   - tittel: Strøm
     avtalen: Ikke nevnt i avtalen. Norgespris øker til 45 øre.
     regjeringen: Norgespris opp fra 40 til 45 øre.
@@ -75,13 +49,6 @@ saker:
       utfall: fikk ikke
     - parti: SV
       krav: Øke prisen bare med prisstigningen.
-      utfall: fikk ikke
-  - tittel: Moms på mat
-    avtalen: Ingen endring.
-    regjeringen: 15 prosent, som i dag.
-    krav:
-    - parti: Rødt
-      krav: Ned til 10 prosent fra 1. juli.
       utfall: fikk ikke
   - tittel: Tannlege
     avtalen: Alle over 75 år får 75 prosent rabatt (1,9 mrd. kroner). Partiene har som mål at hele befolkningen
@@ -172,6 +139,39 @@ saker:
     - parti: Rødt
       krav: Husbanken får låne ut 10 mrd. kroner mer, og 92 mill. kroner til kommunale utleieboliger.
       utfall: fikk noe
+  - tittel: Skatt på formue, utbytte og oppdrett
+    avtalen: Ingen endring.
+    regjeringen: Som i dag.
+    krav:
+    - parti: SV
+      krav: 16,1 mrd. kroner mer i formuesskatt, høyere utbytteskatt og 3,5 mrd. kroner mer fra oppdrett.
+      utfall: fikk ikke
+    - parti: Rødt
+      krav: Om lag 16 mrd. kroner mer i formuesskatt og 8,6 mrd. kroner mer i utbytteskatt.
+      utfall: fikk ikke
+  - tittel: Skatt på lønn
+    avtalen: Trygdeavgiften blir 7,5 prosent, ikke 7,4. Personfradraget øker med 975 kroner, og trinn
+      4 og 5 øker med 0,1 prosentenhet. Samlet er det 1,9 mrd. kroner mer i skatt på lønn enn regjeringen
+      foreslo. Alle med lønn over om lag 215 000 kroner betaler litt mer, og mest på toppen.
+    regjeringen: Trygdeavgiften ned fra 7,6 til 7,4 prosent.
+    krav:
+    - parti: Sp
+      krav: Litt mindre kutt i trygdeavgiften (1,2 mrd. kroner), 4 900 kroner høyere personfradrag og
+        4,7 mrd. kroner mer i skatt på høye inntekter.
+      utfall: fikk noe
+    - parti: SV
+      krav: Fjerne trinn 1, flytte trinn 2 og øke skatten på inntekter over 800 000 kroner.
+      utfall: fikk noe
+    - parti: Rødt
+      krav: Fjerne trinn 1, øke personfradraget med 3 000 kroner og øke skatten over 800 000 kroner.
+      utfall: fikk noe
+  - tittel: Moms på mat
+    avtalen: Ingen endring.
+    regjeringen: 15 prosent, som i dag.
+    krav:
+    - parti: Rødt
+      krav: Ned til 10 prosent fra 1. juli.
+      utfall: fikk ikke
   - tittel: Bensin og diesel
     avtalen: Veibruksavgiften på diesel kuttes midlertidig med 1 krone per liter (1,85 mrd. kroner). Bensin
       er ikke med.
@@ -198,6 +198,20 @@ saker:
     - parti: SV
       krav: Kutte CO2-kompensasjonen til trålere (332 mill. kroner).
       utfall: fikk ikke
+  - tittel: Toll på klær
+    avtalen: Regjeringens kutt i tollen er ikke med (675 mill. kroner). Toll eller gebyr på lavverdivarer
+      skal utredes i revidert budsjett for 2027.
+    regjeringen: Lavere toll på klær og tekstiler.
+    krav:
+    - parti: Sp
+      krav: Ikke kutte tollen (675 mill. kroner). Ville også ha toll på småpakker.
+      utfall: fikk det
+    - parti: SV
+      krav: Reversere kuttet og fjerne tollfritaket (1,2 mrd. kroner).
+      utfall: fikk noe
+    - parti: Rødt
+      krav: Reversere kuttet (675 mill. kroner).
+      utfall: fikk det
   - tittel: Posten og lørdagsavisen
     avtalen: 200 mill. kroner til et landsdekkende prøveprosjekt der eldre over 75 år får posten levert
       på døra, og 75 mill. kroner til lørdagsavis der det ikke finnes avisbud.
@@ -317,20 +331,6 @@ saker:
       utfall: fikk det
     - parti: Rødt
       krav: Beholde 40 prosent (98 mill. kroner).
-      utfall: fikk det
-  - tittel: Toll på klær
-    avtalen: Regjeringens kutt i tollen er ikke med (675 mill. kroner). Toll eller gebyr på lavverdivarer
-      skal utredes i revidert budsjett for 2027.
-    regjeringen: Lavere toll på klær og tekstiler.
-    krav:
-    - parti: Sp
-      krav: Ikke kutte tollen (675 mill. kroner). Ville også ha toll på småpakker.
-      utfall: fikk det
-    - parti: SV
-      krav: Reversere kuttet og fjerne tollfritaket (1,2 mrd. kroner).
-      utfall: fikk noe
-    - parti: Rødt
-      krav: Reversere kuttet (675 mill. kroner).
       utfall: fikk det
   - tittel: Skogvern og natur
     avtalen: 300 mill. kroner til frivillig skogvern, bevilget på 2026-budsjettet. 200 mill. kroner til

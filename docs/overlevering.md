@@ -644,3 +644,7 @@ Gaute mente innretningen ble endret mer enn raden viste. Etter Sps, SVs og Rødt
 - Alle tre står nå med «fikk noe». SV er den svakeste: bare 0,1 prosentenhet på trinn 4 og 5 går deres vei.
   Nettoen er 1 929 mill. mer i skatt på lønn enn regjeringen foreslo (2 470 + 300 − 841), omtrent det dieselkuttet koster.
   Gaute kan snu SV tilbake til «fikk ikke» om han vil.
+
+Rekkefølgen i tavla (28.11 kl. 14.50, etter ønske fra Gaute): Skatt på lønn er flyttet ned og står sammen med de
+andre skatte- og avgiftssakene etter Bolig. Tavla begynner nå med Strøm, Tannlege, Månedskort, Barnehagepris,
+Ansatte i barnehagene og SFO. Det er også de seks radene forsida viser.
