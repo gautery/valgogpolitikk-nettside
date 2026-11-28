@@ -90,11 +90,21 @@ export function KildeBand({
   saker,
   utvalgt,
   oppdatert,
+  tekster = {},
 }: {
   saker: Sak[];
   utvalgt: Utvalgt[];
   oppdatert: string;
+  /** Tekstene i båndet, fra Pages CMS. Tomme felt gir standardteksten. */
+  tekster?: { overskrift?: string; faneUtvalgt?: string; faneLopende?: string; oppdatert?: string; lenketekst?: string };
 }) {
+  const t = {
+    overskrift: tekster.overskrift?.trim() || "Nytt fra kildene",
+    faneUtvalgt: tekster.faneUtvalgt?.trim() || "Utvalgt",
+    faneLopende: tekster.faneLopende?.trim() || "Løpende",
+    oppdatert: tekster.oppdatert?.trim() || "Oppdatert",
+    lenketekst: tekster.lenketekst?.trim() || "Alle saker",
+  };
   const løpende = velgSaker(saker, 4);
   const valgte = utvalgt.slice(0, 4);
   const grense = Date.now() - FERSK_DAGER * 86400000;
@@ -126,21 +136,21 @@ export function KildeBand({
         <div className="mb-4 flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
           <div className="flex flex-wrap items-end gap-x-6 gap-y-2">
             <h2 id="kildebaand" className="font-display text-[30px] leading-tight text-black sm:text-[36px]">
-              Nytt fra kildene
+              {t.overskrift}
             </h2>
             {valgte.length > 0 && (
               <div role="tablist" aria-label="Velg visning" className="flex gap-4">
-                {faneKnapp("utvalgt", "Utvalgt")}
-                {faneKnapp("lopende", "Løpende")}
+                {faneKnapp("utvalgt", t.faneUtvalgt)}
+                {faneKnapp("lopende", t.faneLopende)}
               </div>
             )}
           </div>
           <div className="flex items-baseline gap-4 text-[14px]">
             <span className="hidden text-text-muted sm:inline" suppressHydrationWarning>
-              Oppdatert {oppdatertTekst(oppdatert)}
+              {t.oppdatert} {oppdatertTekst(oppdatert)}
             </span>
             <Link href="/kilder" className="font-semibold text-black underline underline-offset-4 hover:text-accent-dark">
-              Alle saker
+              {t.lenketekst}
             </Link>
           </div>
         </div>

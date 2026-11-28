@@ -113,7 +113,14 @@ export type SkraablikkKloss = {
   bakgrunn?: Bakgrunn;
 };
 
-export type Kildeband = { type: "kildeband" };
+export type Kildeband = {
+  type: "kildeband";
+  overskrift?: string;
+  faneUtvalgt?: string;
+  faneLopende?: string;
+  oppdatert?: string;
+  lenketekst?: string;
+};
 
 export type Analyser = { type: "analyser" };
 

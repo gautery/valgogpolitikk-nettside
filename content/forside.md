@@ -54,6 +54,11 @@ seksjoner:
       politikk fra et venstresideperspektiv.
     bakgrunn: lys
   - type: kildeband
+    overskrift: Nytt fra kildene
+    faneUtvalgt: Utvalgt
+    faneLopende: Løpende
+    oppdatert: Oppdatert
+    lenketekst: Alle saker
   - type: samarbeid
     overskrift: Samarbeid og tips
     tekst: >-

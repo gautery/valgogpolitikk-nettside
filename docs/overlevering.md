@@ -586,3 +586,11 @@ ikke lenger sida om avtalen automatisk: endres ingressen der, må forsida endres
 teller sakene selv. Adressen i Pages CMS er `/gautery/valgogpolitikk-nettside/master/file/forside`
 (ikke `/content/forside`). Claude så selv på Pages CMS i Chrome på Gautes PC for å finne dette ut. Ikke gjett
 på hvordan Pages CMS ser ut, åpne det.
+
+### Kildebåndet kan redigeres i Pages CMS (28. november 2026)
+
+Klossen `kildeband` har fått feltene overskrift, faneUtvalgt, faneLopende, oppdatert og lenketekst. Tomme felt
+gir standardteksten. Sakene i båndet kommer fra kildeovervåkingen (hentes hver time), ikke fra Pages CMS.
+Gaute vil kunne redigere all tekst på nettsida i Pages CMS. Fast tekst som fortsatt ligger i koden: knapper og
+merkelapper i `src/components/` (f.eks. «Se alle karuseller», «Utkast», tegnforklaringen i tavla,
+«Dette er en kommentar …», påmeldingsskjemaet, Forrige/Neste). Flytt dem til Pages CMS side for side når han ber om det.

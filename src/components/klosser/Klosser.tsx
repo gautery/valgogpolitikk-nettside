@@ -551,7 +551,20 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
     case "kildeband": {
       const kilder = await hentKildeoversikt();
       if (!kilder) return null;
-      return <KildeBand saker={kilder.saker} utvalgt={kilder.utvalgt} oppdatert={kilder.oppdatert} />;
+      return (
+        <KildeBand
+          saker={kilder.saker}
+          utvalgt={kilder.utvalgt}
+          oppdatert={kilder.oppdatert}
+          tekster={{
+            overskrift: kloss.overskrift,
+            faneUtvalgt: kloss.faneUtvalgt,
+            faneLopende: kloss.faneLopende,
+            oppdatert: kloss.oppdatert,
+            lenketekst: kloss.lenketekst,
+          }}
+        />
+      );
     }
 
     case "analyser": {

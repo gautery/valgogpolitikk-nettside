@@ -902,7 +902,24 @@ components:
 
       - name: kildeband
         label: Kildebånd (Utvalgt og Løpende)
-        fields: []
+        fields:
+          - name: overskrift
+            label: Overskrift
+            type: string
+          - name: faneUtvalgt
+            label: Navn på fanen med saker du har valgt ut
+            type: string
+          - name: faneLopende
+            label: Navn på fanen med de nyeste sakene
+            type: string
+          - name: oppdatert
+            label: Ordet foran klokkeslettet
+            description: Vises som «Oppdatert kl. 13:00» til høyre på PC.
+            type: string
+          - name: lenketekst
+            label: Lenken til alle sakene
+            description: Peker til /kilder.
+            type: string
 
       - name: hovedsak
         label: Hovedsak (rosa felt øverst på forsiden)
