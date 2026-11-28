@@ -738,3 +738,7 @@ med knapp som åpner e-post til valgogpolitikk@proton.me. Tekstene ligger i `opp
 `content/budsjettavtalen.yml` og kan redigeres i Pages CMS. `NewsletterForm` tar nå `tittel` og `tekst`.
 Påmeldingen virker først når `BEEHIIV_API_KEY` og `BEEHIIV_PUBLICATION_ID` ligger i Vercel (Settings →
 Environment Variables) og sida er rullet ut på nytt. Gaute må legge inn nøklene selv. Claude skal ikke håndtere dem.
+
+Kortet følger tavla på PC (28.11 kl. 17.55): i `Avtale.tsx` står forklaringskortet nå fast (`lg:sticky lg:top-24`)
+ved siden av tavla, og siden ruller ikke når man trykker på en rad på brede skjermer. På mobil er alt som før:
+kortet ligger under tavla, og siden ruller dit.

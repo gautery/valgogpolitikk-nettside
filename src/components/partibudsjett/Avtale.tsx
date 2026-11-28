@@ -88,14 +88,22 @@ export default function Avtale({ saker }: { saker: AvtaleSak[] }) {
   const [tekst, settTekst] = useState(false);
   const [nr, settNr] = useState(0);
   const topp = useRef<HTMLHeadingElement>(null);
+  const kort = useRef<HTMLDivElement>(null);
   const n = saker.length;
 
   function gaTil(i: number) {
     settNr(i);
     settTekst(false);
     requestAnimationFrame(() => {
-      const rolig = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      topp.current?.scrollIntoView({ block: "start", behavior: rolig ? "auto" : "smooth" });
+      // På brede skjermer står kortet fast ved siden av tavla og følger med når man blar.
+      // Da skal siden ikke hoppe. På smale skjermer ligger kortet under tavla, og siden ruller dit.
+      const bred = window.matchMedia("(min-width: 1024px)").matches;
+      if (bred) {
+        if (kort.current) kort.current.scrollTop = 0;
+      } else {
+        const rolig = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        topp.current?.scrollIntoView({ block: "start", behavior: rolig ? "auto" : "smooth" });
+      }
       topp.current?.focus({ preventScroll: true });
     });
   }
@@ -125,7 +133,10 @@ export default function Avtale({ saker }: { saker: AvtaleSak[] }) {
           ))}
         </ol>
       ) : (
-        <div className="mt-10 border-t border-black pt-6 lg:mt-0">
+        <div
+          ref={kort}
+          className="mt-10 border-t border-black pt-6 lg:sticky lg:top-24 lg:mt-0 lg:max-h-[calc(100vh-7.5rem)] lg:self-start lg:overflow-y-auto lg:pr-1"
+        >
           <p className="text-[14.5px] font-semibold text-text-muted">
             Tema {nr + 1} av {n}
           </p>
