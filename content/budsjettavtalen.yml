@@ -38,19 +38,21 @@ saker:
   overskrift: Sak for sak
   liste:
   - tittel: Skatt på lønn
-    avtalen: Trygdeavgiften blir 7,5 prosent, ikke 7,4. Personfradraget øker med 975 kroner. Trinn 4 og
-      5 øker med 0,1 prosentenhet.
+    avtalen: Trygdeavgiften blir 7,5 prosent, ikke 7,4. Personfradraget øker med 975 kroner, og trinn
+      4 og 5 øker med 0,1 prosentenhet. Samlet er det 1,9 mrd. kroner mer i skatt på lønn enn regjeringen
+      foreslo. Alle med lønn over om lag 215 000 kroner betaler litt mer, og mest på toppen.
     regjeringen: Trygdeavgiften ned fra 7,6 til 7,4 prosent.
     krav:
     - parti: Sp
-      krav: Mindre kutt i trygdeavgiften og 4 900 kroner høyere personfradrag.
+      krav: Litt mindre kutt i trygdeavgiften (1,2 mrd. kroner), 4 900 kroner høyere personfradrag og
+        4,7 mrd. kroner mer i skatt på høye inntekter.
       utfall: fikk noe
     - parti: SV
       krav: Fjerne trinn 1, flytte trinn 2 og øke skatten på inntekter over 800 000 kroner.
-      utfall: fikk ikke
+      utfall: fikk noe
     - parti: Rødt
       krav: Fjerne trinn 1, øke personfradraget med 3 000 kroner og øke skatten over 800 000 kroner.
-      utfall: fikk ikke
+      utfall: fikk noe
   - tittel: Skatt på formue, utbytte og oppdrett
     avtalen: Ingen endring.
     regjeringen: Som i dag.

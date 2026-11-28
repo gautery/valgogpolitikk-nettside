@@ -632,3 +632,15 @@ Gaute lastet opp Sps alternative budsjett (PDF). Sp-kravene er nå lest fra tabe
   Lenkene går til Aps side, de to PDF-ene og de tre partienes budsjetter. Partienes budsjetter ligger ikke samlet på
   stortinget.no. Finansinnstillingen (Innst. 2 S (2026–2027)) inneholder alle partienes forslag når den kommer,
   i fjor 30. november. Legg den til som kilde da.
+
+### Skatt på lønn vurdert på nytt (28. november 2026, kl. 14.45)
+
+Gaute mente innretningen ble endret mer enn raden viste. Etter Sps, SVs og Rødts skattetabeller:
+- Avtalen flytter skattelette fra flat trygdeavgift til personfradrag og toppskatt. Det er Sps modell i liten skala:
+  Sp ville ha mindre kutt i trygdeavgiften (1 232,5 mill., avtalen 2 470), personfradrag +4 900 (avtalen +975) og
+  4 652 mill. mer i skatt på høye inntekter (avtalen 300 mill. på trinn 4 og 5).
+- Rødt ville ha personfradrag +3 000 og mer progressiv trinnskatt (8,6 mrd.). SV ville fjerne trinn 1, flytte trinn 2
+  og øke trinn 4 til 18,2 % fra 800 000 og trinn 5 til 19 %. Ingen av dem rørte trygdeavgiften.
+- Alle tre står nå med «fikk noe». SV er den svakeste: bare 0,1 prosentenhet på trinn 4 og 5 går deres vei.
+  Nettoen er 1 929 mill. mer i skatt på lønn enn regjeringen foreslo (2 470 + 300 − 841), omtrent det dieselkuttet koster.
+  Gaute kan snu SV tilbake til «fikk ikke» om han vil.
