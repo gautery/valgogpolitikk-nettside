@@ -7,6 +7,7 @@ import { tilknyttetSide, utenMerke } from "@/lib/sider";
 import { AAR, TYPETILFELLE_AAR } from "@/lib/partibudsjett";
 import { avsnitt, avtaleSaker, lesBudsjettavtalen } from "@/lib/budsjettavtalen";
 import Avtale from "@/components/partibudsjett/Avtale";
+import { MDG_LENKE } from "@/lib/mdg-bordet";
 import { Tilbake, Utkastlinje } from "@/components/partibudsjett/Felles";
 
 // Budsjettavtalen mot partienes egne alternative budsjetter. All tekst ligger i
@@ -53,6 +54,18 @@ export default function AvtaleSide() {
                   data-umami-event="avtalen-kommentar"
                 >
                   {utenMerke(kommentar.tittel, "Kommentar")}
+                </Link>
+              </p>
+            )}
+            {d.topp.mdgLenketekst?.trim() && (
+              <p className={`max-w-[620px] text-[17px] leading-snug text-black ${visKommentar ? "mt-3" : "mt-7 border-t border-black pt-4"}`}>
+                <span className="mr-2 rounded bg-black px-1.5 py-0.5 text-[12.5px] font-semibold text-white">MDG</span>
+                <Link
+                  href={MDG_LENKE}
+                  className="font-extrabold underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
+                  data-umami-event="avtalen-mdg"
+                >
+                  {d.topp.mdgLenketekst.trim()}
                 </Link>
               </p>
             )}

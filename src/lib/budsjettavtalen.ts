@@ -17,6 +17,8 @@ export type AvtaleInnhold = {
     fotokreditt?: string;
     /** Lenke til en kommentar om avtalen, f.eks. /kommentar-budsjettavtalen. */
     kommentarLenke?: string;
+    /** Teksten på lenka til MDG-siden (/statsbudsjett/partiene/avtalen/mdg). Tom = ingen lenke. */
+    mdgLenketekst?: string;
   };
   viktigste: { overskrift: string; punkter: { tittel: string; tekst: string }[] };
   saker: { overskrift: string; liste: AvtaleSak[] };

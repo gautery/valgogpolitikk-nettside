@@ -1,0 +1,147 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import NewsletterForm from "@/components/NewsletterForm";
+import { SKJULT_FOR_SOK, UTKAST } from "@/lib/utkast";
+import { TYPETILFELLE_AAR } from "@/lib/partibudsjett";
+import { AVTALE_LENKE, avsnitt, lesBudsjettavtalen } from "@/lib/budsjettavtalen";
+import { lesMdgBordet, mdgSaker } from "@/lib/mdg-bordet";
+import MdgBordet from "@/components/partibudsjett/MdgBordet";
+import { Utkastlinje } from "@/components/partibudsjett/Felles";
+
+// MDGs alternative budsjett mot budsjettavtalen mellom Ap, Sp, SV og Rødt. All tekst ligger i
+// content/budsjettavtalen-mdg.yml og redigeres i Pages CMS (se .pages.yml). Påmeldingen til
+// nyhetsbrevet og «meld fra om feil» hentes fra hovedsiden om avtalen.
+
+export const metadata: Metadata = {
+  title: "Hva la MDG på bordet? Budsjettavtalen for 2027 — valg og politikk",
+  description:
+    "MDG støtter ikke budsjettavtalen mellom Ap, Sp, SV og Rødt. Her er det MDG foreslo i sitt alternative statsbudsjett, sak for sak, mot det som står i avtalen.",
+  robots: UTKAST.partibudsjett ? SKJULT_FOR_SOK : undefined,
+};
+
+const LENKE = "underline decoration-border-light underline-offset-[4px] hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
+
+export default function MdgSide() {
+  const d = lesMdgBordet();
+  const saker = mdgSaker(d);
+  const avtalen = lesBudsjettavtalen();
+  const opp = avtalen.oppdatering;
+
+  return (
+    <>
+      <Utkastlinje provedata={false} aar={TYPETILFELLE_AAR} />
+
+      <div className="bg-rosa px-6 py-12 md:py-16">
+        <div className="mx-auto max-w-[1100px]">
+          <p className="mb-5 text-[15px] font-semibold text-black">
+            <Link href={AVTALE_LENKE} className={LENKE}>
+              {avtalen.topp.tittel}
+            </Link>
+          </p>
+          <h1 className="max-w-[760px] font-display text-[38px] leading-[1.03] text-black sm:text-[56px]">{d.topp.tittel}</h1>
+          <div className="mt-6 max-w-[620px] space-y-4 text-[18px] leading-[1.55] text-black">
+            {avsnitt(d.topp.ingress).map((a) => (
+              <p key={a}>{a}</p>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <section className="border-b border-black bg-white px-6 py-12">
+        <div className="mx-auto max-w-[1100px]">
+          <h2 className="font-display text-[28px] leading-[1.1] text-black sm:text-[34px]">{d.saker.overskrift}</h2>
+          <div className="mt-6">
+            <MdgBordet saker={saker} />
+          </div>
+        </div>
+      </section>
+
+      {(d.viktigste?.punkter ?? []).length > 0 && (
+        <section className="border-b border-black bg-white px-6 py-12">
+          <div className="mx-auto max-w-[1100px]">
+            <div className="max-w-[720px]">
+              <h2 className="font-display text-[28px] leading-[1.1] text-black sm:text-[34px]">{d.viktigste!.overskrift}</h2>
+              <ul className="mt-5 space-y-3.5 text-[16px] leading-[1.55] text-text-secondary">
+                {d.viktigste!.punkter!.map((p) => (
+                  <li key={p.tittel}>
+                    <strong className="font-semibold text-black">{p.tittel}</strong> {p.tekst}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {opp && (
+        <section className="border-b border-black bg-white px-6 py-10">
+          <div className="mx-auto grid max-w-[1100px] grid-cols-1 gap-5 md:grid-cols-2 md:gap-8">
+            <NewsletterForm tittel={opp.tittel} tekst={opp.tekst} />
+            {opp.epost && (
+              <div className="flex flex-col justify-between rounded-[10px] border border-black p-5">
+                <div>
+                  <div className="mb-1 text-[17px] font-extrabold text-black">{opp.feilTittel}</div>
+                  {opp.feilTekst && <p className="mb-4 text-[14px] leading-relaxed text-text-secondary">{opp.feilTekst}</p>}
+                </div>
+                <a
+                  href={`mailto:${opp.epost}?subject=${encodeURIComponent("Feil i gjennomgangen av MDG og budsjettavtalen")}`}
+                  className="inline-block self-start rounded-md bg-black px-4 py-2.5 text-[14px] font-semibold text-white hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black"
+                  data-umami-event="mdg-meld-feil"
+                >
+                  {opp.feilKnapp || "Send meg en e-post"}
+                </a>
+              </div>
+            )}
+          </div>
+        </section>
+      )}
+
+      {(d.ogsaa?.punkter ?? []).length > 0 && (
+        <section className="border-b border-black bg-white px-6 py-12">
+          <div className="mx-auto max-w-[1100px]">
+            <div className="max-w-[720px]">
+              <h2 className="font-display text-[28px] leading-[1.1] text-black sm:text-[34px]">{d.ogsaa!.overskrift}</h2>
+              {d.ogsaa!.ingress && <p className="mt-3 text-[15px] leading-[1.55] text-text-secondary">{d.ogsaa!.ingress}</p>}
+              <ul className="mt-5 space-y-3.5 text-[16px] leading-[1.55] text-text-secondary">
+                {d.ogsaa!.punkter!.map((p) => (
+                  <li key={p.tittel}>
+                    <strong className="font-semibold text-black">{p.tittel}</strong> {p.tekst}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
+      )}
+
+      <section className="bg-surface px-6 py-12">
+        <div className="mx-auto max-w-[1100px]">
+          <div className="max-w-[720px] space-y-4 text-[15.5px] leading-[1.6] text-text-secondary">
+            <h2 className="font-display text-[26px] text-black">{d.metode.overskrift}</h2>
+            {avsnitt(d.metode.tekst).map((a) => (
+              <p key={a}>{a}</p>
+            ))}
+            <h3 className="pt-2 font-display text-[19px] text-black">Kilder</h3>
+            <ul className="space-y-1 text-[14.5px]">
+              {(d.kilder ?? []).map((k) => {
+                const lenke = k?.lenke?.trim();
+                if (!k?.tekst) return null;
+                return (
+                  <li key={k.tekst}>
+                    {lenke ? (
+                      <a href={lenke} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-black">
+                        {k.tekst}
+                      </a>
+                    ) : (
+                      k.tekst
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}

@@ -762,3 +762,26 @@ Første forsøk ble stoppet da Gaute avbrøt en melding. Andre forsøk fullført
   dokumentavgift, finansskatt m.fl.) er ikke lagt inn. Gaute må velge om noen skal med.
 - Kontrolløren fant ingen feil i regnestykkene og ingen feil i 17 av sakene.
 - LÆRDOM: en melding fra Gaute mens Claude jobber, stopper bakgrunnsagenter. Si aldri «kjører fortsatt» uten å vite det.
+
+### Egen MDG-side: «Hva la MDG på bordet?» (28. november 2026, kl. 21)
+
+Gaute ba om en egen MDG-versjon, siden MDG forhandlet med, men ikke støtter avtalen.
+- **Side:** `/statsbudsjett/partiene/avtalen/mdg`. Tekst i `content/budsjettavtalen-mdg.yml`, i Pages CMS under
+  «Budsjettavtalen – MDG». 40 saker med feltene `tittel`, `mdg` (MDG ville), `avtalen` og `merke`.
+- **Merkene** er ikke «fikk det / fikk noe / fikk ikke», fordi MDG ikke er part i avtalen:
+  «ligger i avtalen», «delvis», «ikke i avtalen» og «motsatt vei». Regelen står i metodeteksten på sida.
+- **Kode:** `SakBlar.tsx` er den felles rammen (tavle, kort, forrige/neste, fast kort på PC). Både `Avtale.tsx`
+  og `MdgBordet.tsx` bruker den. Endringer i oppførselen gjøres ett sted.
+- **Lenke fra avtalesida:** feltet «Lenke til MDG-siden» under «Budsjettavtalen → Toppen av siden». Tomt felt
+  fjerner lenka. Nyhetsbrev og «meld fra om feil» på MDG-sida hentes fra hovedsida.
+- **Kontroll:** `python3 scripts/kildetabell/lag_mdg.py /tmp/sjekk/tekst` lager `docs/kildetabell-mdg.md` og
+  feiler hvis et sitat ikke finnes ordrett, hvis et ord som skal mangle finnes, eller hvis en småpost har ulikt
+  beløp. Trenger `mdg_r.txt` (pdftotext -raw av
+  `/mnt/user-data/uploads/221bc479-MDGsalternativestatsbudsjett2027.pdf`). Siste kjøring: 184 av 184 sitater.
+- **Ikke gjort:** uavhengig kontroll av MDG-sida. Lenke til MDGs budsjett mangler under Kilder (Gaute må gi den).
+  Ingressen, «Det viktigste» og «MDGs spor i avtalen» er Claudes utkast, ikke Gautes tekst.
+- **Når MDG og regjeringen blir enige:** legg det nye inn i `avtalen`-feltet på hver sak og sett merkene på nytt.
+  Vurder da å bytte til vanlige merker og legge MDG inn som fjerde kolonne på hovedsida.
+- Funn underveis: «Anmodningsvedtak nr. 48 ikke utkvitteres» (avtalens punkt 5) betyr at vedtaket fra 2025 om at
+  utslippene ikke skal øke når veibruksavgiften endres, fortsatt står. Avtalen øker også CO2-avgiften på sokkelen
+  (200 mill.) og avgifter på fossile vare- og lastebiler. Dette står ikke i tavla på hovedsida.
