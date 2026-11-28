@@ -51,9 +51,9 @@ saker:
       krav: Øke prisen bare med prisstigningen.
       utfall: fikk ikke
   - tittel: Tannlege
-    avtalen: Alle over 75 år får 75 prosent rabatt (1,9 mrd. kroner). Partiene har som mål at hele befolkningen
-      er omfattet i 2033. Regjeringen skal foreslå hvordan tannregulering kan bli gratis til og med 18
-      år fra 2028.
+    avtalen: Alle over 75 år får 75 prosent rabatt fra 1. juli (1,9 mrd. kroner). Folketrygden sparer
+      samtidig 265 mill. kroner i refusjoner. Partiene har som mål at hele befolkningen er omfattet i
+      2033. Regjeringen skal foreslå hvordan tannregulering kan bli gratis til og med 18 år fra 2028.
     regjeringen: Ingen endring.
     krav:
     - parti: Rødt
@@ -66,7 +66,7 @@ saker:
   - tittel: Månedskort
     avtalen: 1,3 mrd. kroner til billigere månedskort i kollektivtrafikken. Målet er månedskort til 499
       kroner i snitt i alle fylker fra våren 2027.
-    regjeringen: Ingen egen satsing.
+    regjeringen: Rabatten fra 2026 løper ut i 2027.
     krav:
     - parti: Sp
       krav: Kutte 200 mill. kroner i tilskuddet til billigere månedskort.
@@ -75,7 +75,7 @@ saker:
       krav: Fryse prisen på månedskort (1 mrd. kroner).
       utfall: fikk det
     - parti: SV
-      krav: Billigere månedskort.
+      krav: Stoppe prisøkningen på 160 kroner (620 mill. kroner).
       utfall: fikk det
   - tittel: Barnehagepris
     avtalen: Prisen går ned med 200 kroner i måneden fra 1. august (242 mill. kroner).
@@ -88,6 +88,9 @@ saker:
     avtalen: 500 mill. kroner til flere ansatte.
     regjeringen: Ingen egen satsing.
     krav:
+    - parti: Sp
+      krav: Flytte 400 mill. kroner fra øremerket bemanning til kommunenes frie midler.
+      utfall: fikk ikke
     - parti: SV
       krav: Om lag 1,5 mrd. kroner.
       utfall: fikk noe
@@ -102,22 +105,28 @@ saker:
       krav: Gratis halvdagsplass i 4. klasse i hele landet.
       utfall: fikk noe
   - tittel: Kommunene
-    avtalen: '2 mrd. kroner mer i frie midler: 1,7 mrd. til kommunene og 0,3 mrd. til fylkene.'
+    avtalen: '2 mrd. kroner mer i frie midler: 1,7 mrd. til kommunene og 0,3 mrd. til fylkene. Grunnskoletilskuddet
+      øker til 1 mill. kroner per skole. I tillegg kommer 153 mill. kroner til ressurskrevende tjenester,
+      og kuttet i vertskommunetilskuddet halveres (109 mill. kroner).'
     regjeringen: Ingen ekstra penger.
     krav:
     - parti: Sp
-      krav: Om lag 3 mrd. kroner mer.
+      krav: Om lag 4 mrd. kroner mer til kommuner og fylker, og grunnskoletilskudd på 1 mill. kroner per
+        skole.
       utfall: fikk noe
     - parti: SV
       krav: 4 mrd. kroner mer.
       utfall: fikk noe
     - parti: Rødt
-      krav: 5 mrd. kroner mer.
+      krav: 5 mrd. kroner mer, og reversere kuttet i vertskommunetilskuddet (219 mill. kroner).
       utfall: fikk noe
   - tittel: Sykehusene
     avtalen: 1 mrd. kroner mer, delvis som midlertidig støtte til helseforetak med særlig vanskelig økonomi.
     regjeringen: Ingen ekstra penger.
     krav:
+    - parti: Sp
+      krav: 2,1 mrd. kroner til å kutte sykehusenes rentekostnader og styrke tilbudet.
+      utfall: fikk noe
     - parti: SV
       krav: 1,5 mrd. kroner til sykehusøkonomi og grunnbemanning.
       utfall: fikk noe
@@ -212,10 +221,20 @@ saker:
     - parti: Rødt
       krav: Reversere kuttet (675 mill. kroner).
       utfall: fikk det
+  - tittel: Våpengebyr
+    avtalen: Gebyrene øker mindre enn regjeringen foreslo (166 mill. kroner).
+    regjeringen: Kraftig økning i våpengebyrene.
+    krav:
+    - parti: Sp
+      krav: Ikke øke våpen- og passgebyrene (170 mill. kroner).
+      utfall: fikk det
+    - parti: SV
+      krav: Mindre økning i våpengebyrene (90 mill. kroner).
+      utfall: fikk det
   - tittel: Posten og lørdagsavisen
     avtalen: 200 mill. kroner til et landsdekkende prøveprosjekt der eldre over 75 år får posten levert
       på døra, og 75 mill. kroner til lørdagsavis der det ikke finnes avisbud.
-    regjeringen: Kutt i Posten, og ingen penger til lørdagsavisen.
+    regjeringen: Postombæring én dag i uka, og ingen penger til lørdagsavisen.
     krav:
     - parti: Sp
       krav: Levering på døra og lørdagsavis i distriktene (325 mill. kroner).
@@ -241,12 +260,12 @@ saker:
       krav: 600 mill. kroner til fornying, og oppstart på Ofotbanen.
       utfall: fikk noe
   - tittel: Hurtigbåt
-    avtalen: 125 mill. kroner til å halvere billettprisene.
+    avtalen: 125 mill. kroner til lavere billettpriser i andre halvår 2027. Målet er å halvere prisene.
     regjeringen: Ingen egen satsing.
     krav:
     - parti: Sp
-      krav: 250 mill. kroner til lavere billettpriser, som første skritt mot halvering.
-      utfall: fikk noe
+      krav: 250 mill. kroner i året til lavere billettpriser, som første skritt mot halvering.
+      utfall: fikk det
   - tittel: Barnetrygd
     avtalen: Ingen endring.
     regjeringen: Barnetrygden står stille.
@@ -308,6 +327,18 @@ saker:
     - parti: Rødt
       krav: Fritak for uføre (233 mill. kroner) og frikort allerede ved 2 500 kroner (1,9 mrd. kroner).
       utfall: fikk noe
+  - tittel: Rettshjelp og rettferdsvederlag
+    avtalen: 40 mill. kroner til rettshjelptiltak og 20 mill. kroner til Stortingets rettferdsvederlagsordning.
+      Regjeringen skal foreslå hvordan formålet med ordningen kan videreføres.
+    regjeringen: Kutt i rettshjelptiltakene og avvikling av rettferdsvederlagsordningen.
+    krav:
+    - parti: SV
+      krav: Beholde rettferdsvederlaget (20 mill. kroner), 40 mill. kroner til rettshjelptiltak og høyere
+        inntektsgrense for fri rettshjelp (100 mill. kroner).
+      utfall: fikk noe
+    - parti: Rødt
+      krav: Reversere begge kuttene (59 mill. kroner).
+      utfall: fikk det
   - tittel: Bistand
     avtalen: Ingen økning i budsjettet for 2027. Bistanden får 250 mill. kroner ekstra i nysalderingen
       av budsjettet for 2026.
@@ -347,8 +378,8 @@ saker:
       krav: 350 mill. kroner til skogvern og 150 mill. kroner til naturrestaurering.
       utfall: fikk noe
   - tittel: Enova
-    avtalen: 1,85 mrd. kroner til kutt i utslipp fra tungtransport og fra blandede og biogene kilder,
-      bevilget på 2026-budsjettet.
+    avtalen: '1,85 mrd. kroner, bevilget på 2026-budsjettet: 1,1 mrd. kroner til å kutte utslipp fra industri
+      og avfallsforbrenning, blant annet med karbonfangst, og 750 mill. kroner til tungtransporten.'
     regjeringen: Ingen ekstra penger.
     krav:
     - parti: Sp
@@ -392,12 +423,28 @@ ogsaa:
   overskrift: Dette står også i avtalen
   ingress: Disse punktene har vi ikke sammenlignet med partienes egne budsjetter.
   punkter:
+  - tittel: Kutt som betaler for avtalen.
+    tekst: 3,4 mrd. kroner dekkes inn. Mye er nye anslag, men avtalen kutter også 100 mill. kroner i arbeidsmarkedstiltak,
+      100 mill. kroner i riksveier, 85 mill. kroner i lærlingtilskuddet, 85 mill. kroner i etter- og videreutdanning
+      for lærere, 150 mill. kroner i refusjon for laboratorieanalyser og 50 mill. kroner til universiteter
+      og høyskoler.
+  - tittel: Olje og havvern.
+    tekst: Regjeringen skal lage en ny marin verneplan innen sommeren 2029. Fram til den er ferdig, skal
+      det ikke åpnes for petroleumsvirksomhet langs iskantsonen og rundt Bjørnøya.
   - tittel: CO2-avgift på sokkelen.
-    tekst: Avgiften øker med 124 kroner per tonn, til 2 179 kroner.
+    tekst: Avgiften øker med 124 kroner per tonn, slik at samlet CO2-pris anslås til 2 179 kroner.
+  - tittel: Avgifter på kjøretøy.
+    tekst: Engangsavgiften på fossile varebiler øker med 30 000 kroner. Regjeringen skal foreslå engangsavgift
+      på fossile lastebiler og busser i budsjettet for 2028.
+  - tittel: Nasjonalt reisekort.
+    tekst: Regjeringen skal legge fram modeller for et nasjonalt reisekort i revidert budsjett for 2027.
   - tittel: Utredninger.
     tekst: Regjeringen skal utrede regler mot krympflasjon, høyere elavgift for datasentre og avgift på
       plastemballasje (senest i budsjettet for 2029), og vurdere om solidaransvaret i arbeidslivet skal
       utvides til bestilleren.
+  - tittel: Samarbeidet videre.
+    tekst: Partiene forplikter seg til å stemme for budsjettet og til å forhandle om revidert budsjett
+      for 2027.
 metode:
   overskrift: Gjennomgangen er basert på de alternative statsbudsjettene
   tekst: |-

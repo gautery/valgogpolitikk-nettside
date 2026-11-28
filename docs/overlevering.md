@@ -648,3 +648,24 @@ Gaute mente innretningen ble endret mer enn raden viste. Etter Sps, SVs og Rødt
 Rekkefølgen i tavla (28.11 kl. 14.50, etter ønske fra Gaute): Skatt på lønn er flyttet ned og står sammen med de
 andre skatte- og avgiftssakene etter Bolig. Tavla begynner nå med Strøm, Tannlege, Månedskort, Barnehagepris,
 Ansatte i barnehagene og SFO. Det er også de seks radene forsida viser.
+
+### Kvalitetssjekk mot originaldokumentene (28. november 2026, kl. 15.10)
+
+Alle fem kildene ligger nå som tekst i økta (hentet med curl og pdftotext, ikke via WebFetch): forlikstabellen,
+avtaleteksten, SVs, Sps og Rødts alternative budsjetter. Hvert beløp i «avtalen»-feltene er kontrollert mot
+forlikstabellen linje for linje, og kravene mot partienes tabeller.
+- **Rettet:** Hurtigbåt gjelder andre halvår 2027 (Sp fikk det, 250 mill. i året mot 125 for et halvt år).
+  Tannhelserabatten gjelder fra 1. juli, og folketrygden sparer 265 mill. i refusjoner. Sps kommunekrav er
+  om lag 4 mrd. (ikke 3). Regjeringens linje på månedskort var at rabatten fra 2026 løper ut.
+- **Lagt til:** Våpengebyr (Sp og SV fikk det, 165,7 mill.), Rettshjelp og rettferdsvederlag (40 + 20 mill.),
+  Sp på sykehus (2,1 mrd., fikk noe) og barnehagebemanning (ville flytte 400 mill. til frie midler, fikk ikke).
+  Tavla har 33 saker.
+- **«Dette står også i avtalen»:** kutt som betaler for avtalen, marin verneplan og stans i oljeleting ved
+  iskantsonen og Bjørnøya (punkt 36), CO2-avgift på sokkelen, avgifter på kjøretøy, nasjonalt reisekort,
+  utredninger, samarbeidet videre.
+- «Blandede og biogene utslipp» (Enova, 1,1 mrd.) er forklart som utslipp fra industri og avfallsforbrenning,
+  blant annet karbonfangst. Kilde for tolkningen: tillegg til Enovas styringsavtale 26.10.2026 (regjeringen.no).
+- **Ikke kontrollert mot primærkilde:** regjeringens egne forslag (kolonnen «regjeringen»), utover det som står i
+  avtaleteksten og partienes omtale. Tallet 34 mill. og beskrivelsen av sykepengekuttet er Gautes.
+- **Kommentaren** sier fortsatt «Dette inkluderer blant annet avgiftskutt på diesel» om de 10,8 milliardene.
+  Det er feil (dieselkuttet ligger utenfor). Gaute er minnet på det to ganger.
