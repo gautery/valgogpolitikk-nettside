@@ -256,3 +256,35 @@ REG.update({
 REG_TYPE = {"T": "Gul bok 2027 mot saldert budsjett 2026", "R": "regjeringen.no", "D": "avtaleteksten eller partienes budsjetter", "F": "følger av forlikstabellen", "U": "ikke kontrollert"}
 for _t, (_tekst, _typ, _g) in REG.items():
     K[_t]["reg"] = f"[{REG_TYPE[_typ]}] {_g}"
+
+# ---- Rettelser etter uavhengig kontroll 28.11.2026 ----
+K["Egenandeler på helse"]["Rødt"] = "Kap. 2752 post 72 «Innføre egenandelsfritak for uføre», 233. «Kutte prisen på medisiner og helsetjenester ved å redusere frikortgrensa til 2 500 kroner», 1 500. Satsingstabellens 1 857 er summen av disse og to andre poster."
+K["Kommunene"]["Rødt"] = "«Øke kommunenes frie inntekter», 4 096. Kap. 572 post 60 «Øke fylkeskommunenes frie inntekter», 1 000. «Videreføre ekstraordinært tilskudd til vedlikehold av fylkesveier», 1 000. Kap. 575 post 60 «Reversere regjeringens kutt til ressurskrevende tjenester i kommunene», 153. Kap. 760 post 62 «Reversere kutt i vertskommunetilskudd (HVPU-reformen)», 219."
+K["Bensin og diesel"]["Sp"] = "Kap. 5538 post 70 «Fjerne veibruksavgift på bensin frem til 1. juli 2027», −1 235. Post 71 «Fjerne veibruksavgift på autodiesel frem til 1. juli 2027», −1 900. Kap. 5543 post 70 «Ikke trappe opp CO2-avgiften», −2 460, og «Midlertidig reduskjon i CO2-avgiften frem til 1. juli 2027», −2 600."
+K["Jernbane"]["SV"] = "SD 1352 72 «Vedlikehold av jernbane (Røros- og Solørbanen, Sørlandsbanen, Gjøvikbanen, Tinnosbanen mfl)», 800. SD 1352 73 «Ofotbanen, Søsterbekk kryssningspor», 160. «Hamar Stasjon», 250."
+K["Hurtigbåt"]["avtale"] = "F: SD 572 60 «Tilskudd for å redusere billettprisen på Hurtigbåt fra 1. juli», 125. A punkt 49: «med mål om en halvering av prisene», prisreduksjon «i andre halvår i 2027». Sp hadde 250 i sitt budsjett, så avtalen gir halvparten."
+K["Tannlege"]["SV"] = "KDD 572 60 «Gjøre nødvendig tannregulering gratis for alle barn», 500. «Gi 75 % rabatt på tannhelse for 29 og 30-åringer fra 1. juli», 152. «Styrke den offentlige tannhelsetjenesten og sørge for at de med store tannhelsebehov skal kunne få gratis tannhelse fra 1. juli», 500. Sum 1 152."
+K["Strøm"]["SV"] = "ED 1820 77 «Reversere økningen utover prisjustering i Norgespris samt senke taket til 4500 kWh», 600. «Fjerne norgespris for hytter», −660."
+K["Skatt på formue, utbytte og oppdrett"]["avtale"] = "Ingen linje i F om formuesskatt, utbytteskatt eller grunnrente. A punkt 34: «sende høringsnotat om inntektsfastsettelsen i grunnrenteskatten på havbruk på høring»."
+K["SFO"]["avtale"] = "F: KD 571 60 «SFO: 12 timers gratis SFO 4-trinn i sentralitetsone 4, 5 og 6 fra 1. august», 328,3. Sentralitet har seks soner, der 6 er minst sentral. Ingen linje om bemanning i SFO."
+K["Erstatning til oljepionerene og Kielland-ofrene"]["Rødt"] = "Kap. 647 post 70 «Øke erstatningen til oljepionerene til 65 G», 908. «Gi 65 G i erstatning til Kielland-ofrene», 1 882. Kap. 646 post 72 «Gi driftsstøtte til Kielland-nettverket», 2,0."
+K["Erstatning til oljepionerene og Kielland-ofrene"].pop("Sp_ingen", None)
+K["Erstatning til oljepionerene og Kielland-ofrene"]["Sp"] = "Tekst, ingen budsjettlinje: «Senterpartiet meiner desse to sakene må løysast og få si finansiering gjennom budsjettforhandlingane hausten 2026»."
+K["Bistand"].pop("Sp_ingen", None)
+K["Bistand"]["Sp"] = "Rammeområde 4: «Netto endring -4981,9». Blant annet «Redusere regionbevilgning til Midtøsten og Nord-Afrika», −350, og «Kutt i EØS-finansieringsordningen 2021-2028», −980 (ikke bistand). Økninger: «Verdens matvareprogram», 250, og Norfund."
+K["Politi"].pop("SV_ingen", None)
+K["Politi"]["SV"] = "JD 440 1 «Omprioritere fra grunnfinansiering til spisse satsinger», −115. «Omprioritering til kriminalomsorg og domstol for å se hele straffesakskjeden i sammenheng», −120."
+K["Toll på klær"]["Sp"] = "Kap. 5511 post 70 «Ikke redusere tollavgifter på klær og tekstiller», 675. «Innføre småpakketoll på varer som importeres direkte fra utenlandsk nettbutikk», 400."
+K["Sykepenger for ansatte i VTA"]["Sp"] = "Kap. 2650 post 70 «Framleis fulle sjukepengerettar for personar med VTA», 3,8, og post 75, 0,2. Sps tekst sier 20 mill. kroner, tabellen sier 4."
+K["Minstepensjon, uføre og AAP"]["Sp_ingen"] = "Sp har ikke krav om høyere satser. Kap. 2651 post 70 har en innsparing på 1 000 fra tettere oppfølging av AAP-mottakere."
+K["Politi"]["Rødt_ingen"] = "Ingen linje om grunnbemanning. Rødt flytter 300 fra Politiets utlendingsenhet til politiets drift (netto 0), og har små poster til etterforskning og Økokrim."
+K["Elavgift for datasentre"] = dict(
+  avtale="Ingen linje i F. A punkt 32: «utrede en høyere el-avgiftssats for datasentre», vurdering «senest innen statsbudsjettet for 2028».",
+  Sp="Kap. 5541 post 70 «Økt elavgift datasenter til 34 øre/kWh (svensk nivå)», 1 227.",
+  SV="«Innføre høy elavgift på datasentre på 29 øre/kWh», 1 010.",
+  Rødt="Kap. 5541 post 70 «Øke elavgift på datasentre til svensk nivå på 34 øre/kWh», 838.")
+REG["Elavgift for datasentre"] = ("Høyere elavgift for datasentre var ikke med.", "D", "A punkt 32 ber om en utredning. Alle tre partiene har avgiften som ny inntekt i sine budsjetter.")
+REG["Enova"] = ("Overføringene til Enova går ned fra 7,9 til 4,1 mrd. kroner.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 1428 post 50 Overføring til Klima- og energifondet: 6 604,8 → 3 001,9; kap. 1825 post 50 Klima- og energifondet: 1 300,0 → 1 100,0. Sum 7 904,8 → 4 101,9.")
+REG["Minstepensjon, uføre og AAP"] = ("Ingen økning utover vanlig regulering. Kuttet for unge på AAP står.", "D", "SV: «Reversere kuttet til unge AAP-mottakere». Rødt: «Reversere kuttet for unge mottakere av arbeidsavklaringspenger (AAP)». Satsene er ikke kontrollert mot Prop. 1 S.")
+for _t, (_tekst, _typ, _g) in REG.items():
+    K[_t]["reg"] = f"[{REG_TYPE[_typ]}] {_g}"

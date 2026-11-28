@@ -742,3 +742,23 @@ Environment Variables) og sida er rullet ut på nytt. Gaute må legge inn nøkle
 Kortet følger tavla på PC (28.11 kl. 17.55): i `Avtale.tsx` står forklaringskortet nå fast (`lg:sticky lg:top-24`)
 ved siden av tavla, og siden ruller ikke når man trykker på en rad på brede skjermer. På mobil er alt som før:
 kortet ligger under tavla, og siden ruller dit.
+
+### Uavhengig kontroll gjennomført (28. november 2026, kl. 18.30)
+
+En kontrollør uten tilgang til notatene gikk gjennom alle 39 sakene (88 krav-celler og 29 tomme) mot dokumentene.
+Første forsøk ble stoppet da Gaute avbrøt en melding. Andre forsøk fullførte. Funnene er etterprøvd og rettet:
+- **Faktafeil:** Rødts frikortkrav er 1,5 mrd., ikke 1,9 (1 857 er en samlesum som teller 233 to ganger).
+  Enova går fra 7,9 til 4,1 mrd. når begge postene tas med. Sps kommunekrav er 4,8 mrd. brutto. Rødts kommunekrav
+  er 6,1 mrd. med fylkesveimilliarden, og Rødt krevde også ressurskrevende tjenester (153). Sps drivstoffkrav
+  manglet 2,6 mrd. i midlertidig CO2-kutt. SV krevde også Hamar stasjon. «Ingen av delene sto i regjeringens
+  forslag» om månedskort var feil (620 mill. lå der).
+- **Skjulte krav lagt inn:** Sp om oljepionerene og Kielland (uten beløp), Sp om bistand (netto kutt), SV om politi
+  (flytte 235 mill. ut av grunnfinansieringen).
+- **Utfall endret etter regelen:** Sp hurtigbåt fikk noe (125 av 250), Sp toll fikk noe (småpakketoll kom ikke),
+  Sp Enova fikk ikke, Sp engangsstønad fikk det (106 av 127).
+- **Ny sak:** Elavgift for datasentre (alle tre krevde den, avtalen har bare en utredning). Tavla har 40 saker.
+- **Ikke fulgt opp:** Rødt på sykehus står med «fikk det» (79 prosent, Gaute har godtatt). SV på skatt på lønn står
+  med «fikk noe» til Gaute bestemmer. Store krav uten sak (Nye Veier, eksportavgift på strøm, sokkelskatt,
+  dokumentavgift, finansskatt m.fl.) er ikke lagt inn. Gaute må velge om noen skal med.
+- Kontrolløren fant ingen feil i regnestykkene og ingen feil i 17 av sakene.
+- LÆRDOM: en melding fra Gaute mens Claude jobber, stopper bakgrunnsagenter. Si aldri «kjører fortsatt» uten å vite det.
