@@ -702,3 +702,17 @@ på nytt mot ordrett tekst.
   pluss Bredbånd og nærbutikker og Politi. Tavla har 39 saker.
 - **Fortsatt ikke kontrollert:** kolonnen «Regjeringen foreslo» mot Prop. 1 S / Prop. 1 LS. Finansinnstillingen
   (Innst. 2 S) er ventet 30. november og bør brukes til en siste kontroll. Gaute er tilbudt en uavhengig kontrollør.
+
+### Regjeringskolonnen kontrollert (28. november 2026, kl. 16.45)
+
+«Regjeringen foreslo» i alle 39 sakene er skrevet om etter hva som lar seg dokumentere. Teksten og grunnlaget står i
+`REG` nederst i `scripts/kildetabell/kilder.py`, og skriptet feiler hvis sida og `REG` ikke er like.
+- 10 saker bygger på regjeringen.no (Norgespris 45 øre, makspris 1 200, kommunene 3,2 mrd., sykehus 3,1 mrd.,
+  personfradrag 120 180, kapitalbeskatning uendret, CO2-avgift 1 900 kr, bistand 57,6 mrd., VTA-unntaket,
+  kvoten på 100 i 2026). 12 bygger på avtaleteksten eller partienes budsjetter. 14 følger av forlikstabellen
+  («… var ikke med»). 3 er ikke kontrollert (moms på mat, minstesatser, Gautes beskrivelse av sykepengekuttet).
+- **regjeringen.no kan ikke lastes ned herfra** (curl gir 403, WebFetch gir client_error). Sitatene er utdrag fra
+  nettsøk. De er ikke kontrollert ordrett mot hele dokumentet. Gaute kan åpne sidene i nettleseren, eller Claude kan
+  bruke Chrome på PC-en hans.
+- Rettet: kommunene og sykehusene sto med «Ingen ekstra penger», men regjeringen foreslo 3,2 og 3,1 mrd. i vekst.
+  Bistand sto med 0,93 prosent, som ikke lot seg bekrefte, og er byttet til 57,6 mrd. kroner.

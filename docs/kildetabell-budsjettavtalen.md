@@ -6,6 +6,7 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 
 - **Saker:** 39. **Celler med krav:** 88 (fikk det 23, fikk noe 36, fikk ikke 29). **Celler uten krav:** 29.
 - **Sitater i «…»:** 195 av 195 funnet ordrett i dokumentene ved siste kjøring.
+- **«Regjeringen foreslo»:** 10 saker bygger på regjeringen.no, 12 på avtaleteksten eller partienes budsjetter, 14 følger av forlikstabellen, og 3 er ikke kontrollert. Typen står i klammer under hver sak.
 - Beløp er i millioner kroner. F er forlikstabellen, A er avtaleteksten med verbalforslag.
 - «Ingen krav» betyr at det ikke er funnet noen linje i partiets budsjett. Søkeordene står ved siden av.
 
@@ -26,7 +27,7 @@ Utfallet er en vurdering. Kildelinjene er ikke det.
 
 ## Det som ikke er kontrollert
 
-- Kolonnen «Regjeringen foreslo» er ikke kontrollert mot Prop. 1 S og Prop. 1 LS. Grunnlaget står under hver sak.
+- regjeringen.no slipper ikke gjennom nedlasting herfra. Sitatene derfra er utdrag hentet via nettsøk 28. november 2026 og er ikke kontrollert ordrett mot hele dokumentet. Kontroller dem mot Prop. 1 S og Prop. 1 LS, eller mot finansinnstillingen.
 - Tallet 34 mill. og beskrivelsen av sykepengekuttet for uføre er Gautes.
 - Utleieboliger: forlikstabellen sier 200 mill., avtaleteksten sier 100 mill.
 - Finansinnstillingen (Innst. 2 S (2026–2027)) er ikke kommet. Den bør brukes til en siste kontroll.
@@ -39,7 +40,7 @@ Kilde: Ingen linje i F. Ordet Norgespris finnes ikke i A.
 
 **Regjeringen foreslo, på sida:** Norgespris opp fra 40 til 45 øre.
 
-Grunnlag: Økningen til 45 øre er omtalt i Rødts budsjett («regjeringens økning i Norgesprisen til 45 øre»).
+Grunnlag: [regjeringen.no] Gul bok kap. 1: «Norgespris fastsettes til 45 øre per kWh ekskl. avgifter i 2027». 40 øre: Rødts budsjett.
 
 - **Sp: fikk ikke.** På sida: «41 øre (1 mrd. kroner).» Kilde: Kap. 1820 post 77 «Norgespris på strøm til 41 øre/kWh», 1 000.
 - **SV: fikk ikke.** På sida: «Øke prisen bare med prisstigningen (600 mill. kroner).» Kilde: ED 1820 77 «Reversere økningen utover prisjustering i Norgespris samt senke taket til 4500 kWh», 600.
@@ -51,9 +52,9 @@ Grunnlag: Økningen til 45 øre er omtalt i Rødts budsjett («regjeringens økn
 
 Kilde: F: HOD 572 60 «Tannhelsereform: 75 prosent kostnadsdekning for personer over 75 år … Knyttet til rettigheter fom. 1. juli», 1 925. F inndekning: HOD 2711 72 «Redusert refusjon folketrygden, Tannhelsereform», 265. A punkt 29 (alle omfattes i løpet av 2033) og punkt 31 (tannregulering t.o.m. 18 år fra 2028, 15 mill. til forberedelser).
 
-**Regjeringen foreslo, på sida:** Ingen endring.
+**Regjeringen foreslo, på sida:** Rabatten for de over 75 år var ikke med.
 
-Grunnlag: A punkt 29 og 31 viser at dette ikke lå i regjeringens forslag.
+Grunnlag: [følger av forlikstabellen] Følger av forlikstabellen: beløpet er et tillegg til regjeringens forslag.
 
 - **Sp: ingen krav.** Søkt etter tannhelse, tannlege, tannregulering.
 - **SV: fikk noe.** På sida: «Rabatt for 29- og 30-åringer og gratis tannregulering for barn (1,2 mrd. kroner).» Kilde: KDD 572 60 «Gjøre nødvendig tannregulering gratis for alle barn», 500. «Gi 75 % rabatt på tannhelse for 29 og 30-åringer fra 1. juli», 152. «Styrke den offentlige tannhelsetjenesten …», 500. Sum 1 152.
@@ -67,7 +68,7 @@ Kilde: F: SD 1330 62 «Tilskudd til redusert pris månedskort», 1 310. A punkt 
 
 **Regjeringen foreslo, på sida:** Rabatten fra 2026 løper ut i 2027.
 
-Grunnlag: A punkt 27: prisreduksjonen fra 2026 «vil vare noe tid ut i 2027», og bevilgningen kommer «når gjeldende rabatter utløper».
+Grunnlag: [avtaleteksten eller partienes budsjetter] A punkt 27: prisreduksjonen «vil vare noe tid ut i 2027», og pengene kommer «når gjeldende rabatter utløper».
 
 - **Sp: fikk ikke.** På sida: «Kutte 200 mill. kroner i tilskuddet til billigere månedskort.» Kilde: Kap. 1330 post 62 «Tilskudd til redusert pris på periodebilletter i fylkeskommunen», −200 (står under innsparinger).
 - **SV: fikk det.** På sida: «Stoppe prisøkningen på 160 kroner (620 mill. kroner).» Kilde: Satsingstabell «Øke tilskuddsordningen for billigere månedskort, stoppe den foreslåtte prisøkningen på 160 kroner», 620. I tillegg SD 1352 70 «Redusere prisen for månedskort på tog med 200 kr», 90.
@@ -79,9 +80,9 @@ Grunnlag: A punkt 27: prisreduksjonen fra 2026 «vil vare noe tid ut i 2027», o
 
 Kilde: F: KD 571 60 «Billigere barnehage - redusere prisen med 200 kr fra 1. august», 242.
 
-**Regjeringen foreslo, på sida:** 1 200 kroner i måneden, som i dag.
+**Regjeringen foreslo, på sida:** 1 200 kroner i måneden, som i 2026.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet. 1 200 kroner er dagens makspris.
+Grunnlag: [regjeringen.no] regjeringen.no, Statsbudsjettet 2027 A til Å: «videreføre maksimalprisen i barnehage nominelt på 1 200 kroner per måned i 2027».
 
 - **Sp: ingen krav.** Søkt etter barnehagepris, makspris, foreldrebetaling. Treffet på «maksimalprisforskriften» gjelder drosjer.
 - **SV: fikk noe.** På sida: «600 kroner lavere pris fra 1. august (1,1 mrd. kroner).» Kilde: KDD 571 60 «Halvere barnehageprisen med 600 kr fra 1. august», 1 078.
@@ -93,9 +94,9 @@ Grunnlag: Ikke kontrollert mot statsbudsjettet. 1 200 kroner er dagens makspris.
 
 Kilde: F: KD 231 60 «Tilskudd til toppet bemanning i barnehagene», 500.
 
-**Regjeringen foreslo, på sida:** Ingen egen satsing.
+**Regjeringen foreslo, på sida:** Økningen var ikke med.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet.
+Grunnlag: [følger av forlikstabellen] Følger av forlikstabellen: beløpet er et tillegg til regjeringens forslag.
 
 - **Sp: fikk ikke.** På sida: «Flytte 400 mill. kroner fra øremerket bemanning til kommunenes frie midler.» Kilde: Kap. 231 post 60 «Kutt i tilskudd til toppa bemanning (ses i sammenheng med økt kommuneramme)», −400.
 - **SV: fikk noe.** På sida: «1,5 mrd. kroner til toppet bemanning.» Kilde: Satsingstabell «Øke bemanningen i alle barnehager gjennom et kraftig løft for toppet bemanning», 1 500.
@@ -107,9 +108,9 @@ Grunnlag: Ikke kontrollert mot statsbudsjettet.
 
 Kilde: F: KD 571 60 «SFO: 12 timers gratis SFO 4-trinn i sentralitetsone 4, 5 og 6 fra 1. august», 328,3. Ingen linje om bemanning i SFO.
 
-**Regjeringen foreslo, på sida:** Gratis bare for 1.–3. klasse.
+**Regjeringen foreslo, på sida:** Gratis halvdagsplass bare for 1.–3. klasse.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet.
+Grunnlag: [følger av forlikstabellen] Følger av forlikstabellen, der 4. trinn er nytt. Ordningen for 1.–3. trinn er ikke kontrollert mot Prop. 1 S.
 
 - **Sp: ingen krav.** Bare kap. 480 post 50 «Svalbard: Gratis SFO 1. til 3. trinn», 1,0.
 - **SV: fikk noe.** På sida: «Gratis halvdagsplass i 4. klasse i hele landet (1,1 mrd. kroner), og 500 mill. kroner til flere ansatte for barn med særskilte behov.» Kilde: KDD 571 60 «Gratis halvdagsplass i SFO for 4. trinn fra 1. august, fullfinansiering», 1 072. Satsingstabell «Opprette ny ordning med tilskudd til bemanning i SFO for barn med særskilte behov», 500.
@@ -121,9 +122,9 @@ Grunnlag: Ikke kontrollert mot statsbudsjettet.
 
 Kilde: F: KDD 571 62 «Økte frie midler til kommunene (øke grunnskoletilskuddet til 1 million, øvrig bevilgning per innbygger)», 1 700. KDD 572 60 «Økte frie midler til fylkeskommunen (fordeles etter fylkesveinøkkel)», 300. KDD 575 60 «Ressurskrevende tjenester», 152,7. HOD 760 62 «Halv reversering av vertskommunetilskudd», 109,4.
 
-**Regjeringen foreslo, på sida:** Ingen ekstra penger.
+**Regjeringen foreslo, på sida:** 3,2 mrd. kroner i vekst i frie inntekter: 2,6 mrd. til kommunene og 0,6 mrd. til fylkene.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet.
+Grunnlag: [regjeringen.no] Kommunal- og distriktsdepartementet 7.10.2026: «realvekst i kommunesektoren sin frie inntekter på 3,2 milliardar kroner». Fordelingen 2,6 og 0,6 er fra statsforvalternes omtale.
 
 - **Sp: fikk noe.** På sida: «Om lag 4 mrd. kroner mer til kommuner og fylkesveier, grunnskoletilskudd på 1 mill. kroner per skole, og reversere kuttene i ressurskrevende tjenester og vertskommunetilskuddet (372 mill. kroner).» Kilde: Kap. 571 post 60 «Øke de frie inntektene til kommunene (2 mrd. til start omsorgsløft)», 3 793,5, hvorav 790 er innlemming av øremerkede tilskudd. Kap. 572 post 60 «Øke de frie inntektene til fylkeskommunene (Styrke fylkesvegene)», 1 000. Tekst: «1 mrd. kr. til å øke grunnskoletilskuddet til 1 mill. kr per» grunnskole. Kap. 575 post 60 «Ressurskrevende tjenester», 152,7. Kap. 760 post 62 «Vertskommunetilskuddet», 218,8.
 - **SV: fikk noe.** På sida: «4,5 mrd. kroner mer til kommuner og fylker, og 153 mill. kroner til ressurskrevende tjenester.» Kilde: KDD 571 60 «Økt overføring til kommunene, frie midler», 4 000. KDD 572 60 «Økt overføring til fylkene, frie midler», 500. Satsingstabell «særlig ressurskrevende tjenester», 152,7.
@@ -135,9 +136,9 @@ Grunnlag: Ikke kontrollert mot statsbudsjettet.
 
 Kilde: F: HOD 732 72-75 «Sykehusramma», 1 000. A punkt 62: bør «blant annet benyttes til midlertidig inntektsstøtte til helseforetak i en særlig utfordrende økonomisk situasjon».
 
-**Regjeringen foreslo, på sida:** Ingen ekstra penger.
+**Regjeringen foreslo, på sida:** 3,1 mrd. kroner mer enn lønns- og prisvekst.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet.
+Grunnlag: [regjeringen.no] Helse- og omsorgsdepartementet 7.10.2026: «bevilgningsøkning på 3,1 milliarder utover det som følger av blant annet lønns- og prisvekst».
 
 - **Sp: fikk noe.** På sida: «2,1 mrd. kroner til å kutte sykehusenes rentekostnader og styrke tilbudet.» Kilde: Kap. 732 post 72-75 «Kutte rentekostnadene til helseforetakene og styrke tjenestetilbudet», 2 140.
 - **SV: fikk noe.** På sida: «1,5 mrd. kroner til sykehusøkonomi og grunnbemanning.» Kilde: HOD 732 72-75 «Styrket sykehusøkonomi og økt grunnbemanning», 1 500.
@@ -149,9 +150,9 @@ Grunnlag: Ikke kontrollert mot statsbudsjettet.
 
 Kilde: F: KDD 2412 90 «Øke lånerammen til Husbanken med 5 milliarder kroner», *251. KDD 581 76 «Tilskudd til utleieboliger i kommunene», 200. A punkt 30: «bevilges 100 mill. kroner til en ny tilskuddsordning for kommunale utleieboliger» (avviker fra tabellen). A punkt 60: «vil kunne utløse 1100 boliger». A punkt 12: korttidsutleie, «innen september 2027».
 
-**Regjeringen foreslo, på sida:** Ingen ekstra penger.
+**Regjeringen foreslo, på sida:** Uendret låneramme i Husbanken, og ikke tilskudd til kommunale utleieboliger.
 
-Grunnlag: A punkt 30: tilskuddsordningen ble avviklet i statsbudsjettet for 2024.
+Grunnlag: [avtaleteksten eller partienes budsjetter] A punkt 30: tilskuddsordningen ble avviklet i statsbudsjettet for 2024. Lånerammen: Teknisk Ukeblad («forblir lånerammen for Husbanken på stedet hvil»), ikke regjeringen.no.
 
 - **Sp: fikk noe.** På sida: «Husbanken får låne ut 10 mrd. kroner mer.» Kilde: Kap. 2412 post 90 «Øke rammen til Husbanken med 10 mrd., blant annet til en satsing på trygghetsboliger», 502.
 - **SV: fikk noe.** På sida: «Husbanken får låne ut 20 mrd. kroner mer, og 200 mill. kroner til kommunale utleieboliger.» Kilde: «Øke låneramma til Husbanken med 20 milliarder», 1 005. «Tilskudd til å bygge flere utleieboliger i kommunene», 200.
@@ -163,9 +164,9 @@ Grunnlag: A punkt 30: tilskuddsordningen ble avviklet i statsbudsjettet for 2024
 
 Kilde: Ingen linje i F om formuesskatt, utbytteskatt eller grunnrente. A punkt 34 ber bare om høring om inntektsfastsettelsen i grunnrenteskatten på havbruk.
 
-**Regjeringen foreslo, på sida:** Som i dag.
+**Regjeringen foreslo, på sida:** Ingen endring i skatten på formue og utbytte.
 
-Grunnlag: Ingen endring i F.
+Grunnlag: [regjeringen.no] Prop. 1 LS kap. 1: «Innenfor kapitalbeskatningen ønsker regjeringen å avvente Stortingets behandling av den kommende meldingen om skattereform».
 
 - **Sp: ingen krav.** Søkt etter formuesskatt, utbytteskatt, grunnrente.
 - **SV: fikk ikke.** På sida: «16,1 mrd. kroner mer i formuesskatt, høyere utbytteskatt og 3,5 mrd. kroner mer fra oppdrett.» Kilde: Skattetabell: formuesskatt samlet 16 056. «Øke grunnrenteskatten på oppdrett til 35 prosent og fjerne bunnfradraget», 3 500. «Utbytteskatten økes (oppjusteringsfaktoren økes til 1,91 …)».
@@ -177,9 +178,9 @@ Grunnlag: Ingen endring i F.
 
 Kilde: F: FIN 5700 71 «Øke trygdeavgiften i lønn/trygd og næringsinntekt med 0,1 pst.-enheter sammenliknet med regjeringens forslag», 2 470. FIN 5501 72 «Øke personfradraget med 975 kroner … (fra 120 180 til 121 155)», −841. FIN 5501 70 «Øke satsen i trinn 4 og 5 med 0,1 %-enheter», 300. Netto 1 929.
 
-**Regjeringen foreslo, på sida:** Trygdeavgiften ned fra 7,6 til 7,4 prosent.
+**Regjeringen foreslo, på sida:** Trygdeavgiften ned fra 7,6 til 7,4 prosent, og personfradraget opp til 120 180 kroner.
 
-Grunnlag: Satsene 7,6 og 7,4 prosent er fra en tidligere gjennomgang, ikke kontrollert på nytt mot Prop. 1 LS.
+Grunnlag: [regjeringen.no] Prop. 1 LS punkt 3.1.1: «personfradraget økes med 4,9 pst. til 120 180 kroner». Trygdeavgiften 7,6 til 7,4: EYs gjennomgang av budsjettet, og forlikstabellen («sammenliknet med regjeringens forslag»).
 
 - **Sp: fikk noe.** På sida: «Litt mindre kutt i trygdeavgiften (1,2 mrd. kroner), 4 900 kroner høyere personfradrag og 4,7 mrd. kroner mer i skatt på høye inntekter.» Kilde: Kap. 5501 post 70 «Øke personfradraget med kr 4900», −4 110. «Økt skatt på høye inntekter», 4 652. Kap. 5701 post 70 «Minre reduksjon i trygdeavgiften ifht. regjeringens forslag», 1 232,5.
 - **SV: fikk noe.** På sida: «Fjerne trinn 1, flytte trinn 2 og øke skatten på inntekter over 800 000 kroner.» Kilde: Skattetabell: «Trinnskatt, trinn 1 fjernes», «trinn 2: innslagspunktet økes til 415 300 kr», «trinn 4: satsen økes til 18,2 pst og innslagspunktet reduseres» (800 000 kr), «trinn 5: satsen økes til 19 pst». Ingen linje om trygdeavgift eller personfradrag.
@@ -193,7 +194,7 @@ Kilde: Ingen linje i F eller A.
 
 **Regjeringen foreslo, på sida:** 15 prosent, som i dag.
 
-Grunnlag: Ingen endring i F.
+Grunnlag: [ikke kontrollert] Ingen endring i forlikstabellen. Ikke kontrollert mot Prop. 1 LS.
 
 - **Sp: ingen krav.** Søkt etter matmoms, moms.
 - **SV: ingen krav.** Søkt etter matmoms, moms. Bare momsfritak på reparasjoner og nyhetstjenester.
@@ -207,7 +208,7 @@ Kilde: F: FIN 5538 71 «Midlertidig redusere veibruksavgiften på mineralolje og
 
 **Regjeringen foreslo, på sida:** Lavere veibruksavgift og høyere CO2-avgift.
 
-Grunnlag: Ikke kontrollert mot Prop. 1 LS. SV omtaler «kuttet i veibruksavgiften» i regjeringens forslag.
+Grunnlag: [regjeringen.no] Prop. 1 LS kap. 1: «Det generelle nivået på klimaavgiftene foreslås økt til 1 900 kroner per tonn CO2 i 2027». Veibruksavgiften: SV skriver «Reversere kuttet i veibruksavgiften på diesel».
 
 - **Sp: fikk noe.** På sida: «Fjerne veibruksavgiften på bensin og diesel til 1. juli (3,1 mrd. kroner) og stanse økningen i CO2-avgiften.» Kilde: Kap. 5538 post 70 «Fjerne veibruksavgift på bensin frem til 1. juli 2027», −1 235. Post 71 «… autodiesel …», −1 900. Kap. 5543 post 70 «Ikke trappe opp CO2-avgiften», −2 460.
 - **SV: fikk ikke.** På sida: «Høyere avgifter enn regjeringen foreslo.» Kilde: «Reversere kuttet i veibruksavgiften på diesel (mineralolje) (0,5 kr)», 800. «… på bensin (0,5 kr)», 250.
@@ -219,9 +220,9 @@ Grunnlag: Ikke kontrollert mot Prop. 1 LS. SV omtaler «kuttet i veibruksavgifte
 
 Kilde: F: FIN 5543 70 «Midlertidig fjerning av CO2-avgift fiskeflåten», −950. A punkt 42: «ny vurdering av CO2-avgift for fiskeflåten senest i 2030».
 
-**Regjeringen foreslo, på sida:** Beholde avgiften.
+**Regjeringen foreslo, på sida:** Fortsatt CO2-avgift for fiskeflåten.
 
-Grunnlag: Ikke kontrollert mot Prop. 1 LS.
+Grunnlag: [følger av forlikstabellen] Følger av forlikstabellen («Midlertidig fjerning») og av Sps krav om å fjerne avgiften.
 
 - **Sp: fikk det.** På sida: «Fjerne avgiften for fiske og fangst (595 mill. kroner).» Kilde: Kap. 5543 post 70 «Fjerne CO2-avgiften for fiske og fangst», −595 påløpt.
 - **SV: fikk ikke.** På sida: «Kutte CO2-kompensasjonen til trålere (332 mill. kroner).» Kilde: NFD 919 73 «Kutte CO2-kompensasjon til trålere», −332.
@@ -235,7 +236,7 @@ Kilde: F: FIN 5511 70 «Reversere reduksjonen i tollavgift på klær og tekstile
 
 **Regjeringen foreslo, på sida:** Lavere toll på klær og tekstiler.
 
-Grunnlag: A punkt 37: «regjeringens forslag om å redusere tollen på tekstiler».
+Grunnlag: [avtaleteksten eller partienes budsjetter] A punkt 37: «regjeringens forslag om å redusere tollen på tekstiler».
 
 - **Sp: fikk det.** På sida: «Ikke kutte tollen (675 mill. kroner). Ville også ha toll på småpakker.» Kilde: Kap. 5511 post 70 «Ikke redusere tollavgifter på klær og tekstiller», 675. «Innføre småpakketoll på varer som importeres direkte fra utenlandsk nettbutikk», 400.
 - **SV: fikk noe.** På sida: «Reversere kuttet og fjerne tollfritaket (1,2 mrd. kroner).» Kilde: «Fjerne tekstiltollfritaket og reversere regjeringens kutt i tekstiltollen», 1 175.
@@ -247,9 +248,9 @@ Grunnlag: A punkt 37: «regjeringens forslag om å redusere tollen på tekstiler
 
 Kilde: F: JD 3440 5 «Reduserte inntekter fra våpengebyr», 165,7.
 
-**Regjeringen foreslo, på sida:** Kraftig økning i våpengebyrene.
+**Regjeringen foreslo, på sida:** Høyere våpengebyrer.
 
-Grunnlag: Sp skriver «kraftig økning i våpengebyrene» om regjeringens forslag.
+Grunnlag: [avtaleteksten eller partienes budsjetter] SV: «Redusert økning i våpengebyr». Sp: «Våpengebyr og passgebyr økes ikke».
 
 - **Sp: fikk det.** På sida: «Ikke øke våpen- og passgebyrene (170 mill. kroner).» Kilde: Kap. 3440 «Våpengebyr og passgebyr økes ikke», 170.
 - **SV: fikk det.** På sida: «Mindre økning i våpengebyrene (90 mill. kroner).» Kilde: JD 3440 5 «Redusert økning i våpengebyr», 90.
@@ -263,7 +264,7 @@ Kilde: F: SD 1372 70 «Tilskudd til prøveordning (Posten)», 200. SD 1370 70 «
 
 **Regjeringen foreslo, på sida:** Postombæring én dag i uka, og ingen penger til lørdagsavisen.
 
-Grunnlag: A punkt 28: «regjeringens forslag om å redusere postombæringen til 1 dag per uke».
+Grunnlag: [avtaleteksten eller partienes budsjetter] A punkt 28: «regjeringens forslag om å redusere postombæringen til 1 dag per uke». Lørdagsavisen: Rødt skriver at den «forsvinner for folk der det ikke finnes avisbud».
 
 - **Sp: fikk det.** På sida: «Levering på døra og lørdagsavis i distriktene (325 mill. kroner).» Kilde: Kap. 1370 post 70 «Posten AS: Dørterskeltjeneste og lørdagsaviser i distriktene», 325.
 - **SV: fikk det.** På sida: «Levering på døra og lørdagsavis (250 mill. kroner).» Kilde: SD 1370 70 «Posten - Innføre dørterskeltjeneste og fortsette med lørdagsavis», 250.
@@ -275,9 +276,9 @@ Grunnlag: A punkt 28: «regjeringens forslag om å redusere postombæringen til 
 
 Kilde: F: SD 1352 72 «Fornying av jernbanen», 400. SD 1352 73 «Oppstart av kryssingsspor på Ofotbanen (Søsterbekk)», 52. A punkt 18 (ekstern evaluering i 2027) og punkt 64.
 
-**Regjeringen foreslo, på sida:** Ingen ekstra penger til fornying.
+**Regjeringen foreslo, på sida:** Økningen var ikke med.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet. Rødt skriver at regjeringen kutter i fornyingen.
+Grunnlag: [følger av forlikstabellen] Følger av forlikstabellen: beløpet er et tillegg til regjeringens forslag. Rødt skriver at regjeringen kutter i fornyingen. Ikke kontrollert.
 
 - **Sp: fikk noe.** På sida: «52 mill. kroner til kryssingsspor på Ofotbanen og 250 mill. kroner til ny Hamar stasjon.» Kilde: Kap. 1352 post 73 «Oppstart krysningsspor Ofotbanen (Søsterbekk)», 52. «Oppstartsbevilgning til ny Hamar stasjon», 250.
 - **SV: fikk noe.** På sida: «800 mill. kroner til vedlikehold og 160 mill. kroner til Ofotbanen.» Kilde: SD 1352 72 «Vedlikehold av jernbane (Røros- og Solørbanen, Sørlandsbanen, Gjøvikbanen, Tinnosbanen mfl)», 800. SD 1352 73 «Ofotbanen, Søsterbekk kryssningspor», 160.
@@ -289,9 +290,9 @@ Grunnlag: Ikke kontrollert mot statsbudsjettet. Rødt skriver at regjeringen kut
 
 Kilde: F: SD 572 60 «Tilskudd for å redusere billettprisen på Hurtigbåt fra 1. juli», 125. A punkt 49: «med mål om en halvering av prisene», prisreduksjon «i andre halvår i 2027».
 
-**Regjeringen foreslo, på sida:** Ingen egen satsing.
+**Regjeringen foreslo, på sida:** Tilskuddet var ikke med.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet.
+Grunnlag: [følger av forlikstabellen] Følger av forlikstabellen: beløpet er et tillegg til regjeringens forslag.
 
 - **Sp: fikk det.** På sida: «250 mill. kroner i året til lavere billettpriser, som første skritt mot halvering.» Kilde: Ny post «Tilskudd for å redusere billettprisene for hurtigbåt», 250. Tekst: «som et første skritt mot halvering av hurtigbåttakstene».
 - **SV: ingen krav.** Bare «Hurtigbåtprogrammet - grønn skipsfart», 200, som gjelder utslipp og ikke billettpris.
@@ -305,7 +306,7 @@ Kilde: F: DFD 1541 60 «Bredbånd i distriktene», 50. KDD 554 73 «Merkur-ordni
 
 **Regjeringen foreslo, på sida:** Kutt i Merkur-ordningen.
 
-Grunnlag: SV og Rødt skriver «reversere kutt i Merkur».
+Grunnlag: [avtaleteksten eller partienes budsjetter] SV: «Reversere kutt i Merkur-programmet». Rødt: «Reversere kutt i Merkur-ordningen».
 
 - **Sp: fikk noe.** På sida: «200 mill. kroner til bredbånd og 60 mill. kroner til Merkur og beredskapsbutikker.» Kilde: Kap. 1541 post 60 «Økt støtte til bredbåndsbygging i distriktene», 200. Kap. 554 post 73 «Styrke Merkur ordningen og satsing på beredskapsbutikker», 60.
 - **SV: fikk det.** På sida: «Reversere kuttet i Merkur (39 mill. kroner).» Kilde: KDD 554 73 «Reversere kutt i Merkur-programmet (støtte til dagligvarebutikker i distriktet)», 39.
@@ -317,9 +318,9 @@ Grunnlag: SV og Rødt skriver «reversere kutt i Merkur».
 
 Kilde: F: JD 440 1 «Politiet - grunnbemanning», 50. A punkt 57.
 
-**Regjeringen foreslo, på sida:** Ingen ekstra penger.
+**Regjeringen foreslo, på sida:** Økningen var ikke med.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet.
+Grunnlag: [følger av forlikstabellen] Følger av forlikstabellen: beløpet er et tillegg til regjeringens forslag.
 
 - **Sp: fikk noe.** På sida: «200 mill. kroner til økt grunnbemanning.» Kilde: Kap. 440 post 01 «Økt grunnbemanning i politiet for å sikre lokal tilstedeværelse …», 200.
 - **SV: ingen krav.** Ingen linje om grunnbemanning. SV omprioriterer innen kap. 440.
@@ -331,9 +332,9 @@ Grunnlag: Ikke kontrollert mot statsbudsjettet.
 
 Kilde: Ingen linje om barnetrygd i F eller A.
 
-**Regjeringen foreslo, på sida:** Barnetrygden står stille.
+**Regjeringen foreslo, på sida:** Barnetrygden prisjusteres ikke.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet.
+Grunnlag: [avtaleteksten eller partienes budsjetter] SV og Rødt har egne poster for å prisjustere barnetrygden. Ikke kontrollert mot Prop. 1 S.
 
 - **Sp: ingen krav.** Bare kap. 845 post 70 «Ikke utbetale barnetrygd utenfor EØS-området», −39.
 - **SV: fikk ikke.** På sida: «Prisjustere fra 1. januar (810 mill. kroner).» Kilde: Satsingstabell «Prisjustere barnetrygden fra 1. januar», 810.
@@ -347,7 +348,7 @@ Kilde: F: BFD 2350 70 «Engangsstønad», 106.
 
 **Regjeringen foreslo, på sida:** Kutt i engangsstønaden.
 
-Grunnlag: SV: «Beholde engangsstønaden på dagens nivå». Rødt: «regjeringens usosiale kutt i engangsstønaden».
+Grunnlag: [avtaleteksten eller partienes budsjetter] SV: «Beholde engangsstønaden på dagens nivå». Rødt: «Reversere kutt i engangsstønaden».
 
 - **Sp: fikk noe.** På sida: «Øke engangsstønaden til 95 149 kroner (127 mill. kroner).» Kilde: Kap. 2530 post 70 «Øke engangsstøtten ved fødsel og adopsjon til kr 95 149», 127.
 - **SV: fikk det.** På sida: «Beholde dagens nivå (106 mill. kroner).» Kilde: BFD 2530 70 «Beholde engangsstønaden på dagens nivå», 106.
@@ -361,7 +362,7 @@ Kilde: Ingen linje om minstepensjon, uføretrygd eller AAP i F eller A.
 
 **Regjeringen foreslo, på sida:** Ingen økning utover vanlig regulering.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet. SV: unge under 25 skal «likebehandles».
+Grunnlag: [ikke kontrollert] Ikke kontrollert mot Prop. 1 S. SV skriver at unge under 25 på AAP skal «likebehandles».
 
 - **Sp: ingen krav.** Sp har bare innsparinger på AAP (kap. 2651 post 70, −1 000).
 - **SV: fikk ikke.** På sida: «10 000 kroner høyere minstesats i AAP (380 mill. kroner), og reversere kuttet for unge på AAP (680 mill. kroner).» Kilde: AID 2651 70 «Øke minstesatsen for AAP-mottakere med 10 000», 380. «Reversere kuttet til unge AAP-mottakere», 680.
@@ -373,9 +374,9 @@ Grunnlag: Ikke kontrollert mot statsbudsjettet. SV: unge under 25 skal «likebeh
 
 Kilde: Ingen linje om studiestøtte i F. A punkt 52 gjelder bare sletting av studiegjeld på Svalbard.
 
-**Regjeringen foreslo, på sida:** Ingen ekstra økning.
+**Regjeringen foreslo, på sida:** Økningen partiene krevde, var ikke med.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet.
+Grunnlag: [følger av forlikstabellen] Kravene er regnet mot regjeringens forslag. Regjeringens egen regulering av studiestøtten er ikke kontrollert.
 
 - **Sp: ingen krav.** Bare nedskriving av studielån i distriktene.
 - **SV: fikk ikke.** På sida: «10 prosent høyere studiestøtte fra 1. august.» Kilde: KD 2410 90 «Studiestøtten økes med 10 %», 1 120 (lån). Tekst: «Økt studiestøtte på 10% fra 1 august».
@@ -387,9 +388,9 @@ Grunnlag: Ikke kontrollert mot statsbudsjettet.
 
 Kilde: Ingen linje om bostøtte i F eller A.
 
-**Regjeringen foreslo, på sida:** Ingen ekstra økning.
+**Regjeringen foreslo, på sida:** Økningen partiene krevde, var ikke med.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet.
+Grunnlag: [følger av forlikstabellen] Kravene er regnet mot regjeringens forslag. Ikke kontrollert mot Prop. 1 S.
 
 - **Sp: ingen krav.** Søkt etter bostøtte.
 - **SV: fikk ikke.** På sida: «5 prosent høyere bostøtte (193 mill. kroner).» Kilde: KDD 581 70 «Øke bostøtten med 5%», 193.
@@ -403,7 +404,7 @@ Kilde: Ingen linje i F som reverserer kuttet. Ordene sykepenger og uføre finnes
 
 **Regjeringen foreslo, på sida:** Uføre i jobb mister retten til sykepenger utover de 16 dagene arbeidsgiveren betaler, og til foreldrepenger og pleiepenger.
 
-Grunnlag: Beskrivelsen er Gautes. Regjeringens pressemelding: «uføre som er i arbeid får begrenset rett til sykepenger».
+Grunnlag: [ikke kontrollert] Beskrivelsen er Gautes. Regjeringens pressemelding fra november sier at «uføre som er i arbeid får begrenset rett til sykepenger».
 
 - **Sp: ingen krav.** Sp har bare linja om VTA.
 - **SV: fikk ikke.** På sida: «Stanse kuttet (19 mill. kroner).» Kilde: AID 2650 70 «Stanse kutt i rettigheter til sykepenger for uføre», 19.
@@ -417,7 +418,7 @@ Kilde: F: AID 2650 70 «Fulle sjukepengerettigheter for personer med VTA», 3,8,
 
 **Regjeringen foreslo, på sida:** Kuttet i sykepenger gjaldt først også dem.
 
-Grunnlag: Regjeringens pressemelding fra november: «Regjeringen vil samtidig gi unntak til VTA-deltakere».
+Grunnlag: [regjeringen.no] Regjeringens pressemelding fra november: «Regjeringen vil samtidig gi unntak til VTA-deltakere».
 
 - **Sp: fikk det.** På sida: «Beholde full rett (4 mill. kroner).» Kilde: Kap. 2650 post 70 «Framleis fulle sjukepengerettar for personar med VTA», 3,8, og post 75, 0,2.
 - **SV: ingen krav.** Søkt etter VTA og varig tilrettelagt.
@@ -429,9 +430,9 @@ Grunnlag: Regjeringens pressemelding fra november: «Regjeringen vil samtidig gi
 
 Kilde: F: HOD 2752 72 «Innføre egenandelsfritak for uføre (i blåresept-ordningen)», 233. «Fryse egenandeler for helsetjenester og medisiner», 190.
 
-**Regjeringen foreslo, på sida:** Ingen fritak for uføre.
+**Regjeringen foreslo, på sida:** Fritaket og frysen var ikke med.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet.
+Grunnlag: [følger av forlikstabellen] Følger av forlikstabellen: beløpet er et tillegg til regjeringens forslag.
 
 - **Sp: ingen krav.** Søkt etter egenandel, frikort.
 - **SV: ingen krav.** Søkt etter egenandel, frikort. Bare blå resept for kvinner i overgangsalder.
@@ -445,7 +446,7 @@ Kilde: F: JD 470 72 «Spesielle rettshjelpstiltak», 40. JD 471 73 «Stortingets
 
 **Regjeringen foreslo, på sida:** Kutt i rettshjelptiltakene og avvikling av rettferdsvederlagsordningen.
 
-Grunnlag: SV: «Ikke avvikle rettferdsvederlagsordningen». Rødt: «Reversere kutt».
+Grunnlag: [avtaleteksten eller partienes budsjetter] SV: «Ikke avvikle rettferdsvederlagsordningen». Rødt: «Reversere kutt og øke tilskudd til spesielle rettshjelpstiltak».
 
 - **Sp: fikk det.** På sida: «20 mill. kroner mer til rettshjelptiltak.» Kilde: Kap. 470 post 72 «Rettshjelp – øke støtten til særskilte rettshjelptiltak sammenlignet med regjeringens forslag», 20.
 - **SV: fikk noe.** På sida: «Beholde rettferdsvederlaget (20 mill. kroner), 40 mill. kroner til rettshjelptiltak og høyere inntektsgrense for fri rettshjelp (100 mill. kroner).» Kilde: JD 471 73 «Ikke avvikle rettferdsvederlagsordningen», 20. JD 470 72 «Øke tilskuddet til spesielle rettshjelpstiltak …», 40, pluss 7 til utlendingsfeltet. JD 470 1 «Oppjustere inntektsgrensen for fri rettshjelp», 100.
@@ -457,9 +458,9 @@ Grunnlag: SV: «Ikke avvikle rettferdsvederlagsordningen». Rødt: «Reversere k
 
 Kilde: F: ED 1800 73 «Tilskudd til Kielland-nettverket», 2,0. Ingen linje om erstatning.
 
-**Regjeringen foreslo, på sida:** Erstatning på 8 G til oljepionerene.
+**Regjeringen foreslo, på sida:** Erstatningsordning på 8 G for oljepionerene.
 
-Grunnlag: Rødt: «Stortingsflertallet har opprettet en erstatningsordning for oljepionerene på 8 G».
+Grunnlag: [avtaleteksten eller partienes budsjetter] Rødt: «Stortingsflertallet har opprettet en erstatningsordning for oljepionerene på 8 G».
 
 - **Sp: ingen krav.** Sp omtaler saken i tekst («finne ei betre løysing for oljepionerane»), men har ingen budsjettlinje.
 - **SV: ingen krav.** Søkt etter oljepioner, Kielland.
@@ -471,9 +472,9 @@ Grunnlag: Rødt: «Stortingsflertallet har opprettet en erstatningsordning for o
 
 Kilde: F oppsummering: «Nysaldering Bistand», 250. Ingen linje om bistand i 2027-tabellen. Ordet bistand finnes ikke i A.
 
-**Regjeringen foreslo, på sida:** 0,93 prosent av bruttonasjonalinntekten.
+**Regjeringen foreslo, på sida:** 57,6 mrd. kroner, om lag 1 mrd. mer enn i 2026.
 
-Grunnlag: 0,93 prosent er fra en tidligere gjennomgang, ikke kontrollert på nytt.
+Grunnlag: [regjeringen.no] regjeringen.no, Statsbudsjettet 2027 A til Å: «bistandsbudsjett på 57,6 milliarder kroner for 2027, en økning på cirka 1 milliard kroner». Andelen av BNI er ikke funnet. Rødt skriver at andelen går ned.
 
 - **Sp: ingen krav.** Sp omfordeler innen utenriksbudsjettet (netto −4 982, blant annet kutt i EØS-midler og regionbevilgninger, mer til Verdens matvareprogram og Norfund). Ikke et krav om høyere bistand.
 - **SV: fikk noe.** På sida: «1 prosent.» Kilde: Tekst: «SV bruker selvfølgelig 1 prosent av BNI til bistand». Rammeområde 4: sum 4 521.
@@ -487,7 +488,7 @@ Kilde: F: KD 2410 50 «Folkehøgskoler: 40 % omgjøring for folkehøgskoleelever
 
 **Regjeringen foreslo, på sida:** Stipendandelen ned til 15 prosent.
 
-Grunnlag: SV: «ikke det foreslåtte nivået på 15%».
+Grunnlag: [avtaleteksten eller partienes budsjetter] SV: «ikke det foreslåtte nivået på 15%».
 
 - **Sp: fikk det.** På sida: «Beholde 40 prosent (98 mill. kroner).» Kilde: Kap. 2410 post 70 «Beholde 40% omgjøring for folkehøgskoleelever», 98,1.
 - **SV: fikk det.** På sida: «Beholde 40 prosent (98 mill. kroner).» Kilde: «Reversere kutt i stipendandel for folkehøgskoleelever, slik at stipendet beholdes på 40%», 98.
@@ -501,7 +502,7 @@ Kilde: Ingen linje om leksehjelp i F eller A.
 
 **Regjeringen foreslo, på sida:** Kutt i leksehjelpen.
 
-Grunnlag: SV: «Reversere kuttet til leksehjelp».
+Grunnlag: [avtaleteksten eller partienes budsjetter] SV: «Reversere kuttet til leksehjelp».
 
 - **Sp: ingen krav.** Søkt etter leksehjelp.
 - **SV: fikk ikke.** På sida: «Reversere kuttet (654 mill. kroner).» Kilde: KDD 571 60 «Reversere kuttet til leksehjelp», 654.
@@ -513,9 +514,9 @@ Grunnlag: SV: «Reversere kuttet til leksehjelp».
 
 Kilde: F oppsummering: «Nysaldering Frivillig skogvern», 300. F: KLD 1420 31 «Naturrestaurering: Tiltak for naturrestaurering i statlig regi», 80. KLD 1420 80 «Naturrestaurering: Tilskudd til naturrestaurering», 70, og «Tilskudd til naturrestaurering i private initiativer», 50. KLD 1420 30 og 80 «Oslofjorden», 50 + 50.
 
-**Regjeringen foreslo, på sida:** Ingen ekstra penger.
+**Regjeringen foreslo, på sida:** Økningen var ikke med.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet. Rødt skriver «Reversere regjeringens kutt» om naturrestaurering.
+Grunnlag: [følger av forlikstabellen] Følger av forlikstabellen: beløpet er et tillegg til regjeringens forslag. Rødt skriver «Reversere regjeringens kutt» om naturrestaurering.
 
 - **Sp: fikk ikke.** På sida: «Kutte 232 mill. kroner i frivillig skogvern.» Kilde: Kap. 1420 post 32 «Kutt i midler til frivillig skogvern», −231,6.
 - **SV: fikk noe.** På sida: «900 mill. kroner til skogvern og 300 mill. kroner til naturrestaurering og Oslofjorden.» Kilde: KLD 1420 32 «Skogvern», 900. «Naturrestaurering og tiltak for Oslofjorden (100 av disse skal gå til oppkjøp av friluftsområder …)», 300.
@@ -527,9 +528,9 @@ Grunnlag: Ikke kontrollert mot statsbudsjettet. Rødt skriver «Reversere regjer
 
 Kilde: F oppsummering: «Nysaldering Enova - blandede og biogene utslipp», 1 100. «Nysaldering Enova - tungtransport», 750. Uttrykket blandede og biogene utslipp brukes i Enovas styringsavtale om utslipp fra industri og avfallsforbrenning (CO2-fangst).
 
-**Regjeringen foreslo, på sida:** Ingen ekstra penger.
+**Regjeringen foreslo, på sida:** Økningen var ikke med.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet.
+Grunnlag: [følger av forlikstabellen] Følger av forlikstabellen: beløpet er et tillegg til regjeringens forslag.
 
 - **Sp: fikk noe.** På sida: «Kutte 4,1 mrd. kroner i overføringene til Enova, men gi 300 mill. kroner til el- og gasslastebiler.» Kilde: Kap. 1428 post 50 «Kutt i overføringer til Klima- og energifondet», −3 002. Kap. 1825 post 50 «Kutt i overføringene til Klima- og energifondet», −1 100. Kap. 1428 post 50 «Støtteordning for kjøp av elektriske og gassdrevne lastebiler», 300.
 - **SV: fikk noe.** På sida: «2 mrd. kroner til utslippskutt i industri og avfallsforbrenning og 1 mrd. kroner til elektriske lastebiler.» Kilde: KLD 1428 50 «ENOVA: Industri - kutte store klimagassutslipp i industrien og avfallsforbrenningsanlegg», 2 000. «ENOVA: Elektriske lastebiler», 1 000. Også havvind 1 500 og «Omdisponering av midler Enova», −2 500.
@@ -541,9 +542,9 @@ Grunnlag: Ikke kontrollert mot statsbudsjettet.
 
 Kilde: F oppsummering: «Nysaldering Investeringsmidler landbruket», 100.
 
-**Regjeringen foreslo, på sida:** Ingen ekstra penger.
+**Regjeringen foreslo, på sida:** Økningen var ikke med.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet.
+Grunnlag: [følger av forlikstabellen] Følger av forlikstabellen: beløpet er et tillegg til regjeringens forslag.
 
 - **Sp: fikk noe.** På sida: «200 mill. kroner til investeringer i fjøs.» Kilde: Ny post «IBU utenfor jordbruksoppgjøret, til investeringer i fjøs», 200.
 - **SV: ingen krav.** Ingen linje om investeringsmidler.
@@ -555,9 +556,9 @@ Grunnlag: Ikke kontrollert mot statsbudsjettet.
 
 Kilde: Ingen linje om skolemat i F eller A.
 
-**Regjeringen foreslo, på sida:** Ingen statlig ordning.
+**Regjeringen foreslo, på sida:** Gratis skolemat var ikke med.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet.
+Grunnlag: [følger av forlikstabellen] Kravene er regnet mot regjeringens forslag.
 
 - **Sp: ingen krav.** Søkt etter skolemat, skolemåltid.
 - **SV: fikk ikke.** På sida: «Gratis skolemåltid på ungdomstrinnet (415 mill. kroner).» Kilde: Satsingstabell «Innføre gratis skolemåltid for alle elever på ungdomstrinnet fra skoleåret 2026/2027», 415.
@@ -569,9 +570,9 @@ Grunnlag: Ikke kontrollert mot statsbudsjettet.
 
 Kilde: Ingen linje om kvoteflyktninger i F eller A.
 
-**Regjeringen foreslo, på sida:** Ingen økning.
+**Regjeringen foreslo, på sida:** Kvoten er 100 plasser i 2026.
 
-Grunnlag: Ikke kontrollert mot statsbudsjettet.
+Grunnlag: [regjeringen.no] Justis- og beredskapsdepartementet 15.10.2025: «redusere kvoten fra 500 til 100 plasser i 2026». Forslaget for 2027 er ikke funnet.
 
 - **Sp: ingen krav.** Søkt etter kvoteflyktning.
 - **SV: fikk ikke.** På sida: «5 000 i året (965 mill. kroner).» Kilde: Satsingstabell «Ta imot 5000 kvoteflyktninger», 965.

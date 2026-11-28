@@ -7,7 +7,7 @@ originaldokumentene, -raw for partiene) kontrolleres også at hvert sitat i «�
 import re, sys, yaml
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from kilder import K
+from kilder import K, REG, REG_TYPE
 
 rot = Path(__file__).resolve().parents[2]
 d = yaml.safe_load((rot / "content/budsjettavtalen.yml").read_text(encoding="utf-8"))
@@ -48,6 +48,10 @@ if len(sys.argv) > 1:
                         feil.append(f"{tittel} / {felt}: sitatet finnes ikke ordrett: «{bit[:80]}»")
 
 teller = {"fikk det": 0, "fikk noe": 0, "fikk ikke": 0}
+for s_ in saker:
+    if s_["tittel"] in REG and s_["regjeringen"] != REG[s_["tittel"]][0]:
+        feil.append(f"{s_['tittel']}: «Regjeringen foreslo» på sida er ikke lik teksten i kilder.py")
+regtall = {v: sum(1 for x in REG.values() if x[1] == k) for k, v in REG_TYPE.items()}
 ut = []
 for i, s in enumerate(saker, 1):
     k = K[s["tittel"]]
@@ -71,6 +75,7 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 
 - **Saker:** {len(saker)}. **Celler med krav:** {sum(teller.values())} (fikk det {teller['fikk det']}, fikk noe {teller['fikk noe']}, fikk ikke {teller['fikk ikke']}). **Celler uten krav:** {len(saker) * 3 - sum(teller.values())}.
 - **Sitater i «…»:** {f'{funnet} av {sitater} funnet ordrett i dokumentene ved siste kjøring.' if sitater is not None else 'ikke kontrollert i denne kjøringen.'}
+- **«Regjeringen foreslo»:** {regtall['regjeringen.no']} saker bygger på regjeringen.no, {regtall['avtaleteksten eller partienes budsjetter']} på avtaleteksten eller partienes budsjetter, {regtall['følger av forlikstabellen']} følger av forlikstabellen, og {regtall['ikke kontrollert']} er ikke kontrollert. Typen står i klammer under hver sak.
 - Beløp er i millioner kroner. F er forlikstabellen, A er avtaleteksten med verbalforslag.
 - «Ingen krav» betyr at det ikke er funnet noen linje i partiets budsjett. Søkeordene står ved siden av.
 
@@ -91,7 +96,7 @@ Utfallet er en vurdering. Kildelinjene er ikke det.
 
 ## Det som ikke er kontrollert
 
-- Kolonnen «Regjeringen foreslo» er ikke kontrollert mot Prop. 1 S og Prop. 1 LS. Grunnlaget står under hver sak.
+- regjeringen.no slipper ikke gjennom nedlasting herfra. Sitatene derfra er utdrag hentet via nettsøk 28. november 2026 og er ikke kontrollert ordrett mot hele dokumentet. Kontroller dem mot Prop. 1 S og Prop. 1 LS, eller mot finansinnstillingen.
 - Tallet 34 mill. og beskrivelsen av sykepengekuttet for uføre er Gautes.
 - Utleieboliger: forlikstabellen sier 200 mill., avtaleteksten sier 100 mill.
 - Finansinnstillingen (Innst. 2 S (2026–2027)) er ikke kommet. Den bør brukes til en siste kontroll.

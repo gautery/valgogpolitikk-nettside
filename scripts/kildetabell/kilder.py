@@ -186,3 +186,53 @@ K = {
   Rødt="«5 000 kvoteflyktninger, herunder medisinsk evakuering fra Gaza», 1 156.",
   Sp_ingen="Søkt etter kvoteflyktning."),
 }
+
+# «Regjeringen foreslo»: tekst på sida, type grunnlag og grunnlaget.
+# Typer: R = regjeringen.no (utdrag hentet via nettsøk 28.11.2026, ikke ordrett kontrollert lokalt),
+#        D = avtaleteksten eller partienes budsjetter, F = følger av forlikstabellen (tillegget er regnet
+#        mot regjeringens forslag), U = ikke kontrollert.
+STD = "Følger av forlikstabellen: beløpet er et tillegg til regjeringens forslag."
+REG = {
+"Strøm": ("Norgespris opp fra 40 til 45 øre.", "R", "Gul bok kap. 1: «Norgespris fastsettes til 45 øre per kWh ekskl. avgifter i 2027». 40 øre: Rødts budsjett."),
+"Tannlege": ("Rabatten for de over 75 år var ikke med.", "F", STD),
+"Månedskort": ("Rabatten fra 2026 løper ut i 2027.", "D", "A punkt 27: prisreduksjonen «vil vare noe tid ut i 2027», og pengene kommer «når gjeldende rabatter utløper»."),
+"Barnehagepris": ("1 200 kroner i måneden, som i 2026.", "R", "regjeringen.no, Statsbudsjettet 2027 A til Å: «videreføre maksimalprisen i barnehage nominelt på 1 200 kroner per måned i 2027»."),
+"Ansatte i barnehagene": ("Økningen var ikke med.", "F", STD),
+"SFO": ("Gratis halvdagsplass bare for 1.–3. klasse.", "F", "Følger av forlikstabellen, der 4. trinn er nytt. Ordningen for 1.–3. trinn er ikke kontrollert mot Prop. 1 S."),
+"Kommunene": ("3,2 mrd. kroner i vekst i frie inntekter: 2,6 mrd. til kommunene og 0,6 mrd. til fylkene.", "R", "Kommunal- og distriktsdepartementet 7.10.2026: «realvekst i kommunesektoren sin frie inntekter på 3,2 milliardar kroner». Fordelingen 2,6 og 0,6 er fra statsforvalternes omtale."),
+"Sykehusene": ("3,1 mrd. kroner mer enn lønns- og prisvekst.", "R", "Helse- og omsorgsdepartementet 7.10.2026: «bevilgningsøkning på 3,1 milliarder utover det som følger av blant annet lønns- og prisvekst»."),
+"Bolig": ("Uendret låneramme i Husbanken, og ikke tilskudd til kommunale utleieboliger.", "D", "A punkt 30: tilskuddsordningen ble avviklet i statsbudsjettet for 2024. Lånerammen: Teknisk Ukeblad («forblir lånerammen for Husbanken på stedet hvil»), ikke regjeringen.no."),
+"Skatt på formue, utbytte og oppdrett": ("Ingen endring i skatten på formue og utbytte.", "R", "Prop. 1 LS kap. 1: «Innenfor kapitalbeskatningen ønsker regjeringen å avvente Stortingets behandling av den kommende meldingen om skattereform»."),
+"Skatt på lønn": ("Trygdeavgiften ned fra 7,6 til 7,4 prosent, og personfradraget opp til 120 180 kroner.", "R", "Prop. 1 LS punkt 3.1.1: «personfradraget økes med 4,9 pst. til 120 180 kroner». Trygdeavgiften 7,6 til 7,4: EYs gjennomgang av budsjettet, og forlikstabellen («sammenliknet med regjeringens forslag»)."),
+"Moms på mat": ("15 prosent, som i dag.", "U", "Ingen endring i forlikstabellen. Ikke kontrollert mot Prop. 1 LS."),
+"Bensin og diesel": ("Lavere veibruksavgift og høyere CO2-avgift.", "R", "Prop. 1 LS kap. 1: «Det generelle nivået på klimaavgiftene foreslås økt til 1 900 kroner per tonn CO2 i 2027». Veibruksavgiften: SV skriver «Reversere kuttet i veibruksavgiften på diesel»."),
+"CO2-avgift for fiskeflåten": ("Fortsatt CO2-avgift for fiskeflåten.", "F", "Følger av forlikstabellen («Midlertidig fjerning») og av Sps krav om å fjerne avgiften."),
+"Toll på klær": ("Lavere toll på klær og tekstiler.", "D", "A punkt 37: «regjeringens forslag om å redusere tollen på tekstiler»."),
+"Våpengebyr": ("Høyere våpengebyrer.", "D", "SV: «Redusert økning i våpengebyr». Sp: «Våpengebyr og passgebyr økes ikke»."),
+"Posten og lørdagsavisen": ("Postombæring én dag i uka, og ingen penger til lørdagsavisen.", "D", "A punkt 28: «regjeringens forslag om å redusere postombæringen til 1 dag per uke». Lørdagsavisen: Rødt skriver at den «forsvinner for folk der det ikke finnes avisbud»."),
+"Jernbane": ("Økningen var ikke med.", "F", STD + " Rødt skriver at regjeringen kutter i fornyingen. Ikke kontrollert."),
+"Hurtigbåt": ("Tilskuddet var ikke med.", "F", STD),
+"Bredbånd og nærbutikker": ("Kutt i Merkur-ordningen.", "D", "SV: «Reversere kutt i Merkur-programmet». Rødt: «Reversere kutt i Merkur-ordningen»."),
+"Politi": ("Økningen var ikke med.", "F", STD),
+"Barnetrygd": ("Barnetrygden prisjusteres ikke.", "D", "SV og Rødt har egne poster for å prisjustere barnetrygden. Ikke kontrollert mot Prop. 1 S."),
+"Engangsstønad ved fødsel": ("Kutt i engangsstønaden.", "D", "SV: «Beholde engangsstønaden på dagens nivå». Rødt: «Reversere kutt i engangsstønaden»."),
+"Minstepensjon, uføre og AAP": ("Ingen økning utover vanlig regulering.", "U", "Ikke kontrollert mot Prop. 1 S. SV skriver at unge under 25 på AAP skal «likebehandles»."),
+"Studiestøtte": ("Økningen partiene krevde, var ikke med.", "F", "Kravene er regnet mot regjeringens forslag. Regjeringens egen regulering av studiestøtten er ikke kontrollert."),
+"Bostøtte": ("Økningen partiene krevde, var ikke med.", "F", "Kravene er regnet mot regjeringens forslag. Ikke kontrollert mot Prop. 1 S."),
+"Sykepenger for uføre i jobb": ("Uføre i jobb mister retten til sykepenger utover de 16 dagene arbeidsgiveren betaler, og til foreldrepenger og pleiepenger.", "U", "Beskrivelsen er Gautes. Regjeringens pressemelding fra november sier at «uføre som er i arbeid får begrenset rett til sykepenger»."),
+"Sykepenger for ansatte i VTA": ("Kuttet i sykepenger gjaldt først også dem.", "R", "Regjeringens pressemelding fra november: «Regjeringen vil samtidig gi unntak til VTA-deltakere»."),
+"Egenandeler på helse": ("Fritaket og frysen var ikke med.", "F", STD),
+"Rettshjelp og rettferdsvederlag": ("Kutt i rettshjelptiltakene og avvikling av rettferdsvederlagsordningen.", "D", "SV: «Ikke avvikle rettferdsvederlagsordningen». Rødt: «Reversere kutt og øke tilskudd til spesielle rettshjelpstiltak»."),
+"Erstatning til oljepionerene og Kielland-ofrene": ("Erstatningsordning på 8 G for oljepionerene.", "D", "Rødt: «Stortingsflertallet har opprettet en erstatningsordning for oljepionerene på 8 G»."),
+"Bistand": ("57,6 mrd. kroner, om lag 1 mrd. mer enn i 2026.", "R", "regjeringen.no, Statsbudsjettet 2027 A til Å: «bistandsbudsjett på 57,6 milliarder kroner for 2027, en økning på cirka 1 milliard kroner». Andelen av BNI er ikke funnet. Rødt skriver at andelen går ned."),
+"Folkehøgskole": ("Stipendandelen ned til 15 prosent.", "D", "SV: «ikke det foreslåtte nivået på 15%»."),
+"Leksehjelp": ("Kutt i leksehjelpen.", "D", "SV: «Reversere kuttet til leksehjelp»."),
+"Skogvern og natur": ("Økningen var ikke med.", "F", STD + " Rødt skriver «Reversere regjeringens kutt» om naturrestaurering."),
+"Enova": ("Økningen var ikke med.", "F", STD),
+"Investeringer i landbruket": ("Økningen var ikke med.", "F", STD),
+"Skolemat": ("Gratis skolemat var ikke med.", "F", "Kravene er regnet mot regjeringens forslag."),
+"Kvoteflyktninger": ("Kvoten er 100 plasser i 2026.", "R", "Justis- og beredskapsdepartementet 15.10.2025: «redusere kvoten fra 500 til 100 plasser i 2026». Forslaget for 2027 er ikke funnet."),
+}
+REG_TYPE = {"R": "regjeringen.no", "D": "avtaleteksten eller partienes budsjetter", "F": "følger av forlikstabellen", "U": "ikke kontrollert"}
+for _t, (_tekst, _typ, _g) in REG.items():
+    K[_t]["reg"] = f"[{REG_TYPE[_typ]}] {_g}"
