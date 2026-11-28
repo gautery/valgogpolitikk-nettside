@@ -124,9 +124,27 @@ export default function AvtaleSide() {
             ))}
             <h3 className="pt-2 font-display text-[19px] text-black">Kilder</h3>
             <ul className="space-y-1 text-[14.5px]">
-              {(d.kilder ?? []).map((k) => (
-                <li key={k}>{k}</li>
-              ))}
+              {(d.kilder ?? []).map((k) => {
+                const tekst = typeof k === "string" ? k : k.tekst;
+                const lenke = typeof k === "string" ? undefined : k.lenke?.trim();
+                if (!tekst) return null;
+                return (
+                  <li key={tekst}>
+                    {lenke ? (
+                      <a
+                        href={lenke}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline underline-offset-4 hover:text-black"
+                      >
+                        {tekst}
+                      </a>
+                    ) : (
+                      tekst
+                    )}
+                  </li>
+                );
+              })}
             </ul>
           </div>
         </div>

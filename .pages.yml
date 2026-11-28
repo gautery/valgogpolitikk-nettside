@@ -297,7 +297,17 @@ content:
         fields:
           - { name: overskrift, label: Overskrift, type: string }
           - { name: tekst, label: Tekst, type: text }
-      - { name: kilder, label: Kilder, type: string, list: true }
+      - name: kilder
+        label: Kilder
+        description: Vises nederst på siden. Med lenke blir teksten klikkbar.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{tekst}"
+        fields:
+          - { name: tekst, label: Tekst, type: string }
+          - { name: lenke, label: Lenke (hele adressen, med https), type: string }
 
   - name: karuseller
     label: Karusellsider

@@ -23,7 +23,8 @@ export type AvtaleInnhold = {
   /** Andre punkter i avtalen, som ikke er sammenlignet med partienes budsjetter. */
   ogsaa?: { overskrift?: string; ingress?: string; punkter?: { tittel: string; tekst: string }[] };
   metode: { overskrift: string; tekst: string };
-  kilder: string[];
+  /** Ren tekst (gammel form) eller tekst med lenke. */
+  kilder: (string | { tekst: string; lenke?: string })[];
 };
 
 export function lesBudsjettavtalen(): AvtaleInnhold {

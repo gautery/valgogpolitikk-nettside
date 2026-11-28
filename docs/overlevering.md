@@ -616,3 +616,19 @@ Egenandeler på helse, Folkehøgskole, Toll på klær, Skogvern og natur.
 - Gaute har selv skrevet ny ingress og ny metodetekst på sida om avtalen (13.42 og 13.45). Ikke overskriv dem.
   Skrivefeilen «billiege» ble rettet til «billigere».
 - Fila skrives nå ut med PyYAML etter endringer (annen stil enn Pages CMS, men samme innhold).
+
+### Sp-kolonnen fylt ut, 31 saker, kilder som lenker (28. november 2026, kl. 14.20)
+
+Gaute lastet opp Sps alternative budsjett (PDF). Sp-kravene er nå lest fra tabellene der:
+- Fikk det: fiskeflåten (Sp 595 mill., avtalen 950), Posten (325 mot 275), folkehøgskole (98,1), toll på klær (675),
+  sykepenger for VTA-ansatte (3,8 + 0,2, linjene i forliket er Sps egne, ordrett).
+- Fikk noe: Husbanken (10 mrd. mot 5), Ofotbanen (52 mill., men ikke Hamar stasjon), hurtigbåt (250 mot 125),
+  investeringer i landbruket (200 mot 100).
+- Fikk ikke, fordi Sp ville motsatt vei: månedskort (Sp kutter 200 mill. i tilskuddet), skogvern (kutt 232 mill.),
+  Enova (kutt 3 mrd. i Klima- og energifondet).
+- Sykepengesaken er delt i to rader: «for uføre i jobb» (SV og Rødt fikk ikke, Ap fikk viljen sin, slik Gaute ba om)
+  og «for ansatte i VTA» (Sp og Rødt fikk det). Rødt hadde to egne linjer, derfor to rader.
+- `kilder` i `content/budsjettavtalen.yml` er nå en liste med `tekst` og `lenke` (ren tekst virker fortsatt).
+  Lenkene går til Aps side, de to PDF-ene og de tre partienes budsjetter. Partienes budsjetter ligger ikke samlet på
+  stortinget.no. Finansinnstillingen (Innst. 2 S (2026–2027)) inneholder alle partienes forslag når den kommer,
+  i fjor 30. november. Legg den til som kilde da.
