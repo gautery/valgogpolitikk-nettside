@@ -66,7 +66,8 @@ saker:
   - tittel: Månedskort
     avtalen: 1,3 mrd. kroner til billigere månedskort i kollektivtrafikken. Målet er månedskort til 499
       kroner i snitt i alle fylker fra våren 2027.
-    regjeringen: Rabatten fra 2026 løper ut i 2027.
+    regjeringen: 620 mill. kroner i tilskudd, som i saldert budsjett for 2026. Den ekstra rabatten fra
+      revidert budsjett løper ut.
     krav:
     - parti: Sp
       krav: Kutte 200 mill. kroner i tilskuddet til billigere månedskort.
@@ -86,7 +87,7 @@ saker:
       utfall: fikk noe
   - tittel: Ansatte i barnehagene
     avtalen: 500 mill. kroner til flere ansatte.
-    regjeringen: Økningen var ikke med.
+    regjeringen: 800 mill. kroner til toppet bemanning, som i 2026.
     krav:
     - parti: Sp
       krav: Flytte 400 mill. kroner fra øremerket bemanning til kommunenes frie midler.
@@ -207,7 +208,7 @@ saker:
   - tittel: CO2-avgift for fiskeflåten
     avtalen: Avgiften fjernes midlertidig (950 mill. kroner). Regjeringen skal vurdere den på nytt senest
       i 2030.
-    regjeringen: Fortsatt CO2-avgift for fiskeflåten.
+    regjeringen: Fortsatt CO2-avgift for fiskeflåten, og mindre i kompensasjon.
     krav:
     - parti: Sp
       krav: Fjerne avgiften for fiske og fangst (595 mill. kroner).
@@ -233,8 +234,9 @@ saker:
       krav: Reversere kuttet (675 mill. kroner).
       utfall: fikk det
   - tittel: Våpengebyr
-    avtalen: Gebyrene øker mindre enn regjeringen foreslo (166 mill. kroner).
-    regjeringen: Høyere våpengebyrer.
+    avtalen: Inntektene fra våpengebyrene kuttes med 166 mill. kroner, til 46 mill. kroner. Det er lavere
+      enn i 2026.
+    regjeringen: Våpengebyrer for 212 mill. kroner, opp fra 137 mill. kroner i 2026.
     krav:
     - parti: Sp
       krav: Ikke øke våpen- og passgebyrene (170 mill. kroner).
@@ -245,7 +247,8 @@ saker:
   - tittel: Posten og lørdagsavisen
     avtalen: 200 mill. kroner til et landsdekkende prøveprosjekt der eldre over 75 år får posten levert
       på døra, og 75 mill. kroner til lørdagsavis der det ikke finnes avisbud.
-    regjeringen: Postombæring én dag i uka, og ingen penger til lørdagsavisen.
+    regjeringen: Kjøpet av posttjenester kuttes med 491 mill. kroner, og postombæringen går ned til én
+      dag i uka.
     krav:
     - parti: Sp
       krav: Levering på døra og lørdagsavis i distriktene (325 mill. kroner).
@@ -259,7 +262,7 @@ saker:
   - tittel: Jernbane
     avtalen: 400 mill. kroner mer til fornying og 52 mill. kroner til kryssingsspor på Ofotbanen. Styringen
       av jernbanesektoren skal evalueres eksternt i 2027.
-    regjeringen: Økningen var ikke med.
+    regjeringen: Fornyingen kuttes fra 7,9 til 7,2 mrd. kroner.
     krav:
     - parti: Sp
       krav: 52 mill. kroner til kryssingsspor på Ofotbanen og 250 mill. kroner til ny Hamar stasjon.
@@ -279,7 +282,7 @@ saker:
       utfall: fikk det
   - tittel: Bredbånd og nærbutikker
     avtalen: 50 mill. kroner til bredbånd i distriktene og 50 mill. kroner til Merkur-ordningen for distriktsbutikker.
-    regjeringen: Kutt i Merkur-ordningen.
+    regjeringen: Merkur-ordningen kuttes fra 99 til 63 mill. kroner.
     krav:
     - parti: Sp
       krav: 200 mill. kroner til bredbånd og 60 mill. kroner til Merkur og beredskapsbutikker.
@@ -292,7 +295,7 @@ saker:
       utfall: fikk det
   - tittel: Politi
     avtalen: 50 mill. kroner til flere ansatte i politidistriktene.
-    regjeringen: Økningen var ikke med.
+    regjeringen: 26,1 mrd. kroner til politiet, opp fra 25,5 mrd. kroner.
     krav:
     - parti: Sp
       krav: 200 mill. kroner til økt grunnbemanning.
@@ -309,7 +312,7 @@ saker:
       utfall: fikk ikke
   - tittel: Engangsstønad ved fødsel
     avtalen: Regjeringens kutt er fjernet (106 mill. kroner).
-    regjeringen: Kutt i engangsstønaden.
+    regjeringen: Engangsstønaden kuttes fra 730 til 612 mill. kroner.
     krav:
     - parti: Sp
       krav: Øke engangsstønaden til 95 149 kroner (127 mill. kroner).
@@ -344,7 +347,7 @@ saker:
       utfall: fikk ikke
   - tittel: Bostøtte
     avtalen: Ikke med.
-    regjeringen: Økningen partiene krevde, var ikke med.
+    regjeringen: 4,2 mrd. kroner til bostøtte, om lag som i 2026.
     krav:
     - parti: SV
       krav: 5 prosent høyere bostøtte (193 mill. kroner).
@@ -385,7 +388,8 @@ saker:
   - tittel: Rettshjelp og rettferdsvederlag
     avtalen: 40 mill. kroner til rettshjelptiltak og 20 mill. kroner til Stortingets rettferdsvederlagsordning.
       Regjeringen skal foreslå hvordan formålet med ordningen kan videreføres.
-    regjeringen: Kutt i rettshjelptiltakene og avvikling av rettferdsvederlagsordningen.
+    regjeringen: Rettshjelptiltakene kuttes fra 96 til 65 mill. kroner, og rettferdsvederlaget fra 38
+      til 20 mill. kroner.
     krav:
     - parti: Sp
       krav: 20 mill. kroner mer til rettshjelptiltak.
@@ -438,7 +442,7 @@ saker:
   - tittel: Skogvern og natur
     avtalen: 300 mill. kroner til frivillig skogvern, bevilget på 2026-budsjettet. 200 mill. kroner til
       naturrestaurering og 100 mill. kroner til Oslofjorden i 2027.
-    regjeringen: Økningen var ikke med.
+    regjeringen: Skogvernet kuttes fra 380 til 253 mill. kroner.
     krav:
     - parti: Sp
       krav: Kutte 232 mill. kroner i frivillig skogvern.
@@ -452,10 +456,10 @@ saker:
   - tittel: Enova
     avtalen: '1,85 mrd. kroner, bevilget på 2026-budsjettet: 1,1 mrd. kroner til å kutte utslipp fra industri
       og avfallsforbrenning, blant annet med karbonfangst, og 750 mill. kroner til tungtransporten.'
-    regjeringen: Økningen var ikke med.
+    regjeringen: Overføringen til Enova går ned fra 6,6 til 3,0 mrd. kroner.
     krav:
     - parti: Sp
-      krav: Kutte 4,1 mrd. kroner i overføringene til Enova, men gi 300 mill. kroner til el- og gasslastebiler.
+      krav: Fjerne hele overføringen til Enova (4,1 mrd. kroner), men gi 300 mill. kroner til el- og gasslastebiler.
       utfall: fikk noe
     - parti: SV
       krav: 2 mrd. kroner til utslippskutt i industri og avfallsforbrenning og 1 mrd. kroner til elektriske

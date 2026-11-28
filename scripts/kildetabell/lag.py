@@ -47,6 +47,24 @@ if len(sys.argv) > 1:
                     else:
                         feil.append(f"{tittel} / {felt}: sitatet finnes ikke ordrett: «{bit[:80]}»")
 
+# Tallene i «Gul bok 2027 mot saldert budsjett 2026» kontrolleres mot datafilene hvis de finnes i mappa
+# (gulbok2027.json: {"kap.post": [beløp, kapittelnavn, postnavn]}, blaabok2026.json: {"kap.post": beløp}).
+talltreff = None
+if len(sys.argv) > 1 and (Path(sys.argv[1]) / "gulbok2027.json").exists():
+    import json
+    gul = json.loads((Path(sys.argv[1]) / "gulbok2027.json").read_text(encoding="utf-8"))
+    bla = json.loads((Path(sys.argv[1]) / "blaabok2026.json").read_text(encoding="utf-8"))
+    fmt = lambda x: f"{x / 1e6:,.1f}".replace(",", " ").replace(".", ",")
+    talltreff = 0
+    for tittel, (_t, typ, g_) in REG.items():
+        if typ != "T":
+            continue
+        for kap, post, a, b in re.findall(r"kap\. (\d+) post (\d+) [^:]+: ([\d ]+,\d) → ([\d ]+,\d)", g_):
+            n = f"{kap}.{post}"
+            if n in gul and n in bla and fmt(bla[n]) == a and fmt(gul[n][0]) == b:
+                talltreff += 1
+            else:
+                feil.append(f"{tittel}: tallene for kap. {kap} post {post} stemmer ikke med datafilene")
 teller = {"fikk det": 0, "fikk noe": 0, "fikk ikke": 0}
 for s_ in saker:
     if s_["tittel"] in REG and s_["regjeringen"] != REG[s_["tittel"]][0]:
@@ -75,7 +93,8 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 
 - **Saker:** {len(saker)}. **Celler med krav:** {sum(teller.values())} (fikk det {teller['fikk det']}, fikk noe {teller['fikk noe']}, fikk ikke {teller['fikk ikke']}). **Celler uten krav:** {len(saker) * 3 - sum(teller.values())}.
 - **Sitater i «…»:** {f'{funnet} av {sitater} funnet ordrett i dokumentene ved siste kjøring.' if sitater is not None else 'ikke kontrollert i denne kjøringen.'}
-- **«Regjeringen foreslo»:** {regtall['regjeringen.no']} saker bygger på regjeringen.no, {regtall['avtaleteksten eller partienes budsjetter']} på avtaleteksten eller partienes budsjetter, {regtall['følger av forlikstabellen']} følger av forlikstabellen, og {regtall['ikke kontrollert']} er ikke kontrollert. Typen står i klammer under hver sak.
+- **«Regjeringen foreslo»:** {regtall['Gul bok 2027 mot saldert budsjett 2026']} saker bygger på tall fra Gul bok 2027 mot saldert budsjett 2026, {regtall['regjeringen.no']} på regjeringen.no, {regtall['avtaleteksten eller partienes budsjetter']} på avtaleteksten eller partienes budsjetter, {regtall['følger av forlikstabellen']} følger av forlikstabellen, og {regtall['ikke kontrollert']} er ikke kontrollert. Typen står i klammer under hver sak.
+- **Tall fra Gul bok og Blå bok:** {f'{talltreff} tallpar kontrollert mot datafilene ved siste kjøring.' if talltreff is not None else 'ikke kontrollert i denne kjøringen.'}
 - Beløp er i millioner kroner. F er forlikstabellen, A er avtaleteksten med verbalforslag.
 - «Ingen krav» betyr at det ikke er funnet noen linje i partiets budsjett. Søkeordene står ved siden av.
 
@@ -96,6 +115,7 @@ Utfallet er en vurdering. Kildelinjene er ikke det.
 
 ## Det som ikke er kontrollert
 
+- Saldert budsjett 2026 er vedtaket fra desember 2025. Endringer i revidert budsjett 2026 er ikke med i sammenligningen.
 - regjeringen.no slipper ikke gjennom nedlasting herfra. Sitatene derfra er utdrag hentet via nettsøk 28. november 2026 og er ikke kontrollert ordrett mot hele dokumentet. Kontroller dem mot Prop. 1 S og Prop. 1 LS, eller mot finansinnstillingen.
 - Tallet 34 mill. og beskrivelsen av sykepengekuttet for uføre er Gautes.
 - Utleieboliger: forlikstabellen sier 200 mill., avtaleteksten sier 100 mill.

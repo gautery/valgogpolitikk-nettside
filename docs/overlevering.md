@@ -716,3 +716,17 @@ på nytt mot ordrett tekst.
   bruke Chrome på PC-en hans.
 - Rettet: kommunene og sykehusene sto med «Ingen ekstra penger», men regjeringen foreslo 3,2 og 3,1 mrd. i vekst.
   Bistand sto med 0,93 prosent, som ikke lot seg bekrefte, og er byttet til 57,6 mrd. kroner.
+
+### Gul bok 2027 og Blå bok 2026 brukt på regjeringskolonnen (28. november 2026, kl. 17.15)
+
+Gaute lastet opp `2027_gulbok_datagrunnlag_1.xlsx` (regjeringens forslag per kapittel og post) og `blaabok_2026.pdf`
+(saldert budsjett 2026, beriktiget, fra Stortinget). 16 av 39 saker har nå «Regjeringen foreslo» bygd på tallene:
+Merkur 98,6 → 62,9, rettshjelptiltak 96,0 → 64,5, rettferdsvederlag 38,3 → 19,9, engangsstønad 730 → 612,
+fornying av jernbanen 7 853,6 → 7 249,3, posttjenester 2 012,0 → 1 520,7 (−491,3, lik Rødts krav), skogvern
+380,2 → 253,1, Enova 6 604,8 → 3 001,9, våpengebyr 136,7 → 211,6, toppet bemanning 800 → 800, månedskort 620 → 620.
+- **Våpengebyr rettet:** avtalen kutter 165,7 av 211,6, altså til 45,9, som er under 2026-nivået. Det sto feilaktig at
+  gebyrene «øker mindre».
+- Sps Enova-krav fjerner hele overføringen (3 001,9 + 1 100), ikke bare «kutt».
+- Datafilene ligger som `gulbok2027.json` og `blaabok2026.json` i tekstmappa når skriptet kjøres. Skriptet kontrollerer
+  tallparene. Blå bok leses fra PDF med et lite skript, så poster med uvanlig oppsett kan mangle.
+- Saldert budsjett 2026 inneholder ikke endringene fra revidert budsjett 2026.

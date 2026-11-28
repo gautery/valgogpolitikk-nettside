@@ -73,7 +73,7 @@ K = {
   Sp="Kap. 5511 post 70 «Ikke redusere tollavgifter på klær og tekstiller», 675. «Innføre småpakketoll på varer som importeres direkte fra utenlandsk nettbutikk», 400.",
   SV="«Fjerne tekstiltollfritaket og reversere regjeringens kutt i tekstiltollen», 1 175.",
   Rødt="Kap. 5511 post 70 «Reversere foreslått kutt i tekstiltollen», 675."),
-"Våpengebyr": dict(avtale="F: JD 3440 5 «Reduserte inntekter fra våpengebyr», 165,7.",
+"Våpengebyr": dict(avtale="F: JD 3440 5 «Reduserte inntekter fra våpengebyr», 165,7. Gul bok 2027 har 211,6 på kap. 3440 post 5, så 45,9 står igjen. Saldert budsjett 2026 har 136,7.",
   reg="Sp skriver «kraftig økning i våpengebyrene» om regjeringens forslag.",
   Sp="Kap. 3440 «Våpengebyr og passgebyr økes ikke», 170.",
   SV="JD 3440 5 «Redusert økning i våpengebyr», 90.",
@@ -233,6 +233,26 @@ REG = {
 "Skolemat": ("Gratis skolemat var ikke med.", "F", "Kravene er regnet mot regjeringens forslag."),
 "Kvoteflyktninger": ("Kvoten er 100 plasser i 2026.", "R", "Justis- og beredskapsdepartementet 15.10.2025: «redusere kvoten fra 500 til 100 plasser i 2026». Forslaget for 2027 er ikke funnet."),
 }
-REG_TYPE = {"R": "regjeringen.no", "D": "avtaleteksten eller partienes budsjetter", "F": "følger av forlikstabellen", "U": "ikke kontrollert"}
+
+# Tall: Gul bok 2027 (regjeringens regneark) mot saldert budsjett 2026 (Blå bok, Stortinget).
+REG.update({
+"Månedskort": ("620 mill. kroner i tilskudd, som i saldert budsjett for 2026. Den ekstra rabatten fra revidert budsjett løper ut.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 1330 post 62 Tilskudd til kollektivtransport: 620,0 → 620,0. A punkt 27: RNB 2026 ga 495 mill. til 160 kroner lavere pris, og rabatten «vil vare noe tid ut i 2027»."),
+"Ansatte i barnehagene": ("800 mill. kroner til toppet bemanning, som i 2026.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 231 post 60 Toppet bemanning i barnehagene: 800,0 → 800,0."),
+"Posten og lørdagsavisen": ("Kjøpet av posttjenester kuttes med 491 mill. kroner, og postombæringen går ned til én dag i uka.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 1370 post 70 Kjøp av posttjenester: 2 012,0 → 1 520,7. A punkt 28: «regjeringens forslag om å redusere postombæringen til 1 dag per uke»."),
+"Jernbane": ("Fornyingen kuttes fra 7,9 til 7,2 mrd. kroner.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 1352 post 72 Kjøp av infrastrukturtjenester - fornying og mindre investeringer: 7 853,6 → 7 249,3."),
+"Våpengebyr": ("Våpengebyrer for 212 mill. kroner, opp fra 137 mill. kroner i 2026.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 3440 post 5 Gebyr - våpenforvaltningen: 136,7 → 211,6."),
+"Bredbånd og nærbutikker": ("Merkur-ordningen kuttes fra 99 til 63 mill. kroner.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 554 post 73 Merkur: 98,6 → 62,9."),
+"Engangsstønad ved fødsel": ("Engangsstønaden kuttes fra 730 til 612 mill. kroner.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 2530 post 71 Engangsstønad ved fødsel og adopsjon: 730,0 → 612,0. SV: «Beholde engangsstønaden på dagens nivå»."),
+"Rettshjelp og rettferdsvederlag": ("Rettshjelptiltakene kuttes fra 96 til 65 mill. kroner, og rettferdsvederlaget fra 38 til 20 mill. kroner.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 470 post 72 Tilskudd til spesielle rettshjelptiltak: 96,0 → 64,5; kap. 471 post 73 Stortingets rettferdsvederlagsordning: 38,3 → 19,9. SV: «Ikke avvikle rettferdsvederlagsordningen»."),
+"Skogvern og natur": ("Skogvernet kuttes fra 380 til 253 mill. kroner.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 1420 post 32 Statlige erverv, vern av naturområder: 380,2 → 253,1; kap. 1420 post 31 Tiltak i verneområder, tiltak for villrein og naturrestaurering: 273,6 → 195,0."),
+"Enova": ("Overføringen til Enova går ned fra 6,6 til 3,0 mrd. kroner.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 1428 post 50 Overføring til Klima- og energifondet: 6 604,8 → 3 001,9; kap. 1825 post 50 Klima- og energifondet: 1 300,0 → 1 100,0."),
+"Bostøtte": ("4,2 mrd. kroner til bostøtte, om lag som i 2026.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 581 post 70 Bostøtte: 4 280,0 → 4 210,0."),
+"Politi": ("26,1 mrd. kroner til politiet, opp fra 25,5 mrd. kroner.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 440 post 1 Driftsutgifter: 25 481,8 → 26 122,2."),
+"Bensin og diesel": ("Lavere veibruksavgift og høyere CO2-avgift.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 5538 post 70 Veibruksavgift på bensin: 2 770,0 → 2 470,0; kap. 5538 post 71 Veibruksavgift på autodiesel: 5 220,0 → 3 800,0; kap. 5543 post 70 CO2-avgift: 19 532,0 → 21 126,0. Tallene er inntekter."),
+"CO2-avgift for fiskeflåten": ("Fortsatt CO2-avgift for fiskeflåten, og mindre i kompensasjon.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 919 post 73 Tilskudd til kompensasjon for CO2-avgift: 640,4 → 475,0."),
+"Barnetrygd": ("Barnetrygden prisjusteres ikke.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 845 post 70 Tilskudd: 30 309,0 → 30 060,0. SV og Rødt har egne poster for å prisjustere."),
+"Erstatning til oljepionerene og Kielland-ofrene": ("Erstatningsordning på 8 G for oljepionerene.", "T", "Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 647 post 70 Kompensasjonsutbetalinger til oljepionerene: 434,0 → 52,9. Rødt: «Stortingsflertallet har opprettet en erstatningsordning for oljepionerene på 8 G»."),
+})
+REG_TYPE = {"T": "Gul bok 2027 mot saldert budsjett 2026", "R": "regjeringen.no", "D": "avtaleteksten eller partienes budsjetter", "F": "følger av forlikstabellen", "U": "ikke kontrollert"}
 for _t, (_tekst, _typ, _g) in REG.items():
     K[_t]["reg"] = f"[{REG_TYPE[_typ]}] {_g}"
