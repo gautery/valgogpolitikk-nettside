@@ -7,16 +7,24 @@ seksjoner:
     tilknyttetLenke: /kommentar-budsjettavtalen
     overlinje: Norsk politikk med tall og kilder
     tittel: "Budsjettavtalen: hvem fikk viljen sin?"
-    tekst: "Arbeiderpartiet, Senterpartiet, SV og Rødt ble 25. november 2026 enige om statsbudsjettet for 2027. Regjeringen fikk beholde det meste av sitt eget forslag. Avtalen flytter 10,8 mrd. kroner (13,4 mrd. med engangspengene for 2026). Formuesskatten og utbytteskatten står urørt, men regjeringens kutt i trygdeavgiften ble halvert."
+    tekst: Arbeiderpartiet, Senterpartiet, SV og Rødt ble 25. november 2026 enige om
+      statsbudsjettet for 2027. Regjeringen fikk beholde det meste av sitt eget
+      forslag. Avtalen flytter 10,8 mrd. kroner (13,4 mrd. med engangspengene
+      for 2026). Større grep for å utjevne forskjeller er ikke en del av
+      avtalen. Avtalen fortsetter å bygge på tidligere avtaler, og har startet
+      arbeidet med å gjennomføre en tannhelsereform og få billigere
+      kollektivkort, i tillegg til å redusere prisene på SFO og barnehage, blant
+      annet.
+    enhet: "%"
   - type: fremhevet
     overskrift: Grunnkurs i ulikhet
     tekst: Åtte korte sider om ulikhet i Norge, basert på noen av de viktigste
       rapportene som har kommet ut om temaet de siste årene.
-    merknad: Omtrent 25 minutter til sammen.
-    seAlle: Se alle åtte leksjonene
     lenke: /grunnkurs-i-ulikhet
     knapp: Start med leksjon 1
     knappLenke: /inntektsfordelingen-i-norge
+    merknad: Hver leksjon tar bare noen få minutter.
+    seAlle: Se alle åtte leksjonene
     lenker:
       - tekst: "Del 1: Hvor stor er ulikheten?"
       - tekst: Hvordan er inntektene fordelt i Norge?
