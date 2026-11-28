@@ -20,18 +20,14 @@ seksjoner:
       Det er dilemmaet som de rødgrønne, og særlig Rødt og SV, står i.
 
 
-      Førstnevnte er det Klassekampen som gjør på lederplass, etter at de har
-      ramset opp endringene som kom i stand i budsjettavtalen, så slår de fast
-      at dette viser "et offensivt rødgrønt prosjekt".
+      Det er Klassekampen som på lederplass, slår fast at dette viser "et
+      offensivt rødgrønt prosjekt". Det er lett å se hvor de kommer fra: for
+      første gang på flere tiår tas det skritt mot nye velferdsgoder i form av
+      en tannhelsereform og et nasjonalt kollektivkort, og i tillegg nærmer de
+      seg å gjøre både barnehagene og SFO gratis.
 
 
-      Det er lett å se hvor de kommer fra: for første gang på flere tiår tas det
-      skritt mot nye velferdsgoder i form av en tannhelsereform og et nasjonalt
-      kollektivkort, og i tillegg nærmer de seg å gjøre både barnehagene og SFO
-      gratis.
-
-
-      Samtidig kan en se på den samme gjennomgangen og se at de tre partiene til
+      Samtidig kan vi se på den samme gjennomgangen og se at de tre partiene til
       sammen bare fikk flyttet på 10,8 milliarder kroner. Dette inkluderer blant
       annet avgiftskutt på diesel, som Rødt kanskje er for, men som knapt kan
       kalles å være en kjernesak for venstresida: både partier til høyre og
@@ -56,7 +52,7 @@ seksjoner:
       knapt blitt økt. Boligmarkedet vil fortsatt være ute av kontroll. Vi
       jobber i snitt fortsatt like mye i betalt arbeid som på 70-tallet.
       Ulikheten vil fortsette å øke i Norge. Men dette er altså venstresidas
-      tydelige prosjekt, og noe som skal være egnet til å gi folk optimisme om
+      offensive prosjekt, og noe som skal være egnet til å gi folk optimisme om
       at venstresida kan gi dem svar på dagens utfordringer?
 
 
