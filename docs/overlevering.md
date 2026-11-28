@@ -578,3 +578,11 @@ om lag 48 verbalforslag og 22 merknader).
   budsjetter i en tidligere chat. Sp har fortsatt få saker; diesel, fiskeflåten, Posten og landbruk kan være
   Sp-krav, men det er ikke sjekket.
 - Dokumentet «Avtale og verbaler» skriver selv «24. november 2027» om datoen for forliket (trykkfeil i kilden).
+### Hovedsaken på forsida redigeres i Forsiden (28. november 2026)
+
+Gaute fant ikke hvor teksten i toppsaken kunne endres, fordi feltene sto tomme og teksten ble hentet fra
+sida om avtalen. Tittel og tekst er derfor skrevet inn i `content/forside.md` (hovedsak-klossen). De følger
+ikke lenger sida om avtalen automatisk: endres ingressen der, må forsida endres for seg. Knappen står tom og
+teller sakene selv. Adressen i Pages CMS er `/gautery/valgogpolitikk-nettside/master/file/forside`
+(ikke `/content/forside`). Claude så selv på Pages CMS i Chrome på Gautes PC for å finne dette ut. Ikke gjett
+på hvordan Pages CMS ser ut, åpne det.

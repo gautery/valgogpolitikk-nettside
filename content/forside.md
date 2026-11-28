@@ -6,6 +6,8 @@ seksjoner:
     tilknyttetMerke: Kommentar
     tilknyttetLenke: /kommentar-budsjettavtalen
     overlinje: Norsk politikk med tall og kilder
+    tittel: "Budsjettavtalen: hvem fikk viljen sin?"
+    tekst: "Arbeiderpartiet, Senterpartiet, SV og Rødt ble 25. november 2026 enige om statsbudsjettet for 2027. Regjeringen fikk beholde det meste av sitt eget forslag. Avtalen flytter 10,8 mrd. kroner (13,4 mrd. med engangspengene for 2026). Formuesskatten og utbytteskatten står urørt, men regjeringens kutt i trygdeavgiften ble halvert."
   - type: fremhevet
     overskrift: Grunnkurs i ulikhet
     tekst: Åtte korte sider om ulikhet i Norge, basert på noen av de viktigste
