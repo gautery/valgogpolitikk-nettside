@@ -1,0 +1,104 @@
+"""Lager docs/kildetabell-budsjettavtalen.md fra content/budsjettavtalen.yml og kilder.py.
+
+Kjør fra prosjektmappa:  python3 scripts/kildetabell/lag.py [mappe med tekstfiler]
+Med en mappe som inneholder forlik.txt, avtale.txt, sp_r.txt, sv_r.txt og rodt_r.txt (pdftotext av
+originaldokumentene, -raw for partiene) kontrolleres også at hvert sitat i «…» finnes ordrett i kilden.
+"""
+import re, sys, yaml
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+from kilder import K
+
+rot = Path(__file__).resolve().parents[2]
+d = yaml.safe_load((rot / "content/budsjettavtalen.yml").read_text(encoding="utf-8"))
+saker = d["saker"]["liste"]
+PARTIER = ("Sp", "SV", "Rødt")
+
+feil = []
+if {s["tittel"] for s in saker} != set(K):
+    feil.append(f"Ulike saker i tavla og kildetabellen: {sorted({s['tittel'] for s in saker} ^ set(K))}")
+for s in saker:
+    k = K.get(s["tittel"], {})
+    har = {c["parti"] for c in s.get("krav") or []}
+    for p in PARTIER:
+        if p in har and p not in k:
+            feil.append(f"{s['tittel']}: {p} har krav på sida, men ingen kildelinje")
+        if p not in har and p in k:
+            feil.append(f"{s['tittel']}: {p} har kildelinje, men ikke krav på sida")
+
+sitater = funnet = None
+if len(sys.argv) > 1:
+    mappe = Path(sys.argv[1])
+    def norm(t):
+        return re.sub(r"\s+", " ", t.replace("-\n", "").replace("­", "")).strip()
+    tekst = {n: norm((mappe / f).read_text(encoding="utf-8")) for n, f in
+             [("Sp", "sp_r.txt"), ("SV", "sv_r.txt"), ("Rødt", "rodt_r.txt"), ("F", "forlik.txt"), ("A", "avtale.txt")]}
+    sitater = funnet = 0
+    for tittel, k in K.items():
+        for felt, t in k.items():
+            if felt.endswith("_ingen") or felt == "reg":
+                continue
+            kilder = [felt] if felt in PARTIER else ["F", "A"]
+            for sit in re.findall(r"«([^»]+)»", t):
+                for bit in [x.strip() for x in sit.split("…") if len(x.strip()) > 8]:
+                    sitater += 1
+                    if any(norm(bit) in tekst[q] or norm(bit).replace("- ", "") in tekst[q].replace("- ", "") for q in kilder):
+                        funnet += 1
+                    else:
+                        feil.append(f"{tittel} / {felt}: sitatet finnes ikke ordrett: «{bit[:80]}»")
+
+teller = {"fikk det": 0, "fikk noe": 0, "fikk ikke": 0}
+ut = []
+for i, s in enumerate(saker, 1):
+    k = K[s["tittel"]]
+    ut += [f"## {i}. {s['tittel']}", "",
+           f"**Avtalen på sida:** {s['avtalen']}", "", f"Kilde: {k['avtale']}", "",
+           f"**Regjeringen foreslo, på sida:** {s['regjeringen']}", "", f"Grunnlag: {k['reg']}", ""]
+    krav = {c["parti"]: c for c in s.get("krav") or []}
+    for p in PARTIER:
+        if p in krav:
+            c = krav[p]; teller[c["utfall"]] += 1
+            ut += [f"- **{p}: {c['utfall']}.** På sida: «{c['krav']}» Kilde: {k[p]}"]
+        else:
+            ut += [f"- **{p}: ingen krav.** {k.get(p + '_ingen', 'Ingen linje funnet i budsjettet.')}"]
+    ut.append("")
+
+hode = f"""# Kildetabell: Budsjettavtalen, hvem fikk viljen sin?
+
+Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den lages automatisk av
+`scripts/kildetabell/lag.py` fra `content/budsjettavtalen.yml` (teksten på sida) og
+`scripts/kildetabell/kilder.py` (kildelinjene). Ikke rediger fila for hånd.
+
+- **Saker:** {len(saker)}. **Celler med krav:** {sum(teller.values())} (fikk det {teller['fikk det']}, fikk noe {teller['fikk noe']}, fikk ikke {teller['fikk ikke']}). **Celler uten krav:** {len(saker) * 3 - sum(teller.values())}.
+- **Sitater i «…»:** {f'{funnet} av {sitater} funnet ordrett i dokumentene ved siste kjøring.' if sitater is not None else 'ikke kontrollert i denne kjøringen.'}
+- Beløp er i millioner kroner. F er forlikstabellen, A er avtaleteksten med verbalforslag.
+- «Ingen krav» betyr at det ikke er funnet noen linje i partiets budsjett. Søkeordene står ved siden av.
+
+## Dokumentene
+
+- Forlikstabellen («Forliksdokument 25.11»), 8 sider, og avtaleteksten («Budsjettavtale om statsbudsjettet for 2027»), 11 sider: arbeiderpartiet.no/aktuelt/enighet-om-budsjett
+- Senterpartiets alternative statsbudsjett 2027, 76 sider: senterpartiet.no/aktuelt/sp-varsler-hard-kamp-mot-sentralisering
+- SVs alternative statsbudsjett 2027: sv.no/wp-content/uploads/2026/11/alt-statsbudsjett-2027-interaktiv.pdf
+- Rødts alternative statsbudsjett 2027, 64 sider: roedt.no/budsjett2027
+
+## Slik er utfallet satt
+
+- **Fikk det:** avtalen gir minst om lag fire femdeler av beløpet til samme formål, eller hele tiltaket.
+- **Fikk noe:** avtalen går samme vei, men med mindre penger eller for en annen gruppe.
+- **Fikk ikke:** avtalen har ingenting, eller går motsatt vei av det partiet foreslo.
+
+Utfallet er en vurdering. Kildelinjene er ikke det.
+
+## Det som ikke er kontrollert
+
+- Kolonnen «Regjeringen foreslo» er ikke kontrollert mot Prop. 1 S og Prop. 1 LS. Grunnlaget står under hver sak.
+- Tallet 34 mill. og beskrivelsen av sykepengekuttet for uføre er Gautes.
+- Utleieboliger: forlikstabellen sier 200 mill., avtaleteksten sier 100 mill.
+- Finansinnstillingen (Innst. 2 S (2026–2027)) er ikke kommet. Den bør brukes til en siste kontroll.
+
+"""
+(rot / "docs/kildetabell-budsjettavtalen.md").write_text(hode + "\n".join(ut), encoding="utf-8")
+print(f"{len(saker)} saker, {sum(teller.values())} krav, sitater {funnet}/{sitater}")
+for f in feil:
+    print("FEIL:", f)
+sys.exit(1 if feil else 0)

@@ -42,13 +42,13 @@ saker:
     regjeringen: Norgespris opp fra 40 til 45 øre.
     krav:
     - parti: Sp
-      krav: 41 øre.
+      krav: 41 øre (1 mrd. kroner).
       utfall: fikk ikke
     - parti: Rødt
-      krav: Fryse prisen på 40 øre.
+      krav: Fryse prisen på 40 øre (1,2 mrd. kroner).
       utfall: fikk ikke
     - parti: SV
-      krav: Øke prisen bare med prisstigningen.
+      krav: Øke prisen bare med prisstigningen (600 mill. kroner).
       utfall: fikk ikke
   - tittel: Tannlege
     avtalen: Alle over 75 år får 75 prosent rabatt fra 1. juli (1,9 mrd. kroner). Folketrygden sparer
@@ -82,7 +82,7 @@ saker:
     regjeringen: 1 200 kroner i måneden, som i dag.
     krav:
     - parti: SV
-      krav: 600 kroner lavere pris fra 1. august.
+      krav: 600 kroner lavere pris fra 1. august (1,1 mrd. kroner).
       utfall: fikk noe
   - tittel: Ansatte i barnehagene
     avtalen: 500 mill. kroner til flere ansatte.
@@ -92,7 +92,7 @@ saker:
       krav: Flytte 400 mill. kroner fra øremerket bemanning til kommunenes frie midler.
       utfall: fikk ikke
     - parti: SV
-      krav: Om lag 1,5 mrd. kroner.
+      krav: 1,5 mrd. kroner til toppet bemanning.
       utfall: fikk noe
     - parti: Rødt
       krav: Ett ekstra årsverk i alle barnehager med over 50 barn (800 mill. kroner).
@@ -110,20 +110,23 @@ saker:
       krav: 700 flere ansatte i SFO, til barn som trenger ekstra oppfølging (517 mill. kroner).
       utfall: fikk ikke
   - tittel: Kommunene
-    avtalen: '2 mrd. kroner mer i frie midler: 1,7 mrd. til kommunene og 0,3 mrd. til fylkene. Grunnskoletilskuddet
-      øker til 1 mill. kroner per skole. I tillegg kommer 153 mill. kroner til ressurskrevende tjenester,
-      og kuttet i vertskommunetilskuddet halveres (109 mill. kroner).'
+    avtalen: '2 mrd. kroner mer i frie midler: 1,7 mrd. til kommunene og 0,3 mrd. til fylkene, fordelt
+      etter fylkesveier. Grunnskoletilskuddet øker til 1 mill. kroner per skole. I tillegg kommer 153
+      mill. kroner til ressurskrevende tjenester, og kuttet i vertskommunetilskuddet halveres (109 mill.
+      kroner).'
     regjeringen: Ingen ekstra penger.
     krav:
     - parti: Sp
-      krav: Om lag 4 mrd. kroner mer til kommuner og fylker, og grunnskoletilskudd på 1 mill. kroner per
-        skole.
+      krav: Om lag 4 mrd. kroner mer til kommuner og fylkesveier, grunnskoletilskudd på 1 mill. kroner
+        per skole, og reversere kuttene i ressurskrevende tjenester og vertskommunetilskuddet (372 mill.
+        kroner).
       utfall: fikk noe
     - parti: SV
-      krav: 4 mrd. kroner mer.
+      krav: 4,5 mrd. kroner mer til kommuner og fylker, og 153 mill. kroner til ressurskrevende tjenester.
       utfall: fikk noe
     - parti: Rødt
-      krav: 5 mrd. kroner mer, og reversere kuttet i vertskommunetilskuddet (219 mill. kroner).
+      krav: 5,1 mrd. kroner mer til kommuner og fylker, og reversere kuttet i vertskommunetilskuddet (219
+        mill. kroner).
       utfall: fikk noe
   - tittel: Sykehusene
     avtalen: 1 mrd. kroner mer, delvis som midlertidig støtte til helseforetak med særlig vanskelig økonomi.
@@ -136,8 +139,8 @@ saker:
       krav: 1,5 mrd. kroner til sykehusøkonomi og grunnbemanning.
       utfall: fikk noe
     - parti: Rødt
-      krav: 2,1 mrd. kroner til sykehus og kommunehelsetjeneste.
-      utfall: fikk noe
+      krav: 1,26 mrd. kroner til bemanning og lavere rentekostnader.
+      utfall: fikk det
   - tittel: Bolig
     avtalen: Husbanken får låne ut 5 mrd. kroner mer, som partiene anslår kan gi 1 100 boliger. Tilskuddet
       til kommunale utleieboliger kommer tilbake (200 mill. kroner i forlikstabellen, 100 mill. kroner
@@ -212,6 +215,9 @@ saker:
     - parti: SV
       krav: Kutte CO2-kompensasjonen til trålere (332 mill. kroner).
       utfall: fikk ikke
+    - parti: Rødt
+      krav: Kutte CO2-kompensasjonen til torsketrålere (120 mill. kroner).
+      utfall: fikk ikke
   - tittel: Toll på klær
     avtalen: Regjeringens kutt i tollen er ikke med (675 mill. kroner). Toll eller gebyr på lavverdivarer
       skal utredes i revidert budsjett for 2027.
@@ -262,7 +268,7 @@ saker:
       krav: 800 mill. kroner til vedlikehold og 160 mill. kroner til Ofotbanen.
       utfall: fikk noe
     - parti: Rødt
-      krav: 600 mill. kroner til fornying, og oppstart på Ofotbanen.
+      krav: 600 mill. kroner til fornying og 120 mill. kroner til kryssingsspor på Ofotbanen.
       utfall: fikk noe
   - tittel: Hurtigbåt
     avtalen: 125 mill. kroner til lavere billettpriser i andre halvår 2027. Målet er å halvere prisene.
@@ -271,20 +277,43 @@ saker:
     - parti: Sp
       krav: 250 mill. kroner i året til lavere billettpriser, som første skritt mot halvering.
       utfall: fikk det
+  - tittel: Bredbånd og nærbutikker
+    avtalen: 50 mill. kroner til bredbånd i distriktene og 50 mill. kroner til Merkur-ordningen for distriktsbutikker.
+    regjeringen: Kutt i Merkur-ordningen.
+    krav:
+    - parti: Sp
+      krav: 200 mill. kroner til bredbånd og 60 mill. kroner til Merkur og beredskapsbutikker.
+      utfall: fikk noe
+    - parti: SV
+      krav: Reversere kuttet i Merkur (39 mill. kroner).
+      utfall: fikk det
+    - parti: Rødt
+      krav: Reversere kuttet i Merkur (39 mill. kroner).
+      utfall: fikk det
+  - tittel: Politi
+    avtalen: 50 mill. kroner til flere ansatte i politidistriktene.
+    regjeringen: Ingen ekstra penger.
+    krav:
+    - parti: Sp
+      krav: 200 mill. kroner til økt grunnbemanning.
+      utfall: fikk noe
   - tittel: Barnetrygd
     avtalen: Ingen endring.
     regjeringen: Barnetrygden står stille.
     krav:
     - parti: SV
-      krav: Øke den i takt med prisene.
+      krav: Prisjustere fra 1. januar (810 mill. kroner).
       utfall: fikk ikke
     - parti: Rødt
-      krav: Øke den i takt med prisene, og mer til enslige forsørgere.
+      krav: Prisjustere, og mer til enslige forsørgere (1,5 mrd. kroner).
       utfall: fikk ikke
   - tittel: Engangsstønad ved fødsel
     avtalen: Regjeringens kutt er fjernet (106 mill. kroner).
     regjeringen: Kutt i engangsstønaden.
     krav:
+    - parti: Sp
+      krav: Øke engangsstønaden til 95 149 kroner (127 mill. kroner).
+      utfall: fikk noe
     - parti: SV
       krav: Beholde dagens nivå (106 mill. kroner).
       utfall: fikk det
@@ -296,11 +325,32 @@ saker:
     regjeringen: Ingen økning utover vanlig regulering.
     krav:
     - parti: Rødt
-      krav: 15 000 kroner mer i året til minstepensjonister, uføre og folk på AAP (4,4 mrd. kroner), og
+      krav: 15 000 kroner mer i året til minstepensjonister, uføre og folk på AAP (3,9 mrd. kroner), og
         reversere kuttet for unge på AAP (487 mill. kroner).
       utfall: fikk ikke
     - parti: SV
-      krav: 10 000 kroner høyere minstesats i AAP, og reversere kuttet for unge på AAP (680 mill. kroner).
+      krav: 10 000 kroner høyere minstesats i AAP (380 mill. kroner), og reversere kuttet for unge på
+        AAP (680 mill. kroner).
+      utfall: fikk ikke
+  - tittel: Studiestøtte
+    avtalen: Ikke med.
+    regjeringen: Ingen ekstra økning.
+    krav:
+    - parti: SV
+      krav: 10 prosent høyere studiestøtte fra 1. august.
+      utfall: fikk ikke
+    - parti: Rødt
+      krav: 15 000 kroner mer i året i lån og stipend fra høsten 2027.
+      utfall: fikk ikke
+  - tittel: Bostøtte
+    avtalen: Ikke med.
+    regjeringen: Ingen ekstra økning.
+    krav:
+    - parti: SV
+      krav: 5 prosent høyere bostøtte (193 mill. kroner).
+      utfall: fikk ikke
+    - parti: Rødt
+      krav: Bostøtte til alle som mottar minsteytelser (500 mill. kroner).
       utfall: fikk ikke
   - tittel: Sykepenger for uføre i jobb
     avtalen: Kuttet står (34 mill. kroner).
@@ -337,6 +387,9 @@ saker:
       Regjeringen skal foreslå hvordan formålet med ordningen kan videreføres.
     regjeringen: Kutt i rettshjelptiltakene og avvikling av rettferdsvederlagsordningen.
     krav:
+    - parti: Sp
+      krav: 20 mill. kroner mer til rettshjelptiltak.
+      utfall: fikk det
     - parti: SV
       krav: Beholde rettferdsvederlaget (20 mill. kroner), 40 mill. kroner til rettshjelptiltak og høyere
         inntektsgrense for fri rettshjelp (100 mill. kroner).
@@ -344,6 +397,13 @@ saker:
     - parti: Rødt
       krav: Reversere begge kuttene (59 mill. kroner).
       utfall: fikk det
+  - tittel: Erstatning til oljepionerene og Kielland-ofrene
+    avtalen: Ingen høyere erstatning. Kielland-nettverket får 2 mill. kroner i tilskudd.
+    regjeringen: Erstatning på 8 G til oljepionerene.
+    krav:
+    - parti: Rødt
+      krav: 65 G til oljepionerene (908 mill. kroner) og til Kielland-ofrene (1,9 mrd. kroner).
+      utfall: fikk ikke
   - tittel: Bistand
     avtalen: Ingen økning i budsjettet for 2027. Bistanden får 250 mill. kroner ekstra i nysalderingen
       av budsjettet for 2026.
@@ -368,6 +428,13 @@ saker:
     - parti: Rødt
       krav: Beholde 40 prosent (98 mill. kroner).
       utfall: fikk det
+  - tittel: Leksehjelp
+    avtalen: Ikke med. Kuttet står.
+    regjeringen: Kutt i leksehjelpen.
+    krav:
+    - parti: SV
+      krav: Reversere kuttet (654 mill. kroner).
+      utfall: fikk ikke
   - tittel: Skogvern og natur
     avtalen: 300 mill. kroner til frivillig skogvern, bevilget på 2026-budsjettet. 200 mill. kroner til
       naturrestaurering og 100 mill. kroner til Oslofjorden i 2027.
@@ -381,21 +448,22 @@ saker:
       utfall: fikk noe
     - parti: Rødt
       krav: 350 mill. kroner til skogvern og 150 mill. kroner til naturrestaurering.
-      utfall: fikk noe
+      utfall: fikk det
   - tittel: Enova
     avtalen: '1,85 mrd. kroner, bevilget på 2026-budsjettet: 1,1 mrd. kroner til å kutte utslipp fra industri
       og avfallsforbrenning, blant annet med karbonfangst, og 750 mill. kroner til tungtransporten.'
     regjeringen: Ingen ekstra penger.
     krav:
     - parti: Sp
-      krav: Kutte 3 mrd. kroner i overføringene til Enova.
-      utfall: fikk ikke
+      krav: Kutte 4,1 mrd. kroner i overføringene til Enova, men gi 300 mill. kroner til el- og gasslastebiler.
+      utfall: fikk noe
     - parti: SV
-      krav: 2 mrd. kroner mer, blant annet til elektriske lastebiler og industri.
+      krav: 2 mrd. kroner til utslippskutt i industri og avfallsforbrenning og 1 mrd. kroner til elektriske
+        lastebiler.
       utfall: fikk noe
     - parti: Rødt
-      krav: 1,6 mrd. kroner mer, blant annet til strømsparing for folk med lav inntekt og utslippsfrie
-        lastebiler.
+      krav: Flytte 1,6 mrd. kroner i Enova til strømsparing for folk med lav inntekt, industri, lastebiler
+        og byggeplasser.
       utfall: fikk noe
   - tittel: Investeringer i landbruket
     avtalen: 100 mill. kroner i investeringsmidler, bevilget på 2026-budsjettet.
@@ -419,10 +487,10 @@ saker:
     regjeringen: Ingen økning.
     krav:
     - parti: SV
-      krav: 5 000 i året.
+      krav: 5 000 i året (965 mill. kroner).
       utfall: fikk ikke
     - parti: Rødt
-      krav: Følge FNs anbefaling.
+      krav: 5 000 i året, i tråd med FNs anbefaling (1,2 mrd. kroner).
       utfall: fikk ikke
 ogsaa:
   overskrift: Dette står også i avtalen

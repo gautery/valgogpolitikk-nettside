@@ -673,3 +673,32 @@ forlikstabellen linje for linje, og kravene mot partienes tabeller.
 SFO og barnehage (28.11 kl. 15.20): Rødts krav på 1 317 mill. var to poster: 800 mill. til bemanning i barnehager og
 517 mill. til 700 årsverk i SFO. De er nå delt på hver sin rad. Rødt står med «fikk ikke» på SFO (avtalen har ingen
 penger til SFO-bemanning, og Rødt krevde ikke gratis SFO). SV hadde også 500 mill. til SFO-bemanning, lagt inn i SVs krav.
+
+### Kildetabell og full gjennomgang av tavla (28. november 2026, kl. 16.00)
+
+Gaute spurte om tavla er til å stole på etter flere enkle feil. Svaret var: «Avtalen»-kolonnen ja, «krav»-kolonnen
+nei, fordi de første 18 sakene ble skrevet fra sammendrag (WebFetch) i en tidligere chat. Derfor er alt gått gjennom
+på nytt mot ordrett tekst.
+
+- **`docs/kildetabell-budsjettavtalen.md`** viser kildelinja (kap/post, ordrett tekst, beløp) for hver celle.
+  Den lages av `python3 scripts/kildetabell/lag.py <mappe med tekstfiler>` fra `content/budsjettavtalen.yml` og
+  `scripts/kildetabell/kilder.py`. Skriptet feiler hvis en celle på sida mangler kildelinje, hvis en kildelinje
+  mangler celle, eller hvis et sitat i «…» ikke finnes ordrett i dokumentet. Siste kjøring: 195 av 195 sitater funnet.
+- **Tekstfilene** lages slik: last ned de fem PDF-ene (lenkene står i kildetabellen; `curl` virker mot cloudinary og
+  sv.no), kjør `pdftotext -layout` på forlik og avtale (`forlik.txt`, `avtale.txt`) og `pdftotext -raw` på partiene
+  (`sp_r.txt`, `sv_r.txt`, `rodt_r.txt`). Sps og Rødts PDF-er ble lastet opp av Gaute. Tekstfilene ligger ikke i
+  prosjektet.
+- **ENDRER DU EN CELLE I TAVLA, ENDRE KILDELINJA I `kilder.py` OG KJØR SKRIPTET.** Ikke bruk WebFetch-sammendrag som
+  kilde for tall.
+- **Regel for utfall:** fikk det = minst om lag fire femdeler av beløpet til samme formål. Fikk noe = samme vei,
+  mindre. Fikk ikke = ingenting eller motsatt vei.
+- **Feil funnet i gjennomgangen:** Rødts minstesatser er 3,9 mrd. (Claude hadde feilaktig «rettet» til 4,4, som
+  inkluderer unge på AAP). Sp krevde høyere engangsstønad (127 mill.) og sto uten krav. Rødt ville kutte
+  CO2-kompensasjonen til torsketrålere og sto uten krav på fiskeflåten. Sp ville kutte 4,1 mrd. i Enova, ikke 3.
+  Rødts Enova-krav er en omfordeling (netto 0), ikke 1,6 mrd. mer. SV krevde 4,5 mrd. til kommuner og fylker.
+  Rødt fikk hele sykehuslinja si (1 000) og nesten hele skogvernkravet, og står nå med «fikk det» der.
+- **Seks saker lagt til** fordi tavla var bygd fra avtalen og utover og manglet store krav som ikke ga noe:
+  Studiestøtte, Bostøtte, Erstatning til oljepionerene og Kielland-ofrene, Leksehjelp (alle «Ap fikk viljen sin»),
+  pluss Bredbånd og nærbutikker og Politi. Tavla har 39 saker.
+- **Fortsatt ikke kontrollert:** kolonnen «Regjeringen foreslo» mot Prop. 1 S / Prop. 1 LS. Finansinnstillingen
+  (Innst. 2 S) er ventet 30. november og bør brukes til en siste kontroll. Gaute er tilbudt en uavhengig kontrollør.
