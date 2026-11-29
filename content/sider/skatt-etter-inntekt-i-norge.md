@@ -3,6 +3,7 @@ tittel: Hvor mye skatt betaler de rikeste i Norge?
 beskrivelse: Folk flest betaler nesten halvparten av inntekten i skatt.
   Milliardærene betaler under en fjerdedel.
 utkast: false
+oppdatert: "2026-11-29"
 seksjoner:
   - type: toppfelt
     overlinje: Grunnkurs i ulikhet, leksjon 6 av 8

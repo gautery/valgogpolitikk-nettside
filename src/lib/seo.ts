@@ -20,9 +20,11 @@ type SideMeta = {
   artikkel?: boolean;
   /** Publiseringsdato som ÅÅÅÅ-MM-DD, når den er kjent. */
   publisert?: string;
+  /** «Sist oppdatert» som ÅÅÅÅ-MM-DD, når siden har det feltet fylt ut. */
+  oppdatert?: string;
 };
 
-export function sideMeta({ tittel, beskrivelse, sti, skjult, artikkel, publisert }: SideMeta): Metadata {
+export function sideMeta({ tittel, beskrivelse, sti, skjult, artikkel, publisert, oppdatert }: SideMeta): Metadata {
   const b = beskrivelse?.trim() || undefined;
   const felles = { title: tittel, description: b, url: sti, siteName: NAVN, locale: "nb_NO" };
   return {
@@ -30,7 +32,7 @@ export function sideMeta({ tittel, beskrivelse, sti, skjult, artikkel, publisert
     description: b,
     alternates: { canonical: sti },
     openGraph: artikkel
-      ? { ...felles, type: "article", ...(publisert ? { publishedTime: publisert } : {}) }
+      ? { ...felles, type: "article", ...(publisert ? { publishedTime: publisert } : {}), ...(oppdatert ? { modifiedTime: oppdatert } : {}) }
       : { ...felles, type: "website" },
     robots: skjult ? SKJULT_FOR_SOK : undefined,
   };
@@ -56,6 +58,22 @@ export function norskDato(tekst?: string): string | undefined {
   const dag = Number(m[1]);
   if (!maaned || dag < 1 || dag > 31) return undefined;
   return `${m[3]}-${String(maaned).padStart(2, "0")}-${String(dag).padStart(2, "0")}`;
+}
+
+/**
+ * Datofelt fra Pages CMS → «2026-11-29». Feltet kan komme som tekst eller som dato, alt etter om det står
+ * i anførselstegn i fila. Tomt felt eller noe annet enn en dato gir undefined.
+ */
+export function datoFelt(verdi: unknown): string | undefined {
+  if (verdi instanceof Date) return isNaN(verdi.getTime()) ? undefined : verdi.toISOString().slice(0, 10);
+  const m = typeof verdi === "string" ? verdi.trim().match(/^(\d{4})-(\d{2})-(\d{2})/) : null;
+  return m ? `${m[1]}-${m[2]}-${m[3]}` : undefined;
+}
+
+/** «2026-11-29» → «29. november 2026». */
+export function langDato(iso: string): string {
+  const [aar, maaned, dag] = iso.split("-").map(Number);
+  return `${dag}. ${MAANEDER[maaned - 1]} ${aar}`;
 }
 
 // ── Strukturerte data (schema.org), se src/components/StrukturerteData.tsx ──
@@ -84,13 +102,27 @@ export function nettstedData(beskrivelse: string, kontoer: string[]) {
 }
 
 /** En artikkel. Avsenderen er nettstedet, ikke en navngitt person. */
-export function artikkelData({ tittel, beskrivelse, sti, publisert }: { tittel: string; beskrivelse?: string; sti: string; publisert?: string }) {
+export function artikkelData({
+  tittel,
+  beskrivelse,
+  sti,
+  publisert,
+  oppdatert,
+}: {
+  tittel: string;
+  beskrivelse?: string;
+  sti: string;
+  publisert?: string;
+  oppdatert?: string;
+}) {
   return {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: tittel,
     ...(beskrivelse?.trim() ? { description: beskrivelse.trim() } : {}),
     ...(publisert ? { datePublished: publisert } : {}),
+    // Samme dato som står synlig på siden («Sist oppdatert …»). Google vil at de to er like.
+    ...(oppdatert ? { dateModified: oppdatert } : {}),
     inLanguage: "nb",
     mainEntityOfPage: `${NETTSTED}${sti}`,
     author: UTGIVER,

@@ -1,9 +1,10 @@
 ---
-tittel: Hvor mye skatt vil nordmenn at folk med forskjellige inntekter skal betale?
+tittel: Hvor mye skatt vil nordmenn at de rike skal betale?
 beskrivelse: "Nordmenn har fått sette skattesatsen selv, for inntekter fra 100
   000 kroner til 100 millioner. Svaret er tydelig: jo mer du tjener, jo større
   andel bør du betale."
 utkast: false
+oppdatert: "2026-11-29"
 seksjoner:
   - type: toppfelt
     overlinje: Grunnkurs i ulikhet, leksjon 5 av 8

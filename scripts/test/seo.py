@@ -10,6 +10,7 @@ import re,sys,subprocess,html,json
 base=sys.argv[1]; proxy=sys.argv[2:] 
 sm=subprocess.run(["curl","-sS","-m","30",*proxy,base+"/sitemap.xml"],capture_output=True,text=True).stdout
 urls=[re.sub(r'^https://www\.valgogpolitikk\.no',base,u) for u in re.findall(r'<loc>(.*?)</loc>',sm)]
+kart={re.sub(r'^https://www\.valgogpolitikk\.no',base,m[0]):m[1] for m in re.findall(r'<loc>(.*?)</loc>(?:\s*<lastmod>(.*?)</lastmod>)?',sm)}
 print("sitemap:",len(urls),"fullfort i kartet:",any("fullfort" in u for u in urls))
 feil=0
 for u in urls+[base+"/grunnkurset-fullfort",base+"/trappa",base+"/statsbudsjett/partiene/avtalen/mdg",base+"/statsbudsjett/partiene",base+"/statsbudsjett/partiene/budsjettomat",base+"/statsbudsjett/partiene/lonnsmottaker",base+"/statsbudsjett/partiene/sv",base+"/statsbudsjett",base+"/kilder",base+"/tema/skatt"]:
@@ -28,5 +29,10 @@ for u in urls+[base+"/grunnkurset-fullfort",base+"/trappa",base+"/statsbudsjett/
     print("   og:title:",ogt,"| type:",typ,pub)
     print("   canonical:",can,"| og:url:",ogu,"| img:",img[:70])
     print("   ld:",[d.get("@type") for d in ld], [ [e["name"] for e in d["itemListElement"]] for d in ld if d.get("@type")=="BreadcrumbList"], [d.get("datePublished") for d in ld if d.get("@type")=="Article"])
+    synlig=re.findall(r'(Sist oppdatert\s*(?:<!-- -->)?\s*<time dateTime="([^"]*)">(.*?)</time>)',h)
+    endret=[d.get("dateModified") for d in ld if d.get("@type")=="Article"]
+    # Datoen som står synlig på siden, skal være den samme som i de strukturerte dataene og i nettstedskartet.
+    if synlig and (endret!=[synlig[0][1]] or kart.get(u)!=synlig[0][1]): feil+=1; print("   FEIL: datoene er ulike")
+    print("   sist oppdatert:",[s[2] for s in synlig],"| dateModified:",endret,"| nettstedskartet:",kart.get(u))
     print("   time:",re.findall(r'<time[^>]*>.*?</time>',h)[:1])
 print("\nFEIL:",feil)

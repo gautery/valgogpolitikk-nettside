@@ -3,6 +3,7 @@ tittel: Hvor skjevt er formuen fordelt i Norge?
 beskrivelse: Den rikeste prosenten eier over en tredjedel av formuen i Norge,
   ifølge den lengste tallserien vi har. To ting gjør tallet usikkert.
 utkast: false
+oppdatert: "2026-11-29"
 seksjoner:
   - type: toppfelt
     overlinje: Grunnkurs i ulikhet, leksjon 3 av 8

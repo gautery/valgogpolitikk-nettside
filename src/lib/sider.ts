@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 import type { Kloss } from "@/lib/klosser";
+import { datoFelt } from "@/lib/seo";
 
 // Sider bygd av byggeklosser. Forsiden ligger i content/forside.md,
 // andre sider i content/sider/<adresse>.md. Alt redigeres i Pages CMS.
@@ -13,6 +14,8 @@ export type Side = {
   tittel: string;
   beskrivelse: string;
   utkast: boolean;
+  /** «Sist oppdatert» som ÅÅÅÅ-MM-DD. Vises under ingressen i toppfeltet og sendes til søkemotorene. */
+  oppdatert?: string;
   /** «kommentar» gir kommentaroppsettet. Sider med adresse som begynner på «kommentar-» får det også. */
   mal: string;
   seksjoner: Kloss[];
@@ -26,6 +29,7 @@ function lesFil(fil: string, slug: string): Side | null {
     tittel: data.tittel ?? "",
     beskrivelse: data.beskrivelse ?? "",
     utkast: data.utkast === true,
+    oppdatert: datoFelt(data.oppdatert),
     mal: data.mal === "kommentar" || slug.startsWith("kommentar-") ? "kommentar" : "",
     seksjoner: (data.seksjoner ?? []).filter((s: Kloss | null) => s && s.type),
   };

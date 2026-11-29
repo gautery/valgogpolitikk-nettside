@@ -4,6 +4,7 @@ beskrivelse: Formuen var jevnest fordelt rundt 1970. Siden har den rikeste
   prosentens andel nesten doblet seg, og er tilbake der den var for hundre år
   siden.
 utkast: false
+oppdatert: "2026-11-29"
 seksjoner:
   - type: toppfelt
     overlinje: Grunnkurs i ulikhet, leksjon 4 av 8

@@ -55,6 +55,11 @@ content:
         description: Huk av så lenge siden ikke er klar.
         type: boolean
         default: true
+      - name: oppdatert
+        label: Sist oppdatert
+        description: Vises under ingressen øverst på siden som «Sist oppdatert 29. november 2026», og sendes til søkemotorene. Endre datoen når du gjør større endringer i innholdet. Tomt felt gir ingen dato.
+        type: date
+        default: ""
       - name: mal
         label: Sidemal
         description: «kommentar» gir kommentaroppsettet (merkelapp, dato, lesebredde). Sider med adresse som begynner på kommentar- får det av seg selv. Siden må da bestå av ett toppfelt og tekstklosser.
@@ -212,6 +217,11 @@ content:
         fields:
           - { name: tittel, label: Tittel, type: string }
           - { name: ingress, label: Ingress, type: text }
+          - name: oppdatert
+            label: Sist oppdatert
+            description: Vises under ingressen som «Sist oppdatert 29. november 2026», og sendes til søkemotorene. Endre datoen når avtalen eller gjennomgangen endres. Tomt felt gir ingen dato.
+            type: date
+            default: ""
           - name: bilde
             label: Bilde øverst (valgfritt)
             description: Liggende bilde. Vises ved siden av tittelen på PC og under ingressen på mobil.

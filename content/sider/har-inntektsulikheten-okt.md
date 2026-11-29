@@ -3,6 +3,7 @@ tittel: Har inntektsulikheten i Norge økt?
 beskrivelse: Den rikeste prosentens andel av inntektene falt i hundre år. Siden
   1980-tallet har den steget kraftig igjen.
 utkast: false
+oppdatert: "2026-11-29"
 seksjoner:
   - type: toppfelt
     overlinje: Grunnkurs i ulikhet, leksjon 2 av 8

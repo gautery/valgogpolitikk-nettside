@@ -3,6 +3,7 @@ tittel: Hva koster det at de rikeste betaler mindre?
 beskrivelse: Hvis skatten ikke falt på toppen, ville de aller rikeste betalt mye
   mer. Forskjellen tilsvarer over 7 prosent av alle skatteinntekter i Norge.
 utkast: false
+oppdatert: "2026-11-29"
 seksjoner:
   - type: toppfelt
     overlinje: Grunnkurs i ulikhet, leksjon 8 av 8

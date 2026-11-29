@@ -1,5 +1,5 @@
 ---
-tittel: Er dette svaret på et rekordstort FrP?
+tittel: "Budsjettavtalen 2027: Er dette svaret på et rekordstort FrP?"
 beskrivelse: Kommentar om budsjettavtalen for 2027 mellom Ap, Sp, SV og Rødt.
 utkast: false
 seksjoner:

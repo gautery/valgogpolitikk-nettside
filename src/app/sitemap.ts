@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
+import { lesBudsjettavtalen } from "@/lib/budsjettavtalen";
 import { hentAlleKaruseller } from "@/lib/karuseller";
+import { datoFelt } from "@/lib/seo";
 import { hentAlleSider } from "@/lib/sider";
 import { hentAlleSkraablikk } from "@/lib/skraablikk";
 import { hentAlleTema } from "@/lib/tema";
@@ -30,5 +32,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...(UTKAST.statsbudsjett ? [] : ["/statsbudsjett"]),
     ...(UTKAST.budsjettavtalen ? [] : ["/statsbudsjett/partiene/avtalen"]),
   ];
-  return [...new Set(stier)].map((sti) => ({ url: `${ADRESSE}${sti === "/" ? "" : sti}` }));
+  // «Sist endret» tas bare med for sider der datoen er satt for hånd i Pages CMS («Sist oppdatert»).
+  // Den kan ikke leses fra git hos Vercel, og Google ser bort fra datoer som ikke stemmer.
+  const oppdatert = new Map<string, string>();
+  for (const s of hentAlleSider()) if (s.oppdatert) oppdatert.set(`/${s.slug}`, s.oppdatert);
+  const avtalen = datoFelt(lesBudsjettavtalen().topp.oppdatert);
+  if (avtalen) oppdatert.set("/statsbudsjett/partiene/avtalen", avtalen);
+
+  return [...new Set(stier)].map((sti) => ({
+    url: `${ADRESSE}${sti === "/" ? "" : sti}`,
+    ...(oppdatert.has(sti) ? { lastModified: oppdatert.get(sti) } : {}),
+  }));
 }

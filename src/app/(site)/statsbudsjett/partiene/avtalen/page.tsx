@@ -4,7 +4,8 @@ import Link from "next/link";
 import NewsletterForm from "@/components/NewsletterForm";
 import StrukturerteData from "@/components/StrukturerteData";
 import { DEMO, UTKAST } from "@/lib/utkast";
-import { artikkelData, sideMeta } from "@/lib/seo";
+import SistOppdatert from "@/components/SistOppdatert";
+import { artikkelData, datoFelt, sideMeta } from "@/lib/seo";
 import { tilknyttetSide, utenMerke } from "@/lib/sider";
 import { AAR, TYPETILFELLE_AAR } from "@/lib/partibudsjett";
 import { avsnitt, avtaleSaker, lesBudsjettavtalen } from "@/lib/budsjettavtalen";
@@ -20,6 +21,8 @@ const META = {
   beskrivelse:
     "Budsjettavtalen mellom Ap, Sp, SV og Rødt sammenlignet sak for sak med det Sp, SV og Rødt foreslo i sine egne alternative statsbudsjetter.",
   sti: "/statsbudsjett/partiene/avtalen",
+  // «Sist oppdatert» settes i Pages CMS: Budsjettavtalen → Toppen av siden.
+  oppdatert: datoFelt(lesBudsjettavtalen().topp.oppdatert),
 };
 
 export const metadata: Metadata = sideMeta({ ...META, skjult: UTKAST.budsjettavtalen, artikkel: true });
@@ -51,6 +54,7 @@ export default function AvtaleSide() {
                 <p key={a}>{a}</p>
               ))}
             </div>
+            <SistOppdatert dato={META.oppdatert} klasse="mt-6 text-[15px] text-black" />
             {visKommentar && (
               <p className="mt-7 max-w-[620px] border-t border-black pt-4 text-[17px] leading-snug text-black">
                 <span className="mr-2 rounded bg-black px-1.5 py-0.5 text-[12.5px] font-semibold text-white">Kommentar</span>

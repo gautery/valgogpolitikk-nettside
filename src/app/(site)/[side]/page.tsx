@@ -45,6 +45,7 @@ export async function generateMetadata({ params }: { params: Promise<{ side: str
     skjult: s.utkast,
     artikkel: erArtikkel(s),
     publisert: norskDato(overlinje(s)),
+    oppdatert: s.oppdatert,
   });
 }
 
@@ -62,7 +63,7 @@ function strukturert(s: SideType) {
           ]),
         ]
       : []),
-    ...(erArtikkel(s) ? [artikkelData({ tittel: s.tittel, beskrivelse: s.beskrivelse, sti, publisert: norskDato(overlinje(s)) })] : []),
+    ...(erArtikkel(s) ? [artikkelData({ tittel: s.tittel, beskrivelse: s.beskrivelse, sti, publisert: norskDato(overlinje(s)), oppdatert: s.oppdatert })] : []),
   ];
 }
 
@@ -83,7 +84,7 @@ export default async function Side({ params }: { params: Promise<{ side: string 
           </p>
         </div>
       )}
-      {passerSomKommentar(s) ? <KommentarSide s={s} /> : <Klosser seksjoner={s.seksjoner} ktx={{ utkastSide: s.utkast }} />}
+      {passerSomKommentar(s) ? <KommentarSide s={s} /> : <Klosser seksjoner={s.seksjoner} ktx={{ utkastSide: s.utkast, oppdatert: s.oppdatert }} />}
     </>
   );
 }

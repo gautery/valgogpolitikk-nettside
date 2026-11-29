@@ -1009,10 +1009,25 @@ Gaute ba Claude sjekke nettsida mot Googles råd (SEO Starter Guide) og legge in
   Datoen på kommentaren er merket med `<time>`.
 - **Nettstedskartet:** `/grunnkurset-fullfort` er tatt ut (`UTENFOR_KARTET` i `src/app/sitemap.ts`), 13 sider igjen.
   Sida er ikke skjult for søkemotorer.
-- **Ikke gjort, med vilje:** «sist endret» i nettstedskartet. Vercel henter bare de siste commitene, så datoen kan
-  ikke leses sikkert fra git, og Google ser bort fra datoer som ikke stemmer. Krever et datofelt på hver side.
-- **Venter på Gaute:** kortere søketittel på leksjon 5 (94 tegn) og en søketittel på kommentaren som nevner
-  budsjettavtalen (feltet «tittel» øverst på sida i Pages CMS, ikke toppfeltet). Synlig dato på avtalesida og
-  leksjonene. Navn på Om-sida. Instagram og TikTok som egne egenskaper i Search Console (han må logge inn selv).
 - **Kontroll:** `python3 scripts/test/seo.py <adresse>`, se toppen av fila. Demoadressen på vercel.app har hatt
   `X-Robots-Tag: noindex` hele tida (`next.config.ts`), så den havner ikke i Google.
+
+### «Sist oppdatert» og søketitler (29. november 2026, kl. 16.40)
+
+Gaute sa ja til forslagene 1–3 fra gjennomgangen over.
+- **Søketitler** (feltet «tittel» øverst i fila, ikke overskriften på sida, som står urørt): leksjon 5 heter nå
+  «Hvor mye skatt vil nordmenn at de rike skal betale?» (var 94 tegn og ble kuttet i søkeresultatet), og kommentaren
+  «Budsjettavtalen 2027: Er dette svaret på et rekordstort FrP?». Delingsbildene bruker samme tittel.
+- **«Sist oppdatert 29. november 2026»** står under ingressen på de åtte leksjonene og på avtalesida
+  (`src/components/SistOppdatert.tsx`). Datoen er et felt i Pages CMS: «Sist oppdatert» øverst på hver side under
+  Sider, og under Budsjettavtalen → Toppen av siden. Tomt felt gir ingen dato. Feltet har `default: ""` i `.pages.yml`,
+  ellers fyller Pages CMS inn dagens dato på alle sider som åpnes.
+- **Datoen endres for hånd.** Ingenting oppdaterer den automatisk. Endrer Claude innholdet på en side som har dato,
+  skal datoen settes til dagens dato i samme commit. Gaute gjør det selv når han redigerer i Pages CMS.
+- Samme dato går til søkemotorene som `dateModified` i de strukturerte dataene og som «sist endret» i
+  nettstedskartet. Sider uten dato har ikke «sist endret» der: datoen kan ikke leses sikkert fra git hos Vercel, og
+  Google ser bort fra datoer som ikke stemmer. `scripts/test/seo.py` feiler hvis de tre datoene er ulike.
+- Teksten «Sist oppdatert» ligger i koden, ikke i Pages CMS.
+- Gaute MÅ laste Pages CMS på nytt før han lagrer en side eller budsjettavtalen (nytt felt).
+- **Venter på Gaute:** navn på Om-sida (hans valg, se samtalen: Google sier at navn ikke gir bedre plassering i seg
+  selv). Instagram og TikTok som egne egenskaper i Search Console (han må logge inn selv).

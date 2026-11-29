@@ -1,4 +1,5 @@
 import Image from "next/image";
+import SistOppdatert from "@/components/SistOppdatert";
 import Link from "next/link";
 import { compileMDX } from "next-mdx-remote/rsc";
 import type { ReactNode } from "react";
@@ -30,6 +31,8 @@ export type KlossKontekst = {
   utkastSide?: boolean;
   /** Sider som alt er løftet fram på samme side, og derfor ikke gjentas i «Utforsk». */
   fremhevet?: string[];
+  /** Sidens «Sist oppdatert» (ÅÅÅÅ-MM-DD). Vises under ingressen i toppfeltet. */
+  oppdatert?: string;
 };
 
 // Karusell eller skråblikk etter filnavn, i samme form, til hovedsaken på forsiden.
@@ -160,6 +163,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
                     {kloss.ingress}
                   </p>
                 )}
+                <SistOppdatert dato={ktx.oppdatert} klasse={`mt-6 text-[15px] ${rosa ? "text-black" : "text-text-secondary"}`} />
               </div>
               {kloss.bilde ? (
                 <Image

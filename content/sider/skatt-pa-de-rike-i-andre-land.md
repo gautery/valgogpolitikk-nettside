@@ -2,6 +2,7 @@
 tittel: Betaler de rike mindre skatt i Norge enn i andre land?
 beskrivelse: Norge er et høyskatteland for vanlige folk. For milliardærene er Norge som USA.
 utkast: false
+oppdatert: "2026-11-29"
 seksjoner:
   - type: toppfelt
     overlinje: Grunnkurs i ulikhet, leksjon 7 av 8
