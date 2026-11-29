@@ -1,7 +1,7 @@
 // Felles for budsjettavtalen: typene, hvem som vant en sak, og merkene i tavla.
 // Brukes av siden (Avtale.tsx) og av hovedsaken på forsiden (Klosser.tsx).
 
-export type Utfall = "fikk det" | "fikk noe" | "fikk lite" | "fikk ikke";
+export type Utfall = "fikk det" | "fikk noe" | "fikk lite" | "fikk ikke" | "motsatt vei";
 export type Krav = { parti: string; krav: string; utfall: Utfall };
 export type AvtaleSak = { tittel: string; avtalen: string; regjeringen: string; krav: Krav[] };
 
@@ -21,13 +21,23 @@ export function vinner(s: AvtaleSak): { ap: boolean; tekst: string } {
   if (fullt.length) deler.push(`${liste(fullt)} fikk fullt gjennomslag`);
   if (noe.length) deler.push(`${liste(noe)} fikk noe gjennomslag`);
   if (lite.length) deler.push(`${liste(lite)} fikk lite gjennomslag`);
+  const motsatt = med("motsatt vei");
+  if (motsatt.length) deler.push(`${liste(motsatt)} ville motsatt vei`);
   return { ap: false, tekst: deler.join(". ") };
 }
 
 // Merket i tavla: fylt sirkel = fikk det, halv = fikk noe, kvart = fikk lite, tom = fikk ikke,
-// strek = ingen krav med. Grensene står i docs/kildetabell-budsjettavtalen.md.
+// firkant med kryss = partiet ville motsatt vei av avtalen, strek = ingen krav med. Grensene står i docs/kildetabell-budsjettavtalen.md.
 export function Merke({ u }: { u?: Utfall }) {
   if (!u) return <span aria-hidden="true" className="block h-px w-2.5 bg-text-muted" />;
+  if (u === "motsatt vei") {
+    return (
+      <svg aria-hidden="true" viewBox="0 0 18 18" className="h-[18px] w-[18px]">
+        <rect x="2" y="2" width="14" height="14" rx="2" fill="#fff" stroke="#000" strokeWidth="1.5" />
+        <path d="M6 6l6 6M12 6l-6 6" stroke="#000" strokeWidth="1.75" strokeLinecap="round" />
+      </svg>
+    );
+  }
   return (
     <svg aria-hidden="true" viewBox="0 0 18 18" className="h-[18px] w-[18px]">
       {u === "fikk noe" && <path d="M9 2a7 7 0 0 0 0 14z" fill="#000" />}
@@ -79,6 +89,9 @@ export function Tegnforklaring({ className = "" }: { className?: string }) {
       </li>
       <li className="flex items-center gap-1.5">
         <Merke u="fikk ikke" /> Fikk ikke
+      </li>
+      <li className="flex items-center gap-1.5">
+        <Merke u="motsatt vei" /> Ville motsatt vei
       </li>
       <li className="flex items-center gap-1.5">
         <span aria-hidden="true" className="h-[14px] w-[22px] bg-[#ffd1ee] outline outline-1 outline-border-light" /> Ap fikk viljen sin

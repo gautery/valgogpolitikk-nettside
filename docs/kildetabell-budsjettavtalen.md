@@ -4,7 +4,7 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 `scripts/kildetabell/lag.py` fra `content/budsjettavtalen.yml` (teksten på sida) og
 `scripts/kildetabell/kilder.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** 40. **Celler med krav:** 94 (fikk det 22, fikk noe 27, fikk lite 9, fikk ikke 36). **Celler uten krav:** 26.
+- **Saker:** 40. **Celler med krav:** 94 (fikk det 22, fikk noe 27, fikk lite 9, fikk ikke 27, ville motsatt vei 9). **Celler uten krav:** 26.
 - **Sitater i «…»:** 214 av 214 funnet ordrett i dokumentene ved siste kjøring.
 - **«Regjeringen foreslo»:** 16 saker bygger på tall fra Gul bok 2027 mot saldert budsjett 2026, 9 på regjeringen.no, 6 på avtaleteksten eller partienes budsjetter, 7 følger av forlikstabellen, og 2 er ikke kontrollert. Typen står i klammer under hver sak.
 - **Tall fra Gul bok og Blå bok:** 21 tallpar kontrollert mot datafilene ved siste kjøring.
@@ -23,7 +23,8 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 - **Fikk det:** avtalen gir 75 prosent eller mer av beløpet til samme formål, eller hele tiltaket.
 - **Fikk noe:** mer enn 25 prosent, men mindre enn 75.
 - **Fikk lite:** mer enn 5 prosent, til og med 25.
-- **Fikk ikke:** 5 prosent eller mindre, ingenting, bare en utredning, eller motsatt vei av det partiet foreslo.
+- **Fikk ikke:** 5 prosent eller mindre, ingenting, eller bare en utredning.
+- **Ville motsatt vei:** avtalen gjør det motsatte av det partiet foreslo, for eksempel mer penger der partiet ville kutte.
 
 Andelen er det avtalen gir til de formålene partiet krevde penger til, delt på summen partiet krevde. Avtalen
 teller ikke med mer enn partiet krevde til hvert formål. Regnestykket står etter «Andel:» på hver celle.
@@ -76,7 +77,7 @@ Kilde: F: SD 1330 62 «Tilskudd til redusert pris månedskort», 1 310. A punkt 
 
 Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 1330 post 62 Tilskudd til kollektivtransport: 620,0 → 620,0. A punkt 27: RNB 2026 ga 495 mill. til 160 kroner lavere pris, og rabatten «vil vare noe tid ut i 2027».
 
-- **Sp: fikk ikke.** På sida: «Kutte 200 mill. kroner i tilskuddet til billigere månedskort.» Kilde: Kap. 1330 post 62 «Tilskudd til redusert pris på periodebilletter i fylkeskommunen», −200 (står under innsparinger).
+- **Sp: motsatt vei.** På sida: «Kutte 200 mill. kroner i tilskuddet til billigere månedskort.» Kilde: Kap. 1330 post 62 «Tilskudd til redusert pris på periodebilletter i fylkeskommunen», −200 (står under innsparinger).
 - **SV: fikk det.** På sida: «Stoppe prisøkningen på 160 kroner (620 mill. kroner).» Kilde: Satsingstabell «Øke tilskuddsordningen for billigere månedskort, stoppe den foreslåtte prisøkningen på 160 kroner», 620. I tillegg SD 1352 70 «Redusere prisen for månedskort på tog med 200 kr», 90.
 - **Rødt: fikk det.** På sida: «Fryse prisen på månedskort (1 mrd. kroner).» Kilde: Satsingstabell «Opprettholde rimelige månedskort og reversere regjeringens prisøkning», 1 000.
 
@@ -104,7 +105,7 @@ Kilde: F: KD 231 60 «Tilskudd til toppet bemanning i barnehagene», 500.
 
 Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 231 post 60 Toppet bemanning i barnehagene: 800,0 → 800,0.
 
-- **Sp: fikk ikke.** På sida: «Flytte 400 mill. kroner fra øremerket bemanning til kommunenes frie midler.» Kilde: Kap. 231 post 60 «Kutt i tilskudd til toppa bemanning (ses i sammenheng med økt kommuneramme)», −400.
+- **Sp: motsatt vei.** På sida: «Flytte 400 mill. kroner fra øremerket bemanning til kommunenes frie midler.» Kilde: Kap. 231 post 60 «Kutt i tilskudd til toppa bemanning (ses i sammenheng med økt kommuneramme)», −400.
 - **SV: fikk noe.** På sida: «1,5 mrd. kroner til toppet bemanning.» Kilde: Satsingstabell «Øke bemanningen i alle barnehager gjennom et kraftig løft for toppet bemanning», 1 500. Andel: 33 prosent. 500 av 1 500.
 - **Rødt: fikk noe.** På sida: «Ett ekstra årsverk i alle barnehager med over 50 barn (800 mill. kroner).» Kilde: Kap. 231 post 60 «Toppe bemanningen ved å ansette ett ekstra årsverk til alle 2 500 barnehager med mer enn 50 barn fra høsten 2027», 800. Andel: 62 prosent. 500 av 800.
 
@@ -217,7 +218,7 @@ Kilde: F: FIN 5538 71 «Midlertidig redusere veibruksavgiften på mineralolje og
 Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 5538 post 70 Veibruksavgift på bensin: 2 770,0 → 2 470,0; kap. 5538 post 71 Veibruksavgift på autodiesel: 5 220,0 → 3 800,0; kap. 5543 post 70 CO2-avgift: 19 532,0 → 21 126,0. Tallene er inntekter.
 
 - **Sp: fikk lite.** På sida: «Fjerne veibruksavgiften på bensin og diesel til 1. juli (3,1 mrd. kroner), og kutte CO2-avgiften midlertidig og stanse økningen (5,1 mrd. kroner).» Kilde: Kap. 5538 post 70 «Fjerne veibruksavgift på bensin frem til 1. juli 2027», −1 235. Post 71 «Fjerne veibruksavgift på autodiesel frem til 1. juli 2027», −1 900. Kap. 5543 post 70 «Ikke trappe opp CO2-avgiften», −2 460, og «Midlertidig reduskjon i CO2-avgiften frem til 1. juli 2027», −2 600. Andel: 23 prosent. 1 850 i lavere dieselavgift, mot 1 235 + 1 900 i veibruksavgift og 2 460 + 2 600 i CO2-avgift. Av veibruksavgiften alene: 59 prosent. Gaute har bestemt at dette er én sak.
-- **SV: fikk ikke.** På sida: «Høyere avgifter enn regjeringen foreslo.» Kilde: «Reversere kuttet i veibruksavgiften på diesel (mineralolje) (0,5 kr)», 800. «… på bensin (0,5 kr)», 250.
+- **SV: motsatt vei.** På sida: «Høyere avgifter enn regjeringen foreslo.» Kilde: «Reversere kuttet i veibruksavgiften på diesel (mineralolje) (0,5 kr)», 800. «… på bensin (0,5 kr)», 250.
 - **Rødt: fikk noe.** På sida: «Om lag 1,70 kroner lavere pumpepris.» Kilde: Kap. 5538 post 70 «Kutte i veibruksavgift for bensin - om lag 1,7 krone lavere pumpepris enn regjeringa», −1 300. Post 71 «… diesel og biodiesel …», −3 460. Andel: 39 prosent. 1 850, mot 1 300 + 3 460.
 
 ## 14. CO2-avgift for fiskeflåten
@@ -231,8 +232,8 @@ Kilde: F: FIN 5543 70 «Midlertidig fjerning av CO2-avgift fiskeflåten», −95
 Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 919 post 73 Tilskudd til kompensasjon for CO2-avgift: 640,4 → 475,0.
 
 - **Sp: fikk det.** På sida: «Fjerne avgiften for fiske og fangst (595 mill. kroner).» Kilde: Kap. 5543 post 70 «Fjerne CO2-avgiften for fiske og fangst», −595 påløpt.
-- **SV: fikk ikke.** På sida: «Kutte CO2-kompensasjonen til trålere (332 mill. kroner).» Kilde: NFD 919 73 «Kutte CO2-kompensasjon til trålere», −332.
-- **Rødt: fikk ikke.** På sida: «Kutte CO2-kompensasjonen til torsketrålere (120 mill. kroner).» Kilde: Kap. 919 post 73 «Kutte i CO2-kompensasjon for torsketrålere», −120.
+- **SV: motsatt vei.** På sida: «Kutte CO2-kompensasjonen til trålere (332 mill. kroner).» Kilde: NFD 919 73 «Kutte CO2-kompensasjon til trålere», −332.
+- **Rødt: motsatt vei.** På sida: «Kutte CO2-kompensasjonen til torsketrålere (120 mill. kroner).» Kilde: Kap. 919 post 73 «Kutte i CO2-kompensasjon for torsketrålere», −120.
 
 ## 15. Toll på klær
 
@@ -343,7 +344,7 @@ Kilde: F: JD 440 1 «Politiet - grunnbemanning», 50. A punkt 57.
 Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 440 post 1 Driftsutgifter: 25 481,8 → 26 122,2.
 
 - **Sp: fikk lite.** På sida: «200 mill. kroner til økt grunnbemanning.» Kilde: Kap. 440 post 01 «Økt grunnbemanning i politiet for å sikre lokal tilstedeværelse …», 200. Andel: 25 prosent. 50 av 200.
-- **SV: fikk ikke.** På sida: «Flytte 235 mill. kroner fra politiets grunnfinansiering til spisse satsinger, kriminalomsorg og domstoler.» Kilde: JD 440 1 «Omprioritere fra grunnfinansiering til spisse satsinger», −115. «Omprioritering til kriminalomsorg og domstol for å se hele straffesakskjeden i sammenheng», −120.
+- **SV: motsatt vei.** På sida: «Flytte 235 mill. kroner fra politiets grunnfinansiering til spisse satsinger, kriminalomsorg og domstoler.» Kilde: JD 440 1 «Omprioritere fra grunnfinansiering til spisse satsinger», −115. «Omprioritering til kriminalomsorg og domstol for å se hele straffesakskjeden i sammenheng», −120.
 - **Rødt: ingen krav.** Ingen linje om grunnbemanning. Rødt flytter 300 fra Politiets utlendingsenhet til politiets drift (netto 0), og har små poster til etterforskning og Økokrim.
 
 ## 23. Barnetrygd
@@ -496,7 +497,7 @@ Kilde: F oppsummering: «Nysaldering Bistand», 250. Ingen linje om bistand i 20
 
 Grunnlag: [regjeringen.no] regjeringen.no, Statsbudsjettet 2027 A til Å: «bistandsbudsjett på 57,6 milliarder kroner for 2027, en økning på cirka 1 milliard kroner». Andelen av BNI er ikke funnet. Rødt skriver at andelen går ned.
 
-- **Sp: fikk ikke.** På sida: «Kutte i regionbevilgninger og annen bistand, men gi mer til Verdens matvareprogram (250 mill. kroner) og Norfund.» Kilde: Rammeområde 4: «Netto endring -4981,9». Blant annet «Redusere regionbevilgning til Midtøsten og Nord-Afrika», −350, og «Kutt i EØS-finansieringsordningen 2021-2028», −980 (ikke bistand). Økninger: «Verdens matvareprogram», 250, og Norfund.
+- **Sp: motsatt vei.** På sida: «Kutte i regionbevilgninger og annen bistand, men gi mer til Verdens matvareprogram (250 mill. kroner) og Norfund.» Kilde: Rammeområde 4: «Netto endring -4981,9». Blant annet «Redusere regionbevilgning til Midtøsten og Nord-Afrika», −350, og «Kutt i EØS-finansieringsordningen 2021-2028», −980 (ikke bistand). Økninger: «Verdens matvareprogram», 250, og Norfund.
 - **SV: fikk lite.** På sida: «1 prosent.» Kilde: Tekst: «SV bruker selvfølgelig 1 prosent av BNI til bistand». Rammeområde 4: sum 4 521. Andel: 6 prosent. 250 i nysalderingen for 2026, mot 4 521 i SVs ramme for 2027.
 - **Rødt: fikk lite.** På sida: «3,9 mrd. kroner mer.» Kilde: Satsingstabell «Reversere bistandskutt og økt støtte til nødhjelp og humanitær bistand», 3 938. Andel: 6 prosent. 250 i nysalderingen for 2026, mot 3 938.
 
@@ -538,7 +539,7 @@ Kilde: F oppsummering: «Nysaldering Frivillig skogvern», 300. F: KLD 1420 31 �
 
 Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 1420 post 32 Statlige erverv, vern av naturområder: 380,2 → 253,1; kap. 1420 post 31 Tiltak i verneområder, tiltak for villrein og naturrestaurering: 273,6 → 195,0.
 
-- **Sp: fikk ikke.** På sida: «Kutte 232 mill. kroner i frivillig skogvern.» Kilde: Kap. 1420 post 32 «Kutt i midler til frivillig skogvern», −231,6.
+- **Sp: motsatt vei.** På sida: «Kutte 232 mill. kroner i frivillig skogvern.» Kilde: Kap. 1420 post 32 «Kutt i midler til frivillig skogvern», −231,6.
 - **SV: fikk noe.** På sida: «900 mill. kroner til skogvern og 300 mill. kroner til naturrestaurering og Oslofjorden.» Kilde: KLD 1420 32 «Skogvern», 900. «Naturrestaurering og tiltak for Oslofjorden (100 av disse skal gå til oppkjøp av friluftsområder …)», 300. Andel: 50 prosent. 300 + 200 + 100, mot 900 + 300.
 - **Rødt: fikk det.** På sida: «350 mill. kroner til skogvern og 150 mill. kroner til naturrestaurering.» Kilde: Kap. 1420 post 32 «Styrking av frivillig skogvern», 350. Post 31 «Reversere regjeringens kutt og øke støtten til naturrestaurering», 150.
 
@@ -552,7 +553,7 @@ Kilde: F oppsummering: «Nysaldering Enova - blandede og biogene utslipp», 1 10
 
 Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 1428 post 50 Overføring til Klima- og energifondet: 6 604,8 → 3 001,9; kap. 1825 post 50 Klima- og energifondet: 1 300,0 → 1 100,0. Sum 7 904,8 → 4 101,9.
 
-- **Sp: fikk ikke.** På sida: «Fjerne hele overføringen til Enova (4,1 mrd. kroner), men gi 300 mill. kroner til el- og gasslastebiler.» Kilde: Kap. 1428 post 50 «Kutt i overføringer til Klima- og energifondet», −3 002. Kap. 1825 post 50 «Kutt i overføringene til Klima- og energifondet», −1 100. Kap. 1428 post 50 «Støtteordning for kjøp av elektriske og gassdrevne lastebiler», 300.
+- **Sp: motsatt vei.** På sida: «Fjerne hele overføringen til Enova (4,1 mrd. kroner), men gi 300 mill. kroner til el- og gasslastebiler.» Kilde: Kap. 1428 post 50 «Kutt i overføringer til Klima- og energifondet», −3 002. Kap. 1825 post 50 «Kutt i overføringene til Klima- og energifondet», −1 100. Kap. 1428 post 50 «Støtteordning for kjøp av elektriske og gassdrevne lastebiler», 300.
 - **SV: fikk noe.** På sida: «2 mrd. kroner til utslippskutt i industri og avfallsforbrenning og 1 mrd. kroner til elektriske lastebiler.» Kilde: KLD 1428 50 «ENOVA: Industri - kutte store klimagassutslipp i industrien og avfallsforbrenningsanlegg», 2 000. «ENOVA: Elektriske lastebiler», 1 000. Også havvind 1 500 og «Omdisponering av midler Enova», −2 500. Andel: 62 prosent. 1 100 + 750, mot 2 000 + 1 000.
 - **Rødt: fikk lite.** På sida: «Flytte 1,6 mrd. kroner i Enova til strømsparing for folk med lav inntekt, industri, lastebiler og byggeplasser.» Kilde: Kap. 1428 post 50: lavinntektshusholdninger 1 000, kraftforedlende industri 200, utslippsfrie laste- og varebiler 200, byggeplasser 200, og «Omdisponering av uforpliktede midler og havvind-støtte i Klima- og energifondet», −1 600. Netto 0. Andel: 25 prosent. Industri og lastebiler: 200 + 200 av det Rødt krevde er dekket. Strømsparing (1 000) og byggeplasser (200) er ikke med.
 

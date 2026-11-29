@@ -816,3 +816,12 @@ Gaute bestemte nye grenser, og de erstatter grensene i avsnittet over:
 - **MDG-sida nå:** 3 / 9 / 8 / 20 / 2. Skatt på oljenæringen, bistand og Kielland er «ikke i avtalen».
 - Fortsatt åpent: metodeteksten på hovedsida (Gautes) forklarer ikke merkene, og om rader der ingen fikk mer enn
   «lite» skal være rosa.
+
+### Eget merke for «ville motsatt vei» på hovedsida (29. november 2026, kl. 11.45)
+
+Gaute ville skille mellom «fikk ikke» og tilfeller der avtalen gjør det motsatte av det partiet foreslo.
+- Nytt utfall `motsatt vei` (firkant med kryss, som på MDG-sida). Linja på kortet sier «Sp ville motsatt vei».
+- Ni celler: Sp på månedskort, ansatte i barnehagene, bistand, skogvern og Enova. SV på bensin og diesel,
+  CO2-avgift for fiskeflåten og politi. Rødt på CO2-avgift for fiskeflåten.
+- Hovedsida nå: 22 fikk det, 27 fikk noe, 9 fikk lite, 27 fikk ikke, 9 ville motsatt vei.
+- En rad er fortsatt rosa bare når ingen fikk noe. «Motsatt vei» teller som ikke å ha fått.

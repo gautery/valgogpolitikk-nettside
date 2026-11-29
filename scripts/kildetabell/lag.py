@@ -65,7 +65,7 @@ if len(sys.argv) > 1 and (Path(sys.argv[1]) / "gulbok2027.json").exists():
                 talltreff += 1
             else:
                 feil.append(f"{tittel}: tallene for kap. {kap} post {post} stemmer ikke med datafilene")
-teller = {"fikk det": 0, "fikk noe": 0, "fikk lite": 0, "fikk ikke": 0}
+teller = {"fikk det": 0, "fikk noe": 0, "fikk lite": 0, "fikk ikke": 0, "motsatt vei": 0}
 
 def andel(tittel, parti, utfall):
     """Teksten «Andel: …» for en celle, og kontroll av at utfallet følger regelen."""
@@ -107,7 +107,7 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 `scripts/kildetabell/lag.py` fra `content/budsjettavtalen.yml` (teksten på sida) og
 `scripts/kildetabell/kilder.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** {len(saker)}. **Celler med krav:** {sum(teller.values())} (fikk det {teller['fikk det']}, fikk noe {teller['fikk noe']}, fikk lite {teller['fikk lite']}, fikk ikke {teller['fikk ikke']}). **Celler uten krav:** {len(saker) * 3 - sum(teller.values())}.
+- **Saker:** {len(saker)}. **Celler med krav:** {sum(teller.values())} (fikk det {teller['fikk det']}, fikk noe {teller['fikk noe']}, fikk lite {teller['fikk lite']}, fikk ikke {teller['fikk ikke']}, ville motsatt vei {teller['motsatt vei']}). **Celler uten krav:** {len(saker) * 3 - sum(teller.values())}.
 - **Sitater i «…»:** {f'{funnet} av {sitater} funnet ordrett i dokumentene ved siste kjøring.' if sitater is not None else 'ikke kontrollert i denne kjøringen.'}
 - **«Regjeringen foreslo»:** {regtall['Gul bok 2027 mot saldert budsjett 2026']} saker bygger på tall fra Gul bok 2027 mot saldert budsjett 2026, {regtall['regjeringen.no']} på regjeringen.no, {regtall['avtaleteksten eller partienes budsjetter']} på avtaleteksten eller partienes budsjetter, {regtall['følger av forlikstabellen']} følger av forlikstabellen, og {regtall['ikke kontrollert']} er ikke kontrollert. Typen står i klammer under hver sak.
 - **Tall fra Gul bok og Blå bok:** {f'{talltreff} tallpar kontrollert mot datafilene ved siste kjøring.' if talltreff is not None else 'ikke kontrollert i denne kjøringen.'}
@@ -126,7 +126,8 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 - **Fikk det:** avtalen gir 75 prosent eller mer av beløpet til samme formål, eller hele tiltaket.
 - **Fikk noe:** mer enn 25 prosent, men mindre enn 75.
 - **Fikk lite:** mer enn 5 prosent, til og med 25.
-- **Fikk ikke:** 5 prosent eller mindre, ingenting, bare en utredning, eller motsatt vei av det partiet foreslo.
+- **Fikk ikke:** 5 prosent eller mindre, ingenting, eller bare en utredning.
+- **Ville motsatt vei:** avtalen gjør det motsatte av det partiet foreslo, for eksempel mer penger der partiet ville kutte.
 
 Andelen er det avtalen gir til de formålene partiet krevde penger til, delt på summen partiet krevde. Avtalen
 teller ikke med mer enn partiet krevde til hvert formål. Regnestykket står etter «Andel:» på hver celle.
