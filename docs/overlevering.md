@@ -1064,3 +1064,9 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   `next.config.ts` som midlertidig videresending (307), så de kan pekes om. Navnene står i `OPPTATT`.
 - Tekstene i knappen ligger i koden, ikke i Pages CMS.
 - Ikke gjort (foreslått): egen lenke og eget delingsbilde per sak på budsjettavtalen, og delbart quizresultat.
+
+### Linja «skribentens egne meninger» er fjernet fra kommentarer (29. november 2026, kl. 19.06)
+
+- Gaute: «det er jo bare meg». Linja «Dette er en kommentar. Den gir uttrykk for skribentens egne meninger. Om
+  valgogpolitikk» under ingressen er tatt ut av `KommentarSide.tsx`. Merkelappen «Kommentar» over tittelen står.
+  Gjelder alle sider med mal «kommentar». Ikke legg den inn igjen uten å spørre.

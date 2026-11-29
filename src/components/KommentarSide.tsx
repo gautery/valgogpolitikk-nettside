@@ -8,8 +8,7 @@ import { norskDato } from "@/lib/seo";
 import { lesForside, utenMerke, type Side } from "@/lib/sider";
 import { DEMO, UTKAST } from "@/lib/utkast";
 
-// Oppsettet for kommentarer: merkelapp og dato over tittelen, en linje som sier at dette er
-// meninger, brødtekst i lesebredde med større første avsnitt, og saken kommentaren handler om
+// Oppsettet for kommentarer: merkelapp og dato over tittelen, brødtekst i lesebredde med større første avsnitt, og saken kommentaren handler om
 // ved siden av (under på mobil). Innholdet er de samme klossene som på andre sider:
 // ett toppfelt og én eller flere tekstklosser. Sitat i teksten (>) blir uthevet sitat.
 
@@ -49,12 +48,6 @@ export default function KommentarSide({ s, del }: { s: Side; del?: { tittel: str
           </p>
           <h1 className="max-w-[860px] font-display text-[38px] leading-[1.03] text-black sm:text-[54px] lg:text-[64px]">{tittel}</h1>
           {topp.ingress && <p className="mt-6 max-w-[660px] text-[20px] leading-[1.5] text-black">{topp.ingress}</p>}
-          <p className="mt-6 max-w-[660px] text-[15px] leading-snug text-text-secondary">
-            Dette er en kommentar. Den gir uttrykk for skribentens egne meninger.{" "}
-            <Link href="/om" className={`font-semibold text-black underline underline-offset-4 ${FOKUS}`}>
-              Om valgogpolitikk
-            </Link>
-          </p>
           {del && <Del tittel={del.tittel} lenke={del.lenke} sted="topp" klasse="mt-6" />}
         </div>
       </header>
