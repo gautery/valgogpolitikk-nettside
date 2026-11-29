@@ -905,3 +905,6 @@ Gaute så at «Functions Storage» (10 GB på Hobby-planen, gjelder hele kontoen
 - Radene under Saker het «Item #1» osv. Nå viser de temaet (`summary: "{tittel}"`), og kravene viser parti og utfall.
 - Delingsbildene: `sharp` lastes inni `lesBilde()`, så Next sporer ikke avhengighetene. `detect-libc` og `semver`
   står derfor uttrykkelig i `outputFileTracingIncludes`. Oppgraderes sharp, sjekk `dependencies` i pakken på nytt.
+- Gaute ba om at seksjonen «Dette står også i avtalen» tas bort fra hovedsida om budsjettavtalen. `ogsaa` er fjernet fra
+  `content/budsjettavtalen.yml` (innholdet ligger i git-historikken). Feltet finnes fortsatt i Pages CMS, og seksjonen
+  kommer tilbake hvis han legger inn punkter der. MDG-sida har sin egen «MDGs spor i avtalen», som står.
