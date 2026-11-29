@@ -4,7 +4,7 @@ beskrivelse: "Inntekten finnes. Den blir bare aldri personlig inntekt."
 utkast: true
 seksjoner:
   - type: toppfelt
-    overlinje: "Påbygging til Grunnkurs i ulikhet, leksjon 1 av 2"
+    overlinje: "Påbygging til Grunnkurs i økonomisk ulikhet, leksjon 1 av 2"
     tittel: "Hvordan slipper de rikeste unna skatt med holdingselskaper?"
     ingress: "Inntekten finnes. Den blir bare aldri personlig inntekt."
   - type: tekst
@@ -70,5 +70,5 @@ seksjoner:
       - Se også karusellen: [Betaler de rike mer skatt i Norge enn i Sverige, USA og Frankrike?](/skatt-pa-de-rikeste)
       - Forrige: [Du har fullført grunnkurset](/grunnkurset-fullfort)
       - Neste: [Hvor vanlig er det at selskapet betaler eierens private forbruk?](/privat-forbruk-i-selskaper)
-      - [Alle leksjonene i Grunnkurs i ulikhet](/grunnkurs-i-ulikhet)
+      - [Alle leksjonene i Grunnkurs i økonomisk ulikhet](/grunnkurs-i-ulikhet)
 ---

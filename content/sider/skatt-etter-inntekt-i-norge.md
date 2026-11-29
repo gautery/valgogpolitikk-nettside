@@ -6,7 +6,7 @@ utkast: false
 oppdatert: "2026-11-29"
 seksjoner:
   - type: toppfelt
-    overlinje: Grunnkurs i ulikhet, leksjon 6 av 8
+    overlinje: Grunnkurs i økonomisk ulikhet, leksjon 6 av 8
     tittel: Hvor mye skatt betaler vi faktisk i Norge?
     ingress: >-
       Studien tar med alle skatter og avgifter, altså inkludert moms, blant
@@ -103,7 +103,7 @@ seksjoner:
       - Neste: [Betaler de rike mindre skatt i Norge enn i andre
       land?](/skatt-pa-de-rike-i-andre-land)
 
-      - [Alle leksjonene i Grunnkurs i ulikhet](/grunnkurs-i-ulikhet)
+      - [Alle leksjonene i Grunnkurs i økonomisk ulikhet](/grunnkurs-i-ulikhet)
 
     bakgrunn: lys
 ---

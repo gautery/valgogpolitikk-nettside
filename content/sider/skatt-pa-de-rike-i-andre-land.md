@@ -5,7 +5,7 @@ utkast: false
 oppdatert: "2026-11-29"
 seksjoner:
   - type: toppfelt
-    overlinje: Grunnkurs i ulikhet, leksjon 7 av 8
+    overlinje: Grunnkurs i økonomisk ulikhet, leksjon 7 av 8
     tittel: Betaler de rike mindre skatt i Norge enn i andre land?
     ingress: Norge er et høyskatteland for vanlige folk, men de rikeste betaler like
       lite som i Usa.
@@ -78,7 +78,7 @@ seksjoner:
       - Neste: [Hva koster det at de rikeste betaler
       mindre?](/hva-koster-lav-skatt-pa-de-rikeste)
 
-      - [Alle leksjonene i Grunnkurs i ulikhet](/grunnkurs-i-ulikhet)
+      - [Alle leksjonene i Grunnkurs i økonomisk ulikhet](/grunnkurs-i-ulikhet)
 
     bakgrunn: lys
 ---

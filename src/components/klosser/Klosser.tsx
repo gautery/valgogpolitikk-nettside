@@ -104,7 +104,7 @@ function Overskrift({ children }: { children?: ReactNode }) {
 }
 
 const lenkeStil =
-  "font-medium text-text-primary underline decoration-border-light underline-offset-[3px] hover:text-accent hover:decoration-accent";
+  "break-words font-medium text-text-primary underline decoration-border-light underline-offset-[3px] hover:text-accent hover:decoration-accent";
 
 function Lenke({ href, className, children }: { href: string; className?: string; children: ReactNode }) {
   return erEkstern(href) ? (
@@ -935,7 +935,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
         { tittel: "Trappa til toppen", tekst: "Hvor står du i inntektstrappa, og hvor mye skatt betaler de på toppen?", href: "/trappa", utkast: UTKAST.trappa },
         { tittel: "Statsbudsjettet", tekst: "Hvor pengene kommer fra, og hva de går til.", href: "/statsbudsjett", utkast: UTKAST.statsbudsjett },
         ...(lesSide("grunnkurs-i-ulikhet")
-          ? [{ tittel: "Grunnkurs i ulikhet", tekst: "Åtte korte sider om ulikhet i Norge, steg for steg og med kilder.", href: "/grunnkurs-i-ulikhet", utkast: lesSide("grunnkurs-i-ulikhet")?.utkast }]
+          ? [{ tittel: "Grunnkurs i økonomisk ulikhet", tekst: "Åtte korte sider om ulikhet i Norge, steg for steg og med kilder.", href: "/grunnkurs-i-ulikhet", utkast: lesSide("grunnkurs-i-ulikhet")?.utkast }]
           : []),
         ...tema.map((t) => ({ tittel: t.tittel, tekst: t.ingress || "Alt om temaet, samlet på ett sted.", href: `/tema/${t.slug}`, utkast: t.utkast })),
         { tittel: "Nytt fra kildene", tekst: "Rapporter og tall fra SSB, regjeringen, Stortinget og andre.", href: "/kilder", utkast: UTKAST.kilder },

@@ -4,7 +4,7 @@ beskrivelse: "Hytta, bilen og ferien betales av selskapet. Det er ulovlig, og de
 utkast: true
 seksjoner:
   - type: toppfelt
-    overlinje: "Påbygging til Grunnkurs i ulikhet, leksjon 2 av 2"
+    overlinje: "Påbygging til Grunnkurs i økonomisk ulikhet, leksjon 2 av 2"
     tittel: "Hvor vanlig er det at selskapet betaler eierens private forbruk?"
     ingress: "Hytta, bilen og ferien betales av selskapet. Det er ulovlig, og det skjer likevel."
   - type: tekst
@@ -35,5 +35,5 @@ seksjoner:
     overskrift: Videre i serien
     tekst: |-
       - Forrige: [Hvordan slipper de rikeste unna skatt med holdingselskaper?](/holdingselskap-og-utsatt-skatt)
-      - [Alle leksjonene i Grunnkurs i ulikhet](/grunnkurs-i-ulikhet)
+      - [Alle leksjonene i Grunnkurs i økonomisk ulikhet](/grunnkurs-i-ulikhet)
 ---

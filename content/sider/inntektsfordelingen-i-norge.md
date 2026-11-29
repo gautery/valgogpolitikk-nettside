@@ -6,7 +6,7 @@ utkast: false
 oppdatert: "2026-11-29"
 seksjoner:
   - type: toppfelt
-    overlinje: Grunnkurs i ulikhet, leksjon 1 av 8
+    overlinje: Grunnkurs i økonomisk ulikhet, leksjon 1 av 8
     tittel: Hvordan er inntektene fordelt i Norge?
     ingress: De rikeste 1% får rundt 1/5 (!) av all inntekt i Norge hvert år. Og
       kanskje enda verre, de 0,1%, ca 4000 personer, får rundt 14% av all
@@ -92,7 +92,7 @@ seksjoner:
     overskrift: Videre i serien
     tekst: |+
       - Neste: [Har inntektsulikheten i Norge økt?](/har-inntektsulikheten-okt)
-      - [Alle leksjonene i Grunnkurs i ulikhet](/grunnkurs-i-ulikhet)
+      - [Alle leksjonene i Grunnkurs i økonomisk ulikhet](/grunnkurs-i-ulikhet)
 
     bakgrunn: lys
 ---

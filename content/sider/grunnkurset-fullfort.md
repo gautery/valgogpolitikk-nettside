@@ -4,7 +4,7 @@ beskrivelse: "Nå kan du nok om ulikhet til å irritere deg over alle feilene so
 utkast: false
 seksjoner:
   - type: feiring
-    overlinje: "Grunnkurs i ulikhet"
+    overlinje: "Grunnkurs i økonomisk ulikhet"
     tittel: "Gratulerer! Du har fullført grunnkurset"
     ingress: "Nå kan du nok om ulikhet til å irritere deg over alle feilene som blir gjentatt i norsk offentlighet. Meld deg på nyhetsbrevet for å få jevnlige oppdateringer om norsk politikk fra et venstresideperspektiv."
     bilde: /bilder/feiring-yachter.webp

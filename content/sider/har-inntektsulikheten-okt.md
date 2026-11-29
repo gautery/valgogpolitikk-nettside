@@ -6,7 +6,7 @@ utkast: false
 oppdatert: "2026-11-29"
 seksjoner:
   - type: toppfelt
-    overlinje: Grunnkurs i ulikhet, leksjon 2 av 8
+    overlinje: Grunnkurs i økonomisk ulikhet, leksjon 2 av 8
     tittel: Har inntektsulikheten i Norge økt?
     ingress: Andelen de rikeste tjente gikk ned og ned i nesten 100 år etter
       demokratiseringen av Norge, men fra 90-tallet av så har den steget
@@ -130,7 +130,7 @@ seksjoner:
       - Neste: [Hvor skjevt er formuen fordelt i
       Norge?](/formuesfordelingen-i-norge)
 
-      - [Alle leksjonene i Grunnkurs i ulikhet](/grunnkurs-i-ulikhet)
+      - [Alle leksjonene i Grunnkurs i økonomisk ulikhet](/grunnkurs-i-ulikhet)
 
     bakgrunn: lys
 ---

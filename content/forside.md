@@ -22,7 +22,7 @@ seksjoner:
       tillegg til å redusere prisene på SFO og barnehage, blant annet.
     enhet: "%"
   - type: fremhevet
-    overskrift: Grunnkurs i ulikhet
+    overskrift: Grunnkurs i økonomisk ulikhet
     tekst: Åtte korte sider om ulikhet i Norge, basert på noen av de viktigste
       rapportene som har kommet ut om temaet de siste årene.
     lenke: /grunnkurs-i-ulikhet

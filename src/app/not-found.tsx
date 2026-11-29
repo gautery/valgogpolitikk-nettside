@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 // Bare sider som faktisk er åpne. Kildene og skråblikk kommer tilbake her når de publiseres.
 const FORSLAG = [
   { tekst: "Forsiden", lenke: "/" },
-  { tekst: "Grunnkurs i ulikhet", lenke: "/grunnkurs-i-ulikhet" },
+  { tekst: "Grunnkurs i økonomisk ulikhet", lenke: "/grunnkurs-i-ulikhet" },
   ...(UTKAST.kilder ? [] : [{ tekst: "Nytt fra kildene", lenke: "/kilder" }]),
 ];
 

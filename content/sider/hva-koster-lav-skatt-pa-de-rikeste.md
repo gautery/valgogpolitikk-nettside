@@ -6,7 +6,7 @@ utkast: false
 oppdatert: "2026-11-29"
 seksjoner:
   - type: toppfelt
-    overlinje: Grunnkurs i ulikhet, leksjon 8 av 8
+    overlinje: Grunnkurs i økonomisk ulikhet, leksjon 8 av 8
     tittel: Hva koster det at de rikeste betaler mindre?
     ingress: Det at de rikeste betaler så mye lavere skatter enn oss andre har en
       ganske reell kostnad. Forskerne regnet ut hvor stor den kostnaden var, og
@@ -88,7 +88,7 @@ seksjoner:
 
       - Neste: [Du har fullført grunnkurset](/grunnkurset-fullfort)
 
-      - [Alle leksjonene i Grunnkurs i ulikhet](/grunnkurs-i-ulikhet)
+      - [Alle leksjonene i Grunnkurs i økonomisk ulikhet](/grunnkurs-i-ulikhet)
 
     bakgrunn: lys
 ---

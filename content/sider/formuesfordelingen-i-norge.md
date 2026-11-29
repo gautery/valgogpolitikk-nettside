@@ -6,7 +6,7 @@ utkast: false
 oppdatert: "2026-11-29"
 seksjoner:
   - type: toppfelt
-    overlinje: Grunnkurs i ulikhet, leksjon 3 av 8
+    overlinje: Grunnkurs i økonomisk ulikhet, leksjon 3 av 8
     tittel: Hvor skjevt er formuen fordelt i Norge?
     ingress: Den rikeste prosenten eier over en tredjedel av formuen i Norge, ifølge
       den lengste tallserien vi har. De rikeste 1% eier 2/3 av aksjene i
@@ -100,7 +100,7 @@ seksjoner:
 
       - Neste: [Har formuesulikheten i Norge økt?](/har-formuesulikheten-okt)
 
-      - [Alle leksjonene i Grunnkurs i ulikhet](/grunnkurs-i-ulikhet)
+      - [Alle leksjonene i Grunnkurs i økonomisk ulikhet](/grunnkurs-i-ulikhet)
 
     bakgrunn: lys
 ---

@@ -130,7 +130,7 @@ export function artikkelData({
   };
 }
 
-/** Stien fra forsiden og ned til siden, f.eks. Forsiden › Grunnkurs i ulikhet › leksjonen. */
+/** Stien fra forsiden og ned til siden, f.eks. Forsiden › Grunnkurs i økonomisk ulikhet › leksjonen. */
 export function brodsmuleData(ledd: { navn: string; sti: string }[]) {
   return {
     "@context": "https://schema.org",

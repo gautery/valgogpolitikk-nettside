@@ -7,7 +7,7 @@ utkast: false
 oppdatert: "2026-11-29"
 seksjoner:
   - type: toppfelt
-    overlinje: Grunnkurs i ulikhet, leksjon 5 av 8
+    overlinje: Grunnkurs i økonomisk ulikhet, leksjon 5 av 8
     tittel: Hvor mye skatt vil nordmenn at folk med forskjellige inntekter skal betale?
     ingress: >-
       Hvor mye skatt bør du betale om du tjener 100 000 kroner? Hva med 100
@@ -104,7 +104,7 @@ seksjoner:
       - Neste: [Hvor mye skatt betaler vi faktisk i
       Norge?](/skatt-etter-inntekt-i-norge)
 
-      - [Alle leksjonene i Grunnkurs i ulikhet](/grunnkurs-i-ulikhet)
+      - [Alle leksjonene i Grunnkurs i økonomisk ulikhet](/grunnkurs-i-ulikhet)
 
     bakgrunn: lys
 ---

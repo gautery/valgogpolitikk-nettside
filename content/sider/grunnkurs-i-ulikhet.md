@@ -1,18 +1,18 @@
 ---
-tittel: Grunnkurs i ulikhet
-beskrivelse: "Et kort grunnkurs i ulikhet i Norge: hvordan inntekt og formue er
+tittel: Grunnkurs i økonomisk ulikhet
+beskrivelse: "Et kort grunnkurs i økonomisk ulikhet i Norge: hvordan inntekt og formue er
   fordelt, hva folk vil, hvor mye skatt de rikeste betaler, og hva det koster. Åtte
   korte sider med kilder."
 utkast: false
 seksjoner:
   - type: toppfelt
-    tittel: Grunnkurs i ulikhet
+    tittel: Grunnkurs i økonomisk ulikhet
     ingress: Åtte korte sider om ulikhet i Norge, basert på noen av de viktigste
       rapportene som har kommet ut om temaet de siste årene.
     bokrygger: false
     farge: mork
   - type: tekst
-    overskrift: Hvorfor "et grunnkurs i ulikhet"?
+    overskrift: Hvorfor "et grunnkurs i økonomisk ulikhet"?
     tekst: >+
       Den offentlige debatten gjenspeiler alt for sjelden de faktiske forholdene
       om ulikhet i Norge. Det er som om debatten sitter fast på 90-tallet: "Vi

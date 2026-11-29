@@ -7,7 +7,7 @@ utkast: false
 oppdatert: "2026-11-29"
 seksjoner:
   - type: toppfelt
-    overlinje: Grunnkurs i ulikhet, leksjon 4 av 8
+    overlinje: Grunnkurs i økonomisk ulikhet, leksjon 4 av 8
     tittel: Har formuesulikheten i Norge økt?
     ingress: Formuen var jevnest fordelt rundt 1970. Siden har den rikeste
       prosentens andel nesten doblet seg, og formuen i Norge er nå like ulikt
@@ -95,7 +95,7 @@ seksjoner:
       - Neste: [Hvor mye skatt vil nordmenn at folk med forskjellige inntekter
       skal betale?](/hvor-mye-skatt-vil-nordmenn-at-de-rike-skal-betale)
 
-      - [Alle leksjonene i Grunnkurs i ulikhet](/grunnkurs-i-ulikhet)
+      - [Alle leksjonene i Grunnkurs i økonomisk ulikhet](/grunnkurs-i-ulikhet)
 
     bakgrunn: hvit
 ---

@@ -1031,3 +1031,18 @@ Gaute sa ja til forslagene 1–3 fra gjennomgangen over.
 - Gaute MÅ laste Pages CMS på nytt før han lagrer en side eller budsjettavtalen (nytt felt).
 - **Venter på Gaute:** navn på Om-sida (hans valg, se samtalen: Google sier at navn ikke gir bedre plassering i seg
   selv). Instagram og TikTok som egne egenskaper i Search Console (han må logge inn selv).
+
+### Kurset heter «Grunnkurs i økonomisk ulikhet» (29. november 2026, kl. 15.59)
+
+- Gaute: «Hva med å kalle kurset "Grunnkurs i økonomisk ulikhet" istedenfor? Kan du rette på alt som må rettes på?»
+- Byttet 33 steder: tittelen og toppfeltet på kurssida, overlinja på de åtte leksjonene og de to påbyggingsutkastene,
+  lenka «Alle leksjonene i …» nederst i hver leksjon, fullført-sida, forsiden, bunnteksten, 404-sida og «utforsk».
+  Menyen sier fortsatt bare «Grunnkurs».
+- **Adressen er IKKE endret:** `/grunnkurs-i-ulikhet`. Den er sendt til Google og kan være delt. Skal den byttes, må
+  den gamle videresendes.
+- Overlinja på leksjonene og tittelen på kurssida må være like i starten, ellers finner ikke `forelderSide()`
+  kurset (brødsmulestien). Begge er byttet, og `scripts/test/seo.py` gir FEIL: 0.
+- Fant samtidig: på 320 px bredde stakk en lang DOI-lenke 16 px ut på leksjon 5 og 6 (lå ute fra før). Lenker i
+  klossene har nå `break-words`.
+- Merk: det jobber en annen Claude-samtale i samme repo (SEO, «Sist oppdatert»). Hent alltid `origin/master` på nytt
+  rett før du sender.
