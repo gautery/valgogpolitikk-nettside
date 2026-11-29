@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { SKJULT_FOR_SOK, UTKAST } from "@/lib/utkast";
+import { sideMeta } from "@/lib/seo";
+import { UTKAST } from "@/lib/utkast";
 import Statsbudsjett from "@/components/statsbudsjett/Statsbudsjett";
 import {
   forrigeId,
@@ -13,12 +14,12 @@ import {
 
 // Tallene ligger i public/data/statsbudsjett og lages med scripts/statsbudsjett.py.
 
-export const metadata: Metadata = {
-  title: "Statsbudsjettet: hva pengene går til — valg og politikk",
-  description:
-    "Hva staten bruker penger på, og hvor pengene kommer fra. Regjeringens forslag og vedtatte budsjett fra 2014.",
-  robots: UTKAST.statsbudsjett ? SKJULT_FOR_SOK : undefined,
-};
+export const metadata: Metadata = sideMeta({
+  tittel: "Statsbudsjettet: hva pengene går til",
+  beskrivelse: "Hva staten bruker penger på, og hvor pengene kommer fra. Regjeringens forslag og vedtatte budsjett fra 2014.",
+  sti: "/statsbudsjett",
+  skjult: UTKAST.statsbudsjett,
+});
 
 export default function StatsbudsjettSide() {
   const oversikt = hentOversikt();

@@ -1,7 +1,8 @@
-import type { Metadata } from "next";
+import type { Metadata, ResolvingMetadata } from "next";
+import { sideMetaMedArvetBilde } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { SKJULT_FOR_SOK, UTKAST } from "@/lib/utkast";
+import { UTKAST } from "@/lib/utkast";
 import { hentPartibudsjett, PROVEDATA } from "@/lib/partibudsjett";
 import { belop, genitiv, iOrd, medFortegn, type Omrade } from "@/lib/partibudsjett-felles";
 import { Akse, Kilde, ROT, Stolpe, Tilbake, Utkastlinje } from "@/components/partibudsjett/Felles";
@@ -12,16 +13,20 @@ export function generateStaticParams() {
   return hentPartibudsjett().partier.map((p) => ({ parti: p.id }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ parti: string }> }): Promise<Metadata> {
+export async function generateMetadata({ params }: { params: Promise<{ parti: string }> }, forelder: ResolvingMetadata): Promise<Metadata> {
   const { parti } = await params;
   const data = hentPartibudsjett();
   const p = data.partier.find((x) => x.id === parti);
   if (!p) return {};
-  return {
-    title: `Hva ville ${p.navn} endret i statsbudsjettet ${data.aar}? — valg og politikk`,
-    description: `${genitiv(p.navn)} forslag til statsbudsjett for ${data.aar}, sammenlignet med regjeringens: de største plussene og kuttene.`,
-    robots: UTKAST.partibudsjett ? SKJULT_FOR_SOK : undefined,
-  };
+  return sideMetaMedArvetBilde(
+    {
+      tittel: `Hva ville ${p.navn} endret i statsbudsjettet ${data.aar}?`,
+      beskrivelse: `${genitiv(p.navn)} forslag til statsbudsjett for ${data.aar}, sammenlignet med regjeringens: de største plussene og kuttene.`,
+      sti: `/statsbudsjett/partiene/${parti}`,
+      skjult: UTKAST.partibudsjett,
+    },
+    forelder,
+  );
 }
 
 function Liste({ rader, parti, min, maks }: { rader: Omrade[]; parti: string; min: number; maks: number }) {

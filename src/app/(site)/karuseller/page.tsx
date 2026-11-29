@@ -1,4 +1,5 @@
-import type { Metadata } from "next";
+import type { Metadata, ResolvingMetadata } from "next";
+import { sideMetaMedArvetBilde } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import Klosser from "@/components/klosser/Klosser";
 import { hentAlleKaruseller } from "@/lib/karuseller";
@@ -7,10 +8,16 @@ import { DEMO } from "@/lib/utkast";
 
 // Alle karusellene og skråblikkene, med kildene bak hvert tall.
 
-export const metadata: Metadata = {
-  title: "Karuseller — valg og politikk",
-  description: "Alle karusellene fra Instagram og TikTok, med kildene bak hvert tall.",
-};
+export function generateMetadata(_: unknown, forelder: ResolvingMetadata): Promise<Metadata> {
+  return sideMetaMedArvetBilde(
+    {
+      tittel: "Karuseller",
+      beskrivelse: "Alle karusellene fra Instagram og TikTok, med kildene bak hvert tall.",
+      sti: "/karuseller",
+    },
+    forelder,
+  );
+}
 
 export default function Karuseller() {
   // Etter lansering: ingen tom side når alt fortsatt er utkast.

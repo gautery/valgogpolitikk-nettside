@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
+import { sideMeta } from "@/lib/seo";
 import KildeListe from "@/components/KildeListe";
 import { hentKildeoversikt } from "@/lib/kilder";
-import { SKJULT_FOR_SOK, UTKAST } from "@/lib/utkast";
+import { UTKAST } from "@/lib/utkast";
 
 export const revalidate = 3600;
 
-export const metadata: Metadata = {
-  title: "Kildeovervåkning — valg og politikk",
-  description:
-    "Nytt fra regjeringen, Stortinget, Riksrevisjonen, SSB, Eurostat, tilsyn, partier og forskning, sortert etter tema.",
-  robots: UTKAST.kilder ? SKJULT_FOR_SOK : undefined,
-};
+export const metadata: Metadata = sideMeta({
+  tittel: "Kildeovervåkning",
+  beskrivelse: "Nytt fra regjeringen, Stortinget, Riksrevisjonen, SSB, Eurostat, tilsyn, partier og forskning, sortert etter tema.",
+  sti: "/kilder",
+  skjult: UTKAST.kilder,
+});
 
 export default async function KilderSide() {
   const data = await hentKildeoversikt();

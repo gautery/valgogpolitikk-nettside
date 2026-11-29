@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { sideMeta } from "@/lib/seo";
 import Link from "next/link";
 import NewsletterForm from "@/components/NewsletterForm";
-import { SKJULT_FOR_SOK, UTKAST } from "@/lib/utkast";
+import { UTKAST } from "@/lib/utkast";
 import { TYPETILFELLE_AAR } from "@/lib/partibudsjett";
 import { AVTALE_LENKE, avsnitt, lesBudsjettavtalen } from "@/lib/budsjettavtalen";
 import { lesMdgBordet, mdgSaker } from "@/lib/mdg-bordet";
@@ -12,12 +13,14 @@ import { Utkastlinje } from "@/components/partibudsjett/Felles";
 // content/budsjettavtalen-mdg.yml og redigeres i Pages CMS (se .pages.yml). Påmeldingen til
 // nyhetsbrevet og «meld fra om feil» hentes fra hovedsiden om avtalen.
 
-export const metadata: Metadata = {
-  title: "Hva la MDG på bordet? Budsjettavtalen for 2027 — valg og politikk",
-  description:
+export const metadata: Metadata = sideMeta({
+  tittel: "Hva la MDG på bordet? Budsjettavtalen for 2027",
+  beskrivelse:
     "MDG støtter ikke budsjettavtalen mellom Ap, Sp, SV og Rødt. Her er det MDG foreslo i sitt alternative statsbudsjett, sak for sak, mot det som står i avtalen.",
-  robots: UTKAST.partibudsjett ? SKJULT_FOR_SOK : undefined,
-};
+  sti: "/statsbudsjett/partiene/avtalen/mdg",
+  skjult: UTKAST.partibudsjett,
+  artikkel: true,
+});
 
 const LENKE = "underline decoration-border-light underline-offset-[4px] hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 

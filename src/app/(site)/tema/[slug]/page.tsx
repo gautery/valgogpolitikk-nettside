@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { sideMeta } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { hentAlleTema, lesTema } from "@/lib/tema";
@@ -25,11 +26,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const tema = lesTema(slug);
   if (!tema) return {};
-  return {
-    title: `${tema.tittel} — valg og politikk`,
-    description: tema.ingress,
-    robots: tema.utkast ? { index: false, follow: false } : undefined,
-  };
+  return sideMeta({ tittel: tema.tittel, beskrivelse: tema.ingress, sti: `/tema/${slug}`, skjult: tema.utkast });
 }
 
 export default async function TemaSide({ params }: { params: Promise<{ slug: string }> }) {

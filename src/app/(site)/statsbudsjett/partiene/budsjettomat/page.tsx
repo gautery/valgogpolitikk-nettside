@@ -1,7 +1,8 @@
 import fs from "fs";
 import path from "path";
-import type { Metadata } from "next";
-import { SKJULT_FOR_SOK, UTKAST } from "@/lib/utkast";
+import type { Metadata, ResolvingMetadata } from "next";
+import { sideMetaMedArvetBilde } from "@/lib/seo";
+import { UTKAST } from "@/lib/utkast";
 import { AAR, TYPETILFELLE_AAR } from "@/lib/partibudsjett";
 import Budsjettomat, { type OmatData } from "@/components/partibudsjett/Budsjettomat";
 import { Tilbake, Utkastlinje } from "@/components/partibudsjett/Felles";
@@ -10,12 +11,18 @@ type Data = OmatData & { kilder: Record<string, string> };
 
 const TALLORD: Record<number, string> = { 5: "Fem", 10: "Ti", 12: "Tolv", 16: "Seksten", 20: "Tjue" };
 
-export const metadata: Metadata = {
-  title: "Budsjettomaten: hvilket partis statsbudsjett ligger du nærmest? — valg og politikk",
-  description:
-    "Svar på spørsmål fra statsbudsjettet for 2027, se hva hvert svar koster, og finn ut hvilket partis alternative budsjett du ligger nærmest.",
-  robots: UTKAST.partibudsjett ? SKJULT_FOR_SOK : undefined,
-};
+export function generateMetadata(_: unknown, forelder: ResolvingMetadata): Promise<Metadata> {
+  return sideMetaMedArvetBilde(
+    {
+      tittel: "Budsjettomaten: hvilket partis statsbudsjett ligger du nærmest?",
+      beskrivelse:
+        "Svar på spørsmål fra statsbudsjettet for 2027, se hva hvert svar koster, og finn ut hvilket partis alternative budsjett du ligger nærmest.",
+      sti: "/statsbudsjett/partiene/budsjettomat",
+      skjult: UTKAST.partibudsjett,
+    },
+    forelder,
+  );
+}
 
 export default function BudsjettomatSide() {
   const data = JSON.parse(

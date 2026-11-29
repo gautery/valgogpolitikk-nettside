@@ -988,3 +988,31 @@ faktiske feil.»
 - Feilmeldingen under skjemaet har `role="alert"` og 13 px (var 11 px uten rolle), og kvitteringen har `role="status"`.
 - Test uten å lage abonnent: `curl -X POST …/api/newsletter -d '{"email":"ugyldig@"}'` skal gi meldingen over.
 - Rettelse til notatene over: nettstedskartet ble sendt til Google ca. kl. 14.32, ikke 14.35.
+
+### Søkemotorer og delingskort (29. november 2026, kl. 16)
+
+Gaute ba Claude sjekke nettsida mot Googles råd (SEO Starter Guide) og legge inn det som lot seg gjøre.
+- **Delingskort:** alle sider har nå egen `og:title` og `og:description` (før sto «valg og politikk» på alle).
+  Alt går gjennom `sideMeta()` i `src/lib/seo.ts`. NYE SIDER SKAL BRUKE `sideMeta()`, ikke skrive `title` og
+  `description` for hånd. Forsiden har sitt i `src/app/layout.tsx` og `src/app/(site)/page.tsx`.
+- **Canonical** på alle sider (`alternates.canonical`). Den må aldri settes i `layout.tsx`, da arver alle sider den.
+- **Felle:** en side som setter eget delingskort, mister delingsbildet den arvet fra mappa over. Sider uten egen
+  `opengraph-image.tsx` bruker derfor `sideMetaMedArvetBilde()`. Det virket ikke for MDG-sida, som har fått en egen
+  `opengraph-image.tsx` som kaller bildet til avtalesida.
+- **Strukturerte data** (`src/components/StrukturerteData.tsx`): forsiden har WebSite og Organization (kontoene hentes
+  fra de eksterne lenkene i menyen). Leksjonene har brødsmulesti (Forsiden › Grunnkurs i ulikhet › leksjonen) og
+  Article. Kommentaren og avtalesida har Article. Avsenderen er «valg og politikk», ikke Gautes navn: han har ikke
+  bestemt om navnet skal stå på sida. Utkast får ingen strukturerte data.
+- **Hvilken side hører til hvilken:** `forelderSide()` i `src/lib/sider.ts` ser på overlinja i toppfeltet. Begynner
+  den med tittelen på en annen publisert side («Grunnkurs i ulikhet, leksjon 1 av 8»), er det forelderen.
+- **Dato:** leses fra overlinja («Kommentar, 29. november 2026») med `norskDato()`. Bare kommentaren har dato.
+  Datoen på kommentaren er merket med `<time>`.
+- **Nettstedskartet:** `/grunnkurset-fullfort` er tatt ut (`UTENFOR_KARTET` i `src/app/sitemap.ts`), 13 sider igjen.
+  Sida er ikke skjult for søkemotorer.
+- **Ikke gjort, med vilje:** «sist endret» i nettstedskartet. Vercel henter bare de siste commitene, så datoen kan
+  ikke leses sikkert fra git, og Google ser bort fra datoer som ikke stemmer. Krever et datofelt på hver side.
+- **Venter på Gaute:** kortere søketittel på leksjon 5 (94 tegn) og en søketittel på kommentaren som nevner
+  budsjettavtalen (feltet «tittel» øverst på sida i Pages CMS, ikke toppfeltet). Synlig dato på avtalesida og
+  leksjonene. Navn på Om-sida. Instagram og TikTok som egne egenskaper i Search Console (han må logge inn selv).
+- **Kontroll:** `python3 scripts/test/seo.py <adresse>`, se toppen av fila. Demoadressen på vercel.app har hatt
+  `X-Robots-Tag: noindex` hele tida (`next.config.ts`), så den havner ikke i Google.

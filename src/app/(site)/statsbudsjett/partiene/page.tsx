@@ -1,17 +1,23 @@
-import type { Metadata } from "next";
+import type { Metadata, ResolvingMetadata } from "next";
+import { sideMetaMedArvetBilde } from "@/lib/seo";
 import Link from "next/link";
-import { SKJULT_FOR_SOK, UTKAST } from "@/lib/utkast";
+import { UTKAST } from "@/lib/utkast";
 import { hentPartibudsjett, PROVEDATA } from "@/lib/partibudsjett";
 import { belop, iOrd, medFortegn, prosent, spenn } from "@/lib/partibudsjett-felles";
 import Uenighet, { type UenighetRad } from "@/components/partibudsjett/Uenighet";
 import { Kilde, ROT, Utkastlinje } from "@/components/partibudsjett/Felles";
 
-export const metadata: Metadata = {
-  title: "Hva ville partiene endret i statsbudsjettet? — valg og politikk",
-  description:
-    "Partienes alternative statsbudsjetter, område for område og parti for parti. Regjeringens forslag er nullpunktet.",
-  robots: UTKAST.partibudsjett ? SKJULT_FOR_SOK : undefined,
-};
+export function generateMetadata(_: unknown, forelder: ResolvingMetadata): Promise<Metadata> {
+  return sideMetaMedArvetBilde(
+    {
+      tittel: "Hva ville partiene endret i statsbudsjettet?",
+      beskrivelse: "Partienes alternative statsbudsjetter, område for område og parti for parti. Regjeringens forslag er nullpunktet.",
+      sti: "/statsbudsjett/partiene",
+      skjult: UTKAST.partibudsjett,
+    },
+    forelder,
+  );
+}
 
 export default function PartieneSide() {
   const data = hentPartibudsjett();

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { SKJULT_FOR_SOK, UTKAST } from "@/lib/utkast";
+import { sideMeta } from "@/lib/seo";
+import { UTKAST } from "@/lib/utkast";
 import Trappa from "@/components/trappa/Trappa";
 import Formuevegg from "@/components/trappa/Formuevegg";
 import { hentTrappa } from "@/lib/trappa";
@@ -8,12 +9,13 @@ import { avsnitt, fyllAlt, lesTrappaTekst, type TrappaTekst } from "@/lib/trappa
 
 // Tallene ligger i public/data/trappa og lages med scripts/trappa.py.
 
-export const metadata: Metadata = {
-  title: "Trappa til toppen — valg og politikk",
-  description:
+export const metadata: Metadata = sideMeta({
+  tittel: "Trappa til toppen",
+  beskrivelse:
     "Hvor står du i inntektstrappa? Se hvor mye du må tjene for å være blant de 10, 1 og 0,1 prosent med høyest inntekt, og hvor mye de egentlig får.",
-  robots: UTKAST.trappa ? SKJULT_FOR_SOK : undefined,
-};
+  sti: "/trappa",
+  skjult: UTKAST.trappa,
+});
 
 const nf0 = new Intl.NumberFormat("nb-NO", { maximumFractionDigits: 0 });
 const nf1 = new Intl.NumberFormat("nb-NO", { minimumFractionDigits: 1, maximumFractionDigits: 1 });

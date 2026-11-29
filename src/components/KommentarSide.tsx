@@ -3,6 +3,7 @@ import Klosser, { Markdown } from "@/components/klosser/Klosser";
 import TavleSmakebit from "@/components/partibudsjett/TavleSmakebit";
 import { AVTALE_LENKE, avtaleSaker, lesBudsjettavtalen } from "@/lib/budsjettavtalen";
 import type { Tekst, Toppfelt } from "@/lib/klosser";
+import { norskDato } from "@/lib/seo";
 import { lesForside, utenMerke, type Side } from "@/lib/sider";
 import { DEMO, UTKAST } from "@/lib/utkast";
 
@@ -43,7 +44,7 @@ export default function KommentarSide({ s }: { s: Side }) {
         <div className="mx-auto max-w-[1100px]">
           <p className="mb-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[15px] font-semibold text-black">
             <span className="rounded bg-black px-2 py-0.5 text-[13px] text-white">Kommentar</span>
-            {dato && <span>{dato}</span>}
+            {dato && (norskDato(dato) ? <time dateTime={norskDato(dato)}>{dato}</time> : <span>{dato}</span>)}
           </p>
           <h1 className="max-w-[860px] font-display text-[38px] leading-[1.03] text-black sm:text-[54px] lg:text-[64px]">{tittel}</h1>
           {topp.ingress && <p className="mt-6 max-w-[660px] text-[20px] leading-[1.5] text-black">{topp.ingress}</p>}

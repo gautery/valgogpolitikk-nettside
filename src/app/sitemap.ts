@@ -11,13 +11,17 @@ import { UTKAST } from "@/lib/utkast";
 
 const ADRESSE = "https://www.valgogpolitikk.no";
 
+// Sider som er publisert, men ikke er noe å lande på fra et søk. Quizen og feiringen etter kurset gir
+// bare mening for den som har lest leksjonene. Siden kan fortsatt finnes og åpnes, den løftes bare ikke fram.
+const UTENFOR_KARTET = new Set(["grunnkurset-fullfort"]);
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const karuseller = hentAlleKaruseller().filter((k) => !k.utkast);
   const skraablikk = hentAlleSkraablikk().filter((s) => !s.utkast);
   const stier = [
     "/",
     ...(UTKAST.kilder ? [] : ["/kilder"]),
-    ...hentAlleSider().filter((s) => !s.utkast).map((s) => `/${s.slug}`),
+    ...hentAlleSider().filter((s) => !s.utkast && !UTENFOR_KARTET.has(s.slug)).map((s) => `/${s.slug}`),
     ...(karuseller.length || skraablikk.length ? ["/karuseller"] : []),
     ...karuseller.map((k) => `/${k.slug}`),
     ...skraablikk.map((s) => `/skraablikk/${s.slug}`),

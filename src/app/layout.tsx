@@ -19,6 +19,9 @@ export const metadata: Metadata = {
   openGraph: {
     title: "valg og politikk",
     description: "Norsk politikk med tall og kilder: skatt, ulikhet og velferd.",
+    url: "/",
+    siteName: "valg og politikk",
+    locale: "nb_NO",
     type: "website",
   },
 };

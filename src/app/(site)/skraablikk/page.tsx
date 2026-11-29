@@ -1,4 +1,5 @@
-import type { Metadata } from "next";
+import type { Metadata, ResolvingMetadata } from "next";
+import { sideMetaMedArvetBilde } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { teletekst } from "@/components/skraablikk/teletekst";
@@ -6,10 +7,16 @@ import { notFound } from "next/navigation";
 import { hentAlleSkraablikk } from "@/lib/skraablikk";
 import { DEMO } from "@/lib/utkast";
 
-export const metadata: Metadata = {
-  title: "Skråblikk — valg og politikk",
-  description: "Karuseller med et glimt i øyet, og forklaringene bak spøkene.",
-};
+export function generateMetadata(_: unknown, forelder: ResolvingMetadata): Promise<Metadata> {
+  return sideMetaMedArvetBilde(
+    {
+      tittel: "Skråblikk",
+      beskrivelse: "Karuseller med et glimt i øyet, og forklaringene bak spøkene.",
+      sti: "/skraablikk",
+    },
+    forelder,
+  );
+}
 
 export default function SkraablikkOversikt() {
   // Utkast vises bare på sin egen adresse, ikke i oversikten.

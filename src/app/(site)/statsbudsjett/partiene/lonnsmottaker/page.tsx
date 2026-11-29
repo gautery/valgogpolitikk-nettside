@@ -1,7 +1,8 @@
 import fs from "fs";
 import path from "path";
-import type { Metadata } from "next";
-import { SKJULT_FOR_SOK, UTKAST } from "@/lib/utkast";
+import type { Metadata, ResolvingMetadata } from "next";
+import { sideMetaMedArvetBilde } from "@/lib/seo";
+import { UTKAST } from "@/lib/utkast";
 import { AAR, TYPETILFELLE_AAR } from "@/lib/partibudsjett";
 import Lommebok, { type LommebokParti } from "@/components/partibudsjett/Lommebok";
 import { Tilbake, Utkastlinje } from "@/components/partibudsjett/Felles";
@@ -30,12 +31,18 @@ type Data = {
 
 const tall = (x: number) => x.toLocaleString("nb-NO").replace(/\s/g, " ");
 
-export const metadata: Metadata = {
-  title: "En lønn på 600 000 kroner: hva ville partiene endret? — valg og politikk",
-  description:
-    "Skatt, avgifter, barnehage, SFO, barnetrygd og tannlege for en lønnsmottaker med hvert partis alternative statsbudsjett for 2027, sammenlignet med regjeringens forslag.",
-  robots: UTKAST.partibudsjett ? SKJULT_FOR_SOK : undefined,
-};
+export function generateMetadata(_: unknown, forelder: ResolvingMetadata): Promise<Metadata> {
+  return sideMetaMedArvetBilde(
+    {
+      tittel: "En lønn på 600 000 kroner: hva ville partiene endret?",
+      beskrivelse:
+        "Skatt, avgifter, barnehage, SFO, barnetrygd og tannlege for en lønnsmottaker med hvert partis alternative statsbudsjett for 2027, sammenlignet med regjeringens forslag.",
+      sti: "/statsbudsjett/partiene/lonnsmottaker",
+      skjult: UTKAST.partibudsjett,
+    },
+    forelder,
+  );
+}
 
 export default function LonnsmottakerSide() {
   const data = JSON.parse(

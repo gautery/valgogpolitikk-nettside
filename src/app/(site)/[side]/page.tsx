@@ -3,8 +3,10 @@ import { notFound } from "next/navigation";
 import KarusellSide from "@/components/KarusellSide";
 import KommentarSide, { passerSomKommentar } from "@/components/KommentarSide";
 import Klosser from "@/components/klosser/Klosser";
+import StrukturerteData from "@/components/StrukturerteData";
 import { hentAlleKaruseller, lesKarusell } from "@/lib/karuseller";
-import { hentAlleSider, lesSide } from "@/lib/sider";
+import { artikkelData, brodsmuleData, norskDato, sideMeta } from "@/lib/seo";
+import { forelderSide, hentAlleSider, lesSide, overlinje, type Side as SideType } from "@/lib/sider";
 
 // Sider på toppnivå: valgogpolitikk.no/<adresse>.
 // Adressen er enten en karusellside (content/karuseller) eller en side bygd av
@@ -24,23 +26,44 @@ export function generateStaticParams() {
   return [...slugs].filter((s) => !OPPTATT.has(s)).map((side) => ({ side }));
 }
 
+// En side regnes som artikkel når den er en kommentar, eller hører inn under en annen side (en leksjon i kurset)
+// og begynner med et vanlig toppfelt. Oversiktssider, Om og feiringen er ikke artikler.
+function erArtikkel(s: SideType) {
+  return s.mal === "kommentar" || (s.seksjoner[0]?.type === "toppfelt" && forelderSide(s) !== null);
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ side: string }> }): Promise<Metadata> {
   const { side } = await params;
   const k = lesKarusell(side);
-  if (k) {
-    return {
-      title: `${k.tittel} — valg og politikk`,
-      description: k.ingress,
-      robots: k.utkast ? { index: false, follow: false } : undefined,
-    };
-  }
+  if (k) return sideMeta({ tittel: k.tittel, beskrivelse: k.ingress, sti: `/${side}`, skjult: k.utkast, artikkel: true });
   const s = lesSide(side);
   if (!s) return {};
-  return {
-    title: `${s.tittel} — valg og politikk`,
-    description: s.beskrivelse || undefined,
-    robots: s.utkast ? { index: false, follow: false } : undefined,
-  };
+  return sideMeta({
+    tittel: s.tittel,
+    beskrivelse: s.beskrivelse,
+    sti: `/${side}`,
+    skjult: s.utkast,
+    artikkel: erArtikkel(s),
+    publisert: norskDato(overlinje(s)),
+  });
+}
+
+// Strukturerte data til søkemotorene: stien fra forsiden, og for artikler tittel, beskrivelse og dato.
+function strukturert(s: SideType) {
+  const sti = `/${s.slug}`;
+  const forelder = forelderSide(s);
+  return [
+    ...(forelder
+      ? [
+          brodsmuleData([
+            { navn: "Forsiden", sti: "/" },
+            { navn: forelder.tittel, sti: `/${forelder.slug}` },
+            { navn: s.tittel, sti },
+          ]),
+        ]
+      : []),
+    ...(erArtikkel(s) ? [artikkelData({ tittel: s.tittel, beskrivelse: s.beskrivelse, sti, publisert: norskDato(overlinje(s)) })] : []),
+  ];
 }
 
 export default async function Side({ params }: { params: Promise<{ side: string }> }) {
@@ -52,6 +75,7 @@ export default async function Side({ params }: { params: Promise<{ side: string 
   if (!s) notFound();
   return (
     <>
+      {!s.utkast && <StrukturerteData data={strukturert(s)} />}
       {s.utkast && (
         <div className="border-b border-amber-300 bg-amber-50 px-6 py-3">
           <p className="mx-auto max-w-[1100px] text-[13px] text-amber-900">

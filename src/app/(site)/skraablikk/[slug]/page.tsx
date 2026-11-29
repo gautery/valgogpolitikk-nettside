@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { sideMeta } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -18,11 +19,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const s = lesSkraablikk(slug);
   if (!s) return {};
-  return {
-    title: `${s.tittel} — Skråblikk — valg og politikk`,
-    description: s.ingress,
-    robots: s.utkast ? { index: false, follow: false } : undefined,
-  };
+  return sideMeta({
+    tittel: `${s.tittel} — Skråblikk`,
+    beskrivelse: s.ingress,
+    sti: `/skraablikk/${slug}`,
+    skjult: s.utkast,
+    artikkel: true,
+  });
 }
 
 export default async function SkraablikkSide({ params }: { params: Promise<{ slug: string }> }) {

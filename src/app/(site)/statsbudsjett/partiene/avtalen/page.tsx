@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import NewsletterForm from "@/components/NewsletterForm";
-import { DEMO, SKJULT_FOR_SOK, UTKAST } from "@/lib/utkast";
+import StrukturerteData from "@/components/StrukturerteData";
+import { DEMO, UTKAST } from "@/lib/utkast";
+import { artikkelData, sideMeta } from "@/lib/seo";
 import { tilknyttetSide, utenMerke } from "@/lib/sider";
 import { AAR, TYPETILFELLE_AAR } from "@/lib/partibudsjett";
 import { avsnitt, avtaleSaker, lesBudsjettavtalen } from "@/lib/budsjettavtalen";
@@ -13,12 +15,14 @@ import { Tilbake, Utkastlinje } from "@/components/partibudsjett/Felles";
 // Budsjettavtalen mot partienes egne alternative budsjetter. All tekst ligger i
 // content/budsjettavtalen.yml og redigeres i Pages CMS (se .pages.yml).
 
-export const metadata: Metadata = {
-  title: "Budsjettavtalen for 2027: hvem fikk viljen sin? — valg og politikk",
-  description:
+const META = {
+  tittel: "Budsjettavtalen for 2027: hvem fikk viljen sin?",
+  beskrivelse:
     "Budsjettavtalen mellom Ap, Sp, SV og Rødt sammenlignet sak for sak med det Sp, SV og Rødt foreslo i sine egne alternative statsbudsjetter.",
-  robots: UTKAST.budsjettavtalen ? SKJULT_FOR_SOK : undefined,
+  sti: "/statsbudsjett/partiene/avtalen",
 };
+
+export const metadata: Metadata = sideMeta({ ...META, skjult: UTKAST.budsjettavtalen, artikkel: true });
 
 export default function AvtaleSide() {
   const d = lesBudsjettavtalen();
@@ -31,7 +35,7 @@ export default function AvtaleSide() {
 
   return (
     <>
-      {UTKAST.budsjettavtalen && <Utkastlinje provedata={false} aar={TYPETILFELLE_AAR} />}
+      {UTKAST.budsjettavtalen ? <Utkastlinje provedata={false} aar={TYPETILFELLE_AAR} /> : <StrukturerteData data={artikkelData(META)} />}
 
       <div className="bg-rosa px-6 py-12 md:py-16">
         <div

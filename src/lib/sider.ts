@@ -58,6 +58,22 @@ export function hentAlleSider(): Side[] {
     .filter((s): s is Side => s !== null);
 }
 
+/** Linja over tittelen øverst på siden, f.eks. «Grunnkurs i ulikhet, leksjon 1 av 8» eller «Kommentar, 29. november 2026». */
+export function overlinje(s: Side): string {
+  const forste = s.seksjoner[0];
+  return forste && "overlinje" in forste && typeof forste.overlinje === "string" ? forste.overlinje.trim() : "";
+}
+
+/**
+ * Siden denne hører inn under. En leksjon med overlinja «Grunnkurs i ulikhet, leksjon 1 av 8» hører til siden
+ * som heter «Grunnkurs i ulikhet». Brukes til brødsmulestien søkemotorene får. Utkast regnes ikke med.
+ */
+export function forelderSide(s: Side): Side | null {
+  const o = overlinje(s).toLowerCase();
+  if (!o) return null;
+  return hentAlleSider().find((a) => a.slug !== s.slug && !a.utkast && a.tittel && o.startsWith(a.tittel.trim().toLowerCase())) ?? null;
+}
+
 // ── Innstillinger: meny, bunntekst og «Om»-boksen ───────────────
 
 export type Lenke = { tekst: string; lenke?: string };
