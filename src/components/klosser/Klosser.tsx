@@ -635,7 +635,13 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
           <div className="grid grid-cols-1 items-center gap-6 md:grid-cols-[minmax(0,1fr)_400px] md:gap-12">
             <div>
               <Overskrift>{kloss.overskrift}</Overskrift>
-              {kloss.tekst && <p className="-mt-2 max-w-[520px] text-[16px] leading-relaxed text-text-secondary">{kloss.tekst}</p>}
+              {kloss.tekst && (
+                <div className="-mt-2 max-w-[520px] space-y-3 text-[16px] leading-relaxed text-text-secondary">
+                  {avsnitt(kloss.tekst).map((a) => (
+                    <p key={a}>{a}</p>
+                  ))}
+                </div>
+              )}
             </div>
             <NewsletterForm />
           </div>
@@ -724,9 +730,11 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
                 <span className="mt-4 inline-block rounded bg-amber-100 px-1.5 py-0.5 text-[13px] text-amber-900">Utkast</span>
               )}
               {tekst && (
-                <p className={`mt-5 max-w-[520px] text-[18px] leading-[1.5] text-black ${harSlides || harTavle ? "hidden md:block" : ""}`}>
-                  {tekst}
-                </p>
+                <div className={`mt-5 max-w-[520px] space-y-3 text-[18px] leading-[1.5] text-black ${harSlides || harTavle ? "hidden md:block" : ""}`}>
+                  {avsnitt(tekst).map((a) => (
+                    <p key={a}>{a}</p>
+                  ))}
+                </div>
               )}
               {harKnapp && (
                 <Link
@@ -861,7 +869,13 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
               {utkast && (
                 <span className="mt-4 inline-block rounded bg-amber-100 px-1.5 py-0.5 text-[13px] text-amber-900">Utkast</span>
               )}
-              {kloss.tekst && <p className="mt-5 max-w-[440px] text-[18px] leading-[1.55] text-white/85">{kloss.tekst}</p>}
+              {kloss.tekst && (
+                <div className="mt-5 max-w-[440px] space-y-3 text-[18px] leading-[1.55] text-white/85">
+                  {avsnitt(kloss.tekst).map((a) => (
+                    <p key={a}>{a}</p>
+                  ))}
+                </div>
+              )}
               {kloss.merknad && <p className="mt-3 text-[15px] font-semibold text-rosa">{kloss.merknad}</p>}
               {kloss.knapp && kloss.knappLenke && (
                 <Link
@@ -954,7 +968,11 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
                 {kloss.overskrift || "Samarbeid og tips"}
               </h2>
               {kloss.tekst && (
-                <p className="mt-4 max-w-[560px] text-[18px] leading-[1.55] text-text-secondary">{kloss.tekst}</p>
+                <div className="mt-4 max-w-[560px] space-y-3 text-[18px] leading-[1.55] text-text-secondary">
+                  {avsnitt(kloss.tekst).map((a) => (
+                    <p key={a}>{a}</p>
+                  ))}
+                </div>
               )}
             </div>
             <div className="flex flex-col items-start gap-2">

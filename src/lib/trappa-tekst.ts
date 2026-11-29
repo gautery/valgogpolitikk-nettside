@@ -28,10 +28,10 @@ export function fyllAlt<T extends Tre>(tre: T, verdier: Record<string, string>):
   return ut as T;
 }
 
-/** Deler tekst i avsnitt på tomme linjer. */
+/** Deler tekst i avsnitt. Hvert linjeskift (Enter i Pages CMS) gir nytt avsnitt. */
 export function avsnitt(tekst: string | undefined): string[] {
   return (tekst ?? "")
-    .split(/\n\s*\n/)
+    .split(/\n+/)
     .map((a) => a.replace(/\s+/g, " ").trim())
     .filter(Boolean);
 }

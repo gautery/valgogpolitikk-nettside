@@ -43,8 +43,8 @@ export function lesBudsjettavtalen(): AvtaleInnhold {
   return matter(`---\n${fs.readFileSync(fil, "utf-8")}\n---`).data as AvtaleInnhold;
 }
 
-// Tom linje i teksten gir nytt avsnitt.
-export const avsnitt = (t: string) => (t ?? "").split(/\n\s*\n/).map((a) => a.trim()).filter(Boolean);
+// Hvert linjeskift i teksten (Enter i Pages CMS) gir nytt avsnitt.
+export const avsnitt = (t: string) => (t ?? "").split(/\n+/).map((a) => a.trim()).filter(Boolean);
 
 // Saker uten krav eller med tomme felt skal ikke velte siden mens de redigeres.
 export function avtaleSaker(d: AvtaleInnhold): AvtaleSak[] {

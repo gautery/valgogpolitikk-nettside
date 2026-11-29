@@ -937,7 +937,7 @@ faktiske feil.»
 - Utrullingen 76e0950 feilet hos Vercel (23 sekunder) uten at det ble fanget opp, fordi Gaute lagret rett etterpå og
   neste utrulling gikk bra. Sjekk status for akkurat den commiten som ble sendt, ikke bare siste på `master`.
 
-### Kildene skjult, og opprydding i Vercel (29. november 2026, kl. 14.40)
+### Kildene skjult, og opprydding i Vercel (29. november 2026, kl. 14.07)
 
 - Gaute: «Kanskje vi kan ta bort kildene enn så lenge? Syns foreløpig de er forvirrende, så vil lage noe bedre før det
   publiseres.» Claude leste det som kildeovervåkningen (`/kilder`), ikke kildene i kurset eller på budsjettavtalen.
@@ -953,3 +953,13 @@ faktiske feil.»
 - **Beehiiv:** kl. 13.35 var lista over Environment Variables i Vercel TOM (både Project og Shared). Det tidligere
   notatet om at nøklene så ut til å ligge der, var feil. Gaute har fått oppskriften på nytt og legger dem inn selv.
   Skjemaet: Type «Secret», Key, Value, «+ Add new variable», Environments «Production», Save. Virker fra neste utrulling.
+
+### Tomme linjer gir avsnitt på forsiden (29. november 2026, kl. 14.25)
+
+- Gaute hadde lagt inn tomme linjer i teksten til hovedsaken og «Samarbeid og tips» på forsiden, men teksten kom ut som
+  ett avsnitt. Klossene `hovedsak`, `fremhevet`, `nyhetsbrev` og `samarbeid` deler nå teksten i avsnitt på tomme linjer
+  (`avsnitt()`). `avsnitt()` deler nå på HVERT linjeskift, ikke bare tomme linjer, fordi ett trykk på Enter i Pages CMS
+  lagres som ett linjeskift. Gjelder også ingress og metode på budsjettavtalen og MDG-sida, og Trappa. Skriver Claude
+  tekst for hånd i YAML med `|`, må linjene ikke brytes midt i et avsnitt.
+- Hovedsakens tekst er skjult på mobil når tavla vises (`hidden md:block`). Det er ikke endret.
+- «Det viktigste»-punktene og «Kort forklart» på budsjettavtalen er fortsatt ett avsnitt hver.
