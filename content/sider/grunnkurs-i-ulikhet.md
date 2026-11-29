@@ -46,7 +46,7 @@ seksjoner:
       4. [Har formuesulikheten i Norge økt?](/har-formuesulikheten-okt)
 
 
-      **Del 2: Hva gjør skatten med det?**
+      **Del 2: Hvor mye skatt betaler forskjellige grupper i Norge?**
 
 
       5. [Hvor mye skatt vil nordmenn at folk med forskjellige inntekter skal

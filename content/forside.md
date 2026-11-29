@@ -35,7 +35,7 @@ seksjoner:
         lenke: /formuesfordelingen-i-norge
       - tekst: Har formuesulikheten i Norge økt?
         lenke: /har-formuesulikheten-okt
-      - tekst: "Del 2: Hva gjør skatten med det?"
+      - tekst: "Del 2: Hvor mye skatt betaler forskjellige grupper i Norge?"
       - tekst: Hvor mye skatt vil nordmenn at folk med forskjellige inntekter skal
           betale?
         lenke: /hvor-mye-skatt-vil-nordmenn-at-de-rike-skal-betale
