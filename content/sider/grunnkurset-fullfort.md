@@ -11,7 +11,7 @@ seksjoner:
     bildetekst: "Du fikk ingen yacht. Men nå vet du mer om dem som har en."
     fotokreditt: "Foto: Karlis Reimanis / Unsplash"
     fotokredittLenke: "https://unsplash.com/photos/luxury-yachts-moored-in-harbor-3t6ML2F3aXA"
-    nyhetsbrevTekst: "Valg og politikk jobber med påbyggingskurs om hvordan de rike unngår skatt. Meld deg opp for å få beskjed når det kommer."
+    nyhetsbrevTekst: "Valg og politikk jobber med påbyggingskurs om hvordan de rike unngår skatt. Meld deg på for å få beskjed når det kommer."
     lenke: Tilbake til oversikten
     lenkeTil: /grunnkurs-i-ulikhet
     quiz:

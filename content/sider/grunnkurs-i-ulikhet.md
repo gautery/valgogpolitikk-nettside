@@ -68,7 +68,7 @@ seksjoner:
     knappLenke: /inntektsfordelingen-i-norge
     tekst: "Hver leksjon tar et par minutter å lese, og kan leses for seg. Leser du
       dem i rekkefølge, bygger de på hverandre: fra hvordan det faktisk er, via
-      hva vi ønsker, til hvorfor det har blitt slik. Alle tall har kilde, så du
+      hva vi ønsker, til hvor mye skatt de rikeste betaler og hva det koster. Alle tall har kilde, så du
       kan sjekke dem selv."
     bakgrunn: lys
 ---
