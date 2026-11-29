@@ -9,6 +9,10 @@ export const UTKAST = {
   partibudsjett: true,
   // /statsbudsjett/partiene/avtalen («Budsjettavtalen: hvem fikk viljen sin?»).
   budsjettavtalen: false,
+  // /kilder (kildeovervåkningen), kildebåndet på forsiden og «Siste nytt fra kildene».
+  // Skjult 29. november 2026: Gaute vil lage noe bedre før det publiseres.
+  // Når den settes til false: legg «Kilder» tilbake i meny og bunntekst i content/innstillinger.yml.
+  kilder: true,
 } as const;
 
 // Lansert 29. november 2026. Med DEMO = false vises utkast ikke i lister, menyer eller på forsiden.

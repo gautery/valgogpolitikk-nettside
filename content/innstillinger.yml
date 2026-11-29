@@ -1,8 +1,6 @@
 meny:
   - tekst: Grunnkurs
     lenke: /grunnkurs-i-ulikhet
-  - tekst: Kilder
-    lenke: /kilder
   - tekst: Om
     lenke: /om
   - tekst: Instagram
@@ -16,8 +14,6 @@ bunntekst:
       lenker:
         - tekst: Grunnkurs i ulikhet
           lenke: /grunnkurs-i-ulikhet
-        - tekst: Kilder
-          lenke: /kilder
         - tekst: Om
           lenke: /om
     - overskrift: Følg oss

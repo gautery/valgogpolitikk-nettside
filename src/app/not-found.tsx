@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BookSpines from "@/components/BookSpines";
 import { lesInnstillinger } from "@/lib/sider";
+import { UTKAST } from "@/lib/utkast";
 
 // Vises når en adresse ikke finnes.
 
@@ -12,10 +13,11 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
+// Bare sider som faktisk er åpne. Kildene og skråblikk kommer tilbake her når de publiseres.
 const FORSLAG = [
   { tekst: "Forsiden", lenke: "/" },
-  { tekst: "Nytt fra kildene", lenke: "/kilder" },
-  { tekst: "Skråblikk", lenke: "/skraablikk" },
+  { tekst: "Grunnkurs i ulikhet", lenke: "/grunnkurs-i-ulikhet" },
+  ...(UTKAST.kilder ? [] : [{ tekst: "Nytt fra kildene", lenke: "/kilder" }]),
 ];
 
 export default function FantIkke() {

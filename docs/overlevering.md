@@ -936,3 +936,20 @@ faktiske feil.»
   Claude ser ikke noe GitHub-repo for det (har bare tilgang til valgogpolitikk-nettside og kildeoverv-kning).
 - Utrullingen 76e0950 feilet hos Vercel (23 sekunder) uten at det ble fanget opp, fordi Gaute lagret rett etterpå og
   neste utrulling gikk bra. Sjekk status for akkurat den commiten som ble sendt, ikke bare siste på `master`.
+
+### Kildene skjult, og opprydding i Vercel (29. november 2026, kl. 14.40)
+
+- Gaute: «Kanskje vi kan ta bort kildene enn så lenge? Syns foreløpig de er forvirrende, så vil lage noe bedre før det
+  publiseres.» Claude leste det som kildeovervåkningen (`/kilder`), ikke kildene i kurset eller på budsjettavtalen.
+  De står urørt.
+- `UTKAST.kilder = true`. Da er `/kilder` ute av nettstedskartet og skjult for søkemotorer (åpnes fortsatt med direkte
+  adresse, merket «Utkast»), og klossene `kildeband` og `siste_nytt` viser ingenting. `type: kildeband` står fortsatt i
+  `content/forside.md` og kommer tilbake av seg selv. «Kilder» er tatt ut av meny og bunntekst i
+  `content/innstillinger.yml` og må legges tilbake for hånd når sida publiseres.
+- 404-sida foreslo `/kilder` og `/skraablikk`, som begge var stengt. Den foreslår nå forsiden og Grunnkurs i ulikhet.
+- **Vercel:** Gaute ba Claude sette «Deployment Retention Policy» til 1 dag for alle fire typer (prosjektet
+  valgogpolitikk-nettside → Settings → Build and Deployment). Gjort i Chrome hos Gaute kl. 13.33. Vercel sletter gamle
+  utrullinger selv. Det finnes ingen knapp for å slette flere utrullinger samtidig.
+- **Beehiiv:** kl. 13.35 var lista over Environment Variables i Vercel TOM (både Project og Shared). Det tidligere
+  notatet om at nøklene så ut til å ligge der, var feil. Gaute har fått oppskriften på nytt og legger dem inn selv.
+  Skjemaet: Type «Secret», Key, Value, «+ Add new variable», Environments «Production», Save. Virker fra neste utrulling.

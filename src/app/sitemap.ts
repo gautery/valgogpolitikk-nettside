@@ -16,7 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const skraablikk = hentAlleSkraablikk().filter((s) => !s.utkast);
   const stier = [
     "/",
-    "/kilder",
+    ...(UTKAST.kilder ? [] : ["/kilder"]),
     ...hentAlleSider().filter((s) => !s.utkast).map((s) => `/${s.slug}`),
     ...(karuseller.length || skraablikk.length ? ["/karuseller"] : []),
     ...karuseller.map((k) => `/${k.slug}`),

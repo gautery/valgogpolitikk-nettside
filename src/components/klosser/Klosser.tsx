@@ -508,6 +508,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
     }
 
     case "siste_nytt": {
+      if (UTKAST.kilder && !DEMO && !ktx.visUtkast) return null;
       const oversikt = await hentKildeoversikt();
       const perKilde = new Map<string, number>();
       const saker = (oversikt?.saker ?? [])
@@ -549,6 +550,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
     }
 
     case "kildeband": {
+      if (UTKAST.kilder && !DEMO && !ktx.visUtkast) return null;
       const kilder = await hentKildeoversikt();
       if (!kilder) return null;
       return (
@@ -918,7 +920,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
           ? [{ tittel: "Grunnkurs i ulikhet", tekst: "Åtte korte sider om ulikhet i Norge, steg for steg og med kilder.", href: "/grunnkurs-i-ulikhet", utkast: lesSide("grunnkurs-i-ulikhet")?.utkast }]
           : []),
         ...tema.map((t) => ({ tittel: t.tittel, tekst: t.ingress || "Alt om temaet, samlet på ett sted.", href: `/tema/${t.slug}`, utkast: t.utkast })),
-        { tittel: "Nytt fra kildene", tekst: "Rapporter og tall fra SSB, regjeringen, Stortinget og andre.", href: "/kilder" },
+        { tittel: "Nytt fra kildene", tekst: "Rapporter og tall fra SSB, regjeringen, Stortinget og andre.", href: "/kilder", utkast: UTKAST.kilder },
         { tittel: "Om valgogpolitikk", tekst: "Hvem som står bak, og hvordan jeg jobber med kildene.", href: "/om", utkast: lesSide("om")?.utkast },
       ];
       const punkter = alle.filter((p) => (DEMO || !p.utkast) && !ktx.fremhevet?.includes(p.href));
