@@ -332,3 +332,9 @@ ANDEL = {
 ("Investeringer i landbruket", "Sp"): (100, 200, "100 av 200."),
 ("Erstatning til oljepionerene og Kielland-ofrene", "Rødt"): (2, 2792, "2 til Kielland-nettverket, mot 908 + 1 882 + 2. Ingenting til erstatning."),
 }
+
+# ---- «Kort forklart» på sida: regnestykket bak (29.11.2026) ----
+# tema: grunnlaget for forklaringen. lag.py gir feil hvis en sak har «Kort forklart» på sida uten grunnlag her.
+FORKLARING = {
+"Skatt på lønn": "Regnet mot regjeringens forslag. Trygdeavgiften blir 0,1 prosentenhet høyere: 0,001 × lønna. Personfradraget øker med 975 kroner, og skatten på alminnelig inntekt er 22 prosent: 975 × 0,22 = 214,50 kroner lavere skatt for alle. Netto: 0,001 × lønna − 214,50. Ved 600 000 kroner: 600 − 214,50 = 385,50 kroner mer i skatt. Null ved 214 500 kroner i lønn. Trinn 4 og 5 kommer i tillegg for de høyeste lønningene. Samlet: 2 470 + 300 − 841 = 1 929 mill. kroner. Regjeringens kutt i trygdeavgiften (7,6 til 7,4 prosent) er 0,2 prosent av lønna og gir derfor mest i kroner til dem med høyest lønn. Regjeringens forslag hadde også 4,9 prosent høyere personfradrag. Det er ikke med i regnestykket, fordi avtalen ikke endrer det.",
+}

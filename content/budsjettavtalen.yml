@@ -17,9 +17,11 @@ viktigste:
     tekst: SV og Rødt ville hente inn om lag 16 mrd. kroner mer i formuesskatt hver, og øke utbytteskatten.
       Avtalen rører ingen av delene.
   - tittel: Endring i skattene for lønnsmottakere
-    tekst: En som tjener 600 000 kroner, betaler 385 kroner mer i skatt med avtalen enn med regjeringens
-      forslag, fordi trygdeavgiften kuttes mindre. SV og Rødt ville gi samme person om lag 5 000 kroner
-      i lettelse.
+    tekst: Skatteletten til lønnsmottakere ble 1,9 mrd. kroner mindre enn regjeringen foreslo, og jevnere
+      fordelt. Regjeringens kutt i trygdeavgiften ga mest i kroner til dem med høyest lønn. Avtalen halverer
+      kuttet, senker skatten med om lag 215 kroner for alle og øker skatten litt på de høyeste lønningene.
+      En som tjener 600 000 kroner, betaler 385 kroner mer i skatt enn med regjeringens forslag. SV og
+      Rødt ville gi samme person om lag 5 000 kroner i lettelse.
   - tittel: Avgiftskutt og skatteøkninger går i null
     tekst: Avtalen kutter skatter og avgifter med 3,7 mrd. kroner og øker dem like mye. Den største økningen
       er at trygdeavgiften blir 2,5 mrd. kroner høyere enn regjeringen foreslo. De største kuttene er
@@ -176,6 +178,11 @@ saker:
       krav: Om lag 16 mrd. kroner mer i formuesskatt og 8,6 mrd. kroner mer i utbytteskatt.
       utfall: fikk ikke
   - tittel: Skatt på lønn
+    forklaring: Lønnsmottakere får mindre skattelette enn regjeringen foreslo, og den blir jevnere fordelt.
+      Regjeringens kutt i trygdeavgiften ga mest i kroner til dem med høyest lønn. Avtalen halverer det
+      kuttet og senker i stedet skatten med om lag 215 kroner for alle. Tjener du 600 000 kroner, betaler
+      du 385 kroner mer i skatt enn med regjeringens forslag. Tjener du under om lag 215 000 kroner, betaler
+      du litt mindre.
     avtalen: Trygdeavgiften blir 7,5 prosent, ikke 7,4. Personfradraget øker med 975 kroner, og trinn
       4 og 5 øker med 0,1 prosentenhet. Samlet er det 1,9 mrd. kroner mer i skatt på lønn enn regjeringen
       foreslo. Alle med lønn over om lag 215 000 kroner betaler litt mer, og mest på toppen.

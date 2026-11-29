@@ -7,7 +7,7 @@ originaldokumentene, -raw for partiene) kontrolleres også at hvert sitat i «�
 import re, sys, yaml
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from kilder import K, REG, REG_TYPE, ANDEL
+from kilder import K, REG, REG_TYPE, ANDEL, FORKLARING
 
 rot = Path(__file__).resolve().parents[2]
 d = yaml.safe_load((rot / "content/budsjettavtalen.yml").read_text(encoding="utf-8"))
@@ -92,6 +92,10 @@ for i, s in enumerate(saker, 1):
     ut += [f"## {i}. {s['tittel']}", "",
            f"**Avtalen på sida:** {s['avtalen']}", "", f"Kilde: {k['avtale']}", "",
            f"**Regjeringen foreslo, på sida:** {s['regjeringen']}", "", f"Grunnlag: {k['reg']}", ""]
+    if (s.get("forklaring") or "").strip():
+        if s["tittel"] not in FORKLARING:
+            feil.append(f"{s['tittel']}: «Kort forklart» står på sida uten grunnlag i kilder.py")
+        ut += [f"**Kort forklart, på sida:** {s['forklaring'].strip()}", "", f"Grunnlag: {FORKLARING.get(s['tittel'], 'MANGLER')}", ""]
     krav = {c["parti"]: c for c in s.get("krav") or []}
     for p in PARTIER:
         if p in krav:

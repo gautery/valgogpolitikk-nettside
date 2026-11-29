@@ -3,7 +3,14 @@
 
 export type Utfall = "fikk det" | "fikk noe" | "fikk lite" | "fikk ikke" | "motsatt vei";
 export type Krav = { parti: string; krav: string; utfall: Utfall };
-export type AvtaleSak = { tittel: string; avtalen: string; regjeringen: string; krav: Krav[] };
+export type AvtaleSak = {
+  tittel: string;
+  /** Valgfri forklaring uten fagord. Vises øverst i kortet, rett under linja om hvem som fikk hva. */
+  forklaring?: string;
+  avtalen: string;
+  regjeringen: string;
+  krav: Krav[];
+};
 
 export const REKKEFOLGE = ["Sp", "SV", "Rødt"];
 export const KOLONNER = "grid grid-cols-[minmax(0,1fr)_repeat(3,38px)] items-center";

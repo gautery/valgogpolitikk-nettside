@@ -28,6 +28,11 @@ function Kort({ s }: { s: AvtaleSak }) {
         <Prikk ap={vinner(s).ap} />
         {vinner(s).tekst}
       </p>
+      {s.forklaring?.trim() && (
+        <p className="mt-3 text-[16.5px] leading-[1.5] text-black">
+          <strong className="font-semibold">Kort forklart:</strong> {s.forklaring.trim()}
+        </p>
+      )}
       <p className="mt-3 text-[16.5px] leading-[1.5] text-black">
         <strong className="font-semibold">Avtalen:</strong> {s.avtalen}
       </p>

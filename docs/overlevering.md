@@ -908,3 +908,12 @@ Gaute så at «Functions Storage» (10 GB på Hobby-planen, gjelder hele kontoen
 - Gaute ba om at seksjonen «Dette står også i avtalen» tas bort fra hovedsida om budsjettavtalen. `ogsaa` er fjernet fra
   `content/budsjettavtalen.yml` (innholdet ligger i git-historikken). Feltet finnes fortsatt i Pages CMS, og seksjonen
   kommer tilbake hvis han legger inn punkter der. MDG-sida har sin egen «MDGs spor i avtalen», som står.
+
+### «Kort forklart» på sakene (29. november 2026, kl. 13.30)
+
+- Nytt valgfritt felt `forklaring` per sak på budsjettavtalen (Pages CMS: «Kort forklart (valgfritt)»). Vises øverst i
+  kortet, rett under linja om hvem som fikk hva. Bare «Skatt på lønn» har tekst nå. Grunnlaget for regnestykket står i
+  `FORKLARING` i `kilder.py`, og `lag.py` gir feil hvis en sak har forklaring uten grunnlag.
+- «Det viktigste» er nå i hovedsak Gautes tekst (han skrev om titlene 13.08). Punktet «Endring i skattene for
+  lønnsmottakere» fikk ny tekst av Claude etter at han ba om en oppsummering uten fagord.
+- Regjeringens forslag hadde også 4,9 prosent høyere personfradrag. Forklaringen sammenligner bare det avtalen endrer.
