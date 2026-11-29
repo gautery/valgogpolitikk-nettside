@@ -78,10 +78,10 @@ def andel(tittel, parti, utfall):
     if faatt is None:
         return f" Andel: vurdering, ikke regnet i penger. {tekst}"
     pst = faatt / krevd * 100
-    etter_regel = "fikk det" if pst >= 79 else "fikk noe" if pst > 20 else "fikk lite"
+    etter_regel = "fikk det" if pst >= 75 else "fikk noe" if pst > 25 else "fikk lite" if pst > 5 else "fikk ikke"
     if utfall != etter_regel:
         feil.append(f"{tittel} / {parti}: {pst:.1f} prosent gir «{etter_regel}», men sida sier «{utfall}»")
-    return f" Andel: {pst:.0f} prosent. {tekst}"
+    return f" Andel: {pst:.1f} prosent. {tekst}" if pst < 1 else f" Andel: {pst:.0f} prosent. {tekst}"
 for s_ in saker:
     if s_["tittel"] in REG and s_["regjeringen"] != REG[s_["tittel"]][0]:
         feil.append(f"{s_['tittel']}: «Regjeringen foreslo» på sida er ikke lik teksten i kilder.py")
@@ -123,10 +123,10 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 
 ## Slik er utfallet satt
 
-- **Fikk det:** avtalen gir om lag fire femdeler eller mer av beløpet til samme formål, eller hele tiltaket.
-- **Fikk noe:** avtalen gir mer enn en femdel, men mindre enn fire femdeler.
-- **Fikk lite:** avtalen gir en femdel eller mindre.
-- **Fikk ikke:** avtalen har ingenting, bare en utredning, eller går motsatt vei av det partiet foreslo.
+- **Fikk det:** avtalen gir 75 prosent eller mer av beløpet til samme formål, eller hele tiltaket.
+- **Fikk noe:** mer enn 25 prosent, men mindre enn 75.
+- **Fikk lite:** mer enn 5 prosent, til og med 25.
+- **Fikk ikke:** 5 prosent eller mindre, ingenting, bare en utredning, eller motsatt vei av det partiet foreslo.
 
 Andelen er det avtalen gir til de formålene partiet krevde penger til, delt på summen partiet krevde. Avtalen
 teller ikke med mer enn partiet krevde til hvert formål. Regnestykket står etter «Andel:» på hver celle.

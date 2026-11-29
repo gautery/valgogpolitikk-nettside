@@ -304,9 +304,9 @@ content:
                   - name: utfall
                     label: Utfall
                     description: >-
-                      «fikk det» = om lag fire femdeler av beløpet eller mer, eller hele tiltaket. «fikk noe» = mellom en
-                      femdel og fire femdeler. «fikk lite» = en femdel eller mindre. «fikk ikke» = ingenting,
-                      bare en utredning, eller motsatt vei.
+                      «fikk det» = 75 prosent av beløpet eller mer, eller hele tiltaket. «fikk noe» = over 25
+                      prosent. «fikk lite» = over 5 prosent, til og med 25. «fikk ikke» = 5 prosent eller mindre,
+                      bare en utredning, eller motsatt vei. Andelen står i docs/kildetabell-budsjettavtalen.md.
                     type: select
                     options:
                       values: [fikk det, fikk noe, fikk lite, fikk ikke]
@@ -362,9 +362,9 @@ content:
               - name: merke
                 label: Merke
                 description: >-
-                  «ligger i avtalen» = om lag fire femdeler av beløpet eller mer, eller hele tiltaket. «delvis» = mellom
-                  en femdel og fire femdeler. «liten grad» = en femdel eller mindre. «ikke i avtalen» =
-                  ingenting, eller bare en utredning. «motsatt vei» = avtalen gjør det motsatte.
+                  «ligger i avtalen» = 75 prosent av beløpet eller mer, eller hele tiltaket. «delvis» = over 25
+                  prosent. «liten grad» = over 5 prosent, til og med 25. «ikke i avtalen» = 5 prosent eller
+                  mindre, eller bare en utredning. «motsatt vei» = avtalen gjør det motsatte.
                 type: select
                 options:
                   values: [ligger i avtalen, delvis, liten grad, ikke i avtalen, motsatt vei]

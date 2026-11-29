@@ -187,7 +187,7 @@ K["Folkehøgskole"] = dict(
   avtale="F: KD 2410 50 «Folkehøgskoler: 40 % omgjøring for folkehøgskoleelever», 98,1.")
 
 # tema: (i avtalen, MDG foreslo, regnestykke). Beløp i mill. kroner. lag_mdg.py regner ut prosenten og kontrollerer
-# merket: om lag 80 prosent eller mer = ligger i avtalen, over 20 = delvis, 20 eller mindre = liten grad.
+# merket: 75 prosent eller mer = ligger i avtalen, over 25 = delvis, over 5 = liten grad, ellers ikke i avtalen.
 # (None, None, begrunnelse) = forslaget kan ikke måles i penger, og merket er en vurdering.
 ANDEL = {
 "Oljeleting": (None, None, "MDG foreslo stans i leting i Arktis, ingen nye tillatelser, ingen nye utbygginger og en plan for utfasing. Avtalen har en midlertidig sperre for to områder, i tråd med rammene i forvaltningsplanene."),
@@ -195,7 +195,7 @@ ANDEL = {
 "Enova: industri og tungtransport": (1850, 2750, "1 100 + 750, mot 2 000 + 750."),
 "Avgifter på lastebiler og varebiler": (150, 2190, "105 + 45, mot 565 + 1 625. Engangsavgift for lastebiler skal foreslås i budsjettet for 2028."),
 "Toll på klær": (675, 975, "675 av 675 + 300."),
-"Skogvern": (300, 1500, "300 av 1 500. Nøyaktig en femdel."),
+"Skogvern": (300, 1500, "300 av 1 500."),
 "Naturrestaurering": (201, 570, "80 + 70 + 50 + 1, mot 570."),
 "Klima- og naturtiltak i kommunene": (50, 800, "50 av 500 + 300. Mot nettobeløpet 667: 7 prosent."),
 "Fjordene og Oslofjorden": (125, 1125, "25 + 50 + 50, mot 1 000 + 75 + 50."),
@@ -210,7 +210,7 @@ ANDEL = {
 "Bolig": (451, 2504, "251 (låneramme) + 200 (utleieboliger), mot 1 000 + 500 + 200 + 804. Med 100 til utleieboliger, som i avtaleteksten: 14 prosent."),
 "Posten på døra": (200, 250, "200 av 250."),
 "Rettshjelp og rettferdsvederlag": (60, 185, "40 + 20, mot 65 + 20 + 100."),
-"Erstatning til oljepionerene og Kielland-ofrene": (None, None, "2 av 2,8 mill. kroner til Kielland-nettverket. Ingenting til erstatning, som er hovedforslaget og står uten beløp hos MDG."),
+"Erstatning til oljepionerene og Kielland-ofrene": (None, None, "2 av 2,8 mill. kroner til Kielland-nettverket. Ingenting til erstatning, som er hovedforslaget og står uten beløp hos MDG. Satt likt som Rødt på hovedsida, der det samme er 0,1 prosent."),
 "Bistand": (250, 6600, "250 i nysalderingen for 2026, mot 6 600."),
 "Sykepenger for ansatte i VTA": (None, None, "Hele tiltaket er med."),
 }

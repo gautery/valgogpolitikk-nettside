@@ -4,7 +4,7 @@ Denne fila viser hvilken linje i dokumentene hver sak på MDG-sida bygger på. D
 `scripts/kildetabell/lag_mdg.py` fra `content/budsjettavtalen-mdg.yml` (teksten på sida) og
 `scripts/kildetabell/kilder_mdg.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** 42. Ligger i avtalen: 3. Ligger delvis: 9. Ligger i liten grad: 11. Ligger ikke: 17. Avtalen går motsatt vei: 2.
+- **Saker:** 42. Ligger i avtalen: 3. Ligger delvis: 9. Ligger i liten grad: 8. Ligger ikke: 20. Avtalen går motsatt vei: 2.
 - **Sitater i «…»:** 186 av 186 funnet ordrett i dokumentene ved siste kjøring.
 - **Småposter:** 25 poster kontrollert med samme beløp i begge dokumentene.
 - Beløp i MDGs budsjett står i tusen kroner. Beløp fra forlikstabellen (F) står i mill. kroner. A er avtaleteksten.
@@ -16,10 +16,10 @@ Denne fila viser hvilken linje i dokumentene hver sak på MDG-sida bygger på. D
 
 ## Slik er merket satt
 
-- **Ligger i avtalen:** avtalen har om lag fire femdeler av beløpet eller mer til samme formål, eller hele tiltaket.
-- **Ligger delvis i avtalen:** mer enn en femdel, men mindre enn fire femdeler.
-- **Ligger i liten grad i avtalen:** en femdel eller mindre.
-- **Ligger ikke i avtalen:** avtalen har ingenting, eller bare en utredning.
+- **Ligger i avtalen:** avtalen har 75 prosent eller mer av beløpet til samme formål, eller hele tiltaket.
+- **Ligger delvis i avtalen:** mer enn 25 prosent, men mindre enn 75.
+- **Ligger i liten grad i avtalen:** mer enn 5 prosent, til og med 25.
+- **Ligger ikke i avtalen:** 5 prosent eller mindre, ingenting, eller bare en utredning.
 - **Avtalen går motsatt vei:** avtalen gjør det motsatte av det MDG foreslo.
 
 Andelen er det avtalen har til formålene MDG foreslo penger til, delt på summen MDG foreslo. Avtalen teller ikke med mer
@@ -78,7 +78,7 @@ Kilde: A punkt 36: «skal det ikke åpnes for petroleumsvirksomhet langs iskants
 
 ## 4. Skatt og avgift på oljenæringen
 
-**Merke:** Ligger i liten grad i avtalen
+**Merke:** Ligger ikke i avtalen
 
 **Andel:** 0.1 prosent. 200 i høyere CO2-avgift, mot 170 000 + 4 450 + 5 550. Av CO2-avgiften alene: 4 prosent.
 
@@ -234,7 +234,7 @@ Kilde: Ingen linje om flyavgifter i F eller A.
 
 **Merke:** Ligger i liten grad i avtalen
 
-**Andel:** 20 prosent. 300 av 1 500. Nøyaktig en femdel.
+**Andel:** 20 prosent. 300 av 1 500.
 
 **MDG ville, på sida:** 1,5 mrd. kroner til frivillig skogvern.
 
@@ -568,9 +568,9 @@ Kilde: F: JD 470 72 «Spesielle rettshjelpstiltak», 40. JD 471 73 «Stortingets
 
 ## 39. Erstatning til oljepionerene og Kielland-ofrene
 
-**Merke:** Ligger i liten grad i avtalen
+**Merke:** Ligger ikke i avtalen
 
-**Andel:** vurdering, ikke regnet i penger. 2 av 2,8 mill. kroner til Kielland-nettverket. Ingenting til erstatning, som er hovedforslaget og står uten beløp hos MDG.
+**Andel:** vurdering, ikke regnet i penger. 2 av 2,8 mill. kroner til Kielland-nettverket. Ingenting til erstatning, som er hovedforslaget og står uten beløp hos MDG. Satt likt som Rødt på hovedsida, der det samme er 0,1 prosent.
 
 **MDG ville, på sida:** Bedre kompensasjon til oljepionerene, 65 G til overlevende og etterlatte etter Kielland-ulykken, og 2,8 mill. kroner til Kielland-nettverket.
 
@@ -582,7 +582,7 @@ Kilde: F: ED 1800 73 «Tilskudd til Kielland-nettverket», 2. Ingen linje om ers
 
 ## 40. Bistand
 
-**Merke:** Ligger i liten grad i avtalen
+**Merke:** Ligger ikke i avtalen
 
 **Andel:** 4 prosent. 250 i nysalderingen for 2026, mot 6 600.
 

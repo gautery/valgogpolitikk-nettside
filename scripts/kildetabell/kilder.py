@@ -291,7 +291,7 @@ for _t, (_tekst, _typ, _g) in REG.items():
 
 # ---- Andel av kravet som ligger i avtalen (29.11.2026) ----
 # (tema, parti): (fått, krevd, regnestykke). Beløp i mill. kroner. lag.py regner ut prosenten og kontrollerer
-# at utfallet følger regelen: 80 prosent eller mer = fikk det, over 20 = fikk noe, 20 eller mindre = fikk lite.
+# at utfallet følger regelen: 75 prosent eller mer = fikk det, over 25 = fikk noe, over 5 = fikk lite, ellers fikk ikke.
 # (None, None, begrunnelse) = kravet kan ikke måles i penger, og utfallet er en vurdering.
 ANDEL = {
 ("Tannlege", "Rødt"): (1925, 3400, "1 925 til rabatt for dem over 75 år, mot 3 000 til egenandelstak og 400 til tannregulering. Samme formål, annen innretning."),
@@ -299,7 +299,7 @@ ANDEL = {
 ("Barnehagepris", "SV"): (200, 600, "200 av 600 kroner i måneden. Regnet i penger: 242 av 1 078, som er 22 prosent."),
 ("Ansatte i barnehagene", "SV"): (500, 1500, "500 av 1 500."),
 ("Ansatte i barnehagene", "Rødt"): (500, 800, "500 av 800."),
-("SFO", "SV"): (328.3, 1572, "328,3 til gratis halvdagsplass, mot 1 072 til gratis plass og 500 til bemanning. Like over grensa."),
+("SFO", "SV"): (328.3, 1572, "328,3 til gratis halvdagsplass, mot 1 072 til gratis plass og 500 til bemanning."),
 ("Kommunene", "Sp"): (2262.1, 4374.7, "1 700 + 300 + 152,7 + 109,4 = 2 262,1. Krevd: 3 003,5 i nye frie midler (3 793,5 minus 790 som flyttes) + 1 000 + 152,7 + 218,5."),
 ("Kommunene", "SV"): (2152.7, 4652.7, "1 700 + 300 + 152,7, mot 4 000 + 500 + 152,7."),
 ("Kommunene", "Rødt"): (2262.1, 6468, "1 700 + 300 + 152,7 + 109,4, mot 4 096 + 1 000 + 1 000 + 153 + 219."),
@@ -311,7 +311,7 @@ ANDEL = {
 ("Skatt på lønn", "Sp"): (None, None, "Trygdeavgiften: avtalen gir 2 470, Sp foreslo 1 232,5. Personfradraget: 975 av 4 900 kroner. Skatt på høye inntekter: 300 av 4 652."),
 ("Skatt på lønn", "SV"): (None, None, "SV foreslo å fjerne trinn 1, flytte trinn 2 og øke trinn 4 og 5. Avtalen øker trinn 4 og 5 med 0,1 prosentenhet (300). Resten av SVs opplegg er ikke med, og SV hadde ingen linje om trygdeavgift eller personfradrag."),
 ("Skatt på lønn", "Rødt"): (None, None, "Personfradraget: 975 av 3 000 kroner. Trinn 4 og 5 øker med 0,1 prosentenhet (300), mot 8 618 i Rødts trinnskatt. Trinn 1 fjernes ikke."),
-("Bensin og diesel", "Sp"): (1850, 8195, "1 850 i lavere dieselavgift, mot 1 235 + 1 900 i veibruksavgift og 2 460 + 2 600 i CO2-avgift. Like over grensa."),
+("Bensin og diesel", "Sp"): (1850, 8195, "1 850 i lavere dieselavgift, mot 1 235 + 1 900 i veibruksavgift og 2 460 + 2 600 i CO2-avgift. Av veibruksavgiften alene: 59 prosent. Gaute har bestemt at dette er én sak."),
 ("Bensin og diesel", "Rødt"): (1850, 4760, "1 850, mot 1 300 + 3 460."),
 ("Toll på klær", "Sp"): (675, 1075, "675 av 675 + 400."),
 ("Toll på klær", "SV"): (675, 1175, "675 av 1 175."),
@@ -322,7 +322,7 @@ ANDEL = {
 ("Hurtigbåt", "Sp"): (125, 250, "125 av 250."),
 ("Bredbånd og nærbutikker", "Sp"): (100, 260, "50 + 50, mot 200 + 60."),
 ("Politi", "Sp"): (50, 200, "50 av 200."),
-("Egenandeler på helse", "Rødt"): (423, 1733, "233 (uføre) + 190 (frys av egenandeler), mot 233 + 1 500. Uten frysen: 13 prosent, som ville gitt «fikk lite»."),
+("Egenandeler på helse", "Rødt"): (423, 1733, "233 (uføre) + 190 (frys av egenandeler), mot 233 + 1 500. Uten frysen: 13 prosent."),
 ("Rettshjelp og rettferdsvederlag", "SV"): (60, 167, "20 + 40, mot 20 + 47 + 100."),
 ("Bistand", "SV"): (250, 4521, "250 i nysalderingen for 2026, mot 4 521 i SVs ramme for 2027."),
 ("Bistand", "Rødt"): (250, 3938, "250 i nysalderingen for 2026, mot 3 938."),

@@ -69,7 +69,7 @@ def andel(s):
     if faatt is None:
         return f"**Andel:** vurdering, ikke regnet i penger. {tekst}"
     pst = faatt / krevd * 100
-    etter_regel = "ligger i avtalen" if pst >= 79 else "delvis" if pst > 20 else "liten grad"
+    etter_regel = "ligger i avtalen" if pst >= 75 else "delvis" if pst > 25 else "liten grad" if pst > 5 else "ikke i avtalen"
     if s.get("merke") != etter_regel:
         feil.append(f"{s['tittel']}: {pst:.1f} prosent gir «{etter_regel}», men sida sier «{s.get('merke')}»")
     return f"**Andel:** {pst:.1f} prosent. {tekst}" if pst < 1 else f"**Andel:** {pst:.0f} prosent. {tekst}"
@@ -109,10 +109,10 @@ Denne fila viser hvilken linje i dokumentene hver sak på MDG-sida bygger på. D
 
 ## Slik er merket satt
 
-- **Ligger i avtalen:** avtalen har om lag fire femdeler av beløpet eller mer til samme formål, eller hele tiltaket.
-- **Ligger delvis i avtalen:** mer enn en femdel, men mindre enn fire femdeler.
-- **Ligger i liten grad i avtalen:** en femdel eller mindre.
-- **Ligger ikke i avtalen:** avtalen har ingenting, eller bare en utredning.
+- **Ligger i avtalen:** avtalen har 75 prosent eller mer av beløpet til samme formål, eller hele tiltaket.
+- **Ligger delvis i avtalen:** mer enn 25 prosent, men mindre enn 75.
+- **Ligger i liten grad i avtalen:** mer enn 5 prosent, til og med 25.
+- **Ligger ikke i avtalen:** 5 prosent eller mindre, ingenting, eller bare en utredning.
 - **Avtalen går motsatt vei:** avtalen gjør det motsatte av det MDG foreslo.
 
 Andelen er det avtalen har til formålene MDG foreslo penger til, delt på summen MDG foreslo. Avtalen teller ikke med mer\nenn MDG foreslo til hvert formål. Skriptet gir feil hvis merket ikke følger regelen. Der det står «vurdering», er merket\nsatt på skjønn.

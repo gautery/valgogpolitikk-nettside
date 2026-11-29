@@ -803,3 +803,16 @@ Gaute ville ha en egen kategori for dem som bare fikk en liten del («fikk smule
   Studiestøtte / Folkehøgskole). 42 saker: 3 / 9 / 11 / 17 / 2.
 - **Ikke gjort:** metodeteksten på hovedsida er Gautes og er ikke endret. Han har fått et forslag til setning.
   Rader der partiene bare fikk lite, er ikke rosa («Ap fikk viljen sin»). Gaute er spurt om de bør være det.
+
+### Grensene endret til 5, 25 og 75 prosent (29. november 2026, kl. 11.30)
+
+Gaute bestemte nye grenser, og de erstatter grensene i avsnittet over:
+- **75 prosent eller mer = fikk det. Over 25 = fikk noe. Over 5, til og med 25 = fikk lite. 5 eller mindre = fikk ikke.**
+  Samme grenser på MDG-sida. Skriptene håndhever dem.
+- **Hovedsida nå:** 22 fikk det, 27 fikk noe, 9 fikk lite, 36 fikk ikke. Nye «fikk lite»: SV SFO, Sp bensin og diesel,
+  Rødt egenandeler, Sp politi, Rødt Enova. Rødt på oljepionerene/Kielland er tilbake på «fikk ikke» (0,1 prosent).
+- **Bensin og diesel skal være ÉN sak.** Gaute sa nei til å dele den i veibruksavgift og CO2-avgift, selv om Sp da
+  blir «fikk lite» (23 prosent av 8,2 mrd.).
+- **MDG-sida nå:** 3 / 9 / 8 / 20 / 2. Skatt på oljenæringen, bistand og Kielland er «ikke i avtalen».
+- Fortsatt åpent: metodeteksten på hovedsida (Gautes) forklarer ikke merkene, og om rader der ingen fikk mer enn
+  «lite» skal være rosa.
