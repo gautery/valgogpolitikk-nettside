@@ -622,7 +622,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
           lenke={kloss.lenke}
           lenkeTil={kloss.lenkeTil}
         >
-          <NewsletterForm />
+          <NewsletterForm tittel={kloss.nyhetsbrevTittel?.trim() || undefined} tekst={kloss.nyhetsbrevTekst?.trim() || undefined} />
         </Komponent>
       );
     }

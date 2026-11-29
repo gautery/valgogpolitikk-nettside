@@ -91,9 +91,8 @@ seksjoner:
   - type: tekst
     overskrift: Kildene
     tekst: |+
-      - Ruben Mathisen (2023): «Taxing the 1 per cent: Public Opinion vs Public Policy». *British Journal of Political Science*. [doi.org/10.1017/S000712342300039X](https://doi.org/10.1017/S000712342300039X). Åpen tilgang.
+      - Ruben Mathisen (2023): «Taxing the 1 per cent: Public Opinion vs Public Policy». *British Journal of Political Science*. [doi.org/10.1017/S000712342300039X](https://doi.org/10.1017/S000712342300039X).
       - Replikasjonsdata: Harvard Dataverse, [doi.org/10.7910/DVN/UUQKHQ](https://doi.org/10.7910/DVN/UUQKHQ). Norsk medborgerpanel, runde 19 (2020).
-      - Tallene for partiene er vår egen beregning fra replikasjonsdataene, vektet slik Mathisen gjør. Snittet for alle svarene gir de samme tallene som tabell 2 i artikkelen. Partiet er det folk ville stemt på hvis det var valg i morgen (2020). KrF (36 svar) og Venstre (55 svar) har få svar, så tallene deres er usikre.
 
     bakgrunn: hvit
   - type: tekst

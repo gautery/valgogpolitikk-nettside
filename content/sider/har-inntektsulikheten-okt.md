@@ -114,12 +114,10 @@ seksjoner:
   - type: tekst
     overskrift: Kildene
     tekst: |+
-      - Rolf Aaberge, Anthony B. Atkinson og Jørgen Modalsli (2020): «Estimating long-run income inequality from mixed tabular data: Empirical evidence from Norway, 1875–2017». SSB Discussion Papers 928. [ssb.no](https://www.ssb.no/en/forskning/discussion-papers/estimating-long-run-income-inequality-from-mixed-tabular-data-empirical-evidence-from-norway-1875-2017). Tallene for 1882, 1939, 1953, 1980 og 2017 står i kapittel 4.1. Tallene for 1920, 1990 og 1995 er lest av figur A10 og er omtrentlige. For 1920 er det snittet av forskernes øvre og nedre anslag, som er rundt 14 og 11 prosent.
-      - Rolf Aaberge, Jørgen Heibø Modalsli og Ola Lotherington Vestad (2020): «Ulikheten – betydelig større enn statistikken viser». SSB analyse 2020/13. [ssb.no](https://www.ssb.no/inntekt-og-forbruk/artikler-og-publikasjoner/ulikheten-betydelig-storre-enn-statistikken-viser). Tallene for 2001–2018 er fra figur 3. De gjelder markedsinntekt for personer over 25 år, medregnet eiernes andel av overskuddet i selskapene.
-      - Ola Lotherington Vestad (2024): «Utviklingen i inntektsulikhet i perioden 2016–2022». SSB Rapporter 2024/32. [ssb.no](https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/artikler/utviklingen-i-inntektsulikhet-i-perioden-20162022). Den fortsetter tallserien fra SSB analyse 2020/13 med samme inntektsmål. Tallene for 2019–2022 er lest av figur 3.2 og avrundet.
-      - Den lange grafen: Tallene for 1875–2000 er lest av figur A10 i SSB Discussion Papers 928, som snittet av forskernes øvre og nedre anslag. De er derfor omtrentlige.
-      - Marius Ring, David Seim og Gabriel Zucman (2026), [NBER Working Paper 35534](https://www.nber.org/papers/w35534), finner omtrent samme utvikling med en annen metode: fra rundt 11 prosent i 2002 til rundt 20 prosent i 2020.
-      - Kildene måler inntekt på ulik måte. Tallene til og med 2000 er uten overskudd som blir stående i selskapene, og tallene fra 2001 er med. De kan derfor ikke sammenlignes direkte.
+      - Rolf Aaberge, Anthony B. Atkinson og Jørgen Modalsli (2020): «Estimating long-run income inequality from mixed tabular data: Empirical evidence from Norway, 1875–2017». SSB Discussion Papers 928. [ssb.no](https://www.ssb.no/en/forskning/discussion-papers/estimating-long-run-income-inequality-from-mixed-tabular-data-empirical-evidence-from-norway-1875-2017).
+      - Rolf Aaberge, Jørgen Heibø Modalsli og Ola Lotherington Vestad (2020): «Ulikheten – betydelig større enn statistikken viser». SSB analyse 2020/13. [ssb.no](https://www.ssb.no/inntekt-og-forbruk/artikler-og-publikasjoner/ulikheten-betydelig-storre-enn-statistikken-viser).
+      - Ola Lotherington Vestad (2024): «Utviklingen i inntektsulikhet i perioden 2016–2022». SSB Rapporter 2024/32. [ssb.no](https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/artikler/utviklingen-i-inntektsulikhet-i-perioden-20162022).
+      - Marius Ring, David Seim og Gabriel Zucman (2026): «Personal Holding Companies, Tax Progressivity, and Inequality». NBER Working Paper 35534. [nber.org/papers/w35534](https://www.nber.org/papers/w35534).
 
     bakgrunn: hvit
   - type: tekst

@@ -144,6 +144,9 @@ export type FeiringKloss = {
   knappLenke?: string;
   lenke?: string;
   lenkeTil?: string;
+  /** Overskrift og tekst over påmeldingen til nyhetsbrevet. Tomt gir standardteksten. */
+  nyhetsbrevTittel?: string;
+  nyhetsbrevTekst?: string;
   /** Valgfri quiz som vises før feiringen. Alle påstandene skal være feil. */
   quiz?: FeiringQuiz;
 };

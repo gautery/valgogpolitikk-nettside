@@ -82,7 +82,7 @@ seksjoner:
   - type: tekst
     overskrift: Kildene
     tekst: |+
-      - Rolf Aaberge, Jørgen Modalsli og Edda Solbakken (2025): «Measuring long-run wealth inequality: Empirical results for Norway 1912–2019». SSB Discussion Papers 1028. [ssb.no](https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/artikler/maling-av-langsiktig-ulikskap-i-formue-empiriske-resultat-fra-noreg-1912-2019). Tallene for 1912, 1969 og 2019 står i tabellen over de fire fasene. Tallet for 1938 står i teksten. Studien er et arbeidsnotat, og er ikke publisert i et tidsskrift ennå.
+      - Rolf Aaberge, Jørgen Modalsli og Edda Solbakken (2025): «Measuring long-run wealth inequality: Empirical results for Norway 1912–2019». SSB Discussion Papers 1028. [ssb.no](https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/artikler/maling-av-langsiktig-ulikskap-i-formue-empiriske-resultat-fra-noreg-1912-2019).
 
     bakgrunn: lys
   - type: tekst

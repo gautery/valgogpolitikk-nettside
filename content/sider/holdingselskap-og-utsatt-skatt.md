@@ -60,9 +60,9 @@ seksjoner:
   - type: tekst
     overskrift: "Kildene"
     tekst: |-
-      - Marius Ring, David Seim og Gabriel Zucman (2026): «Personal Holding Companies, Tax Progressivity, and Inequality». NBER Working Paper 35534. [nber.org/papers/w35534](https://www.nber.org/papers/w35534). Tallene for Norge er lest av figur 5b og 5d og avrundet.
-      - Skatteetaten: [Aksjer i næring – selskapets aksjer](https://www.skatteetaten.no/bedrift-og-organisasjon/skatt/skattemelding-naringsdrivende/fradrag/aksjer/aksjer-i-naring-selskapets-aksjer/). 3 prosent av utbyttet regnes som inntekt og skattlegges med 22 prosent. Det gir 0,66 prosent. Eier selskapet 90 prosent eller mer, er utbyttet helt skattefritt.
-      - Regelen står i skatteloven § 2-38, og kalles fritaksmetoden.
+      - Marius Ring, David Seim og Gabriel Zucman (2026): «Personal Holding Companies, Tax Progressivity, and Inequality». NBER Working Paper 35534. [nber.org/papers/w35534](https://www.nber.org/papers/w35534).
+      - Skatteetaten: [Aksjer i næring – selskapets aksjer](https://www.skatteetaten.no/bedrift-og-organisasjon/skatt/skattemelding-naringsdrivende/fradrag/aksjer/aksjer-i-naring-selskapets-aksjer/).
+      - Skatteloven § 2-38 (fritaksmetoden).
   - type: tekst
     overskrift: Videre i serien
     bakgrunn: lys

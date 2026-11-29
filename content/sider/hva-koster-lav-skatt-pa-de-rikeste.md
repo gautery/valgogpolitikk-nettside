@@ -67,16 +67,16 @@ seksjoner:
 
 
       Gi meg gjerne tilbakemelding på om du syns noe var uklart, eller om det er
-      noe du vil lære mer om. Hvis du vil kan du gå videre til påbygging, men
-      jeg anbefaler alle å trykke på at de er ferdige med kurset :)
+      noe du vil lære mer om. Jeg anbefaler alle å trykke på at de er ferdige
+      med kurset :)
     knapp: Fullfør grunnkurset
     knappLenke: /grunnkurset-fullfort
     bakgrunn: lys
   - type: tekst
     overskrift: Kildene
     tekst: |+
-      - Marius Ring, David Seim og Gabriel Zucman (2026): «Personal Holding Companies, Tax Progressivity, and Inequality». NBER Working Paper 35534. [nber.org/papers/w35534](https://www.nber.org/papers/w35534). Regnestykket står i kapittel 5.1, under «Mechanical revenue losses». Tallet 7,6 prosent står i figur 5f, og 4 prosent i figur A14.
-      - Finansdepartementet: Meld. St. 3 (2025–2026), Statsrekneskapen 2025. [regjeringen.no](https://www.regjeringen.no/no/dokumenter/meld.-st.-3-20252026/id3157098/?ch=1). Skatter og avgifter fra Fastlands-Norge: 1 416,4 milliarder kroner.
+      - Marius Ring, David Seim og Gabriel Zucman (2026): «Personal Holding Companies, Tax Progressivity, and Inequality». NBER Working Paper 35534. [nber.org/papers/w35534](https://www.nber.org/papers/w35534).
+      - Finansdepartementet: Meld. St. 3 (2025–2026), Statsrekneskapen 2025. [regjeringen.no](https://www.regjeringen.no/no/dokumenter/meld.-st.-3-20252026/id3157098/?ch=1).
 
     bakgrunn: hvit
   - type: tekst

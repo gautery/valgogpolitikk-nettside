@@ -1259,6 +1259,14 @@ components:
           - name: lenkeTil
             label: Hvor lenken går
             type: string
+          - name: nyhetsbrevTittel
+            label: Overskrift over påmeldingen til nyhetsbrevet
+            description: Tomt gir «Nyhetsbrev».
+            type: string
+          - name: nyhetsbrevTekst
+            label: Tekst over påmeldingen til nyhetsbrevet
+            description: Tomt gir «Få nye analyser rett i innboksen.»
+            type: text
           - name: quiz
             label: Quiz før feiringen
             description: Valgfri. Alle påstandene skal være feil. Uten påstander vises feiringen med en gang.

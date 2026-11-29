@@ -61,12 +61,11 @@ seksjoner:
   - type: tekst
     overskrift: Kildene
     tekst: |+
-      - **Norge og Sverige:** Marius Ring, David Seim og Gabriel Zucman (2026): «Personal Holding Companies, Tax Progressivity, and Inequality». NBER Working Paper 35534. [nber.org/papers/w35534](https://www.nber.org/papers/w35534). Tallene for Norge er lest av figur 5. Tallene for Sverige er lest av samme figur.
-      - **USA:** Akcan Balkir, Emmanuel Saez, Danny Yagan og Gabriel Zucman (2025): «How Much Tax Do US Billionaires Pay?». NBER Working Paper 34170. [nber.org/papers/w34170](https://www.nber.org/papers/w34170). USA-studien rangerer etter formue, ikke inntekt.
-      - **Frankrike:** Laurent Bach, Antoine Bozio, Arthur Guillouzouic og Clément Malgouyres (2025): «Do Billionaires Pay Taxes?». [rfberlin.com](https://www.rfberlin.com/wp-content/uploads/2025/09/25070.pdf). Tallene gjelder 2016. Studien teller bare selskaper der eieren har minst 10 prosent.
-      - **Nederland:** Arjan Bruil mfl. (2022): «Inequality and Redistribution in the Netherlands». CPB Discussion Paper 436. [cpb.nl](https://www.cpb.nl/sites/default/files/omnidownload/CPB-Discussion-Paper-436-Inequality-and-Redistribution-in-the-Netherlands.pdf). Tallene gjelder 2016.
-      - Studiene bruker ikke helt samme år, grupper og metode. De viser det samme mønsteret, men tallene kan ikke rangeres på desimalen.
-      - Gabriel Zucman har samlet seks land i én figur i et foredrag ved London School of Economics i mai 2026: [lysbildene](https://gabriel-zucman.eu/files/Zucman2026SlidesLSE.pdf).
+      - **Norge og Sverige:** Marius Ring, David Seim og Gabriel Zucman (2026): «Personal Holding Companies, Tax Progressivity, and Inequality». NBER Working Paper 35534. [nber.org/papers/w35534](https://www.nber.org/papers/w35534).
+      - **USA:** Akcan Balkir, Emmanuel Saez, Danny Yagan og Gabriel Zucman (2025): «How Much Tax Do US Billionaires Pay?». NBER Working Paper 34170. [nber.org/papers/w34170](https://www.nber.org/papers/w34170).
+      - **Frankrike:** Laurent Bach, Antoine Bozio, Arthur Guillouzouic og Clément Malgouyres (2025): «Do Billionaires Pay Taxes?». [rfberlin.com](https://www.rfberlin.com/wp-content/uploads/2025/09/25070.pdf).
+      - **Nederland:** Arjan Bruil mfl. (2022): «Inequality and Redistribution in the Netherlands». CPB Discussion Paper 436. [cpb.nl](https://www.cpb.nl/sites/default/files/omnidownload/CPB-Discussion-Paper-436-Inequality-and-Redistribution-in-the-Netherlands.pdf).
+      - Gabriel Zucman (2026): foredrag ved London School of Economics, mai 2026. [Lysbildene](https://gabriel-zucman.eu/files/Zucman2026SlidesLSE.pdf).
 
     bakgrunn: hvit
   - type: tekst

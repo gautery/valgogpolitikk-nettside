@@ -89,10 +89,8 @@ seksjoner:
   - type: tekst
     overskrift: Kildene
     tekst: |+
-      - Marius Ring, David Seim og Gabriel Zucman (2026): «Personal Holding Companies, Tax Progressivity, and Inequality». NBER Working Paper 35534. [nber.org/papers/w35534](https://www.nber.org/papers/w35534). Tallene gjelder snittet for 2018–2020.
-      - Studien oppgir ikke tallene i tabell. Tallene her er lest av figur 5a i studien, og er avrundet. Gruppene er rangert etter inntekt, og hver gruppe er uten dem som ligger høyere. De 10 prosentene med lavest inntekt er ikke med i figuren.
-      - Overskudd i statseide selskaper, i praksis Equinor, er holdt utenfor inntekten i studien.
-      - Ruben Mathisen (2023): «Taxing the 1 per cent: Public Opinion vs Public Policy». *British Journal of Political Science*, tabell 2. [doi.org/10.1017/S000712342300039X](https://doi.org/10.1017/S000712342300039X). Mathisens tall for faktisk skatt bygger på tall fra SSB og er regnet på en annen måte enn hos Ring, Seim og Zucman. De to tallsettene kan derfor ikke sammenlignes direkte.
+      - Marius Ring, David Seim og Gabriel Zucman (2026): «Personal Holding Companies, Tax Progressivity, and Inequality». NBER Working Paper 35534. [nber.org/papers/w35534](https://www.nber.org/papers/w35534).
+      - Ruben Mathisen (2023): «Taxing the 1 per cent: Public Opinion vs Public Policy». *British Journal of Political Science*, tabell 2. [doi.org/10.1017/S000712342300039X](https://doi.org/10.1017/S000712342300039X).
 
     bakgrunn: hvit
   - type: tekst

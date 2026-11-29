@@ -838,3 +838,18 @@ Gaute ville skille mellom «fikk ikke» og tilfeller der avtalen gjør det motsa
 - **Står igjen før lansering:** «Til deg, Gaute»-notatet i `skatt-etter-inntekt-i-norge.md` (linje 97), setningen om
   diesel i kommentaren, Om-sida (tomme overskrifter og Claudes skrivehjelp-punkter må bort), «Karuseller» i menyen
   (ingen karuseller er godkjent), eksempelinnleggene under /analyser, og Beehiiv-nøklene i Vercel.
+
+### Kurset ryddet for første publisering (29. november 2026, kl. 12.10)
+
+Gaute ba om dette:
+- **Kildelistene i leksjonene har bare kildene.** Kommentarene er slettet (hvilken figur tallet er lest av, at tall er
+  avrundet, at serier ikke kan sammenlignes, at partitallene er egen beregning). Gaute sa uttrykkelig nei til en egen
+  «Om tallene»-linje «enn så lenge». IKKE legg kommentarene inn igjen uten at han ber om det. De ligger i git-historikken
+  (commiten før denne) hvis han vil ha dem tilbake.
+- **Påbyggingen er tatt ut av kurset:** avsnittet og de to lenkene på kurssida, knappen «Start påbyggingen» på feiringen
+  og setningen i leksjon 8. De to påbyggingsleksjonene (`holdingselskap-og-utsatt-skatt`, `privat-forbruk-i-selskaper`)
+  ligger igjen som utkast uten lenker. `privat-forbruk-i-selskaper` har plassholdere i stedet for kilder.
+- **Feiringen:** teksten over påmeldingen til nyhetsbrevet er nå et felt i Pages CMS (Feiring → «Tekst over
+  påmeldingen til nyhetsbrevet»). Gautes tekst: «Valg og politikk jobber med påbyggingskurs om hvordan de rike unngår
+  skatt. Meld deg opp for å få beskjed når det kommer.» (kommaet hans er gjort om til punktum).
+- «Til deg, Gaute»-notatet i leksjon 6 slettet Gaute selv.

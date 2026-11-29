@@ -1,8 +1,8 @@
 ---
 tittel: Grunnkurs i ulikhet
 beskrivelse: "Et kort grunnkurs i ulikhet i Norge: hvordan inntekt og formue er
-  fordelt, hva folk vil, hvor mye skatt de rikeste betaler, og hvorfor. Åtte
-  korte sider med kilder, og en påbygging."
+  fordelt, hva folk vil, hvor mye skatt de rikeste betaler, og hva det koster. Åtte
+  korte sider med kilder."
 utkast: true
 seksjoner:
   - type: toppfelt
@@ -60,22 +60,6 @@ seksjoner:
 
       8. [Hva koster det at de rikeste betaler
       mindre?](/hva-koster-lav-skatt-pa-de-rikeste)
-
-
-      **Påbygging: Hvorfor betaler de rikeste så lav andel skatt?**
-
-
-      Jeg har kalt denne en påbygging fordi jeg mener at noe av dette er litt
-      mer krevende materiell, særlig det som går på bruk av holdingselskaper.
-      Men gi det en sjanse om du vil lære grunnene til at de rikeste slipper
-      unna med å betale lavere skatt på sine inntekter enn lønnsmottakere gjør.
-
-
-      1. [Hvordan slipper de rikeste unna skatt med
-      holdingselskaper?](/holdingselskap-og-utsatt-skatt)
-
-      2. [Hvor vanlig er det at selskapet betaler eierens private
-      forbruk?](/privat-forbruk-i-selskaper)
 
     bakgrunn: hvit
   - type: tekst

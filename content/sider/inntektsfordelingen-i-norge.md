@@ -82,9 +82,9 @@ seksjoner:
   - type: tekst
     overskrift: Kildene
     tekst: |+
-      - Ola Lotherington Vestad (2024): «Utviklingen i inntektsulikhet i perioden 2016–2022». SSB Rapporter 2024/32. [ssb.no](https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/artikler/utviklingen-i-inntektsulikhet-i-perioden-20162022). Tallene er lest av figur 3.2 og avrundet. De gjelder markedsinntekt for personer over 25 år, medregnet eiernes andel av overskudd som blir stående i selskapene. Antall personer er regnet ut fra rapportens utvalg på 3,86 millioner personer. Hvor mange ganger gjennomsnittet hver gruppe får, er regnet ut fra andelene: 23 prosent av inntekten til 1 prosent av personene er 23 ganger gjennomsnittet.
-      - Rolf Aaberge, Magne Mogstad, Ola L. Vestad og Arnstein Vestre (2021): «Økonomisk ulikhet i Norge i det 21. århundre». SSB Rapporter 2021/33. [ssb.no](https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/artikler/okonomisk-ulikhet-i-norge-i-det-21.arhundre). Andelen eierinntekter på toppen står i kapittel 2. Rapporten dekker 2001–2018.
-      - Ring, Seim og Zucman (2026) finner omtrent samme nivå med en annen metode: rundt 20 prosent til den rikeste prosenten i 2020.
+      - Ola Lotherington Vestad (2024): «Utviklingen i inntektsulikhet i perioden 2016–2022». SSB Rapporter 2024/32. [ssb.no](https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/artikler/utviklingen-i-inntektsulikhet-i-perioden-20162022).
+      - Rolf Aaberge, Magne Mogstad, Ola L. Vestad og Arnstein Vestre (2021): «Økonomisk ulikhet i Norge i det 21. århundre». SSB Rapporter 2021/33. [ssb.no](https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/artikler/okonomisk-ulikhet-i-norge-i-det-21.arhundre).
+      - Marius Ring, David Seim og Gabriel Zucman (2026): «Personal Holding Companies, Tax Progressivity, and Inequality». NBER Working Paper 35534. [nber.org/papers/w35534](https://www.nber.org/papers/w35534).
 
     bakgrunn: lys
   - type: tekst
