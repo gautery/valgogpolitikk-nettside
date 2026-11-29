@@ -7,14 +7,19 @@ seksjoner:
     tilknyttetLenke: /kommentar-budsjettavtalen
     overlinje: Norsk politikk med tall og kilder
     tittel: "Budsjettavtalen: hvem fikk viljen sin?"
-    tekst: Arbeiderpartiet, Senterpartiet, SV og Rødt ble 25. november 2026 enige om
+    tekst: >-
+      Arbeiderpartiet, Senterpartiet, SV og Rødt ble 25. november 2026 enige om
       statsbudsjettet for 2027. Regjeringen fikk beholde det meste av sitt eget
       forslag. Avtalen flytter 10,8 mrd. kroner (13,4 mrd. med engangspengene
-      for 2026). Større grep for å utjevne forskjeller er ikke en del av
-      avtalen. Avtalen fortsetter å bygge på tidligere avtaler, og har startet
-      arbeidet med å gjennomføre en tannhelsereform og få billigere
-      kollektivkort, i tillegg til å redusere prisene på SFO og barnehage, blant
-      annet.
+      for 2026).
+
+
+      Større grep for å utjevne forskjeller er ikke en del av avtalen.
+
+
+      Avtalen fortsetter å bygge på tidligere avtaler, og har startet arbeidet
+      med å gjennomføre en tannhelsereform og få billigere kollektivkort, i
+      tillegg til å redusere prisene på SFO og barnehage, blant annet.
     enhet: "%"
   - type: fremhevet
     overskrift: Grunnkurs i ulikhet
@@ -54,11 +59,6 @@ seksjoner:
       politikk fra et venstresideperspektiv.
     bakgrunn: lys
   - type: kildeband
-    overskrift: Nytt fra kildene
-    faneUtvalgt: Utvalgt
-    faneLopende: Løpende
-    oppdatert: Oppdatert
-    lenketekst: Alle saker
   - type: samarbeid
     overskrift: Samarbeid og tips
     tekst: >-
