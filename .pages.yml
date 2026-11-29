@@ -312,11 +312,11 @@ content:
                     description: >-
                       «fikk det» = 75 prosent av beløpet eller mer, eller hele tiltaket. «fikk noe» = over 25
                       prosent. «fikk lite» = over 5 prosent, til og med 25. «fikk ikke» = 5 prosent eller mindre,
-                      eller bare en utredning. «motsatt vei» = avtalen gjør det motsatte av det partiet
-                      foreslo. Andelen står i docs/kildetabell-budsjettavtalen.md.
+                      eller bare en utredning. «ville ikke prioritere» = avtalen bruker penger på noe
+                      partiet ville kutte i eller bruke på noe annet. Andelen står i docs/kildetabell-budsjettavtalen.md.
                     type: select
                     options:
-                      values: [fikk det, fikk noe, fikk lite, fikk ikke, motsatt vei]
+                      values: [fikk det, fikk noe, fikk lite, fikk ikke, ville ikke prioritere]
       - name: metode
         label: «Slik har vi gjort det»
         type: object

@@ -80,7 +80,7 @@ saker:
     krav:
     - parti: Sp
       krav: Kutte 200 mill. kroner i tilskuddet til billigere månedskort.
-      utfall: motsatt vei
+      utfall: ville ikke prioritere
     - parti: Rødt
       krav: Fryse prisen på månedskort (1 mrd. kroner).
       utfall: fikk det
@@ -100,7 +100,7 @@ saker:
     krav:
     - parti: Sp
       krav: Flytte 400 mill. kroner fra øremerket bemanning til kommunenes frie midler.
-      utfall: motsatt vei
+      utfall: ville ikke prioritere
     - parti: SV
       krav: 1,5 mrd. kroner til toppet bemanning.
       utfall: fikk noe
@@ -219,7 +219,7 @@ saker:
       utfall: fikk noe
     - parti: SV
       krav: Høyere avgifter enn regjeringen foreslo.
-      utfall: motsatt vei
+      utfall: ville ikke prioritere
   - tittel: CO2-avgift for fiskeflåten
     avtalen: Avgiften fjernes midlertidig (950 mill. kroner). Regjeringen skal vurdere den på nytt senest
       i 2030.
@@ -230,10 +230,10 @@ saker:
       utfall: fikk det
     - parti: SV
       krav: Kutte CO2-kompensasjonen til trålere (332 mill. kroner).
-      utfall: motsatt vei
+      utfall: ville ikke prioritere
     - parti: Rødt
       krav: Kutte CO2-kompensasjonen til torsketrålere (120 mill. kroner).
-      utfall: motsatt vei
+      utfall: ville ikke prioritere
   - tittel: Toll på klær
     avtalen: Regjeringens kutt i tollen er ikke med (675 mill. kroner). Toll eller gebyr på lavverdivarer
       skal utredes i revidert budsjett for 2027.
@@ -333,7 +333,7 @@ saker:
     - parti: SV
       krav: Flytte 235 mill. kroner fra politiets grunnfinansiering til spisse satsinger, kriminalomsorg
         og domstoler.
-      utfall: motsatt vei
+      utfall: ville ikke prioritere
   - tittel: Barnetrygd
     avtalen: Ingen endring.
     regjeringen: Barnetrygden prisjusteres ikke.
@@ -454,7 +454,7 @@ saker:
     - parti: Sp
       krav: Kutte i regionbevilgninger og annen bistand, men gi mer til Verdens matvareprogram (250 mill.
         kroner) og Norfund.
-      utfall: motsatt vei
+      utfall: ville ikke prioritere
     - parti: SV
       krav: 1 prosent.
       utfall: fikk lite
@@ -488,7 +488,7 @@ saker:
     krav:
     - parti: Sp
       krav: Kutte 232 mill. kroner i frivillig skogvern.
-      utfall: motsatt vei
+      utfall: ville ikke prioritere
     - parti: SV
       krav: 900 mill. kroner til skogvern og 300 mill. kroner til naturrestaurering og Oslofjorden.
       utfall: fikk noe
@@ -502,7 +502,7 @@ saker:
     krav:
     - parti: Sp
       krav: Fjerne hele overføringen til Enova (4,1 mrd. kroner), men gi 300 mill. kroner til el- og gasslastebiler.
-      utfall: motsatt vei
+      utfall: ville ikke prioritere
     - parti: SV
       krav: 2 mrd. kroner til utslippskutt i industri og avfallsforbrenning og 1 mrd. kroner til elektriske
         lastebiler.
@@ -543,7 +543,7 @@ metode:
   tekst: |-
     Gjennomgangen tar utgangspunkt i de alternative statsbudsjettene til partiene. De kan ha kommet med andre forslag til kompromiss i selve forhandlingsrundene.
 
-    «Fikk det» betyr at avtalen gir 75 prosent eller mer av beløpet partiet foreslo. «Fikk noe» betyr over 25 prosent, «fikk lite» betyr over 5 prosent, og «fikk ikke» betyr 5 prosent eller mindre. Krysset betyr at partiet ville motsatt vei av det avtalen gjør. Der et krav ikke kan måles i penger, er merket satt på skjønn.
+    «Fikk det» betyr at avtalen gir 75 prosent eller mer av beløpet partiet foreslo. «Fikk noe» betyr over 25 prosent, «fikk lite» betyr over 5 prosent, og «fikk ikke» betyr 5 prosent eller mindre. Krysset betyr at avtalen bruker penger på noe partiet ville kutte i eller bruke på noe annet. Der et krav ikke kan måles i penger, er merket satt på skjønn.
 
     Tallene i avtalen er kontrollert mot forlikstabellen og avtaleteksten 28. november 2026. Disse dokumentene lenkes til nedenfor.
 kilder:

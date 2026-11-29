@@ -963,3 +963,17 @@ faktiske feil.»
   tekst for hånd i YAML med `|`, må linjene ikke brytes midt i et avsnitt.
 - Hovedsakens tekst er skjult på mobil når tavla vises (`hidden md:block`). Det er ikke endret.
 - «Det viktigste»-punktene og «Kort forklart» på budsjettavtalen er fortsatt ett avsnitt hver.
+
+### «Motsatt vei» heter nå «ville ikke prioritere» (29. november 2026, kl. 15.05)
+
+- Gaute: «Det er ikke alltid partiene ville helt motsatt vei.» Av de ni tilfellene var fem rene motsetninger, og fire var
+  omprioriteringer (Sp på barnehage, bistand og Enova, SV på politi). Han valgte selv ordlyden «ville ikke prioritere».
+- Utfallet heter `ville ikke prioritere` i `content/budsjettavtalen.yml`, i typen `Utfall`, i `lag.py` og i `.pages.yml`.
+  Setningen i kortet: «Sp ville ikke prioritere dette.» Metodeteksten: «Krysset betyr at avtalen bruker penger på noe
+  partiet ville kutte i eller bruke på noe annet.» Krysset og fargen er som før.
+- MDG-sida har fortsatt merket «motsatt vei» («Avtalen går motsatt vei», to saker). Ikke endret, må vurderes for seg.
+- Gaute MÅ laste Pages CMS på nytt før han lagrer budsjettavtalen, ellers blir de ni radene røde.
+- Google Search Console: sida er lagt til som `https://www.valgogpolitikk.no` på gauterygh@gmail.com, eierskap bekreftet
+  via domeneleverandøren (DNS), `sitemap.xml` sendt inn kl. 14.35 med 14 sider.
+- Beehiiv: nøklene ligger i Vercel fra utrullingen kl. 14.20 (testet med ugyldig adresse: kom forbi nøkkelsjekken). Om
+  de er riktige, er ikke testet. Gaute tester med egen e-post.
