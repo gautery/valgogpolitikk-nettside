@@ -35,9 +35,9 @@ seksjoner:
 
 
       En del av de 10,8 milliardene er også penger som fagforeninger og andre
-      har etterspurt, bare for å sikre en forsvarlig drift av velferdsstaten.
-      Det gjelder 1 milliard til sykehusene, 2 milliarder til kommunene og
-      fylkene, og en halv milliard til bemanning i barnehagene. Til venstresidas
+      har etterspurt, for å sikre en forsvarlig drift av velferdsstaten. Det
+      gjelder 1 milliard til sykehusene, 2 milliarder til kommunene og fylkene,
+      og en halv milliard til bemanning i barnehagene. Til venstresidas
       satsninger sitter en igjen med ca 1,9 milliarder til tannhelse og 1,3
       milliarder til billigere kollektivkort, i tillegg til 0,6 milliarder for
       lavere barnehagepriser og gratis SFO.
@@ -58,12 +58,11 @@ seksjoner:
       venstresida kan gi dem svar på dagens utfordringer?
 
 
-      Argumentet fra folk i Rødt og SV som støtter denne strategien er
-      selvfølgelig, og lett å skjønne. Det er den samme strategien som de fleste
-      partier har brukt: få viktige gjennomslag som gjør en forskjell i folk
-      sine liv her og nå, vis at du er å stole på, kjemp hardt for dine grupper
-      slik at flere vil ha deg på laget sitt. Da kan partiene vokse, og i neste
-      omgang kan de få til endring om de store spørsmålene også.
+      Argumentet fra folk i Rødt og SV som støtter denne strategien er lett å
+      skjønne. Det er den samme strategien som de fleste partier har brukt: få
+      viktige gjennomslag som gjør en forskjell i folk sine liv her og nå, vis
+      at du er å stole på, kjemp hardt for dine grupper slik at flere vil ha deg
+      på laget sitt. Da kan partiene vokse til større kamper senere.
 
 
       Og en ser jo hvem som mest helhjertet har omfavnet denne strategien, det
