@@ -878,3 +878,20 @@ Gaute vil publisere et lite utvalg først: budsjettavtalen (Sp, SV, Rødt), komm
 
 **Merk:** sider som er utkast, kan fortsatt åpnes med direkte adresse etter lansering (med «Utkast»-linje og noindex).
 Demoadressen viser det samme som valgogpolitikk.no etter lansering, så utkast må da åpnes med direkte adresse.
+
+### «Functions Storage» hos Vercel nesten full (29. november 2026, kl. 13)
+
+Gaute så at «Functions Storage» (10 GB på Hobby-planen, gjelder hele kontoen) var nesten full.
+- **Årsak:** ikke gamle sider, men størrelsen på funksjonene ganger antall utrullinger. Next pakket sharp (ca. 35 MB),
+  hele `public/bilder` og `public/data/statsbudsjett` inn i HVER av 37 funksjoner: ca. 1,5 GB per utrulling målt
+  lokalt. Vi har rullet ut mange titalls ganger på få dager.
+- **Rettet i `next.config.ts`:** `outputFileTracingExcludes` holder dette ute av alle funksjoner, og
+  `outputFileTracingIncludes` gir det tilbake til delingsbildene under `[side]`/`[slug]`, som leser bilder når de lages.
+  `sharp` lastes nå først inni `lesBilde()` i `src/lib/delingsbilde.tsx`. Målt lokalt: 1 555 MB → 353 MB per utrulling.
+  Mål på nytt med `python3 /tmp/sjekk/maal.py` etter `npx next build` (skriptet summerer `.nft.json`-filene).
+- **Pass på:** får `/statsbudsjett` eller `/trappa` `revalidate`, må `public/data/statsbudsjett` ut av exclude-lista.
+  Nye sider som leser filer fra `public/` mens de kjører hos Vercel, må inn i `outputFileTracingIncludes`.
+- **Arbeidsmåte framover:** samle endringer i færre dytt til `master`. Hvert dytt er en utrulling som tar lagring.
+- **Gaute må selv** slette gamle utrullinger i Vercel (prosjektet → Deployments) og kan korte ned
+  «Deployment Retention Policy» (Settings → Build and Deployment). Claude har ikke tilgang til Vercel.
+- Gamle greiner på GitHub tar ikke «Functions Storage». De er ikke slettet.

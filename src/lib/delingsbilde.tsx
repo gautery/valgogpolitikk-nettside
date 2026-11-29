@@ -1,7 +1,6 @@
 import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
-import sharp from "sharp";
 
 // Delingsbildene (1200 × 630) som vises når noen deler en lenke på Facebook,
 // Messenger, Slack, LinkedIn osv. Lages automatisk fra tittelen på siden,
@@ -32,6 +31,8 @@ async function lesBilde(offentligSti?: string): Promise<string | null> {
   if (!offentligSti || !offentligSti.startsWith("/")) return null;
   try {
     const fil = path.join(process.cwd(), "public", offentligSti);
+    // Lastes først her: sharp og bildene pakkes bare med i delingsbildene som trenger dem (se next.config.ts).
+    const { default: sharp } = await import("sharp");
     const png = await sharp(fil).resize({ height: 630 }).png().toBuffer();
     return `data:image/png;base64,${png.toString("base64")}`;
   } catch {
