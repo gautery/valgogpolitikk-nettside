@@ -2,7 +2,7 @@
 tittel: Om valgogpolitikk
 beskrivelse: Hvem som står bak valgogpolitikk, hva jeg prøver å få til, og
   hvordan jeg jobber med tall og kilder.
-utkast: true
+utkast: false
 seksjoner:
   - type: toppfelt
     tittel: Om valgogpolitikk

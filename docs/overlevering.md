@@ -917,3 +917,22 @@ Gaute så at «Functions Storage» (10 GB på Hobby-planen, gjelder hele kontoen
 - «Det viktigste» er nå i hovedsak Gautes tekst (han skrev om titlene 13.08). Punktet «Endring i skattene for
   lønnsmottakere» fikk ny tekst av Claude etter at han ba om en oppsummering uten fagord.
 - Regjeringens forslag hadde også 4,9 prosent høyere personfradrag. Forklaringen sammenligner bare det avtalen endrer.
+
+### LANSERT: valgogpolitikk.no er åpen (29. november 2026, kl. 13.40)
+
+Gaute sa: «Vil gjerne begynne å legge ut valgogpolitikk.no, for da kan jeg se hvordan det ser ut på sida, og rette
+faktiske feil.»
+- `DEMO = false`, `UTKAST.budsjettavtalen = false`, `src/proxy.ts` og «Kommer snart»-sida er slettet.
+- Publisert (utkast: false): kommentaren, Om, Grunnkurs i ulikhet med de åtte leksjonene og fullført-sida, og
+  budsjettavtalen (Sp, SV, Rødt). `/kilder` var godkjent fra før.
+- IKKE publisert, fortsatt utkast: MDG-sida, Trappa, statsbudsjettet, parti for parti, lønnsmottaker, budsjettomaten,
+  karusellene, skråblikk, tema og de to påbyggingsleksjonene. De åpnes med direkte adresse, merket «Utkast».
+- **Demoadressen viser nå det samme som valgogpolitikk.no.** Det finnes ikke lenger noe sted der alle utkast er lenket
+  sammen. Vil Gaute se et utkast, gi ham den direkte adressen.
+- **Alt som sendes til `master`, er nå OFFENTLIG med en gang.** Det gjelder også det Gaute lagrer i Pages CMS.
+  Større endringer bør testes lokalt før de sendes, og utkast må stå med `utkast: true`.
+- Vercel-kontoen har også prosjektet `thepeoplesbillionaire` (tre små utrullinger fra 23. mars, domenet
+  thepeoplesbillionaire.com, ingen kobling til GitHub). Gaute vil slette det. Det tar nesten ingen «Functions Storage».
+  Claude ser ikke noe GitHub-repo for det (har bare tilgang til valgogpolitikk-nettside og kildeoverv-kning).
+- Utrullingen 76e0950 feilet hos Vercel (23 sekunder) uten at det ble fanget opp, fordi Gaute lagret rett etterpå og
+  neste utrulling gikk bra. Sjekk status for akkurat den commiten som ble sendt, ikke bare siste på `master`.

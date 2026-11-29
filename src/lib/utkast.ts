@@ -8,11 +8,12 @@ export const UTKAST = {
   // Parti for parti, lønnsmottaker, budsjettomaten og MDG-siden.
   partibudsjett: true,
   // /statsbudsjett/partiene/avtalen («Budsjettavtalen: hvem fikk viljen sin?»).
-  budsjettavtalen: true,
+  budsjettavtalen: false,
 } as const;
 
-// Før lansering er hele nettstedet en demo: utkast vises da i lister og menyer,
-// merket «Utkast», så Gaute ser hvordan alt henger sammen. Settes til false ved lansering.
-export const DEMO = true;
+// Lansert 29. november 2026. Med DEMO = false vises utkast ikke i lister, menyer eller på forsiden.
+// De kan fortsatt åpnes med direkte adresse, merket «Utkast» og skjult for søkemotorer.
+// Sett til true bare for å se alle utkast samlet lokalt. Skal ALDRI sendes til master som true.
+export const DEMO = false;
 
 export const SKJULT_FOR_SOK = { index: false, follow: false } as const;

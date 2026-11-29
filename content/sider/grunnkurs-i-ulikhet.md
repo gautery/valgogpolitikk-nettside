@@ -3,7 +3,7 @@ tittel: Grunnkurs i ulikhet
 beskrivelse: "Et kort grunnkurs i ulikhet i Norge: hvordan inntekt og formue er
   fordelt, hva folk vil, hvor mye skatt de rikeste betaler, og hva det koster. Åtte
   korte sider med kilder."
-utkast: true
+utkast: false
 seksjoner:
   - type: toppfelt
     tittel: Grunnkurs i ulikhet

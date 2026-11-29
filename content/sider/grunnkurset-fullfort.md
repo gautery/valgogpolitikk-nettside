@@ -1,7 +1,7 @@
 ---
 tittel: "Du har fullført grunnkurset"
 beskrivelse: "Nå kan du nok om ulikhet til å irritere deg over alle feilene som blir gjentatt i norsk offentlighet."
-utkast: true
+utkast: false
 seksjoner:
   - type: feiring
     overlinje: "Grunnkurs i ulikhet"

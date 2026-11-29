@@ -1,7 +1,7 @@
 ---
 tittel: Er dette svaret på et rekordstort FrP?
 beskrivelse: Kommentar om budsjettavtalen for 2027 mellom Ap, Sp, SV og Rødt.
-utkast: true
+utkast: false
 seksjoner:
   - type: toppfelt
     overlinje: Kommentar, 29. november 2026
