@@ -825,3 +825,16 @@ Gaute ville skille mellom «fikk ikke» og tilfeller der avtalen gjør det motsa
   CO2-avgift for fiskeflåten og politi. Rødt på CO2-avgift for fiskeflåten.
 - Hovedsida nå: 22 fikk det, 27 fikk noe, 9 fikk lite, 27 fikk ikke, 9 ville motsatt vei.
 - En rad er fortsatt rosa bare når ingen fikk noe. «Motsatt vei» teller som ikke å ha fått.
+
+### Metodeteksten forklarer merkene, og plan for første publisering (29. november 2026, kl. 11.50)
+
+- Gaute ba om at forklaringen av merkene legges inn i metodeteksten på hovedsida (hans tekst). Ett avsnitt lagt til.
+- **Første publisering skal bare ha:** budsjettavtalen (Sp, SV, Rødt), kommentaren, Grunnkurs i ulikhet og første
+  del av Om-sida, med en linje om at det kommer mer. MDG-sida er ikke med.
+- **Slik virker lansering i koden:** `DEMO = false` i `src/lib/utkast.ts` og sletting av `src/proxy.ts`. Sider som er
+  utkast, forsvinner da fra forside, menyer og nettstedskart, men adressen virker fortsatt (med «Utkast»-linje og
+  noindex). Avtalesida styres i dag av `UTKAST.partibudsjett`, som også gjelder MDG-sida, parti for parti,
+  lønnsmottaker og budsjettomat. Den trenger et eget flagg, og MDG-lenka må skjules etter lansering.
+- **Står igjen før lansering:** «Til deg, Gaute»-notatet i `skatt-etter-inntekt-i-norge.md` (linje 97), setningen om
+  diesel i kommentaren, Om-sida (tomme overskrifter og Claudes skrivehjelp-punkter må bort), «Karuseller» i menyen
+  (ingen karuseller er godkjent), eksempelinnleggene under /analyser, og Beehiiv-nøklene i Vercel.
