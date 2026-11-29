@@ -853,3 +853,28 @@ Gaute ba om dette:
   påmeldingen til nyhetsbrevet»). Gautes tekst: «Valg og politikk jobber med påbyggingskurs om hvordan de rike unngår
   skatt. Meld deg opp for å få beskjed når det kommer.» (kommaet hans er gjort om til punktum).
 - «Til deg, Gaute»-notatet i leksjon 6 slettet Gaute selv.
+
+### Klart til lansering (29. november 2026, kl. 12.30)
+
+Gaute vil publisere et lite utvalg først: budsjettavtalen (Sp, SV, Rødt), kommentaren, Grunnkurs i ulikhet (kurssida,
+åtte leksjoner og fullført-sida) og Om-sida. Karusellene, MDG-sida, Trappa, statsbudsjettet og påbyggingen skal IKKE ut.
+
+**Gjort (ligger på demoen, endrer ingenting der):**
+- `UTKAST.budsjettavtalen` er et eget flagg. Avtalesida, hovedsaken på forsiden og tavla i kommentaren følger det.
+  Etter lansering skjules lenkene til oversikten og MDG-sida så lenge `UTKAST.partibudsjett` er `true`.
+- `/analyser`, `/innlegg/…` og `/klosser` gir 404 etter lansering. `/karuseller` og `/skraablikk` gir 404 til noe er
+  publisert der. «Karuseller» er ute av menyen og bunnteksten (`content/innstillinger.yml`).
+- Lenka «Se også karusellen» er fjernet fra leksjon 6 og 7.
+- Prøvelansert lokalt: fra forsiden nås nøyaktig 15 sider, ingen av dem viser «Utkast», og nettstedskartet har de samme.
+
+**Selve lanseringen (gjøres først når Gaute sier «publiser»):**
+1. `src/lib/utkast.ts`: `DEMO = false` og `budsjettavtalen: false`.
+2. `utkast: false` i `content/sider/` for: kommentar-budsjettavtalen, om, grunnkurs-i-ulikhet, grunnkurset-fullfort,
+   inntektsfordelingen-i-norge, har-inntektsulikheten-okt, formuesfordelingen-i-norge, har-formuesulikheten-okt,
+   hvor-mye-skatt-vil-nordmenn-at-de-rike-skal-betale, skatt-etter-inntekt-i-norge, skatt-pa-de-rike-i-andre-land,
+   hva-koster-lav-skatt-pa-de-rikeste. IKKE holdingselskap-og-utsatt-skatt og privat-forbruk-i-selskaper.
+3. Slett `src/proxy.ts` (og gjerne `src/app/kommer-snart/`). Da viser valgogpolitikk.no nettsida.
+4. Kontroller valgogpolitikk.no på mobil og PC, og nettstedskartet.
+
+**Merk:** sider som er utkast, kan fortsatt åpnes med direkte adresse etter lansering (med «Utkast»-linje og noindex).
+Demoadressen viser det samme som valgogpolitikk.no etter lansering, så utkast må da åpnes med direkte adresse.

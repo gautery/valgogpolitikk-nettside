@@ -4,6 +4,8 @@ import type { Kloss } from "@/lib/klosser";
 import { lesForside } from "@/lib/sider";
 import { lesTema } from "@/lib/tema";
 import { lesKarusell } from "@/lib/karuseller";
+import { notFound } from "next/navigation";
+import { DEMO } from "@/lib/utkast";
 
 // Katalog over byggeklossene, med eksempler hentet fra innhold som allerede
 // finnes på nettsiden. Kun til internt bruk: skjult for søkemotorer.
@@ -179,6 +181,8 @@ function katalog(): Oppføring[] {
 }
 
 export default function KlossKatalog() {
+  // Intern katalog. Finnes bare på demoen før lansering.
+  if (!DEMO) notFound();
   const liste = katalog();
   return (
     <>

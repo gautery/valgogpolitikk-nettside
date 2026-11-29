@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { teletekst } from "@/components/skraablikk/teletekst";
+import { notFound } from "next/navigation";
 import { hentAlleSkraablikk } from "@/lib/skraablikk";
+import { DEMO } from "@/lib/utkast";
 
 export const metadata: Metadata = {
   title: "Skråblikk — valg og politikk",
@@ -12,6 +14,8 @@ export const metadata: Metadata = {
 export default function SkraablikkOversikt() {
   // Utkast vises bare på sin egen adresse, ikke i oversikten.
   const liste = hentAlleSkraablikk().filter((s) => !s.utkast);
+  // Etter lansering: ingen tom side når alt fortsatt er utkast.
+  if (!DEMO && liste.length === 0) notFound();
   return (
     <>
       <div className="bg-hero px-6 py-14">
