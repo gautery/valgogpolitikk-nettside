@@ -20,7 +20,7 @@ seksjoner:
       Det er dilemmaet som de rødgrønne, og særlig Rødt og SV, står i.
 
 
-      Det er Klassekampen som på lederplass, slår fast at dette viser "et
+      Det er Klassekampen som på lederplass slår fast at dette viser "et
       offensivt rødgrønt prosjekt". Det er lett å se hvor de kommer fra: for
       første gang på flere tiår tas det skritt mot nye velferdsgoder i form av
       en tannhelsereform og et nasjonalt kollektivkort, og i tillegg nærmer de
@@ -28,10 +28,10 @@ seksjoner:
 
 
       Samtidig kan vi se på den samme gjennomgangen og se at de tre partiene til
-      sammen bare fikk flyttet på 10,8 milliarder kroner. Dette inkluderer blant
-      annet avgiftskutt på diesel, som Rødt kanskje er for, men som knapt kan
-      kalles å være en kjernesak for venstresida: både partier til høyre og
-      venstre støtter dette.
+      sammen bare fikk flyttet på 10,8 milliarder kroner. I tillegg er det et
+      avgiftskutt på diesel, som Rødt kanskje er for, men som knapt kan kalles å
+      være en kjernesak for venstresida: både partier til høyre og venstre
+      støtter dette.
 
 
       En del av de 10,8 milliardene er også penger som fagforeninger og andre
@@ -43,23 +43,27 @@ seksjoner:
       lavere barnehagepriser og gratis SFO.
 
 
-      Under 4 milliarder altså, i et statsbudsjett på nesten 2300 milliarder. Er
-      det virkelig den endringen velgerne til Rødt og SV stemte på?
+      Under 4 milliarder altså, om en er litt streng, i et statsbudsjett på
+      nesten 2300 milliarder. Er det virkelig den endringen velgerne til Rødt og
+      SV stemte på?
 
 
       De rikeste 1% vil fortsatt eie 30% eller så av alle verdier i Norge og
       tjene over hver femte krone som tjenes. Skatteprosenten på de rikeste har
-      knapt blitt økt. Boligmarkedet vil fortsatt være ute av kontroll. Vi
-      jobber i snitt fortsatt like mye i betalt arbeid som på 70-tallet.
-      Ulikheten vil fortsette å øke i Norge. Men dette er altså venstresidas
-      offensive prosjekt, og noe som skal være egnet til å gi folk optimisme om
-      at venstresida kan gi dem svar på dagens utfordringer?
+      ikke blitt økt, så de betaler fortsatt under halvparten så mye skatt som
+      oss andre. Boligmarkedet vil fortsatt være ute av kontroll. Vi jobber i
+      snitt fortsatt like mye i betalt arbeid som på 70-tallet. Ulikheten vil
+      fortsette å øke i Norge. Men dette er altså venstresidas offensive
+      prosjekt, og noe som skal være egnet til å gi folk optimisme om at
+      venstresida kan gi dem svar på dagens utfordringer?
 
 
       Argumentet fra folk i Rødt og SV som støtter denne strategien er
       selvfølgelig, og lett å skjønne. Det er den samme strategien som de fleste
-      partier har brukt: få viktige gjennomslag, vis at du er å stole på, kjemp
-      hardt for dine grupper slik at flere vil ha deg på laget sitt.
+      partier har brukt: få viktige gjennomslag som gjør en forskjell i folk
+      sine liv her og nå, vis at du er å stole på, kjemp hardt for dine grupper
+      slik at flere vil ha deg på laget sitt. Da kan partiene vokse, og i neste
+      omgang kan de få til endring om de store spørsmålene også.
 
 
       Og en ser jo hvem som mest helhjertet har omfavnet denne strategien, det
