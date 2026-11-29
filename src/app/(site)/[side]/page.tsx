@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import Del from "@/components/Del";
 import KarusellSide from "@/components/KarusellSide";
 import KommentarSide, { passerSomKommentar } from "@/components/KommentarSide";
 import Klosser from "@/components/klosser/Klosser";
 import StrukturerteData from "@/components/StrukturerteData";
 import { hentAlleKaruseller, lesKarusell } from "@/lib/karuseller";
-import { artikkelData, brodsmuleData, norskDato, sideMeta } from "@/lib/seo";
+import { artikkelData, brodsmuleData, NETTSTED, norskDato, sideMeta } from "@/lib/seo";
 import { forelderSide, hentAlleSider, lesSide, overlinje, type Side as SideType } from "@/lib/sider";
 
 // Sider på toppnivå: valgogpolitikk.no/<adresse>.
@@ -16,7 +17,7 @@ export const dynamicParams = false;
 export const revalidate = 3600;
 
 // Adresser som allerede brukes av faste sider.
-const OPPTATT = new Set(["kilder", "innlegg", "tema", "kommer-snart", "kontrollsenter", "klosser", "api", "bilder", "skraablikk", "statsbudsjett", "trappa", "analyser", "karuseller"]);
+const OPPTATT = new Set(["kilder", "innlegg", "tema", "kommer-snart", "kontrollsenter", "klosser", "api", "bilder", "skraablikk", "statsbudsjett", "trappa", "analyser", "karuseller", "budsjett", "kurs"]);
 
 export function generateStaticParams() {
   const slugs = new Set([
@@ -74,6 +75,8 @@ export default async function Side({ params }: { params: Promise<{ side: string 
 
   const s = lesSide(side);
   if (!s) notFound();
+  // Utkast får ingen «Del»-knapp.
+  const del = s.utkast ? undefined : { tittel: s.tittel, lenke: `${NETTSTED}/${s.slug}` };
   return (
     <>
       {!s.utkast && <StrukturerteData data={strukturert(s)} />}
@@ -84,7 +87,15 @@ export default async function Side({ params }: { params: Promise<{ side: string 
           </p>
         </div>
       )}
-      {passerSomKommentar(s) ? <KommentarSide s={s} /> : <Klosser seksjoner={s.seksjoner} ktx={{ utkastSide: s.utkast, oppdatert: s.oppdatert }} />}
+      {passerSomKommentar(s) ? <KommentarSide s={s} del={del} /> : <Klosser seksjoner={s.seksjoner} ktx={{ utkastSide: s.utkast, oppdatert: s.oppdatert, del }} />}
+      {del && erArtikkel(s) && !passerSomKommentar(s) && (
+        <div className="border-t border-black bg-white px-6 py-10 md:py-12">
+          <div className="mx-auto max-w-[1100px]">
+            <h2 className="mb-4 font-display text-[24px] leading-[1.1] text-black">Del denne sida</h2>
+            <Del tittel={del.tittel} lenke={del.lenke} sted="bunn" apen />
+          </div>
+        </div>
+      )}
     </>
   );
 }

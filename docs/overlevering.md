@@ -1046,3 +1046,21 @@ Gaute sa ja til forslagene 1–3 fra gjennomgangen over.
   klossene har nå `break-words`.
 - Merk: det jobber en annen Claude-samtale i samme repo (SEO, «Sist oppdatert»). Hent alltid `origin/master` på nytt
   rett før du sender.
+
+### «Del»-knapp med kommentar, og korte adresser (29. november 2026, kl. 17.52)
+
+Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skrive en liten kommentar».
+- **`src/components/Del.tsx`** (klient): knappen «Del» åpner et felt «Legg til en kommentar (valgfritt)» og tre valg:
+  «Del videre» (telefonens delingsmeny, `navigator.share`, vises bare der den finnes), «Kopier lenke» (heter
+  «Kopier kommentar og lenke» når noe er skrevet) og «Send på e-post» (`mailto:`). Kommentaren sendes aldri til oss.
+  Det står under feltet.
+- **Hvor:** i toppfeltet på alle publiserte sider bygd av klosser (leksjoner, kurssida, Om), i toppen av kommentaren og
+  av budsjettavtalen. I tillegg står feltet åpent nederst i leksjonene («Del denne sida») og i kommentaren («Del denne
+  kommentaren»). Ikke på forsiden, fullført-sida eller utkast. Styres av `ktx.del` i `Klosser` og `del` i
+  `src/app/(site)/[side]/page.tsx`.
+- Det som deles, er søketittelen (`tittel` øverst i fila) og hele adressen på www.valgogpolitikk.no, også fra demoen.
+- **Statistikk (Umami):** `del-apnet`, `del-videre`, `del-kopiert`, `del-epost`, med `sted` = topp eller bunn.
+- **Korte adresser:** `/budsjett` → budsjettavtalen og `/kurs` → kurset. Ligger i `redirects()` i
+  `next.config.ts` som midlertidig videresending (307), så de kan pekes om. Navnene står i `OPPTATT`.
+- Tekstene i knappen ligger i koden, ikke i Pages CMS.
+- Ikke gjort (foreslått): egen lenke og eget delingsbilde per sak på budsjettavtalen, og delbart quizresultat.

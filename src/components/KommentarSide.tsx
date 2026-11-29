@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Del from "@/components/Del";
 import Klosser, { Markdown } from "@/components/klosser/Klosser";
 import TavleSmakebit from "@/components/partibudsjett/TavleSmakebit";
 import { AVTALE_LENKE, avtaleSaker, lesBudsjettavtalen } from "@/lib/budsjettavtalen";
@@ -27,7 +28,7 @@ export function passerSomKommentar(s: Side) {
   return s.mal === "kommentar" && topp?.type === "toppfelt" && resten.length > 0 && resten.every((k) => k.type === "tekst" && !k.graf);
 }
 
-export default function KommentarSide({ s }: { s: Side }) {
+export default function KommentarSide({ s, del }: { s: Side; del?: { tittel: string; lenke: string } }) {
   const topp = s.seksjoner[0] as Toppfelt;
   const tekster = s.seksjoner.slice(1) as Tekst[];
   // «Kommentar, 29. november 2026» → «29. november 2026». Merkelappen står for seg.
@@ -54,6 +55,7 @@ export default function KommentarSide({ s }: { s: Side }) {
               Om valgogpolitikk
             </Link>
           </p>
+          {del && <Del tittel={del.tittel} lenke={del.lenke} sted="topp" klasse="mt-6" />}
         </div>
       </header>
 
@@ -78,6 +80,12 @@ export default function KommentarSide({ s }: { s: Side }) {
                 )}
               </div>
             ))}
+            {del && (
+              <div className="mt-12 border-t border-black pt-6">
+                <h2 className="mb-4 font-display text-[24px] leading-[1.1] text-black">Del denne kommentaren</h2>
+                <Del tittel={del.tittel} lenke={del.lenke} sted="bunn" apen />
+              </div>
+            )}
           </article>
 
           {avtale && (

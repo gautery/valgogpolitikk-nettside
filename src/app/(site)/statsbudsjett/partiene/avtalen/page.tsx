@@ -4,8 +4,9 @@ import Link from "next/link";
 import NewsletterForm from "@/components/NewsletterForm";
 import StrukturerteData from "@/components/StrukturerteData";
 import { DEMO, UTKAST } from "@/lib/utkast";
+import Del from "@/components/Del";
 import SistOppdatert from "@/components/SistOppdatert";
-import { artikkelData, datoFelt, sideMeta } from "@/lib/seo";
+import { artikkelData, datoFelt, NETTSTED, sideMeta } from "@/lib/seo";
 import { tilknyttetSide, utenMerke } from "@/lib/sider";
 import { AAR, TYPETILFELLE_AAR } from "@/lib/partibudsjett";
 import { avsnitt, avtaleSaker, lesBudsjettavtalen } from "@/lib/budsjettavtalen";
@@ -55,6 +56,7 @@ export default function AvtaleSide() {
               ))}
             </div>
             <SistOppdatert dato={META.oppdatert} klasse="mt-6 text-[15px] text-black" />
+            {!UTKAST.budsjettavtalen && <Del tittel={META.tittel} lenke={`${NETTSTED}${META.sti}`} sted="topp" klasse="mt-6" />}
             {visKommentar && (
               <p className="mt-7 max-w-[620px] border-t border-black pt-4 text-[17px] leading-snug text-black">
                 <span className="mr-2 rounded bg-black px-1.5 py-0.5 text-[12.5px] font-semibold text-white">Kommentar</span>

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Del from "@/components/Del";
 import SistOppdatert from "@/components/SistOppdatert";
 import Link from "next/link";
 import { compileMDX } from "next-mdx-remote/rsc";
@@ -33,6 +34,8 @@ export type KlossKontekst = {
   fremhevet?: string[];
   /** Sidens «Sist oppdatert» (ÅÅÅÅ-MM-DD). Vises under ingressen i toppfeltet. */
   oppdatert?: string;
+  /** Vis «Del»-knappen i toppfeltet: tittelen og hele adressen som deles. Utelates på utkast. */
+  del?: { tittel: string; lenke: string };
 };
 
 // Karusell eller skråblikk etter filnavn, i samme form, til hovedsaken på forsiden.
@@ -164,6 +167,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
                   </p>
                 )}
                 <SistOppdatert dato={ktx.oppdatert} klasse={`mt-6 text-[15px] ${rosa ? "text-black" : "text-text-secondary"}`} />
+                {ktx.del && <Del tittel={ktx.del.tittel} lenke={ktx.del.lenke} sted="topp" klasse="mt-6" />}
               </div>
               {kloss.bilde ? (
                 <Image

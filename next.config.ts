@@ -21,6 +21,15 @@ const nextConfig: NextConfig = {
   },
   // Demoadressen (…vercel.app) skal aldri havne i søkemotorene, heller ikke etter lansering.
   // Bare valgogpolitikk.no skal kunne søkes opp.
+  // Korte adresser som er lette å si og skrive: valgogpolitikk.no/budsjett og /kurs.
+  // Midlertidig videresending (307), så de kan pekes et annet sted senere, f.eks. til neste års budsjett.
+  // Navnene står også i OPPTATT i src/app/(site)/[side]/page.tsx, så ingen innholdsside kan få samme adresse.
+  async redirects() {
+    return [
+      { source: "/budsjett", destination: "/statsbudsjett/partiene/avtalen", permanent: false },
+      { source: "/kurs", destination: "/grunnkurs-i-ulikhet", permanent: false },
+    ];
+  },
   async headers() {
     return [
       {
