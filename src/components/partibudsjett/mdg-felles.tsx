@@ -1,19 +1,20 @@
 // Felles for MDG-siden: typene og merkene i tavla. MDG er ikke part i budsjettavtalen, så
 // merkene sier ikke hva partiet «fikk», men om forslaget ligger i avtalen de andre inngikk.
 
-export type MdgMerke = "ligger i avtalen" | "delvis" | "ikke i avtalen" | "motsatt vei";
+export type MdgMerke = "ligger i avtalen" | "delvis" | "liten grad" | "ikke i avtalen" | "motsatt vei";
 export type MdgSak = { tittel: string; mdg: string; avtalen: string; merke: MdgMerke };
 
 export const MERKER: Record<MdgMerke, { tekst: string; klasse: string }> = {
   "ligger i avtalen": { tekst: "Ligger i avtalen", klasse: "border-black bg-black text-white" },
   delvis: { tekst: "Ligger delvis i avtalen", klasse: "border-black bg-white text-black" },
+  "liten grad": { tekst: "Ligger i liten grad i avtalen", klasse: "border-black border-dashed bg-white text-black" },
   "ikke i avtalen": { tekst: "Ligger ikke i avtalen", klasse: "border-border bg-surface text-text-muted" },
   "motsatt vei": { tekst: "Avtalen går motsatt vei", klasse: "border-black bg-[#ffd1ee] text-black" },
 };
-export const REKKEFOLGE: MdgMerke[] = ["ligger i avtalen", "delvis", "ikke i avtalen", "motsatt vei"];
+export const REKKEFOLGE: MdgMerke[] = ["ligger i avtalen", "delvis", "liten grad", "ikke i avtalen", "motsatt vei"];
 export const merke = (m?: string) => MERKER[m as MdgMerke] ?? MERKER["ikke i avtalen"];
 
-// Fylt sirkel = ligger i avtalen, halv = delvis, tom = ikke, kryss = avtalen går motsatt vei.
+// Fylt sirkel = ligger i avtalen, halv = delvis, kvart = liten grad, tom = ikke, kryss = avtalen går motsatt vei.
 export function Merke({ m }: { m?: string }) {
   if (m === "motsatt vei") {
     return (
@@ -26,12 +27,13 @@ export function Merke({ m }: { m?: string }) {
   return (
     <svg aria-hidden="true" viewBox="0 0 18 18" className="h-[18px] w-[18px]">
       {m === "delvis" && <path d="M9 2a7 7 0 0 0 0 14z" fill="#000" />}
+      {m === "liten grad" && <path d="M9 9V2a7 7 0 0 0-7 7z" fill="#000" />}
       <circle
         cx="9"
         cy="9"
         r="7"
         fill={m === "ligger i avtalen" ? "#000" : "none"}
-        stroke={m === "ligger i avtalen" || m === "delvis" ? "#000" : "#5f5f5f"}
+        stroke={m === "ligger i avtalen" || m === "delvis" || m === "liten grad" ? "#000" : "#5f5f5f"}
         strokeWidth="1.5"
       />
     </svg>

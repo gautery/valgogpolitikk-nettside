@@ -192,7 +192,7 @@ saker:
       utfall: fikk noe
     - parti: SV
       krav: Fjerne trinn 1, flytte trinn 2 og øke skatten på inntekter over 800 000 kroner.
-      utfall: fikk noe
+      utfall: fikk lite
     - parti: Rødt
       krav: Fjerne trinn 1, øke personfradraget med 3 000 kroner og øke skatten over 800 000 kroner.
       utfall: fikk noe
@@ -293,7 +293,7 @@ saker:
     krav:
     - parti: Sp
       krav: 52 mill. kroner til kryssingsspor på Ofotbanen og 250 mill. kroner til ny Hamar stasjon.
-      utfall: fikk noe
+      utfall: fikk lite
     - parti: SV
       krav: 800 mill. kroner til vedlikehold, 160 mill. kroner til Ofotbanen og 250 mill. kroner til ny
         Hamar stasjon.
@@ -443,7 +443,7 @@ saker:
     - parti: Rødt
       krav: 65 G til oljepionerene (908 mill. kroner) og til Kielland-ofrene (1,9 mrd. kroner), og 2 mill.
         kroner til Kielland-nettverket.
-      utfall: fikk ikke
+      utfall: fikk lite
   - tittel: Bistand
     avtalen: Ingen økning i budsjettet for 2027. Bistanden får 250 mill. kroner ekstra i nysalderingen
       av budsjettet for 2026.
@@ -455,10 +455,10 @@ saker:
       utfall: fikk ikke
     - parti: SV
       krav: 1 prosent.
-      utfall: fikk noe
+      utfall: fikk lite
     - parti: Rødt
       krav: 3,9 mrd. kroner mer.
-      utfall: fikk noe
+      utfall: fikk lite
   - tittel: Folkehøgskole
     avtalen: Stipendandelen for elevene beholdes på 40 prosent (98 mill. kroner).
     regjeringen: Stipendandelen ned til 15 prosent.

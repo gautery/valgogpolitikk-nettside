@@ -785,3 +785,21 @@ Gaute ba om en egen MDG-versjon, siden MDG forhandlet med, men ikke støtter avt
 - Funn underveis: «Anmodningsvedtak nr. 48 ikke utkvitteres» (avtalens punkt 5) betyr at vedtaket fra 2025 om at
   utslippene ikke skal øke når veibruksavgiften endres, fortsatt står. Avtalen øker også CO2-avgiften på sokkelen
   (200 mill.) og avgifter på fossile vare- og lastebiler. Dette står ikke i tavla på hovedsida.
+
+### Ny kategori: «fikk lite» og «ligger i liten grad i avtalen» (29. november 2026)
+
+Gaute ville ha en egen kategori for dem som bare fikk en liten del («fikk smuler», men mindre ladet).
+- **Regel:** om lag fire femdeler eller mer = fikk det. Over en femdel = fikk noe. En femdel eller mindre = fikk lite.
+  Ingenting, bare en utredning eller motsatt vei = fikk ikke. Samme grenser på MDG-sida (ligger i avtalen / delvis /
+  liten grad / ikke).
+- **Andelen står i kildetabellene.** `ANDEL` i `kilder.py` og `kilder_mdg.py` har (fått, krevd, regnestykke) per celle.
+  Skriptene regner ut prosenten og FEILER hvis utfallet på sida ikke følger regelen. `(None, None, tekst)` betyr at
+  kravet ikke kan måles i penger, og at utfallet er satt på skjønn. Endrer du et utfall, må andelen også stemme.
+- **Hovedsida, endret:** Sp jernbane (17 %), SV og Rødt bistand (6 %), Rødt Kielland/oljepionerene (2 av 2 792 mill.,
+  var «fikk ikke») og SV skatt på lønn (skjønn, var det åpne spørsmålet til Gaute). Nå 22 / 32 / 5 / 35.
+- **Like over grensa, står som «fikk noe»:** SV SFO (21 %), Sp bensin og diesel (23 %), Rødt egenandeler (24 % når
+  frysen av egenandeler regnes med, 13 % uten), Sp politi og Rødt Enova (25 %).
+- **MDG-sida:** to saker er delt i to, så regelen ikke slår rart ut (Toll på klær / Avgift på plast og tekstiler,
+  Studiestøtte / Folkehøgskole). 42 saker: 3 / 9 / 11 / 17 / 2.
+- **Ikke gjort:** metodeteksten på hovedsida er Gautes og er ikke endret. Han har fått et forslag til setning.
+  Rader der partiene bare fikk lite, er ikke rosa («Ap fikk viljen sin»). Gaute er spurt om de bør være det.

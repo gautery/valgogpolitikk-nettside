@@ -4,7 +4,7 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 `scripts/kildetabell/lag.py` fra `content/budsjettavtalen.yml` (teksten på sida) og
 `scripts/kildetabell/kilder.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** 40. **Celler med krav:** 94 (fikk det 22, fikk noe 36, fikk ikke 36). **Celler uten krav:** 26.
+- **Saker:** 40. **Celler med krav:** 94 (fikk det 22, fikk noe 32, fikk lite 5, fikk ikke 35). **Celler uten krav:** 26.
 - **Sitater i «…»:** 214 av 214 funnet ordrett i dokumentene ved siste kjøring.
 - **«Regjeringen foreslo»:** 16 saker bygger på tall fra Gul bok 2027 mot saldert budsjett 2026, 9 på regjeringen.no, 6 på avtaleteksten eller partienes budsjetter, 7 følger av forlikstabellen, og 2 er ikke kontrollert. Typen står i klammer under hver sak.
 - **Tall fra Gul bok og Blå bok:** 21 tallpar kontrollert mot datafilene ved siste kjøring.
@@ -20,11 +20,15 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 
 ## Slik er utfallet satt
 
-- **Fikk det:** avtalen gir minst om lag fire femdeler av beløpet til samme formål, eller hele tiltaket.
-- **Fikk noe:** avtalen går samme vei, men med mindre penger eller for en annen gruppe.
-- **Fikk ikke:** avtalen har ingenting, eller går motsatt vei av det partiet foreslo.
+- **Fikk det:** avtalen gir om lag fire femdeler eller mer av beløpet til samme formål, eller hele tiltaket.
+- **Fikk noe:** avtalen gir mer enn en femdel, men mindre enn fire femdeler.
+- **Fikk lite:** avtalen gir en femdel eller mindre.
+- **Fikk ikke:** avtalen har ingenting, bare en utredning, eller går motsatt vei av det partiet foreslo.
 
-Utfallet er en vurdering. Kildelinjene er ikke det.
+Andelen er det avtalen gir til de formålene partiet krevde penger til, delt på summen partiet krevde. Avtalen
+teller ikke med mer enn partiet krevde til hvert formål. Regnestykket står etter «Andel:» på hver celle.
+Skriptet gir feil hvis utfallet på sida ikke følger regelen. Der kravet ikke kan måles i penger, står det
+«vurdering», og utfallet er satt på skjønn.
 
 ## Det som ikke er kontrollert
 
@@ -59,8 +63,8 @@ Kilde: F: HOD 572 60 «Tannhelsereform: 75 prosent kostnadsdekning for personer 
 Grunnlag: [følger av forlikstabellen] Følger av forlikstabellen: beløpet er et tillegg til regjeringens forslag.
 
 - **Sp: ingen krav.** Søkt etter tannhelse, tannlege, tannregulering.
-- **SV: fikk noe.** På sida: «Rabatt for 29- og 30-åringer, gratis tannregulering for barn og gratis tannhelse for dem med store behov (1,2 mrd. kroner).» Kilde: KDD 572 60 «Gjøre nødvendig tannregulering gratis for alle barn», 500. «Gi 75 % rabatt på tannhelse for 29 og 30-åringer fra 1. juli», 152. «Styrke den offentlige tannhelsetjenesten og sørge for at de med store tannhelsebehov skal kunne få gratis tannhelse fra 1. juli», 500. Sum 1 152.
-- **Rødt: fikk noe.** På sida: «Staten dekker 40 prosent av regninger over 2 500 kroner, og tannregulering blir gratis til 18 år (3,4 mrd. kroner).» Kilde: Kap. 2711 post 72 «Innfase egenandelstak på 2 500 kroner med 40 % refusjon over dette beløpet for tannhelsetjenester», 3 000. «Nødvendig tannregulering for alle opp til 18 år», 400. Sum 3 400.
+- **SV: fikk noe.** På sida: «Rabatt for 29- og 30-åringer, gratis tannregulering for barn og gratis tannhelse for dem med store behov (1,2 mrd. kroner).» Kilde: KDD 572 60 «Gjøre nødvendig tannregulering gratis for alle barn», 500. «Gi 75 % rabatt på tannhelse for 29 og 30-åringer fra 1. juli», 152. «Styrke den offentlige tannhelsetjenesten og sørge for at de med store tannhelsebehov skal kunne få gratis tannhelse fra 1. juli», 500. Sum 1 152. Andel: vurdering, ikke regnet i penger. Avtalens penger går til en annen gruppe (over 75 år) enn SV foreslo (barn, 29- og 30-åringer og dem med store behov). Ingen av SVs tre poster er med, men regjeringen skal foreslå gratis tannregulering fra 2028.
+- **Rødt: fikk noe.** På sida: «Staten dekker 40 prosent av regninger over 2 500 kroner, og tannregulering blir gratis til 18 år (3,4 mrd. kroner).» Kilde: Kap. 2711 post 72 «Innfase egenandelstak på 2 500 kroner med 40 % refusjon over dette beløpet for tannhelsetjenester», 3 000. «Nødvendig tannregulering for alle opp til 18 år», 400. Sum 3 400. Andel: 57 prosent. 1 925 til rabatt for dem over 75 år, mot 3 000 til egenandelstak og 400 til tannregulering. Samme formål, annen innretning.
 
 ## 3. Månedskort
 
@@ -87,7 +91,7 @@ Kilde: F: KD 571 60 «Billigere barnehage - redusere prisen med 200 kr fra 1. au
 Grunnlag: [regjeringen.no] regjeringen.no, Statsbudsjettet 2027 A til Å: «videreføre maksimalprisen i barnehage nominelt på 1 200 kroner per måned i 2027».
 
 - **Sp: ingen krav.** Søkt etter barnehagepris, makspris, foreldrebetaling. Treffet på «maksimalprisforskriften» gjelder drosjer.
-- **SV: fikk noe.** På sida: «600 kroner lavere pris fra 1. august (1,1 mrd. kroner).» Kilde: KDD 571 60 «Halvere barnehageprisen med 600 kr fra 1. august», 1 078.
+- **SV: fikk noe.** På sida: «600 kroner lavere pris fra 1. august (1,1 mrd. kroner).» Kilde: KDD 571 60 «Halvere barnehageprisen med 600 kr fra 1. august», 1 078. Andel: 33 prosent. 200 av 600 kroner i måneden. Regnet i penger: 242 av 1 078, som er 22 prosent.
 - **Rødt: ingen krav.** Søkt etter barnehagepris, makspris, foreldrebetaling.
 
 ## 5. Ansatte i barnehagene
@@ -101,8 +105,8 @@ Kilde: F: KD 231 60 «Tilskudd til toppet bemanning i barnehagene», 500.
 Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 231 post 60 Toppet bemanning i barnehagene: 800,0 → 800,0.
 
 - **Sp: fikk ikke.** På sida: «Flytte 400 mill. kroner fra øremerket bemanning til kommunenes frie midler.» Kilde: Kap. 231 post 60 «Kutt i tilskudd til toppa bemanning (ses i sammenheng med økt kommuneramme)», −400.
-- **SV: fikk noe.** På sida: «1,5 mrd. kroner til toppet bemanning.» Kilde: Satsingstabell «Øke bemanningen i alle barnehager gjennom et kraftig løft for toppet bemanning», 1 500.
-- **Rødt: fikk noe.** På sida: «Ett ekstra årsverk i alle barnehager med over 50 barn (800 mill. kroner).» Kilde: Kap. 231 post 60 «Toppe bemanningen ved å ansette ett ekstra årsverk til alle 2 500 barnehager med mer enn 50 barn fra høsten 2027», 800.
+- **SV: fikk noe.** På sida: «1,5 mrd. kroner til toppet bemanning.» Kilde: Satsingstabell «Øke bemanningen i alle barnehager gjennom et kraftig løft for toppet bemanning», 1 500. Andel: 33 prosent. 500 av 1 500.
+- **Rødt: fikk noe.** På sida: «Ett ekstra årsverk i alle barnehager med over 50 barn (800 mill. kroner).» Kilde: Kap. 231 post 60 «Toppe bemanningen ved å ansette ett ekstra årsverk til alle 2 500 barnehager med mer enn 50 barn fra høsten 2027», 800. Andel: 62 prosent. 500 av 800.
 
 ## 6. SFO
 
@@ -115,7 +119,7 @@ Kilde: F: KD 571 60 «SFO: 12 timers gratis SFO 4-trinn i sentralitetsone 4, 5 o
 Grunnlag: [følger av forlikstabellen] Følger av forlikstabellen, der 4. trinn er nytt. Ordningen for 1.–3. trinn er ikke kontrollert mot Prop. 1 S.
 
 - **Sp: ingen krav.** Bare kap. 480 post 50 «Svalbard: Gratis SFO 1. til 3. trinn», 1,0.
-- **SV: fikk noe.** På sida: «Gratis halvdagsplass i 4. klasse i hele landet (1,1 mrd. kroner), og 500 mill. kroner til flere ansatte for barn med særskilte behov.» Kilde: KDD 571 60 «Gratis halvdagsplass i SFO for 4. trinn fra 1. august, fullfinansiering», 1 072. Satsingstabell «Opprette ny ordning med tilskudd til bemanning i SFO for barn med særskilte behov», 500.
+- **SV: fikk noe.** På sida: «Gratis halvdagsplass i 4. klasse i hele landet (1,1 mrd. kroner), og 500 mill. kroner til flere ansatte for barn med særskilte behov.» Kilde: KDD 571 60 «Gratis halvdagsplass i SFO for 4. trinn fra 1. august, fullfinansiering», 1 072. Satsingstabell «Opprette ny ordning med tilskudd til bemanning i SFO for barn med særskilte behov», 500. Andel: 21 prosent. 328,3 til gratis halvdagsplass, mot 1 072 til gratis plass og 500 til bemanning. Like over grensa.
 - **Rødt: fikk ikke.** På sida: «700 flere ansatte i SFO, til barn som trenger ekstra oppfølging (517 mill. kroner).» Kilde: Satsingstabell «Ansette 700 ekstra årsverk i SFO for å følge opp barn med vedtak om sosial støtte», 517.
 
 ## 7. Kommunene
@@ -128,9 +132,9 @@ Kilde: F: KDD 571 62 «Økte frie midler til kommunene (øke grunnskoletilskudde
 
 Grunnlag: [regjeringen.no] Kommunal- og distriktsdepartementet 7.10.2026: «realvekst i kommunesektoren sin frie inntekter på 3,2 milliardar kroner». Fordelingen 2,6 og 0,6 er fra statsforvalternes omtale.
 
-- **Sp: fikk noe.** På sida: «4,8 mrd. kroner til kommuner og fylkesveier (0,8 mrd. av dem er øremerkede tilskudd som flyttes), grunnskoletilskudd på 1 mill. kroner per skole, og reversere kuttene i ressurskrevende tjenester og vertskommunetilskuddet (372 mill. kroner).» Kilde: Kap. 571 post 60 «Øke de frie inntektene til kommunene (2 mrd. til start omsorgsløft)», 3 793,5, hvorav 790 er innlemming av øremerkede tilskudd. Kap. 572 post 60 «Øke de frie inntektene til fylkeskommunene (Styrke fylkesvegene)», 1 000. Tekst: «1 mrd. kr. til å øke grunnskoletilskuddet til 1 mill. kr per» grunnskole. Kap. 575 post 60 «Ressurskrevende tjenester», 152,7. Kap. 760 post 62 «Vertskommunetilskuddet», 218,8.
-- **SV: fikk noe.** På sida: «4,5 mrd. kroner mer til kommuner og fylker, og 153 mill. kroner til ressurskrevende tjenester.» Kilde: KDD 571 60 «Økt overføring til kommunene, frie midler», 4 000. KDD 572 60 «Økt overføring til fylkene, frie midler», 500. Satsingstabell «særlig ressurskrevende tjenester», 152,7.
-- **Rødt: fikk noe.** På sida: «6,1 mrd. kroner mer til kommuner, fylker og fylkesveier, og reversere kuttene i ressurskrevende tjenester og vertskommunetilskuddet (372 mill. kroner).» Kilde: «Øke kommunenes frie inntekter», 4 096. Kap. 572 post 60 «Øke fylkeskommunenes frie inntekter», 1 000. «Videreføre ekstraordinært tilskudd til vedlikehold av fylkesveier», 1 000. Kap. 575 post 60 «Reversere regjeringens kutt til ressurskrevende tjenester i kommunene», 153. Kap. 760 post 62 «Reversere kutt i vertskommunetilskudd (HVPU-reformen)», 219.
+- **Sp: fikk noe.** På sida: «4,8 mrd. kroner til kommuner og fylkesveier (0,8 mrd. av dem er øremerkede tilskudd som flyttes), grunnskoletilskudd på 1 mill. kroner per skole, og reversere kuttene i ressurskrevende tjenester og vertskommunetilskuddet (372 mill. kroner).» Kilde: Kap. 571 post 60 «Øke de frie inntektene til kommunene (2 mrd. til start omsorgsløft)», 3 793,5, hvorav 790 er innlemming av øremerkede tilskudd. Kap. 572 post 60 «Øke de frie inntektene til fylkeskommunene (Styrke fylkesvegene)», 1 000. Tekst: «1 mrd. kr. til å øke grunnskoletilskuddet til 1 mill. kr per» grunnskole. Kap. 575 post 60 «Ressurskrevende tjenester», 152,7. Kap. 760 post 62 «Vertskommunetilskuddet», 218,8. Andel: 52 prosent. 1 700 + 300 + 152,7 + 109,4 = 2 262,1. Krevd: 3 003,5 i nye frie midler (3 793,5 minus 790 som flyttes) + 1 000 + 152,7 + 218,5.
+- **SV: fikk noe.** På sida: «4,5 mrd. kroner mer til kommuner og fylker, og 153 mill. kroner til ressurskrevende tjenester.» Kilde: KDD 571 60 «Økt overføring til kommunene, frie midler», 4 000. KDD 572 60 «Økt overføring til fylkene, frie midler», 500. Satsingstabell «særlig ressurskrevende tjenester», 152,7. Andel: 46 prosent. 1 700 + 300 + 152,7, mot 4 000 + 500 + 152,7.
+- **Rødt: fikk noe.** På sida: «6,1 mrd. kroner mer til kommuner, fylker og fylkesveier, og reversere kuttene i ressurskrevende tjenester og vertskommunetilskuddet (372 mill. kroner).» Kilde: «Øke kommunenes frie inntekter», 4 096. Kap. 572 post 60 «Øke fylkeskommunenes frie inntekter», 1 000. «Videreføre ekstraordinært tilskudd til vedlikehold av fylkesveier», 1 000. Kap. 575 post 60 «Reversere regjeringens kutt til ressurskrevende tjenester i kommunene», 153. Kap. 760 post 62 «Reversere kutt i vertskommunetilskudd (HVPU-reformen)», 219. Andel: 35 prosent. 1 700 + 300 + 152,7 + 109,4, mot 4 096 + 1 000 + 1 000 + 153 + 219.
 
 ## 8. Sykehusene
 
@@ -142,8 +146,8 @@ Kilde: F: HOD 732 72-75 «Sykehusramma», 1 000. A punkt 62: bør «blant annet 
 
 Grunnlag: [regjeringen.no] Helse- og omsorgsdepartementet 7.10.2026: «bevilgningsøkning på 3,1 milliarder utover det som følger av blant annet lønns- og prisvekst».
 
-- **Sp: fikk noe.** På sida: «2,1 mrd. kroner til å kutte sykehusenes rentekostnader og styrke tilbudet.» Kilde: Kap. 732 post 72-75 «Kutte rentekostnadene til helseforetakene og styrke tjenestetilbudet», 2 140.
-- **SV: fikk noe.** På sida: «1,5 mrd. kroner til sykehusøkonomi og grunnbemanning.» Kilde: HOD 732 72-75 «Styrket sykehusøkonomi og økt grunnbemanning», 1 500.
+- **Sp: fikk noe.** På sida: «2,1 mrd. kroner til å kutte sykehusenes rentekostnader og styrke tilbudet.» Kilde: Kap. 732 post 72-75 «Kutte rentekostnadene til helseforetakene og styrke tjenestetilbudet», 2 140. Andel: 47 prosent. 1 000 av 2 140.
+- **SV: fikk noe.** På sida: «1,5 mrd. kroner til sykehusøkonomi og grunnbemanning.» Kilde: HOD 732 72-75 «Styrket sykehusøkonomi og økt grunnbemanning», 1 500. Andel: 67 prosent. 1 000 av 1 500.
 - **Rødt: fikk det.** På sida: «1,26 mrd. kroner til bemanning og lavere rentekostnader.» Kilde: Kap. 732 post 72-75 «Styrke sykehusøkonomien og bedre bemanningen», 1 000. Satsingstabell «Styrke sykehusøkonomien: Øke bemanninga og redusere rentekostnader», 1 260.
 
 ## 9. Bolig
@@ -156,9 +160,9 @@ Kilde: F: KDD 2412 90 «Øke lånerammen til Husbanken med 5 milliarder kroner»
 
 Grunnlag: [avtaleteksten eller partienes budsjetter] A punkt 30: tilskuddsordningen ble avviklet i statsbudsjettet for 2024. Lånerammen: Teknisk Ukeblad («forblir lånerammen for Husbanken på stedet hvil»), ikke regjeringen.no.
 
-- **Sp: fikk noe.** På sida: «Husbanken får låne ut 10 mrd. kroner mer.» Kilde: Kap. 2412 post 90 «Øke rammen til Husbanken med 10 mrd., blant annet til en satsing på trygghetsboliger», 502.
-- **SV: fikk noe.** På sida: «Husbanken får låne ut 20 mrd. kroner mer, og 200 mill. kroner til kommunale utleieboliger.» Kilde: «Øke låneramma til Husbanken med 20 milliarder», 1 005. «Tilskudd til å bygge flere utleieboliger i kommunene», 200.
-- **Rødt: fikk noe.** På sida: «Husbanken får låne ut 10 mrd. kroner mer, og 92 mill. kroner til kommunale utleieboliger.» Kilde: Kap. 2412 post 90 «Øke lånerammen for Husbanken med 10 mrd. kroner», 502. Kap. 581 post 78 «Gi tilskudd til bygging av 200 kommunale utleieboliger», 92.
+- **Sp: fikk noe.** På sida: «Husbanken får låne ut 10 mrd. kroner mer.» Kilde: Kap. 2412 post 90 «Øke rammen til Husbanken med 10 mrd., blant annet til en satsing på trygghetsboliger», 502. Andel: 50 prosent. 5 av 10 mrd. kroner i høyere låneramme.
+- **SV: fikk noe.** På sida: «Husbanken får låne ut 20 mrd. kroner mer, og 200 mill. kroner til kommunale utleieboliger.» Kilde: «Øke låneramma til Husbanken med 20 milliarder», 1 005. «Tilskudd til å bygge flere utleieboliger i kommunene», 200. Andel: 37 prosent. Virkning på budsjettet: 251 (låneramme) + 200 (utleieboliger), mot 1 005 + 200. Med 100 til utleieboliger, som i avtaleteksten: 29 prosent.
+- **Rødt: fikk noe.** På sida: «Husbanken får låne ut 10 mrd. kroner mer, og 92 mill. kroner til kommunale utleieboliger.» Kilde: Kap. 2412 post 90 «Øke lånerammen for Husbanken med 10 mrd. kroner», 502. Kap. 581 post 78 «Gi tilskudd til bygging av 200 kommunale utleieboliger», 92. Andel: 58 prosent. 251 (låneramme) + 92 (utleieboliger, ikke mer enn Rødt krevde), mot 502 + 92.
 
 ## 10. Skatt på formue, utbytte og oppdrett
 
@@ -184,9 +188,9 @@ Kilde: F: FIN 5700 71 «Øke trygdeavgiften i lønn/trygd og næringsinntekt med
 
 Grunnlag: [regjeringen.no] Prop. 1 LS punkt 3.1.1: «personfradraget økes med 4,9 pst. til 120 180 kroner». Trygdeavgiften 7,6 til 7,4: EYs gjennomgang av budsjettet, og forlikstabellen («sammenliknet med regjeringens forslag»).
 
-- **Sp: fikk noe.** På sida: «Litt mindre kutt i trygdeavgiften (1,2 mrd. kroner), 4 900 kroner høyere personfradrag og 4,7 mrd. kroner mer i skatt på høye inntekter.» Kilde: Kap. 5501 post 70 «Øke personfradraget med kr 4900», −4 110. «Økt skatt på høye inntekter», 4 652. Kap. 5701 post 70 «Minre reduksjon i trygdeavgiften ifht. regjeringens forslag», 1 232,5.
-- **SV: fikk noe.** På sida: «Fjerne trinn 1, flytte trinn 2 og øke skatten på inntekter over 800 000 kroner.» Kilde: Skattetabell: «Trinnskatt, trinn 1 fjernes», «trinn 2: innslagspunktet økes til 415 300 kr», «trinn 4: satsen økes til 18,2 pst og innslagspunktet reduseres» (800 000 kr), «trinn 5: satsen økes til 19 pst». Ingen linje om trygdeavgift eller personfradrag.
-- **Rødt: fikk noe.** På sida: «Fjerne trinn 1, øke personfradraget med 3 000 kroner og øke skatten over 800 000 kroner.» Kilde: Kap. 5501 post 70 «Innføre mer progressiv trinnskatt og endringer», 8 618. Tabell 1: personfradrag fra 120 180 til 123 180. Ingen linje om trygdeavgift.
+- **Sp: fikk noe.** På sida: «Litt mindre kutt i trygdeavgiften (1,2 mrd. kroner), 4 900 kroner høyere personfradrag og 4,7 mrd. kroner mer i skatt på høye inntekter.» Kilde: Kap. 5501 post 70 «Øke personfradraget med kr 4900», −4 110. «Økt skatt på høye inntekter», 4 652. Kap. 5701 post 70 «Minre reduksjon i trygdeavgiften ifht. regjeringens forslag», 1 232,5. Andel: vurdering, ikke regnet i penger. Trygdeavgiften: avtalen gir 2 470, Sp foreslo 1 232,5. Personfradraget: 975 av 4 900 kroner. Skatt på høye inntekter: 300 av 4 652.
+- **SV: fikk lite.** På sida: «Fjerne trinn 1, flytte trinn 2 og øke skatten på inntekter over 800 000 kroner.» Kilde: Skattetabell: «Trinnskatt, trinn 1 fjernes», «trinn 2: innslagspunktet økes til 415 300 kr», «trinn 4: satsen økes til 18,2 pst og innslagspunktet reduseres» (800 000 kr), «trinn 5: satsen økes til 19 pst». Ingen linje om trygdeavgift eller personfradrag. Andel: vurdering, ikke regnet i penger. SV foreslo å fjerne trinn 1, flytte trinn 2 og øke trinn 4 og 5. Avtalen øker trinn 4 og 5 med 0,1 prosentenhet (300). Resten av SVs opplegg er ikke med, og SV hadde ingen linje om trygdeavgift eller personfradrag.
+- **Rødt: fikk noe.** På sida: «Fjerne trinn 1, øke personfradraget med 3 000 kroner og øke skatten over 800 000 kroner.» Kilde: Kap. 5501 post 70 «Innføre mer progressiv trinnskatt og endringer», 8 618. Tabell 1: personfradrag fra 120 180 til 123 180. Ingen linje om trygdeavgift. Andel: vurdering, ikke regnet i penger. Personfradraget: 975 av 3 000 kroner. Trinn 4 og 5 øker med 0,1 prosentenhet (300), mot 8 618 i Rødts trinnskatt. Trinn 1 fjernes ikke.
 
 ## 12. Moms på mat
 
@@ -212,9 +216,9 @@ Kilde: F: FIN 5538 71 «Midlertidig redusere veibruksavgiften på mineralolje og
 
 Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 5538 post 70 Veibruksavgift på bensin: 2 770,0 → 2 470,0; kap. 5538 post 71 Veibruksavgift på autodiesel: 5 220,0 → 3 800,0; kap. 5543 post 70 CO2-avgift: 19 532,0 → 21 126,0. Tallene er inntekter.
 
-- **Sp: fikk noe.** På sida: «Fjerne veibruksavgiften på bensin og diesel til 1. juli (3,1 mrd. kroner), og kutte CO2-avgiften midlertidig og stanse økningen (5,1 mrd. kroner).» Kilde: Kap. 5538 post 70 «Fjerne veibruksavgift på bensin frem til 1. juli 2027», −1 235. Post 71 «Fjerne veibruksavgift på autodiesel frem til 1. juli 2027», −1 900. Kap. 5543 post 70 «Ikke trappe opp CO2-avgiften», −2 460, og «Midlertidig reduskjon i CO2-avgiften frem til 1. juli 2027», −2 600.
+- **Sp: fikk noe.** På sida: «Fjerne veibruksavgiften på bensin og diesel til 1. juli (3,1 mrd. kroner), og kutte CO2-avgiften midlertidig og stanse økningen (5,1 mrd. kroner).» Kilde: Kap. 5538 post 70 «Fjerne veibruksavgift på bensin frem til 1. juli 2027», −1 235. Post 71 «Fjerne veibruksavgift på autodiesel frem til 1. juli 2027», −1 900. Kap. 5543 post 70 «Ikke trappe opp CO2-avgiften», −2 460, og «Midlertidig reduskjon i CO2-avgiften frem til 1. juli 2027», −2 600. Andel: 23 prosent. 1 850 i lavere dieselavgift, mot 1 235 + 1 900 i veibruksavgift og 2 460 + 2 600 i CO2-avgift. Like over grensa.
 - **SV: fikk ikke.** På sida: «Høyere avgifter enn regjeringen foreslo.» Kilde: «Reversere kuttet i veibruksavgiften på diesel (mineralolje) (0,5 kr)», 800. «… på bensin (0,5 kr)», 250.
-- **Rødt: fikk noe.** På sida: «Om lag 1,70 kroner lavere pumpepris.» Kilde: Kap. 5538 post 70 «Kutte i veibruksavgift for bensin - om lag 1,7 krone lavere pumpepris enn regjeringa», −1 300. Post 71 «… diesel og biodiesel …», −3 460.
+- **Rødt: fikk noe.** På sida: «Om lag 1,70 kroner lavere pumpepris.» Kilde: Kap. 5538 post 70 «Kutte i veibruksavgift for bensin - om lag 1,7 krone lavere pumpepris enn regjeringa», −1 300. Post 71 «… diesel og biodiesel …», −3 460. Andel: 39 prosent. 1 850, mot 1 300 + 3 460.
 
 ## 14. CO2-avgift for fiskeflåten
 
@@ -240,8 +244,8 @@ Kilde: F: FIN 5511 70 «Reversere reduksjonen i tollavgift på klær og tekstile
 
 Grunnlag: [avtaleteksten eller partienes budsjetter] A punkt 37: «regjeringens forslag om å redusere tollen på tekstiler».
 
-- **Sp: fikk noe.** På sida: «Ikke kutte tollen (675 mill. kroner), og innføre toll på småpakker (400 mill. kroner).» Kilde: Kap. 5511 post 70 «Ikke redusere tollavgifter på klær og tekstiller», 675. «Innføre småpakketoll på varer som importeres direkte fra utenlandsk nettbutikk», 400.
-- **SV: fikk noe.** På sida: «Reversere kuttet og fjerne tollfritaket (1,2 mrd. kroner).» Kilde: «Fjerne tekstiltollfritaket og reversere regjeringens kutt i tekstiltollen», 1 175.
+- **Sp: fikk noe.** På sida: «Ikke kutte tollen (675 mill. kroner), og innføre toll på småpakker (400 mill. kroner).» Kilde: Kap. 5511 post 70 «Ikke redusere tollavgifter på klær og tekstiller», 675. «Innføre småpakketoll på varer som importeres direkte fra utenlandsk nettbutikk», 400. Andel: 63 prosent. 675 av 675 + 400.
+- **SV: fikk noe.** På sida: «Reversere kuttet og fjerne tollfritaket (1,2 mrd. kroner).» Kilde: «Fjerne tekstiltollfritaket og reversere regjeringens kutt i tekstiltollen», 1 175. Andel: 57 prosent. 675 av 1 175.
 - **Rødt: fikk det.** På sida: «Reversere kuttet (675 mill. kroner).» Kilde: Kap. 5511 post 70 «Reversere foreslått kutt i tekstiltollen», 675.
 
 ## 16. Våpengebyr
@@ -284,7 +288,7 @@ Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul
 
 - **Sp: fikk det.** På sida: «Levering på døra og lørdagsavis i distriktene (325 mill. kroner).» Kilde: Kap. 1370 post 70 «Posten AS: Dørterskeltjeneste og lørdagsaviser i distriktene», 325.
 - **SV: fikk det.** På sida: «Levering på døra og lørdagsavis (250 mill. kroner).» Kilde: SD 1370 70 «Posten - Innføre dørterskeltjeneste og fortsette med lørdagsavis», 250.
-- **Rødt: fikk noe.** På sida: «Reversere kuttet i Posten, prøveprosjekt med levering på døra og lørdagsavis (566 mill. kroner).» Kilde: Kap. 1370 post 70 «Reversere kuttet til Posten, sikre postombæring i hele landet og gjennomføre prøveprosjekt med en landsomfattende dørterskeltjeneste», 491. «Videreføre avisombæring på lørdager», 75.
+- **Rødt: fikk noe.** På sida: «Reversere kuttet i Posten, prøveprosjekt med levering på døra og lørdagsavis (566 mill. kroner).» Kilde: Kap. 1370 post 70 «Reversere kuttet til Posten, sikre postombæring i hele landet og gjennomføre prøveprosjekt med en landsomfattende dørterskeltjeneste», 491. «Videreføre avisombæring på lørdager», 75. Andel: 49 prosent. 200 + 75, mot 491 + 75.
 
 ## 19. Jernbane
 
@@ -296,9 +300,9 @@ Kilde: F: SD 1352 72 «Fornying av jernbanen», 400. SD 1352 73 «Oppstart av kr
 
 Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 1352 post 72 Kjøp av infrastrukturtjenester - fornying og mindre investeringer: 7 853,6 → 7 249,3.
 
-- **Sp: fikk noe.** På sida: «52 mill. kroner til kryssingsspor på Ofotbanen og 250 mill. kroner til ny Hamar stasjon.» Kilde: Kap. 1352 post 73 «Oppstart krysningsspor Ofotbanen (Søsterbekk)», 52. «Oppstartsbevilgning til ny Hamar stasjon», 250.
-- **SV: fikk noe.** På sida: «800 mill. kroner til vedlikehold, 160 mill. kroner til Ofotbanen og 250 mill. kroner til ny Hamar stasjon.» Kilde: SD 1352 72 «Vedlikehold av jernbane (Røros- og Solørbanen, Sørlandsbanen, Gjøvikbanen, Tinnosbanen mfl)», 800. SD 1352 73 «Ofotbanen, Søsterbekk kryssningspor», 160. «Hamar Stasjon», 250.
-- **Rødt: fikk noe.** På sida: «600 mill. kroner til fornying og 120 mill. kroner til kryssingsspor på Ofotbanen.» Kilde: Kap. 1352 post 72 «Økt satsing på fornying av jernbanen», 600. Post 73 «Gi oppstartsbevilgning til nye kryssingsspor på Ofotbanen», 120.
+- **Sp: fikk lite.** På sida: «52 mill. kroner til kryssingsspor på Ofotbanen og 250 mill. kroner til ny Hamar stasjon.» Kilde: Kap. 1352 post 73 «Oppstart krysningsspor Ofotbanen (Søsterbekk)», 52. «Oppstartsbevilgning til ny Hamar stasjon», 250. Andel: 17 prosent. 52 til kryssingsspor (hele det kravet), ingenting til Hamar stasjon (250). Fornying var ikke Sps krav.
+- **SV: fikk noe.** På sida: «800 mill. kroner til vedlikehold, 160 mill. kroner til Ofotbanen og 250 mill. kroner til ny Hamar stasjon.» Kilde: SD 1352 72 «Vedlikehold av jernbane (Røros- og Solørbanen, Sørlandsbanen, Gjøvikbanen, Tinnosbanen mfl)», 800. SD 1352 73 «Ofotbanen, Søsterbekk kryssningspor», 160. «Hamar Stasjon», 250. Andel: 37 prosent. 400 + 52, mot 800 + 160 + 250.
+- **Rødt: fikk noe.** På sida: «600 mill. kroner til fornying og 120 mill. kroner til kryssingsspor på Ofotbanen.» Kilde: Kap. 1352 post 72 «Økt satsing på fornying av jernbanen», 600. Post 73 «Gi oppstartsbevilgning til nye kryssingsspor på Ofotbanen», 120. Andel: 63 prosent. 400 + 52, mot 600 + 120.
 
 ## 20. Hurtigbåt
 
@@ -310,7 +314,7 @@ Kilde: F: SD 572 60 «Tilskudd for å redusere billettprisen på Hurtigbåt fra 
 
 Grunnlag: [følger av forlikstabellen] Følger av forlikstabellen: beløpet er et tillegg til regjeringens forslag.
 
-- **Sp: fikk noe.** På sida: «250 mill. kroner til lavere billettpriser, som første skritt mot halvering.» Kilde: Ny post «Tilskudd for å redusere billettprisene for hurtigbåt», 250. Tekst: «som et første skritt mot halvering av hurtigbåttakstene».
+- **Sp: fikk noe.** På sida: «250 mill. kroner til lavere billettpriser, som første skritt mot halvering.» Kilde: Ny post «Tilskudd for å redusere billettprisene for hurtigbåt», 250. Tekst: «som et første skritt mot halvering av hurtigbåttakstene». Andel: 50 prosent. 125 av 250.
 - **SV: ingen krav.** Bare «Hurtigbåtprogrammet - grønn skipsfart», 200, som gjelder utslipp og ikke billettpris.
 - **Rødt: ingen krav.** Søkt etter hurtigbåt.
 
@@ -324,7 +328,7 @@ Kilde: F: DFD 1541 60 «Bredbånd i distriktene», 50. KDD 554 73 «Merkur-ordni
 
 Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 554 post 73 Merkur: 98,6 → 62,9.
 
-- **Sp: fikk noe.** På sida: «200 mill. kroner til bredbånd og 60 mill. kroner til Merkur og beredskapsbutikker.» Kilde: Kap. 1541 post 60 «Økt støtte til bredbåndsbygging i distriktene», 200. Kap. 554 post 73 «Styrke Merkur ordningen og satsing på beredskapsbutikker», 60.
+- **Sp: fikk noe.** På sida: «200 mill. kroner til bredbånd og 60 mill. kroner til Merkur og beredskapsbutikker.» Kilde: Kap. 1541 post 60 «Økt støtte til bredbåndsbygging i distriktene», 200. Kap. 554 post 73 «Styrke Merkur ordningen og satsing på beredskapsbutikker», 60. Andel: 38 prosent. 50 + 50, mot 200 + 60.
 - **SV: fikk det.** På sida: «Reversere kuttet i Merkur (39 mill. kroner).» Kilde: KDD 554 73 «Reversere kutt i Merkur-programmet (støtte til dagligvarebutikker i distriktet)», 39.
 - **Rødt: fikk det.** På sida: «Reversere kuttet i Merkur (39 mill. kroner).» Kilde: Kap. 554 post 73 «Reversere kutt i Merkur-ordningen», 39.
 
@@ -338,7 +342,7 @@ Kilde: F: JD 440 1 «Politiet - grunnbemanning», 50. A punkt 57.
 
 Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 440 post 1 Driftsutgifter: 25 481,8 → 26 122,2.
 
-- **Sp: fikk noe.** På sida: «200 mill. kroner til økt grunnbemanning.» Kilde: Kap. 440 post 01 «Økt grunnbemanning i politiet for å sikre lokal tilstedeværelse …», 200.
+- **Sp: fikk noe.** På sida: «200 mill. kroner til økt grunnbemanning.» Kilde: Kap. 440 post 01 «Økt grunnbemanning i politiet for å sikre lokal tilstedeværelse …», 200. Andel: 25 prosent. 50 av 200.
 - **SV: fikk ikke.** På sida: «Flytte 235 mill. kroner fra politiets grunnfinansiering til spisse satsinger, kriminalomsorg og domstoler.» Kilde: JD 440 1 «Omprioritere fra grunnfinansiering til spisse satsinger», −115. «Omprioritering til kriminalomsorg og domstol for å se hele straffesakskjeden i sammenheng», −120.
 - **Rødt: ingen krav.** Ingen linje om grunnbemanning. Rødt flytter 300 fra Politiets utlendingsenhet til politiets drift (netto 0), og har små poster til etterforskning og Økokrim.
 
@@ -452,7 +456,7 @@ Grunnlag: [følger av forlikstabellen] Følger av forlikstabellen: beløpet er e
 
 - **Sp: ingen krav.** Søkt etter egenandel, frikort.
 - **SV: ingen krav.** Søkt etter egenandel, frikort. Bare blå resept for kvinner i overgangsalder.
-- **Rødt: fikk noe.** På sida: «Fritak for uføre (233 mill. kroner) og frikort allerede ved 2 500 kroner (1,5 mrd. kroner).» Kilde: Kap. 2752 post 72 «Innføre egenandelsfritak for uføre», 233. «Kutte prisen på medisiner og helsetjenester ved å redusere frikortgrensa til 2 500 kroner», 1 500. Satsingstabellens 1 857 er summen av disse og to andre poster.
+- **Rødt: fikk noe.** På sida: «Fritak for uføre (233 mill. kroner) og frikort allerede ved 2 500 kroner (1,5 mrd. kroner).» Kilde: Kap. 2752 post 72 «Innføre egenandelsfritak for uføre», 233. «Kutte prisen på medisiner og helsetjenester ved å redusere frikortgrensa til 2 500 kroner», 1 500. Satsingstabellens 1 857 er summen av disse og to andre poster. Andel: 24 prosent. 233 (uføre) + 190 (frys av egenandeler), mot 233 + 1 500. Uten frysen: 13 prosent, som ville gitt «fikk lite».
 
 ## 31. Rettshjelp og rettferdsvederlag
 
@@ -465,7 +469,7 @@ Kilde: F: JD 470 72 «Spesielle rettshjelpstiltak», 40. JD 471 73 «Stortingets
 Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 470 post 72 Tilskudd til spesielle rettshjelptiltak: 96,0 → 64,5; kap. 471 post 73 Stortingets rettferdsvederlagsordning: 38,3 → 19,9. SV: «Ikke avvikle rettferdsvederlagsordningen».
 
 - **Sp: fikk det.** På sida: «20 mill. kroner mer til rettshjelptiltak.» Kilde: Kap. 470 post 72 «Rettshjelp – øke støtten til særskilte rettshjelptiltak sammenlignet med regjeringens forslag», 20.
-- **SV: fikk noe.** På sida: «Beholde rettferdsvederlaget (20 mill. kroner), 40 mill. kroner til rettshjelptiltak og høyere inntektsgrense for fri rettshjelp (100 mill. kroner).» Kilde: JD 471 73 «Ikke avvikle rettferdsvederlagsordningen», 20. JD 470 72 «Øke tilskuddet til spesielle rettshjelpstiltak …», 40, pluss 7 til utlendingsfeltet. JD 470 1 «Oppjustere inntektsgrensen for fri rettshjelp», 100.
+- **SV: fikk noe.** På sida: «Beholde rettferdsvederlaget (20 mill. kroner), 40 mill. kroner til rettshjelptiltak og høyere inntektsgrense for fri rettshjelp (100 mill. kroner).» Kilde: JD 471 73 «Ikke avvikle rettferdsvederlagsordningen», 20. JD 470 72 «Øke tilskuddet til spesielle rettshjelpstiltak …», 40, pluss 7 til utlendingsfeltet. JD 470 1 «Oppjustere inntektsgrensen for fri rettshjelp», 100. Andel: 36 prosent. 20 + 40, mot 20 + 47 + 100.
 - **Rødt: fikk det.** På sida: «Reversere begge kuttene (59 mill. kroner).» Kilde: Kap. 470 post 72 «Reversere kutt og øke tilskudd til spesielle rettshjelpstiltak», 40. Kap. 471 post 73 «Reversere kutt i Stortingets rettferdsvederlagsordning», 19.
 
 ## 32. Erstatning til oljepionerene og Kielland-ofrene
@@ -480,7 +484,7 @@ Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul
 
 - **Sp: fikk ikke.** På sida: «Løse begge sakene og finansiere dem i budsjettforhandlingene (uten beløp).» Kilde: Tekst, ingen budsjettlinje: «Senterpartiet meiner desse to sakene må løysast og få si finansiering gjennom budsjettforhandlingane hausten 2026».
 - **SV: ingen krav.** Søkt etter oljepioner, Kielland.
-- **Rødt: fikk ikke.** På sida: «65 G til oljepionerene (908 mill. kroner) og til Kielland-ofrene (1,9 mrd. kroner), og 2 mill. kroner til Kielland-nettverket.» Kilde: Kap. 647 post 70 «Øke erstatningen til oljepionerene til 65 G», 908. «Gi 65 G i erstatning til Kielland-ofrene», 1 882. Kap. 646 post 72 «Gi driftsstøtte til Kielland-nettverket», 2,0.
+- **Rødt: fikk lite.** På sida: «65 G til oljepionerene (908 mill. kroner) og til Kielland-ofrene (1,9 mrd. kroner), og 2 mill. kroner til Kielland-nettverket.» Kilde: Kap. 647 post 70 «Øke erstatningen til oljepionerene til 65 G», 908. «Gi 65 G i erstatning til Kielland-ofrene», 1 882. Kap. 646 post 72 «Gi driftsstøtte til Kielland-nettverket», 2,0. Andel: 0 prosent. 2 til Kielland-nettverket, mot 908 + 1 882 + 2. Ingenting til erstatning.
 
 ## 33. Bistand
 
@@ -493,8 +497,8 @@ Kilde: F oppsummering: «Nysaldering Bistand», 250. Ingen linje om bistand i 20
 Grunnlag: [regjeringen.no] regjeringen.no, Statsbudsjettet 2027 A til Å: «bistandsbudsjett på 57,6 milliarder kroner for 2027, en økning på cirka 1 milliard kroner». Andelen av BNI er ikke funnet. Rødt skriver at andelen går ned.
 
 - **Sp: fikk ikke.** På sida: «Kutte i regionbevilgninger og annen bistand, men gi mer til Verdens matvareprogram (250 mill. kroner) og Norfund.» Kilde: Rammeområde 4: «Netto endring -4981,9». Blant annet «Redusere regionbevilgning til Midtøsten og Nord-Afrika», −350, og «Kutt i EØS-finansieringsordningen 2021-2028», −980 (ikke bistand). Økninger: «Verdens matvareprogram», 250, og Norfund.
-- **SV: fikk noe.** På sida: «1 prosent.» Kilde: Tekst: «SV bruker selvfølgelig 1 prosent av BNI til bistand». Rammeområde 4: sum 4 521.
-- **Rødt: fikk noe.** På sida: «3,9 mrd. kroner mer.» Kilde: Satsingstabell «Reversere bistandskutt og økt støtte til nødhjelp og humanitær bistand», 3 938.
+- **SV: fikk lite.** På sida: «1 prosent.» Kilde: Tekst: «SV bruker selvfølgelig 1 prosent av BNI til bistand». Rammeområde 4: sum 4 521. Andel: 6 prosent. 250 i nysalderingen for 2026, mot 4 521 i SVs ramme for 2027.
+- **Rødt: fikk lite.** På sida: «3,9 mrd. kroner mer.» Kilde: Satsingstabell «Reversere bistandskutt og økt støtte til nødhjelp og humanitær bistand», 3 938. Andel: 6 prosent. 250 i nysalderingen for 2026, mot 3 938.
 
 ## 34. Folkehøgskole
 
@@ -535,7 +539,7 @@ Kilde: F oppsummering: «Nysaldering Frivillig skogvern», 300. F: KLD 1420 31 �
 Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 1420 post 32 Statlige erverv, vern av naturområder: 380,2 → 253,1; kap. 1420 post 31 Tiltak i verneområder, tiltak for villrein og naturrestaurering: 273,6 → 195,0.
 
 - **Sp: fikk ikke.** På sida: «Kutte 232 mill. kroner i frivillig skogvern.» Kilde: Kap. 1420 post 32 «Kutt i midler til frivillig skogvern», −231,6.
-- **SV: fikk noe.** På sida: «900 mill. kroner til skogvern og 300 mill. kroner til naturrestaurering og Oslofjorden.» Kilde: KLD 1420 32 «Skogvern», 900. «Naturrestaurering og tiltak for Oslofjorden (100 av disse skal gå til oppkjøp av friluftsområder …)», 300.
+- **SV: fikk noe.** På sida: «900 mill. kroner til skogvern og 300 mill. kroner til naturrestaurering og Oslofjorden.» Kilde: KLD 1420 32 «Skogvern», 900. «Naturrestaurering og tiltak for Oslofjorden (100 av disse skal gå til oppkjøp av friluftsområder …)», 300. Andel: 50 prosent. 300 + 200 + 100, mot 900 + 300.
 - **Rødt: fikk det.** På sida: «350 mill. kroner til skogvern og 150 mill. kroner til naturrestaurering.» Kilde: Kap. 1420 post 32 «Styrking av frivillig skogvern», 350. Post 31 «Reversere regjeringens kutt og øke støtten til naturrestaurering», 150.
 
 ## 37. Enova
@@ -549,8 +553,8 @@ Kilde: F oppsummering: «Nysaldering Enova - blandede og biogene utslipp», 1 10
 Grunnlag: [Gul bok 2027 mot saldert budsjett 2026] Saldert budsjett 2026 → Gul bok 2027, mill. kroner: kap. 1428 post 50 Overføring til Klima- og energifondet: 6 604,8 → 3 001,9; kap. 1825 post 50 Klima- og energifondet: 1 300,0 → 1 100,0. Sum 7 904,8 → 4 101,9.
 
 - **Sp: fikk ikke.** På sida: «Fjerne hele overføringen til Enova (4,1 mrd. kroner), men gi 300 mill. kroner til el- og gasslastebiler.» Kilde: Kap. 1428 post 50 «Kutt i overføringer til Klima- og energifondet», −3 002. Kap. 1825 post 50 «Kutt i overføringene til Klima- og energifondet», −1 100. Kap. 1428 post 50 «Støtteordning for kjøp av elektriske og gassdrevne lastebiler», 300.
-- **SV: fikk noe.** På sida: «2 mrd. kroner til utslippskutt i industri og avfallsforbrenning og 1 mrd. kroner til elektriske lastebiler.» Kilde: KLD 1428 50 «ENOVA: Industri - kutte store klimagassutslipp i industrien og avfallsforbrenningsanlegg», 2 000. «ENOVA: Elektriske lastebiler», 1 000. Også havvind 1 500 og «Omdisponering av midler Enova», −2 500.
-- **Rødt: fikk noe.** På sida: «Flytte 1,6 mrd. kroner i Enova til strømsparing for folk med lav inntekt, industri, lastebiler og byggeplasser.» Kilde: Kap. 1428 post 50: lavinntektshusholdninger 1 000, kraftforedlende industri 200, utslippsfrie laste- og varebiler 200, byggeplasser 200, og «Omdisponering av uforpliktede midler og havvind-støtte i Klima- og energifondet», −1 600. Netto 0.
+- **SV: fikk noe.** På sida: «2 mrd. kroner til utslippskutt i industri og avfallsforbrenning og 1 mrd. kroner til elektriske lastebiler.» Kilde: KLD 1428 50 «ENOVA: Industri - kutte store klimagassutslipp i industrien og avfallsforbrenningsanlegg», 2 000. «ENOVA: Elektriske lastebiler», 1 000. Også havvind 1 500 og «Omdisponering av midler Enova», −2 500. Andel: 62 prosent. 1 100 + 750, mot 2 000 + 1 000.
+- **Rødt: fikk noe.** På sida: «Flytte 1,6 mrd. kroner i Enova til strømsparing for folk med lav inntekt, industri, lastebiler og byggeplasser.» Kilde: Kap. 1428 post 50: lavinntektshusholdninger 1 000, kraftforedlende industri 200, utslippsfrie laste- og varebiler 200, byggeplasser 200, og «Omdisponering av uforpliktede midler og havvind-støtte i Klima- og energifondet», −1 600. Netto 0. Andel: 25 prosent. Industri og lastebiler: 200 + 200 av det Rødt krevde er dekket. Strømsparing (1 000) og byggeplasser (200) er ikke med.
 
 ## 38. Investeringer i landbruket
 
@@ -562,7 +566,7 @@ Kilde: F oppsummering: «Nysaldering Investeringsmidler landbruket», 100.
 
 Grunnlag: [følger av forlikstabellen] Følger av forlikstabellen: beløpet er et tillegg til regjeringens forslag.
 
-- **Sp: fikk noe.** På sida: «200 mill. kroner til investeringer i fjøs.» Kilde: Ny post «IBU utenfor jordbruksoppgjøret, til investeringer i fjøs», 200.
+- **Sp: fikk noe.** På sida: «200 mill. kroner til investeringer i fjøs.» Kilde: Ny post «IBU utenfor jordbruksoppgjøret, til investeringer i fjøs», 200. Andel: 50 prosent. 100 av 200.
 - **SV: ingen krav.** Ingen linje om investeringsmidler.
 - **Rødt: ingen krav.** Rødt har 100 til drenering og istandsetting av jord (kap. 1150 post 50), ikke investeringer i fjøs.
 

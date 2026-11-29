@@ -8,12 +8,12 @@ mangler, og at småpostene har samme beløp i begge dokumentene. Skriptet gir fe
 import re, sys, yaml
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from kilder_mdg import K, IKKE_I_AVTALEN, IKKE_HOS_MDG, VERBALER, SMAAPOSTER
+from kilder_mdg import K, IKKE_I_AVTALEN, IKKE_HOS_MDG, VERBALER, SMAAPOSTER, ANDEL
 
 rot = Path(__file__).resolve().parents[2]
 d = yaml.safe_load((rot / "content/budsjettavtalen-mdg.yml").read_text(encoding="utf-8"))
 saker = d["saker"]["liste"]
-MERKER = {"ligger i avtalen": "Ligger i avtalen", "delvis": "Ligger delvis i avtalen", "ikke i avtalen": "Ligger ikke i avtalen", "motsatt vei": "Avtalen går motsatt vei"}
+MERKER = {"ligger i avtalen": "Ligger i avtalen", "delvis": "Ligger delvis i avtalen", "liten grad": "Ligger i liten grad i avtalen", "ikke i avtalen": "Ligger ikke i avtalen", "motsatt vei": "Avtalen går motsatt vei"}
 
 feil = []
 if {s["tittel"] for s in saker} != set(K):
@@ -59,11 +59,26 @@ if len(sys.argv) > 1:
         if abs(tusen / 1000 - float(belop.replace(",", "."))) > 0.05:
             feil.append(f"Småpost: ulikt beløp for «{f}»: {tusen} tusen mot {belop} mill.")
 
+def andel(s):
+    a = ANDEL.get(s["tittel"])
+    if a is None:
+        if s.get("merke") in ("ligger i avtalen", "delvis", "liten grad"):
+            feil.append(f"{s['tittel']}: mangler andel i kilder_mdg.py")
+        return ""
+    faatt, krevd, tekst = a
+    if faatt is None:
+        return f"**Andel:** vurdering, ikke regnet i penger. {tekst}"
+    pst = faatt / krevd * 100
+    etter_regel = "ligger i avtalen" if pst >= 79 else "delvis" if pst > 20 else "liten grad"
+    if s.get("merke") != etter_regel:
+        feil.append(f"{s['tittel']}: {pst:.1f} prosent gir «{etter_regel}», men sida sier «{s.get('merke')}»")
+    return f"**Andel:** {pst:.1f} prosent. {tekst}" if pst < 1 else f"**Andel:** {pst:.0f} prosent. {tekst}"
+
 teller = {m: sum(1 for s in saker if s.get("merke") == m) for m in MERKER}
 ut = []
 for i, s in enumerate(saker, 1):
     k = K.get(s["tittel"], {"mdg": "MANGLER", "avtale": "MANGLER"})
-    ut += [f"## {i}. {s['tittel']}", "", f"**Merke:** {MERKER.get(s.get('merke'), '?')}", "",
+    ut += [f"## {i}. {s['tittel']}", "", f"**Merke:** {MERKER.get(s.get('merke'), '?')}", "", andel(s), "",
            f"**MDG ville, på sida:** {s['mdg']}", "", f"Kilde: {k['mdg']}", "",
            f"**Avtalen, på sida:** {s['avtalen']}", "", f"Kilde: {k['avtale']}", ""]
 ut += ["## Verbalforslag som ligner", ""]
@@ -82,7 +97,7 @@ Denne fila viser hvilken linje i dokumentene hver sak på MDG-sida bygger på. D
 `scripts/kildetabell/lag_mdg.py` fra `content/budsjettavtalen-mdg.yml` (teksten på sida) og
 `scripts/kildetabell/kilder_mdg.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** {len(saker)}. Ligger i avtalen: {teller['ligger i avtalen']}. Ligger delvis: {teller['delvis']}. Ligger ikke: {teller['ikke i avtalen']}. Avtalen går motsatt vei: {teller['motsatt vei']}.
+- **Saker:** {len(saker)}. Ligger i avtalen: {teller['ligger i avtalen']}. Ligger delvis: {teller['delvis']}. Ligger i liten grad: {teller['liten grad']}. Ligger ikke: {teller['ikke i avtalen']}. Avtalen går motsatt vei: {teller['motsatt vei']}.
 - **Sitater i «…»:** {f'{funnet} av {sitater} funnet ordrett i dokumentene ved siste kjøring.' if sitater is not None else 'ikke kontrollert i denne kjøringen.'}
 - **Småposter:** {len(SMAAPOSTER)} poster kontrollert med samme beløp i begge dokumentene.
 - Beløp i MDGs budsjett står i tusen kroner. Beløp fra forlikstabellen (F) står i mill. kroner. A er avtaleteksten.
@@ -94,12 +109,13 @@ Denne fila viser hvilken linje i dokumentene hver sak på MDG-sida bygger på. D
 
 ## Slik er merket satt
 
-- **Ligger i avtalen:** avtalen har minst om lag fire femdeler av beløpet til samme formål, eller hele tiltaket.
-- **Ligger delvis i avtalen:** avtalen går samme vei, men med mindre penger eller et svakere tiltak.
+- **Ligger i avtalen:** avtalen har om lag fire femdeler av beløpet eller mer til samme formål, eller hele tiltaket.
+- **Ligger delvis i avtalen:** mer enn en femdel, men mindre enn fire femdeler.
+- **Ligger i liten grad i avtalen:** en femdel eller mindre.
 - **Ligger ikke i avtalen:** avtalen har ingenting, eller bare en utredning.
 - **Avtalen går motsatt vei:** avtalen gjør det motsatte av det MDG foreslo.
 
-Merket er en vurdering. Kildelinjene er ikke det.
+Andelen er det avtalen har til formålene MDG foreslo penger til, delt på summen MDG foreslo. Avtalen teller ikke med mer\nenn MDG foreslo til hvert formål. Skriptet gir feil hvis merket ikke følger regelen. Der det står «vurdering», er merket\nsatt på skjønn.
 
 ## Det som ikke er kontrollert
 

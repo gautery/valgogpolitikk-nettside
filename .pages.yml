@@ -303,9 +303,13 @@ content:
                   - { name: krav, label: Hva partiet ville, type: text }
                   - name: utfall
                     label: Utfall
+                    description: >-
+                      «fikk det» = om lag fire femdeler av beløpet eller mer, eller hele tiltaket. «fikk noe» = mellom en
+                      femdel og fire femdeler. «fikk lite» = en femdel eller mindre. «fikk ikke» = ingenting,
+                      bare en utredning, eller motsatt vei.
                     type: select
                     options:
-                      values: [fikk det, fikk noe, fikk ikke]
+                      values: [fikk det, fikk noe, fikk lite, fikk ikke]
       - name: metode
         label: «Slik har vi gjort det»
         type: object
@@ -358,12 +362,12 @@ content:
               - name: merke
                 label: Merke
                 description: >-
-                  «ligger i avtalen» = minst om lag fire femdeler av beløpet, eller hele tiltaket. «delvis» =
-                  samme vei, men mindre. «ikke i avtalen» = ingenting, eller bare en utredning. «motsatt vei» =
-                  avtalen gjør det motsatte.
+                  «ligger i avtalen» = om lag fire femdeler av beløpet eller mer, eller hele tiltaket. «delvis» = mellom
+                  en femdel og fire femdeler. «liten grad» = en femdel eller mindre. «ikke i avtalen» =
+                  ingenting, eller bare en utredning. «motsatt vei» = avtalen gjør det motsatte.
                 type: select
                 options:
-                  values: [ligger i avtalen, delvis, ikke i avtalen, motsatt vei]
+                  values: [ligger i avtalen, delvis, liten grad, ikke i avtalen, motsatt vei]
       - name: viktigste
         label: Det viktigste
         type: object

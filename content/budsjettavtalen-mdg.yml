@@ -30,13 +30,13 @@ saker:
     avtalen: Det skal ikke åpnes for petroleumsvirksomhet langs iskantsonen og rundt Bjørnøya før en ny
       marin verneplan er ferdig, etter planen sommeren 2029. Avtalen sier ikke noe om leting, tillatelser
       eller utbygginger ellers.
-    merke: delvis
+    merke: liten grad
   - tittel: Skatt og avgift på oljenæringen
     mdg: Ny skatt på oljeselskapenes superprofitt (170 mrd. kroner etter MDGs eget, usikre anslag), produksjonsavgift
       på olje og gass (4,45 mrd. kroner) og høyere CO2-avgift på sokkelen (5,55 mrd. kroner).
     avtalen: CO2-avgiften på sokkelen øker med 124 kroner per tonn utover prisstigningen (anslått til
       200 mill. kroner). Ingen ny skatt og ingen produksjonsavgift.
-    merke: delvis
+    merke: liten grad
   - tittel: Havvind
     mdg: Sette av 5 mrd. kroner til investeringer i havvind, betalt med inntekter fra CO2-avgiften, og
       lyse ut minst 6 TWh havvind i 2027.
@@ -69,19 +69,24 @@ saker:
     avtalen: Engangsavgiften for fossile varebiler øker med 30 000 kroner (105 mill. kroner), og miljødelen
       av vektårsavgiften for lastebiler dobles (45 mill. kroner). Regjeringen skal foreslå engangsavgift
       for fossile lastebiler og busser i budsjettet for 2028.
-    merke: delvis
+    merke: liten grad
   - tittel: Elavgift for datasentre
     mdg: Høyere elavgift for datasentre (1,3 mrd. kroner).
     avtalen: Ingen høyere avgift nå. Regjeringen skal utrede en høyere sats og legge fram en vurdering
       senest i budsjettet for 2028.
     merke: ikke i avtalen
-  - tittel: Avgift på plast og klær
-    mdg: Avgift på plastemballasje på 15 kroner per kilo (2,9 mrd. kroner), tekstilavgift (10,2 mrd. kroner),
-      ikke kutte tollen på klær (675 mill. kroner) og kontrollgebyr på småpakker (300 mill. kroner).
-    avtalen: Regjeringens kutt i tollen på klær er ikke med (675 mill. kroner). Avgift på plastemballasje
-      skal utredes og sendes på høring senest i budsjettet for 2029. Tekstilavgift og gebyr på småpakker
-      utredes til revidert budsjett for 2027.
+  - tittel: Toll på klær
+    mdg: Ikke kutte tollen på klær (675 mill. kroner), og innføre kontrollgebyr på småpakker (300 mill.
+      kroner).
+    avtalen: Regjeringens kutt i tollen er ikke med (675 mill. kroner). Gebyr på småpakker utredes til
+      revidert budsjett for 2027.
     merke: delvis
+  - tittel: Avgift på plast og tekstiler
+    mdg: Avgift på plastemballasje på 15 kroner per kilo (2,9 mrd. kroner) og tekstilavgift (10,2 mrd.
+      kroner).
+    avtalen: Ingen avgift nå. Avgift på plastemballasje skal utredes og sendes på høring senest i budsjettet
+      for 2029. Tekstilavgift utredes til revidert budsjett for 2027.
+    merke: ikke i avtalen
   - tittel: Flyavgifter
     mdg: Ny flyseteavgift i stedet for dagens flypassasjeravgift (netto 8,7 mrd. kroner) og full moms
       på flyreiser (1,55 mrd. kroner). Kortbanenettet er unntatt fra seteavgiften.
@@ -90,7 +95,7 @@ saker:
   - tittel: Skogvern
     mdg: 1,5 mrd. kroner til frivillig skogvern.
     avtalen: 300 mill. kroner til frivillig skogvern, bevilget på 2026-budsjettet.
-    merke: delvis
+    merke: liten grad
   - tittel: Naturrestaurering
     mdg: 570 mill. kroner til naturrestaurering, og et nytt statlig naturfond etter modell av Enova.
     avtalen: '200 mill. kroner: 80 mill. til restaurering i statlig regi, 70 mill. i tilskudd og 50 mill.
@@ -101,14 +106,14 @@ saker:
       igjen (netto 667 mill. kroner mer enn regjeringen).
     avtalen: 50 mill. kroner til klima- og naturprogrammer. Pengene skal gå til tiltak som før lå under
       Klimasats og Natursats, ikke til klimatilpasning. Avtalen deler ikke ordningen opp igjen.
-    merke: delvis
+    merke: liten grad
   - tittel: Fjordene og Oslofjorden
     mdg: 1 mrd. kroner i statlig støtte til nitrogenrensing i kommunale renseanlegg, 75 mill. kroner til
       prosjektering i hele landet og 50 mill. kroner til å kjøpe strandsone til friluftsområder.
     avtalen: '25 mill. kroner til planlegging og prosjektering av nitrogenfjerning, som kommuner i hele
       landet kan søke på. 100 mill. kroner til Oslofjorden: 50 mill. til friluftsområder og 50 mill. til
       vannmiljøtiltak. Ingen investeringsstøtte til renseanlegg.'
-    merke: delvis
+    merke: liten grad
   - tittel: Vern av havet
     mdg: Ny marin verneplan som verner minst 30 prosent av norske havområder innen 2030, også utenfor
       12 nautiske mil.
@@ -127,13 +132,13 @@ saker:
       1,2 mrd. kroner til byvekstavtalene.
     avtalen: 300 mill. kroner mer til fylkene, fordelt etter fylkesveier. Kollektivtransportens behov
       for penger på lang sikt skal utredes til neste nasjonale transportplan.
-    merke: delvis
+    merke: liten grad
   - tittel: Jernbane
     mdg: 1,8 mrd. kroner til vedlikehold, 400 mill. kroner til Hamar stasjon og 120 mill. kroner til kryssingsspor
       på Ofotbanen.
     avtalen: 400 mill. kroner mer til fornying og 52 mill. kroner til kryssingsspor på Ofotbanen. Jernbane
       mellom Oslo og Stockholm skal utredes, også som høyhastighetsbane.
-    merke: delvis
+    merke: liten grad
   - tittel: Hurtigbåt
     mdg: 2 mrd. kroner til utslippsfrie hurtigbåter.
     avtalen: Ingen penger til nye båter. Avtalen har 125 mill. kroner til lavere billettpriser, og regjeringen
@@ -183,19 +188,21 @@ saker:
     mdg: 220 mill. kroner til en tilskuddsordning for skolemat og 60 mill. kroner til skolefrukt.
     avtalen: Ikke med.
     merke: ikke i avtalen
-  - tittel: Studiestøtte og folkehøgskole
-    mdg: Øke basislånet for studenter til 1,4 G (683 mill. kroner) og beholde stipendandelen på 40 prosent
-      for folkehøgskoleelever (98 mill. kroner).
-    avtalen: Stipendandelen for folkehøgskoleelever beholdes på 40 prosent (98 mill. kroner). Studiestøtten
-      øker ikke.
-    merke: delvis
+  - tittel: Studiestøtte
+    mdg: Øke basislånet for studenter til 1,4 G (683 mill. kroner).
+    avtalen: Ikke med.
+    merke: ikke i avtalen
+  - tittel: Folkehøgskole
+    mdg: Beholde stipendandelen på 40 prosent for folkehøgskoleelever (98 mill. kroner).
+    avtalen: Stipendandelen beholdes på 40 prosent (98 mill. kroner).
+    merke: ligger i avtalen
   - tittel: Bolig
     mdg: 1 mrd. kroner i tilskudd til leieboliger, 500 mill. kroner mer i bostøtte, 200 mill. kroner til
       arbeid med ikke-kommersielle boliger og mer utlån fra Husbanken.
     avtalen: Tilskuddet til kommunale utleieboliger kommer tilbake (200 mill. kroner i forlikstabellen,
       100 mill. kroner i avtaleteksten). Husbanken får låne ut 5 mrd. kroner mer. Bostøtten øker ikke.
       Regjeringen skal utrede hvordan ikke-kommersielle boliger kan få plass i kommunenes arealplaner.
-    merke: delvis
+    merke: liten grad
   - tittel: Posten på døra
     mdg: 250 mill. kroner til en prøveordning i tre år der Posten tilbyr dørterskeltjeneste i hele landet.
     avtalen: 200 mill. kroner til et landsdekkende prøveprosjekt i inntil tre år, der eldre over 75 år
@@ -215,12 +222,12 @@ saker:
     mdg: Bedre kompensasjon til oljepionerene, 65 G til overlevende og etterlatte etter Kielland-ulykken,
       og 2,8 mill. kroner til Kielland-nettverket.
     avtalen: Ingen høyere erstatning. Kielland-nettverket får 2 mill. kroner i tilskudd.
-    merke: ikke i avtalen
+    merke: liten grad
   - tittel: Bistand
     mdg: 6,6 mrd. kroner mer til bistand og 3,5 mrd. kroner mer til klima- og naturtiltak i utlandet.
     avtalen: Ingen økning i budsjettet for 2027. Bistanden får 250 mill. kroner ekstra i nysalderingen
       av budsjettet for 2026.
-    merke: delvis
+    merke: liten grad
   - tittel: Ukraina
     mdg: 15 mrd. kroner mer i militær støtte til Ukraina.
     avtalen: Ikke med.
@@ -275,7 +282,7 @@ metode:
 
     MDG er ikke part i avtalen. Merkene viser derfor ikke hva MDG har fått, men om forslaget ligger i avtalen Ap, Sp, SV og Rødt la fram 25. november 2026.
 
-    «Ligger i avtalen» betyr at avtalen har minst om lag fire femdeler av beløpet til samme formål, eller hele tiltaket. «Ligger delvis i avtalen» betyr at avtalen går samme vei, men med mindre penger eller et svakere tiltak. «Ligger ikke i avtalen» betyr at avtalen ikke har noe, eller bare en utredning. «Avtalen går motsatt vei» betyr at avtalen gjør det motsatte av det MDG foreslo.
+    «Ligger i avtalen» betyr at avtalen har om lag fire femdeler av beløpet eller mer til samme formål, eller hele tiltaket. «Ligger delvis i avtalen» betyr mer enn en femdel, men mindre enn fire femdeler. «Ligger i liten grad i avtalen» betyr en femdel eller mindre. «Ligger ikke i avtalen» betyr at avtalen ikke har noe, eller bare en utredning. Der forslaget ikke kan måles i penger, er merket satt på skjønn. «Avtalen går motsatt vei» betyr at avtalen gjør det motsatte av det MDG foreslo.
 
     Tallene er kontrollert mot MDGs budsjett, forlikstabellen og avtaleteksten 28. november 2026.
 kilder:

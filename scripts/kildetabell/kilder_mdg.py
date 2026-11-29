@@ -169,3 +169,48 @@ SMAAPOSTER = [
  ("1138 70 Dyrebeskyttelsen 500", "Dyrebeskyttelsen", "0,5"),
  ("Styrke mentorordningen for veterinærer i kommunene 1 000", "Mentorordning for veterinærer", "1,0"),
 ]
+
+# ---- Delte saker og andeler (29.11.2026) ----
+_pk = K.pop("Avgift på plast og klær")
+K["Toll på klær"] = dict(
+  mdg="«Økt tollavgift for tekstiler 675 000». «Innfører kontrollgebyr på småpakker 300 000».",
+  avtale="F: FIN 5511 70 «Reversere reduksjonen i tollavgift på klær og tekstiler», 675. A punkt 37: «vedtak 1140 om kontrollgebyr for lavverdivarer», «utredningen skal legges fram i forbindelse med revidert nasjonalbudsjett 2027».")
+K["Avgift på plast og tekstiler"] = dict(
+  mdg="«Innfører en avgift på plastemballasje på 15 kr per kg 2 900 000». «Innfører tekstilavgift med vektkomponent 50 kr per kg og stykk-komponent 30 kr per stk 10 200 000».",
+  avtale="Ingen linje i F. A punkt 13: «utrede og sende på høring en avgift på plastemballasje senest innen statsbudsjettet for 2029». A punkt 37: «vedtak 1141 om å utrede en tekstilavgift», «utredningen skal legges fram i forbindelse med revidert nasjonalbudsjett 2027».")
+_sf = K.pop("Studiestøtte og folkehøgskole")
+K["Studiestøtte"] = dict(
+  mdg="Kap. 2410 post 50 «Øke årlig basislån for studenter til 1,4 G. 683 400».",
+  avtale="Ordene basislån og studiestøtte finnes ikke i F eller A.")
+K["Folkehøgskole"] = dict(
+  mdg="Kap. 2410 post 50 «Beholde stipendandelen av basislånet på 40 pst. for folkehøyskoleelever 98 100».",
+  avtale="F: KD 2410 50 «Folkehøgskoler: 40 % omgjøring for folkehøgskoleelever», 98,1.")
+
+# tema: (i avtalen, MDG foreslo, regnestykke). Beløp i mill. kroner. lag_mdg.py regner ut prosenten og kontrollerer
+# merket: om lag 80 prosent eller mer = ligger i avtalen, over 20 = delvis, 20 eller mindre = liten grad.
+# (None, None, begrunnelse) = forslaget kan ikke måles i penger, og merket er en vurdering.
+ANDEL = {
+"Oljeleting": (None, None, "MDG foreslo stans i leting i Arktis, ingen nye tillatelser, ingen nye utbygginger og en plan for utfasing. Avtalen har en midlertidig sperre for to områder, i tråd med rammene i forvaltningsplanene."),
+"Skatt og avgift på oljenæringen": (200, 180000, "200 i høyere CO2-avgift, mot 170 000 + 4 450 + 5 550. Av CO2-avgiften alene: 4 prosent."),
+"Enova: industri og tungtransport": (1850, 2750, "1 100 + 750, mot 2 000 + 750."),
+"Avgifter på lastebiler og varebiler": (150, 2190, "105 + 45, mot 565 + 1 625. Engangsavgift for lastebiler skal foreslås i budsjettet for 2028."),
+"Toll på klær": (675, 975, "675 av 675 + 300."),
+"Skogvern": (300, 1500, "300 av 1 500. Nøyaktig en femdel."),
+"Naturrestaurering": (201, 570, "80 + 70 + 50 + 1, mot 570."),
+"Klima- og naturtiltak i kommunene": (50, 800, "50 av 500 + 300. Mot nettobeløpet 667: 7 prosent."),
+"Fjordene og Oslofjorden": (125, 1125, "25 + 50 + 50, mot 1 000 + 75 + 50."),
+"Vern av havet": (None, None, "Planen er med, også utenfor 12 nautiske mil. Målet om 30 prosent innen 2030 er ikke med. 3 av 10 mill. kroner til arbeidet."),
+"Månedskort": (1310, 3400, "1 310 av 3 400."),
+"Kollektivtilbud og fylkesveier": (300, 4000, "300 av 2 800 + 1 200."),
+"Jernbane": (452, 2320, "400 + 52, mot 1 800 + 400 + 120."),
+"Skatt på lønn": (2470, 4930, "2 470 av 4 930 i trygdeavgift."),
+"Kommunene": (1852.7, 3152.7, "1 700 + 152,7, mot 3 000 + 152,7."),
+"Engangsstønad ved fødsel": (106, 390, "106 av 390."),
+"Folkehøgskole": (98.1, 98.1, "98,1 av 98,1."),
+"Bolig": (451, 2504, "251 (låneramme) + 200 (utleieboliger), mot 1 000 + 500 + 200 + 804. Med 100 til utleieboliger, som i avtaleteksten: 14 prosent."),
+"Posten på døra": (200, 250, "200 av 250."),
+"Rettshjelp og rettferdsvederlag": (60, 185, "40 + 20, mot 65 + 20 + 100."),
+"Erstatning til oljepionerene og Kielland-ofrene": (None, None, "2 av 2,8 mill. kroner til Kielland-nettverket. Ingenting til erstatning, som er hovedforslaget og står uten beløp hos MDG."),
+"Bistand": (250, 6600, "250 i nysalderingen for 2026, mot 6 600."),
+"Sykepenger for ansatte i VTA": (None, None, "Hele tiltaket er med."),
+}

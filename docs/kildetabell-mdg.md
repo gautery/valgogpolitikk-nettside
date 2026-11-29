@@ -4,8 +4,8 @@ Denne fila viser hvilken linje i dokumentene hver sak på MDG-sida bygger på. D
 `scripts/kildetabell/lag_mdg.py` fra `content/budsjettavtalen-mdg.yml` (teksten på sida) og
 `scripts/kildetabell/kilder_mdg.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** 40. Ligger i avtalen: 2. Ligger delvis: 20. Ligger ikke: 16. Avtalen går motsatt vei: 2.
-- **Sitater i «…»:** 184 av 184 funnet ordrett i dokumentene ved siste kjøring.
+- **Saker:** 42. Ligger i avtalen: 3. Ligger delvis: 9. Ligger i liten grad: 11. Ligger ikke: 17. Avtalen går motsatt vei: 2.
+- **Sitater i «…»:** 186 av 186 funnet ordrett i dokumentene ved siste kjøring.
 - **Småposter:** 25 poster kontrollert med samme beløp i begge dokumentene.
 - Beløp i MDGs budsjett står i tusen kroner. Beløp fra forlikstabellen (F) står i mill. kroner. A er avtaleteksten.
 
@@ -16,12 +16,15 @@ Denne fila viser hvilken linje i dokumentene hver sak på MDG-sida bygger på. D
 
 ## Slik er merket satt
 
-- **Ligger i avtalen:** avtalen har minst om lag fire femdeler av beløpet til samme formål, eller hele tiltaket.
-- **Ligger delvis i avtalen:** avtalen går samme vei, men med mindre penger eller et svakere tiltak.
+- **Ligger i avtalen:** avtalen har om lag fire femdeler av beløpet eller mer til samme formål, eller hele tiltaket.
+- **Ligger delvis i avtalen:** mer enn en femdel, men mindre enn fire femdeler.
+- **Ligger i liten grad i avtalen:** en femdel eller mindre.
 - **Ligger ikke i avtalen:** avtalen har ingenting, eller bare en utredning.
 - **Avtalen går motsatt vei:** avtalen gjør det motsatte av det MDG foreslo.
 
-Merket er en vurdering. Kildelinjene er ikke det.
+Andelen er det avtalen har til formålene MDG foreslo penger til, delt på summen MDG foreslo. Avtalen teller ikke med mer
+enn MDG foreslo til hvert formål. Skriptet gir feil hvis merket ikke følger regelen. Der det står «vurdering», er merket
+satt på skjønn.
 
 ## Det som ikke er kontrollert
 
@@ -35,6 +38,8 @@ Merket er en vurdering. Kildelinjene er ikke det.
 
 **Merke:** Avtalen går motsatt vei
 
+
+
 **MDG ville, på sida:** Øke veibruksavgiften med 2,50 kroner per liter på bensin og diesel (6 mrd. kroner) og øke CO2-avgiften (3,2 mrd. kroner). 15,3 mrd. kroner fra CO2-avgiften skal betales ut til alle innbyggere som klimabelønning, mest til dem som bor minst sentralt.
 
 Kilde: Avgiftstabellen: «Økt veibruksavgift på bensin med 2,50 per liter 1 590 000», «Økt veibruksavgift på diesel med 2,50 per liter 4 450 000», «Øker CO2-avgiften 3 200 000». «Klimabelønning - utbetaling av CO2-avgift til alle innbyggere», −15 326 000. «Vår modell gir progressivt mer til dem som bor mindre sentralt».
@@ -47,6 +52,8 @@ Kilde: F: FIN 5538 71 «Midlertidig redusere veibruksavgiften på mineralolje og
 
 **Merke:** Avtalen går motsatt vei
 
+
+
 **MDG ville, på sida:** Halvere kompensasjonen havfiskeflåten får for CO2-avgiften (164 mill. kroner), og gi 500 mill. kroner i støtte til energisparing og nullutslipp for fiskefartøy.
 
 Kilde: Kap. 919 post 73 «CO2-kompensasjonen for havfiskeflåten −164 000 Halvering av kompensasjonen». Kap. 1428 post 50 «nullutslipp for fiskefartøy 500 000 Ny tilskuddsordning».
@@ -57,7 +64,9 @@ Kilde: F: FIN 5543 70 «Midlertidig fjerning av CO2-avgift fiskeflåten», −95
 
 ## 3. Oljeleting
 
-**Merke:** Ligger delvis i avtalen
+**Merke:** Ligger i liten grad i avtalen
+
+**Andel:** vurdering, ikke regnet i penger. MDG foreslo stans i leting i Arktis, ingen nye tillatelser, ingen nye utbygginger og en plan for utfasing. Avtalen har en midlertidig sperre for to områder, i tråd med rammene i forvaltningsplanene.
 
 **MDG ville, på sida:** Stanse oljeleting i Arktis, ikke dele ut nye utvinningstillatelser i denne stortingsperioden og ikke godkjenne nye utbygginger. Regjeringen skal lage en plan for å avslutte utvinningen innen 2040.
 
@@ -69,7 +78,9 @@ Kilde: A punkt 36: «skal det ikke åpnes for petroleumsvirksomhet langs iskants
 
 ## 4. Skatt og avgift på oljenæringen
 
-**Merke:** Ligger delvis i avtalen
+**Merke:** Ligger i liten grad i avtalen
+
+**Andel:** 0.1 prosent. 200 i høyere CO2-avgift, mot 170 000 + 4 450 + 5 550. Av CO2-avgiften alene: 4 prosent.
 
 **MDG ville, på sida:** Ny skatt på oljeselskapenes superprofitt (170 mrd. kroner etter MDGs eget, usikre anslag), produksjonsavgift på olje og gass (4,45 mrd. kroner) og høyere CO2-avgift på sokkelen (5,55 mrd. kroner).
 
@@ -83,6 +94,8 @@ Kilde: F: FIN 5508 70 «Øke CO2-avgiften på sokkelen med 124 kroner i 2027 uto
 
 **Merke:** Ligger ikke i avtalen
 
+
+
 **MDG ville, på sida:** Sette av 5 mrd. kroner til investeringer i havvind, betalt med inntekter fra CO2-avgiften, og lyse ut minst 6 TWh havvind i 2027.
 
 Kilde: «Avsetning til framtidige investeringer i havvind* 5 000 000». «*Tiltaket er foreslått finansiert med inntektene fra CO2-avgiften». Energidepartementet, verbal 11: «gir minst 6 TWh havvind i løpet av 2027».
@@ -94,6 +107,8 @@ Kilde: Ordet havvind finnes ikke i F eller A.
 ## 6. CO2-kompensasjon til industrien
 
 **Merke:** Ligger ikke i avtalen
+
+
 
 **MDG ville, på sida:** Avvikle CO2-kompensasjonen til industrien (7,5 mrd. kroner), men beholde 3,4 mrd. kroner som går til klima- og energitiltak. Netto kutt: 4,1 mrd. kroner.
 
@@ -107,6 +122,8 @@ Kilde: Ordet CO2-kompensasjon finnes ikke i F eller A.
 
 **Merke:** Ligger ikke i avtalen
 
+
+
 **MDG ville, på sida:** Bytte ut Norgespris med en strømbonus: 7 000 kroner til alle i prisområdene NO1, NO2 og NO5 og 3 000 kroner i NO3. MDG kutter 3,5 mrd. kroner i Norgespris og bruker 3,1 mrd. kroner på bonusen.
 
 Kilde: Kap. 1820 post 75 «Norgespris: Kutte regjeringens ordning −3 500 000». Post 77 «Innføre flat strømbonus 3 140 000». «Innføre strømbonus på 7000 kr til alle i prissone NO1, NO2, NO5, og 3000 kr til alle i prissone NO3».
@@ -118,6 +135,8 @@ Kilde: Ingen linje i F. Ordet Norgespris finnes ikke i A. Økningen til 45 øre 
 ## 8. Energisparing
 
 **Merke:** Ligger ikke i avtalen
+
+
 
 **MDG ville, på sida:** 1 mrd. kroner til energisparing i husholdningene og 400 mill. kroner til kommunale bygg.
 
@@ -131,6 +150,8 @@ Kilde: Ingen linje i F. A punkt 38: «utnytte handlingsrommet i styringsavtalen,
 
 **Merke:** Ligger delvis i avtalen
 
+**Andel:** 67 prosent. 1 100 + 750, mot 2 000 + 750.
+
 **MDG ville, på sida:** 2 mrd. kroner til karbonfangst og lagring i industrien og 750 mill. kroner til utslippsfri tungtransport.
 
 Kilde: Kap. 1428 post 50 «Punktutslipp i industrien 2 000 000 Karbonfangst og lagring» og «Enova Landtransport - utslippsfri tungtransport 750 000».
@@ -141,7 +162,9 @@ Kilde: F: «Nysaldering Enova - blandede og biogene utslipp», 1 100. «Nysalder
 
 ## 10. Avgifter på lastebiler og varebiler
 
-**Merke:** Ligger delvis i avtalen
+**Merke:** Ligger i liten grad i avtalen
+
+**Andel:** 7 prosent. 105 + 45, mot 565 + 1 625. Engangsavgift for lastebiler skal foreslås i budsjettet for 2028.
 
 **MDG ville, på sida:** Engangsavgift for lastebiler (565 mill. kroner), høyere vektårsavgift for lastebiler (1,6 mrd. kroner) og høyere engangsavgift for fossile varebiler.
 
@@ -155,6 +178,8 @@ Kilde: F: FIN 5536 71 «Øke engangsavgiften for fossile varebiler med 30 000 kr
 
 **Merke:** Ligger ikke i avtalen
 
+
+
 **MDG ville, på sida:** Høyere elavgift for datasentre (1,3 mrd. kroner).
 
 Kilde: Kap. 5541 post 70 «Økt elavgift for datasentre 1 320 000».
@@ -163,21 +188,39 @@ Kilde: Kap. 5541 post 70 «Økt elavgift for datasentre 1 320 000».
 
 Kilde: Ingen linje i F. A punkt 32: «utrede en høyere el-avgiftssats for datasentre», vurdering «senest innen statsbudsjettet for 2028».
 
-## 12. Avgift på plast og klær
+## 12. Toll på klær
 
 **Merke:** Ligger delvis i avtalen
 
-**MDG ville, på sida:** Avgift på plastemballasje på 15 kroner per kilo (2,9 mrd. kroner), tekstilavgift (10,2 mrd. kroner), ikke kutte tollen på klær (675 mill. kroner) og kontrollgebyr på småpakker (300 mill. kroner).
+**Andel:** 69 prosent. 675 av 675 + 300.
 
-Kilde: «Innfører en avgift på plastemballasje på 15 kr per kg 2 900 000». «Innfører tekstilavgift med vektkomponent 50 kr per kg og stykk-komponent 30 kr per stk 10 200 000». «Økt tollavgift for tekstiler 675 000». «Innfører kontrollgebyr på småpakker 300 000».
+**MDG ville, på sida:** Ikke kutte tollen på klær (675 mill. kroner), og innføre kontrollgebyr på småpakker (300 mill. kroner).
 
-**Avtalen, på sida:** Regjeringens kutt i tollen på klær er ikke med (675 mill. kroner). Avgift på plastemballasje skal utredes og sendes på høring senest i budsjettet for 2029. Tekstilavgift og gebyr på småpakker utredes til revidert budsjett for 2027.
+Kilde: «Økt tollavgift for tekstiler 675 000». «Innfører kontrollgebyr på småpakker 300 000».
 
-Kilde: F: FIN 5511 70 «Reversere reduksjonen i tollavgift på klær og tekstiler», 675. A punkt 13: «utrede og sende på høring en avgift på plastemballasje senest innen statsbudsjettet for 2029». A punkt 37: «vedtak 1141 om å utrede en tekstilavgift, samt vedtak 1140 om kontrollgebyr for lavverdivarer», «utredningen skal legges fram i forbindelse med revidert nasjonalbudsjett 2027».
+**Avtalen, på sida:** Regjeringens kutt i tollen er ikke med (675 mill. kroner). Gebyr på småpakker utredes til revidert budsjett for 2027.
 
-## 13. Flyavgifter
+Kilde: F: FIN 5511 70 «Reversere reduksjonen i tollavgift på klær og tekstiler», 675. A punkt 37: «vedtak 1140 om kontrollgebyr for lavverdivarer», «utredningen skal legges fram i forbindelse med revidert nasjonalbudsjett 2027».
+
+## 13. Avgift på plast og tekstiler
 
 **Merke:** Ligger ikke i avtalen
+
+
+
+**MDG ville, på sida:** Avgift på plastemballasje på 15 kroner per kilo (2,9 mrd. kroner) og tekstilavgift (10,2 mrd. kroner).
+
+Kilde: «Innfører en avgift på plastemballasje på 15 kr per kg 2 900 000». «Innfører tekstilavgift med vektkomponent 50 kr per kg og stykk-komponent 30 kr per stk 10 200 000».
+
+**Avtalen, på sida:** Ingen avgift nå. Avgift på plastemballasje skal utredes og sendes på høring senest i budsjettet for 2029. Tekstilavgift utredes til revidert budsjett for 2027.
+
+Kilde: Ingen linje i F. A punkt 13: «utrede og sende på høring en avgift på plastemballasje senest innen statsbudsjettet for 2029». A punkt 37: «vedtak 1141 om å utrede en tekstilavgift», «utredningen skal legges fram i forbindelse med revidert nasjonalbudsjett 2027».
+
+## 14. Flyavgifter
+
+**Merke:** Ligger ikke i avtalen
+
+
 
 **MDG ville, på sida:** Ny flyseteavgift i stedet for dagens flypassasjeravgift (netto 8,7 mrd. kroner) og full moms på flyreiser (1,55 mrd. kroner). Kortbanenettet er unntatt fra seteavgiften.
 
@@ -187,9 +230,11 @@ Kilde: «Innfører en flysetavgift, unntatt for kortbanenettet 10 625 000». «A
 
 Kilde: Ingen linje om flyavgifter i F eller A.
 
-## 14. Skogvern
+## 15. Skogvern
 
-**Merke:** Ligger delvis i avtalen
+**Merke:** Ligger i liten grad i avtalen
+
+**Andel:** 20 prosent. 300 av 1 500. Nøyaktig en femdel.
 
 **MDG ville, på sida:** 1,5 mrd. kroner til frivillig skogvern.
 
@@ -199,9 +244,11 @@ Kilde: Kap. 1420 post 32 «Skogvern 1 500 000». «med 1,5 milliarder til frivil
 
 Kilde: F: «Nysaldering Frivillig skogvern», 300.
 
-## 15. Naturrestaurering
+## 16. Naturrestaurering
 
 **Merke:** Ligger delvis i avtalen
+
+**Andel:** 35 prosent. 80 + 70 + 50 + 1, mot 570.
 
 **MDG ville, på sida:** 570 mill. kroner til naturrestaurering, og et nytt statlig naturfond etter modell av Enova.
 
@@ -211,9 +258,11 @@ Kilde: Satsingstabellen: Naturrestaurering, 570 000 («bevilgningene i tabellene
 
 Kilde: F: KLD 1420 31 «Naturrestaurering: Tiltak for naturrestaurering i statlig regi», 80. KLD 1420 80 «Naturrestaurering: Tilskudd til naturrestaurering», 70, og «Tilskudd til naturrestaurering i private initiativer», 50. KLD 1420 31 «Styrke Miljødirektoratet som nasjonal fagmyndighet for naturrestaurering i Norge», 1.
 
-## 16. Klima- og naturtiltak i kommunene
+## 17. Klima- og naturtiltak i kommunene
 
-**Merke:** Ligger delvis i avtalen
+**Merke:** Ligger i liten grad i avtalen
+
+**Andel:** 6 prosent. 50 av 500 + 300. Mot nettobeløpet 667: 7 prosent.
 
 **MDG ville, på sida:** 500 mill. kroner til Klimasats og 300 mill. kroner til Natursats, som skal være egne ordninger igjen (netto 667 mill. kroner mer enn regjeringen).
 
@@ -223,9 +272,11 @@ Kilde: Kap. 1420 post 61 «Klimasats 500 000». Post 60 «Natursats 300 000». P
 
 Kilde: F: KLD 1420 67 «Tilskudd til klima og naturprogrammer (tidligere klima- og natursats)», 50. A punkt 56: «tiltak som tidligere lå under Natursats og Klimasats. Bevilgningen skal ikke benyttes til klimatilpasning».
 
-## 17. Fjordene og Oslofjorden
+## 18. Fjordene og Oslofjorden
 
-**Merke:** Ligger delvis i avtalen
+**Merke:** Ligger i liten grad i avtalen
+
+**Andel:** 11 prosent. 25 + 50 + 50, mot 1 000 + 75 + 50.
 
 **MDG ville, på sida:** 1 mrd. kroner i statlig støtte til nitrogenrensing i kommunale renseanlegg, 75 mill. kroner til prosjektering i hele landet og 50 mill. kroner til å kjøpe strandsone til friluftsområder.
 
@@ -235,9 +286,11 @@ Kilde: «Statlig investeringsstøtte til nitrogenrensing i kommunale renseanlegg
 
 Kilde: F: KLD 1420 80 «Tilskudd til kommuner for planlegging og prosjektering av nitrogenfjerning», 25. KLD 1420 30 «Oslofjorden: Bevaring av viktige friluftsområder for allmennheten», 50. KLD 1420 80 «Oslofjorden: Tilskudd for vannmiljøtiltak», 50. A punkt 25: «også kommuner i andre deler av landet kan søke på midlene».
 
-## 18. Vern av havet
+## 19. Vern av havet
 
 **Merke:** Ligger delvis i avtalen
+
+**Andel:** vurdering, ikke regnet i penger. Planen er med, også utenfor 12 nautiske mil. Målet om 30 prosent innen 2030 er ikke med. 3 av 10 mill. kroner til arbeidet.
 
 **MDG ville, på sida:** Ny marin verneplan som verner minst 30 prosent av norske havområder innen 2030, også utenfor 12 nautiske mil.
 
@@ -247,9 +300,11 @@ Kilde: Klima- og miljødepartementet, verbal 10: «etablere en ny marin vernepla
 
 Kilde: A punkt 36: «utarbeide en ny marin verneplan som inkluderer områder utenfor 12 nautiske mil», «ferdig innen sommeren 2029». F: KLD «Utvikle marine verneplaner», 3.
 
-## 19. Månedskort
+## 20. Månedskort
 
 **Merke:** Ligger delvis i avtalen
+
+**Andel:** 39 prosent. 1 310 av 3 400.
 
 **MDG ville, på sida:** Nasjonalt månedskort til 499 kroner for voksne og 249 kroner for barn, unge, studenter og honnør fra 1. april (3,4 mrd. kroner).
 
@@ -259,9 +314,11 @@ Kilde: «Innføre nasjonalt månedskort i Norge, til 499 kr for voksne og 249 kr
 
 Kilde: F: SD 1330 62 «Tilskudd til redusert pris månedskort», 1 310. A punkt 27: «fra våren 2027 til 499 kroner i gjennomsnitt», «legge fram konkrete modeller for et nasjonalt reisekort».
 
-## 20. Kollektivtilbud og fylkesveier
+## 21. Kollektivtilbud og fylkesveier
 
-**Merke:** Ligger delvis i avtalen
+**Merke:** Ligger i liten grad i avtalen
+
+**Andel:** 8 prosent. 300 av 2 800 + 1 200.
 
 **MDG ville, på sida:** 2,8 mrd. kroner mer til fylkene (1,5 mrd. til fylkesveier og 1,3 mrd. til kollektivtilbud) og 1,2 mrd. kroner til byvekstavtalene.
 
@@ -271,9 +328,11 @@ Kilde: Kap. 572 post 60 «Innbyggertilskudd: Fylkene 2 800 000». «1,5 milliard
 
 Kilde: F: KDD 572 60 «Økte frie midler til fylkeskommunen (fordeles etter fylkesveinøkkel)», 300. A punkt 11: «kollektivtransportens langsiktige finansieringsbehov utredes som del av kunnskapsgrunnlaget for NTP 2029-2040».
 
-## 21. Jernbane
+## 22. Jernbane
 
-**Merke:** Ligger delvis i avtalen
+**Merke:** Ligger i liten grad i avtalen
+
+**Andel:** 19 prosent. 400 + 52, mot 1 800 + 400 + 120.
 
 **MDG ville, på sida:** 1,8 mrd. kroner til vedlikehold, 400 mill. kroner til Hamar stasjon og 120 mill. kroner til kryssingsspor på Ofotbanen.
 
@@ -283,9 +342,11 @@ Kilde: Kap. 1352 post 71 «Jernbanevedlikehold 1 800 000». Post 73 «Bygging av
 
 Kilde: F: SD 1352 72 «Fornying av jernbanen», 400. SD 1352 73 «Oppstart av kryssingsspor på Ofotbanen (Søsterbekk)», 52. A punkt 54: «konseptvalgutredning med oppstart i 2027 for jernbaneforbindelsen Oslo–Stockholm, den skal inkludere høyhastighetsløsninger».
 
-## 22. Hurtigbåt
+## 23. Hurtigbåt
 
 **Merke:** Ligger ikke i avtalen
+
+
 
 **MDG ville, på sida:** 2 mrd. kroner til utslippsfrie hurtigbåter.
 
@@ -295,9 +356,11 @@ Kilde: «Fullfinansierer hurtigbåtprogrammet for utslippsfrie hurtigbåter 2 00
 
 Kilde: F: SD 572 60 «Tilskudd for å redusere billettprisen på Hurtigbåt fra 1. juli», 125. A punkt 66: «virkemidler som kan sikre nullutslippsfartøy i offentlige rederier, og komme tilbake til Stortinget senest i statsbudsjettet for 2028».
 
-## 23. Veier
+## 24. Veier
 
 **Merke:** Ligger ikke i avtalen
+
+
 
 **MDG ville, på sida:** Legge ned Nye Veier og flytte oppgavene til Statens vegvesen (netto kutt 5,3 mrd. kroner), og stanse anleggsstart på E39 (1,7 mrd. kroner).
 
@@ -307,9 +370,11 @@ Kilde: «Legger ned Nye Veier AS og overfører oppgavene til Statens Vegvesen -5
 
 Kilde: F, inndekninger: SD «Redusert vedlikehold riksvei», 67,6, og «Redusere mindre investeringer på riksvei», 32,4. F: SD 1320 30 «Oppstart E6 Langnesberga», 20. Ingen linje om Nye Veier eller E39.
 
-## 24. Skatt på lønn
+## 25. Skatt på lønn
 
 **Merke:** Ligger delvis i avtalen
+
+**Andel:** 50 prosent. 2 470 av 4 930 i trygdeavgift.
 
 **MDG ville, på sida:** Droppe hele regjeringens kutt i trygdeavgiften (4,9 mrd. kroner), og senke inntektsskatten litt for dem som tjener 1 million kroner eller mindre og øke den for dem som tjener mer.
 
@@ -319,9 +384,11 @@ Kilde: Kap. 5700 post 71 «Reverserer regjeringens kutt i trygdeavgiften 4 930 0
 
 Kilde: F: FIN 5700 71 «Øke trygdeavgiften i lønn/trygd og næringsinntekt med 0,1 pst.-enheter sammenliknet med regjeringens forslag», 2 470. FIN 5501 72 «Øke personfradraget med 975 kroner», −841. FIN 5501 70 «Øke satsen i trinn 4 og 5 med 0,1 %-enheter», 300.
 
-## 25. Skatt på formue og eiendom
+## 26. Skatt på formue og eiendom
 
 **Merke:** Ligger ikke i avtalen
+
+
 
 **MDG ville, på sida:** Lavere formuesskatt (2,4 mrd. kroner), der alle verdsettelsesrabatter fjernes, og en ny nasjonal skatt på næringseiendom (5 mrd. kroner).
 
@@ -331,9 +398,11 @@ Kilde: «Redusert formueskatt −2 400 000». Vedlegg III: «Alle verdsettelsesr
 
 Kilde: Ingen linje om formuesskatt eller skatt på eiendom i F eller A.
 
-## 26. Skatt på oppdrett
+## 27. Skatt på oppdrett
 
 **Merke:** Ligger ikke i avtalen
+
+
 
 **MDG ville, på sida:** Grunnrenteskatt på havbruk på 40 prosent (2,5 mrd. kroner) og avgift på tapt fisk i oppdrett (1,45 mrd. kroner).
 
@@ -343,9 +412,11 @@ Kilde: «Økt grunnrenteskatt på havbruk til 40% effektiv skattesats 2 500 000�
 
 Kilde: Ingen linje i F. A punkt 34: «sende høringsnotat om inntektsfastsettelsen i grunnrenteskatten på havbruk på høring».
 
-## 27. Moms på frukt, grønt og brukt
+## 28. Moms på frukt, grønt og brukt
 
 **Merke:** Ligger ikke i avtalen
+
+
 
 **MDG ville, på sida:** Fjerne momsen på frukt og grønt (5,5 mrd. kroner) og på brukthandel (600 mill. kroner).
 
@@ -355,9 +426,11 @@ Kilde: «Fjerne moms på frukt og grønt −5 500 000». «Fjerner MVA på brukt
 
 Kilde: Ingen linje om merverdiavgift i F eller A.
 
-## 28. Kommunene
+## 29. Kommunene
 
 **Merke:** Ligger delvis i avtalen
+
+**Andel:** 59 prosent. 1 700 + 152,7, mot 3 000 + 152,7.
 
 **MDG ville, på sida:** 3 mrd. kroner mer til kommunene og 153 mill. kroner til ressurskrevende tjenester. Pengene til fylkene står under «Kollektivtilbud og fylkesveier».
 
@@ -367,9 +440,11 @@ Kilde: Kap. 571 post 60 «Innbyggertilskudd: Kommunene 3 000 000». Kap. 575 pos
 
 Kilde: F: KDD 571 62 «Økte frie midler til kommunene», 1 700. KDD 575 60 «Ressurskrevende tjenester», 152,7.
 
-## 29. Barnetrygd
+## 30. Barnetrygd
 
 **Merke:** Ligger ikke i avtalen
+
+
 
 **MDG ville, på sida:** Prisjustere barnetrygden (810 mill. kroner), og doble og skattlegge den fra 2028.
 
@@ -379,9 +454,11 @@ Kilde: Kap. 845 post 70 «Prisjustering av barnetrygden 810 000». «Fra 2028 vi
 
 Kilde: Ordet barnetrygd finnes ikke i F eller A.
 
-## 30. Engangsstønad ved fødsel
+## 31. Engangsstønad ved fødsel
 
 **Merke:** Ligger delvis i avtalen
+
+**Andel:** 27 prosent. 106 av 390.
 
 **MDG ville, på sida:** Øke engangsstønaden til 1 G (390 mill. kroner).
 
@@ -391,9 +468,11 @@ Kilde: Kap. 2530 post 71 «Øke engangsstønaden til 1G 390 000».
 
 Kilde: F: BFD 2350 70 «Engangsstønad», 106.
 
-## 31. Skolemat
+## 32. Skolemat
 
 **Merke:** Ligger ikke i avtalen
+
+
 
 **MDG ville, på sida:** 220 mill. kroner til en tilskuddsordning for skolemat og 60 mill. kroner til skolefrukt.
 
@@ -403,21 +482,39 @@ Kilde: Kap. 714 post 75 «Tilskuddsordning for skolemat 220 000». Post 74 «Sub
 
 Kilde: Ordet skolemat finnes ikke i F eller A.
 
-## 32. Studiestøtte og folkehøgskole
+## 33. Studiestøtte
 
-**Merke:** Ligger delvis i avtalen
+**Merke:** Ligger ikke i avtalen
 
-**MDG ville, på sida:** Øke basislånet for studenter til 1,4 G (683 mill. kroner) og beholde stipendandelen på 40 prosent for folkehøgskoleelever (98 mill. kroner).
 
-Kilde: Kap. 2410 post 50 «Øke årlig basislån for studenter til 1,4 G. 683 400» og «Beholde stipendandelen av basislånet på 40 pst. for folkehøyskoleelever 98 100».
 
-**Avtalen, på sida:** Stipendandelen for folkehøgskoleelever beholdes på 40 prosent (98 mill. kroner). Studiestøtten øker ikke.
+**MDG ville, på sida:** Øke basislånet for studenter til 1,4 G (683 mill. kroner).
 
-Kilde: F: KD 2410 50 «Folkehøgskoler: 40 % omgjøring for folkehøgskoleelever», 98,1. Ingen linje om basislån eller studiestøtte.
+Kilde: Kap. 2410 post 50 «Øke årlig basislån for studenter til 1,4 G. 683 400».
 
-## 33. Bolig
+**Avtalen, på sida:** Ikke med.
 
-**Merke:** Ligger delvis i avtalen
+Kilde: Ordene basislån og studiestøtte finnes ikke i F eller A.
+
+## 34. Folkehøgskole
+
+**Merke:** Ligger i avtalen
+
+**Andel:** 100 prosent. 98,1 av 98,1.
+
+**MDG ville, på sida:** Beholde stipendandelen på 40 prosent for folkehøgskoleelever (98 mill. kroner).
+
+Kilde: Kap. 2410 post 50 «Beholde stipendandelen av basislånet på 40 pst. for folkehøyskoleelever 98 100».
+
+**Avtalen, på sida:** Stipendandelen beholdes på 40 prosent (98 mill. kroner).
+
+Kilde: F: KD 2410 50 «Folkehøgskoler: 40 % omgjøring for folkehøgskoleelever», 98,1.
+
+## 35. Bolig
+
+**Merke:** Ligger i liten grad i avtalen
+
+**Andel:** 18 prosent. 251 (låneramme) + 200 (utleieboliger), mot 1 000 + 500 + 200 + 804. Med 100 til utleieboliger, som i avtaleteksten: 14 prosent.
 
 **MDG ville, på sida:** 1 mrd. kroner i tilskudd til leieboliger, 500 mill. kroner mer i bostøtte, 200 mill. kroner til arbeid med ikke-kommersielle boliger og mer utlån fra Husbanken.
 
@@ -427,9 +524,11 @@ Kilde: Kap. 581 post 76 «Gjeninnfører tilskudd til leieboliger 1 000 000». Po
 
 Kilde: F: KDD 581 76 «Tilskudd til utleieboliger i kommunene», 200. A punkt 30: «bevilges 100 mill. kroner til en ny tilskuddsordning for kommunale utleieboliger». F: KDD 2412 90 «Øke lånerammen til Husbanken med 5 milliarder kroner». A punkt 26: «inkluderes i et arealformål i kommunale arealplaner». Ordet bostøtte finnes ikke i F eller A.
 
-## 34. Posten på døra
+## 36. Posten på døra
 
 **Merke:** Ligger i avtalen
+
+**Andel:** 80 prosent. 200 av 250.
 
 **MDG ville, på sida:** 250 mill. kroner til en prøveordning i tre år der Posten tilbyr dørterskeltjeneste i hele landet.
 
@@ -439,9 +538,11 @@ Kilde: Kap. 1370 post 70 «Dørterskeltjeneste - prøveordning 250 000». Samfer
 
 Kilde: F: SD 1372 70 «Tilskudd til prøveordning (Posten)», 200. A punkt 28: «forsøket utvides til et landsomfattende prøveprosjekt på inntil 3 år», «post levert på døra, sammen med informasjon fra kommunen, til eldre over 75 år». 200 av 250 er 80 prosent.
 
-## 35. Sykepenger for ansatte i VTA
+## 37. Sykepenger for ansatte i VTA
 
 **Merke:** Ligger i avtalen
+
+**Andel:** vurdering, ikke regnet i penger. Hele tiltaket er med.
 
 **MDG ville, på sida:** Ansatte i varig tilrettelagt arbeid skal unntas fra kuttet i sykepenger for uføre.
 
@@ -451,9 +552,11 @@ Kilde: Arbeids- og inkluderingsdepartementet, verbal 8: «sikre at arbeidstakere
 
 Kilde: F: AID 2650 70 «Fulle sjukepengerettigheter for personer med VTA», 3,8, og post 75, 0,2.
 
-## 36. Rettshjelp og rettferdsvederlag
+## 38. Rettshjelp og rettferdsvederlag
 
 **Merke:** Ligger delvis i avtalen
+
+**Andel:** 32 prosent. 40 + 20, mot 65 + 20 + 100.
 
 **MDG ville, på sida:** 65 mill. kroner til fri rettshjelp, 20 mill. kroner til Stortingets rettferdsvederlagsordning og 100 mill. kroner til en ny førstelinjetjeneste for fri rettshjelp.
 
@@ -463,9 +566,11 @@ Kilde: Kap. 470 post 72 «Fri rettshjelp 65 000 Reverserer kutt». Kap. 471 post
 
 Kilde: F: JD 470 72 «Spesielle rettshjelpstiltak», 40. JD 471 73 «Stortingets rettferdsvederlagsordning», 20. Ingen linje om førstelinjetjeneste.
 
-## 37. Erstatning til oljepionerene og Kielland-ofrene
+## 39. Erstatning til oljepionerene og Kielland-ofrene
 
-**Merke:** Ligger ikke i avtalen
+**Merke:** Ligger i liten grad i avtalen
+
+**Andel:** vurdering, ikke regnet i penger. 2 av 2,8 mill. kroner til Kielland-nettverket. Ingenting til erstatning, som er hovedforslaget og står uten beløp hos MDG.
 
 **MDG ville, på sida:** Bedre kompensasjon til oljepionerene, 65 G til overlevende og etterlatte etter Kielland-ulykken, og 2,8 mill. kroner til Kielland-nettverket.
 
@@ -475,9 +580,11 @@ Kilde: Arbeids- og inkluderingsdepartementet, verbal 5: «forslag til bedre komp
 
 Kilde: F: ED 1800 73 «Tilskudd til Kielland-nettverket», 2. Ingen linje om erstatning.
 
-## 38. Bistand
+## 40. Bistand
 
-**Merke:** Ligger delvis i avtalen
+**Merke:** Ligger i liten grad i avtalen
+
+**Andel:** 4 prosent. 250 i nysalderingen for 2026, mot 6 600.
 
 **MDG ville, på sida:** 6,6 mrd. kroner mer til bistand og 3,5 mrd. kroner mer til klima- og naturtiltak i utlandet.
 
@@ -487,9 +594,11 @@ Kilde: «6,6 milliarder mer til bistand, og 3,5 milliarder mer til klima- og nat
 
 Kilde: F: «Nysaldering Bistand», 250. Ingen linje om mer bistand i tabellen for 2027.
 
-## 39. Ukraina
+## 41. Ukraina
 
 **Merke:** Ligger ikke i avtalen
+
+
 
 **MDG ville, på sida:** 15 mrd. kroner mer i militær støtte til Ukraina.
 
@@ -499,9 +608,11 @@ Kilde: Kap. 1750 post 79 «Støtte til Ukraina 15 000 000».
 
 Kilde: Ordet Ukraina finnes ikke i F eller A.
 
-## 40. Kvoteflyktninger
+## 42. Kvoteflyktninger
 
 **Merke:** Ligger ikke i avtalen
+
+
 
 **MDG ville, på sida:** Øke kvoten til 5 000 (1 mrd. kroner).
 

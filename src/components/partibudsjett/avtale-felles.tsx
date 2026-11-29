@@ -1,7 +1,7 @@
 // Felles for budsjettavtalen: typene, hvem som vant en sak, og merkene i tavla.
 // Brukes av siden (Avtale.tsx) og av hovedsaken på forsiden (Klosser.tsx).
 
-export type Utfall = "fikk det" | "fikk noe" | "fikk ikke";
+export type Utfall = "fikk det" | "fikk noe" | "fikk lite" | "fikk ikke";
 export type Krav = { parti: string; krav: string; utfall: Utfall };
 export type AvtaleSak = { tittel: string; avtalen: string; regjeringen: string; krav: Krav[] };
 
@@ -15,19 +15,23 @@ export function vinner(s: AvtaleSak): { ap: boolean; tekst: string } {
     s.krav.filter((k) => k.utfall === u).map((k) => k.parti).sort((a, b) => REKKEFOLGE.indexOf(a) - REKKEFOLGE.indexOf(b));
   const fullt = med("fikk det");
   const noe = med("fikk noe");
-  if (fullt.length + noe.length === 0) return { ap: true, tekst: "Ap fikk viljen sin" };
+  const lite = med("fikk lite");
+  if (fullt.length + noe.length + lite.length === 0) return { ap: true, tekst: "Ap fikk viljen sin" };
   const deler = [];
   if (fullt.length) deler.push(`${liste(fullt)} fikk fullt gjennomslag`);
   if (noe.length) deler.push(`${liste(noe)} fikk noe gjennomslag`);
+  if (lite.length) deler.push(`${liste(lite)} fikk lite gjennomslag`);
   return { ap: false, tekst: deler.join(". ") };
 }
 
-// Merket i tavla: fylt sirkel = fikk det, halv = fikk noe, tom = fikk ikke, strek = ingen krav med.
+// Merket i tavla: fylt sirkel = fikk det, halv = fikk noe, kvart = fikk lite, tom = fikk ikke,
+// strek = ingen krav med. Grensene står i docs/kildetabell-budsjettavtalen.md.
 export function Merke({ u }: { u?: Utfall }) {
   if (!u) return <span aria-hidden="true" className="block h-px w-2.5 bg-text-muted" />;
   return (
     <svg aria-hidden="true" viewBox="0 0 18 18" className="h-[18px] w-[18px]">
       {u === "fikk noe" && <path d="M9 2a7 7 0 0 0 0 14z" fill="#000" />}
+      {u === "fikk lite" && <path d="M9 9V2a7 7 0 0 0-7 7z" fill="#000" />}
       <circle
         cx="9"
         cy="9"
@@ -69,6 +73,9 @@ export function Tegnforklaring({ className = "" }: { className?: string }) {
       </li>
       <li className="flex items-center gap-1.5">
         <Merke u="fikk noe" /> Fikk noe
+      </li>
+      <li className="flex items-center gap-1.5">
+        <Merke u="fikk lite" /> Fikk lite
       </li>
       <li className="flex items-center gap-1.5">
         <Merke u="fikk ikke" /> Fikk ikke

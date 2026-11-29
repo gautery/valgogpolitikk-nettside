@@ -7,7 +7,7 @@ originaldokumentene, -raw for partiene) kontrolleres også at hvert sitat i «�
 import re, sys, yaml
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from kilder import K, REG, REG_TYPE
+from kilder import K, REG, REG_TYPE, ANDEL
 
 rot = Path(__file__).resolve().parents[2]
 d = yaml.safe_load((rot / "content/budsjettavtalen.yml").read_text(encoding="utf-8"))
@@ -65,7 +65,23 @@ if len(sys.argv) > 1 and (Path(sys.argv[1]) / "gulbok2027.json").exists():
                 talltreff += 1
             else:
                 feil.append(f"{tittel}: tallene for kap. {kap} post {post} stemmer ikke med datafilene")
-teller = {"fikk det": 0, "fikk noe": 0, "fikk ikke": 0}
+teller = {"fikk det": 0, "fikk noe": 0, "fikk lite": 0, "fikk ikke": 0}
+
+def andel(tittel, parti, utfall):
+    """Teksten «Andel: …» for en celle, og kontroll av at utfallet følger regelen."""
+    a = ANDEL.get((tittel, parti))
+    if a is None:
+        if utfall in ("fikk noe", "fikk lite"):
+            feil.append(f"{tittel} / {parti}: mangler andel i kilder.py")
+        return ""
+    faatt, krevd, tekst = a
+    if faatt is None:
+        return f" Andel: vurdering, ikke regnet i penger. {tekst}"
+    pst = faatt / krevd * 100
+    etter_regel = "fikk det" if pst >= 79 else "fikk noe" if pst > 20 else "fikk lite"
+    if utfall != etter_regel:
+        feil.append(f"{tittel} / {parti}: {pst:.1f} prosent gir «{etter_regel}», men sida sier «{utfall}»")
+    return f" Andel: {pst:.0f} prosent. {tekst}"
 for s_ in saker:
     if s_["tittel"] in REG and s_["regjeringen"] != REG[s_["tittel"]][0]:
         feil.append(f"{s_['tittel']}: «Regjeringen foreslo» på sida er ikke lik teksten i kilder.py")
@@ -80,7 +96,7 @@ for i, s in enumerate(saker, 1):
     for p in PARTIER:
         if p in krav:
             c = krav[p]; teller[c["utfall"]] += 1
-            ut += [f"- **{p}: {c['utfall']}.** På sida: «{c['krav']}» Kilde: {k[p]}"]
+            ut += [f"- **{p}: {c['utfall']}.** På sida: «{c['krav']}» Kilde: {k[p]}{andel(s['tittel'], p, c['utfall'])}"]
         else:
             ut += [f"- **{p}: ingen krav.** {k.get(p + '_ingen', 'Ingen linje funnet i budsjettet.')}"]
     ut.append("")
@@ -91,7 +107,7 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 `scripts/kildetabell/lag.py` fra `content/budsjettavtalen.yml` (teksten på sida) og
 `scripts/kildetabell/kilder.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** {len(saker)}. **Celler med krav:** {sum(teller.values())} (fikk det {teller['fikk det']}, fikk noe {teller['fikk noe']}, fikk ikke {teller['fikk ikke']}). **Celler uten krav:** {len(saker) * 3 - sum(teller.values())}.
+- **Saker:** {len(saker)}. **Celler med krav:** {sum(teller.values())} (fikk det {teller['fikk det']}, fikk noe {teller['fikk noe']}, fikk lite {teller['fikk lite']}, fikk ikke {teller['fikk ikke']}). **Celler uten krav:** {len(saker) * 3 - sum(teller.values())}.
 - **Sitater i «…»:** {f'{funnet} av {sitater} funnet ordrett i dokumentene ved siste kjøring.' if sitater is not None else 'ikke kontrollert i denne kjøringen.'}
 - **«Regjeringen foreslo»:** {regtall['Gul bok 2027 mot saldert budsjett 2026']} saker bygger på tall fra Gul bok 2027 mot saldert budsjett 2026, {regtall['regjeringen.no']} på regjeringen.no, {regtall['avtaleteksten eller partienes budsjetter']} på avtaleteksten eller partienes budsjetter, {regtall['følger av forlikstabellen']} følger av forlikstabellen, og {regtall['ikke kontrollert']} er ikke kontrollert. Typen står i klammer under hver sak.
 - **Tall fra Gul bok og Blå bok:** {f'{talltreff} tallpar kontrollert mot datafilene ved siste kjøring.' if talltreff is not None else 'ikke kontrollert i denne kjøringen.'}
@@ -107,11 +123,15 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 
 ## Slik er utfallet satt
 
-- **Fikk det:** avtalen gir minst om lag fire femdeler av beløpet til samme formål, eller hele tiltaket.
-- **Fikk noe:** avtalen går samme vei, men med mindre penger eller for en annen gruppe.
-- **Fikk ikke:** avtalen har ingenting, eller går motsatt vei av det partiet foreslo.
+- **Fikk det:** avtalen gir om lag fire femdeler eller mer av beløpet til samme formål, eller hele tiltaket.
+- **Fikk noe:** avtalen gir mer enn en femdel, men mindre enn fire femdeler.
+- **Fikk lite:** avtalen gir en femdel eller mindre.
+- **Fikk ikke:** avtalen har ingenting, bare en utredning, eller går motsatt vei av det partiet foreslo.
 
-Utfallet er en vurdering. Kildelinjene er ikke det.
+Andelen er det avtalen gir til de formålene partiet krevde penger til, delt på summen partiet krevde. Avtalen
+teller ikke med mer enn partiet krevde til hvert formål. Regnestykket står etter «Andel:» på hver celle.
+Skriptet gir feil hvis utfallet på sida ikke følger regelen. Der kravet ikke kan måles i penger, står det
+«vurdering», og utfallet er satt på skjønn.
 
 ## Det som ikke er kontrollert
 

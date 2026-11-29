@@ -12,6 +12,7 @@ export type { AvtaleSak };
 const UTFALL: Record<Utfall, { tekst: string; klasse: string }> = {
   "fikk det": { tekst: "Fikk det", klasse: "border-black bg-black text-white" },
   "fikk noe": { tekst: "Fikk noe", klasse: "border-black bg-white text-black" },
+  "fikk lite": { tekst: "Fikk lite", klasse: "border-black border-dashed bg-white text-black" },
   "fikk ikke": { tekst: "Fikk ikke", klasse: "border-border bg-surface text-text-muted" },
 };
 
