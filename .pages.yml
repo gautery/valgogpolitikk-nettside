@@ -284,6 +284,7 @@ content:
             list:
               collapsible:
                 collapsed: true
+                summary: "{tittel}"
             fields:
               - { name: tittel, label: Tema, type: string }
               - { name: avtalen, label: Avtalen, type: text }
@@ -294,6 +295,7 @@ content:
                 list:
                   collapsible:
                     collapsed: true
+                    summary: "{parti}: {utfall}"
                 fields:
                   - name: parti
                     label: Parti

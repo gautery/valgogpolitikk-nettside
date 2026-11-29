@@ -895,3 +895,13 @@ Gaute så at «Functions Storage» (10 GB på Hobby-planen, gjelder hele kontoen
 - **Gaute må selv** slette gamle utrullinger i Vercel (prosjektet → Deployments) og kan korte ned
   «Deployment Retention Policy» (Settings → Build and Deployment). Claude har ikke tilgang til Vercel.
 - Gamle greiner på GitHub tar ikke «Functions Storage». De er ikke slettet.
+
+### Røde rader i Pages CMS, og navn på radene (29. november 2026, kl. 13.15)
+
+- Gaute fikk røde rader («Item #3», «#5», «#6», «#11», «#13») under Saker på budsjettavtalen. Det var radene med de nye
+  utfallene «fikk lite» og «motsatt vei». Fanen hans var lastet før verdiene kom inn i `.pages.yml`, så Pages CMS
+  godtok dem ikke. Kontrollert i Chrome hos Gaute: en nylastet fane viser «motsatt vei» i nedtrekkslista uten feil.
+  LÆRDOM: når en ny verdi legges til i en nedtrekksliste, MÅ Gaute laste Pages CMS på nytt før han lagrer noe på den sida.
+- Radene under Saker het «Item #1» osv. Nå viser de temaet (`summary: "{tittel}"`), og kravene viser parti og utfall.
+- Delingsbildene: `sharp` lastes inni `lesBilde()`, så Next sporer ikke avhengighetene. `detect-libc` og `semver`
+  står derfor uttrykkelig i `outputFileTracingIncludes`. Oppgraderes sharp, sjekk `dependencies` i pakken på nytt.
