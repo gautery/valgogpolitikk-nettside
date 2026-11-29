@@ -10,7 +10,14 @@ const nextConfig: NextConfig = {
     "/*": ["./node_modules/@img/**/*", "./node_modules/sharp/**/*", "./public/bilder/**/*", "./public/data/statsbudsjett/**/*"],
   },
   outputFileTracingIncludes: {
-    "/**/\\[*\\]/opengraph-image*": ["./node_modules/@img/**/*", "./node_modules/sharp/**/*", "./public/bilder/**/*"],
+    // sharp lastes først når bildet leses, så Next sporer ikke avhengighetene selv: detect-libc og semver må stå her.
+    "/**/\\[*\\]/opengraph-image*": [
+      "./node_modules/sharp/**/*",
+      "./node_modules/@img/**/*",
+      "./node_modules/detect-libc/**/*",
+      "./node_modules/semver/**/*",
+      "./public/bilder/**/*",
+    ],
   },
   // Demoadressen (…vercel.app) skal aldri havne i søkemotorene, heller ikke etter lansering.
   // Bare valgogpolitikk.no skal kunne søkes opp.
