@@ -5,7 +5,7 @@
 
 export async function subscribeToNewsletter(
   email: string
-): Promise<{ ok: boolean; error?: string }> {
+): Promise<{ ok: boolean; error?: string; beehiiv?: number }> {
   const apiKey = process.env.BEEHIIV_API_KEY;
   const publicationId = process.env.BEEHIIV_PUBLICATION_ID;
 
@@ -35,5 +35,10 @@ export async function subscribeToNewsletter(
     return { ok: true };
   }
 
-  return { ok: false, error: "Noe gikk galt. Prøv igjen senere." };
+  // Beehiiv sa nei. Statuskoden sendes med i svaret og skrives i Vercel-loggen, så feilen kan finnes:
+  // 401 = feil API-nøkkel, 403 = nøkkelen eller abonnementet har ikke tilgang, 404 = feil publikasjons-ID,
+  // 400 = Beehiiv godtok ikke adressen. Svaret fra Beehiiv inneholder ikke nøkkelen.
+  const svar = await res.text().catch(() => "");
+  console.error("Beehiiv svarte", res.status, svar.slice(0, 500));
+  return { ok: false, error: "Noe gikk galt. Prøv igjen senere.", beehiiv: res.status };
 }
