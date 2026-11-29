@@ -5,7 +5,7 @@
 
 export async function subscribeToNewsletter(
   email: string
-): Promise<{ ok: boolean; error?: string; beehiiv?: number }> {
+): Promise<{ ok: boolean; error?: string; beehiiv?: number; ugyldigAdresse?: boolean }> {
   const apiKey = process.env.BEEHIIV_API_KEY;
   const publicationId = process.env.BEEHIIV_PUBLICATION_ID;
 
@@ -39,6 +39,15 @@ export async function subscribeToNewsletter(
   // 401 = feil API-nøkkel, 403 = nøkkelen eller abonnementet har ikke tilgang, 404 = feil publikasjons-ID,
   // 400 = Beehiiv godtok ikke adressen. Svaret fra Beehiiv inneholder ikke nøkkelen.
   const svar = await res.text().catch(() => "");
+  // Beehiiv sjekker adressen selv og svarer 422 med koden EMAIL_INVALID når den ikke finnes eller er feil skrevet.
+  if (svar.includes("EMAIL_INVALID")) {
+    return {
+      ok: false,
+      error: "E-postadressen ser ikke ut til å være gyldig. Sjekk at den er riktig skrevet.",
+      beehiiv: res.status,
+      ugyldigAdresse: true,
+    };
+  }
   console.error("Beehiiv svarte", res.status, svar.slice(0, 500));
   return { ok: false, error: "Noe gikk galt. Prøv igjen senere.", beehiiv: res.status };
 }

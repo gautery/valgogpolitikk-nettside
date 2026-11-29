@@ -13,7 +13,7 @@ export async function POST(req: NextRequest) {
     }
 
     const result = await subscribeToNewsletter(email);
-    return NextResponse.json(result, { status: result.ok ? 200 : 500 });
+    return NextResponse.json(result, { status: result.ok ? 200 : result.ugyldigAdresse ? 400 : 500 });
   } catch {
     return NextResponse.json(
       { ok: false, error: "Noe gikk galt." },

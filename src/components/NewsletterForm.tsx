@@ -39,7 +39,7 @@ export default function NewsletterForm({
 
   if (status === "success") {
     return (
-      <div className="rounded-lg border border-accent-green/30 bg-accent-green/5 p-5 text-center">
+      <div role="status" className="rounded-lg border border-accent-green/30 bg-accent-green/5 p-5 text-center">
         <div className="mb-1 text-lg text-accent-green">&#10003;</div>
         <div className="text-[13px] font-semibold text-accent-green">Påmeldt!</div>
         <div className="mt-1 text-[11px] text-text-muted">
@@ -74,7 +74,7 @@ export default function NewsletterForm({
         </button>
       </div>
       {status === "error" && (
-        <div className="mt-2 text-[11px] text-hero">{errorMsg}</div>
+        <div role="alert" className="mt-2 text-[13px] font-semibold text-hero">{errorMsg}</div>
       )}
     </form>
   );

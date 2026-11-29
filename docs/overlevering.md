@@ -977,3 +977,14 @@ faktiske feil.»
   via domeneleverandøren (DNS), `sitemap.xml` sendt inn kl. 14.35 med 14 sider.
 - Beehiiv: nøklene ligger i Vercel fra utrullingen kl. 14.20 (testet med ugyldig adresse: kom forbi nøkkelsjekken). Om
   de er riktige, er ikke testet. Gaute tester med egen e-post.
+
+### Nyhetsbrevet virker, og tydeligere feilmelding (29. november 2026, kl. 15.18)
+
+- Gaute meldte seg på med en ekte adresse fra mobil, og det virket. Nøklene i Vercel er altså riktige.
+- Første forsøk feilet fordi han brukte en tulleadresse. Beehiiv sjekker adressen og svarer 422 med koden
+  `EMAIL_INVALID`. Sida skriver da «E-postadressen ser ikke ut til å være gyldig. Sjekk at den er riktig skrevet.»
+  (status 400) i stedet for «Noe gikk galt». Andre feil fra Beehiiv skrives i Vercel-loggen («Beehiiv svarte …»)
+  med statuskode, og koden følger med i svaret fra `/api/newsletter` som `beehiiv`.
+- Feilmeldingen under skjemaet har `role="alert"` og 13 px (var 11 px uten rolle), og kvitteringen har `role="status"`.
+- Test uten å lage abonnent: `curl -X POST …/api/newsletter -d '{"email":"ugyldig@"}'` skal gi meldingen over.
+- Rettelse til notatene over: nettstedskartet ble sendt til Google ca. kl. 14.32, ikke 14.35.
