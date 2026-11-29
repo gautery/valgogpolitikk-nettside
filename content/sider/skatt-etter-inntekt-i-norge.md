@@ -96,9 +96,6 @@ seksjoner:
   - type: tekst
     overskrift: Videre i serien
     tekst: >+
-      - Se også karusellen: [Betaler de rike mer skatt i Norge enn i Sverige,
-      USA og Frankrike?](/skatt-pa-de-rikeste)
-
       - Forrige: [Hvor mye skatt vil nordmenn at folk med forskjellige inntekter
       skal betale?](/hvor-mye-skatt-vil-nordmenn-at-de-rike-skal-betale)
 

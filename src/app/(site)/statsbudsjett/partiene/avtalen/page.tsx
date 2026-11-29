@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title: "Budsjettavtalen for 2027: hvem fikk viljen sin? — valg og politikk",
   description:
     "Budsjettavtalen mellom Ap, Sp, SV og Rødt sammenlignet sak for sak med det Sp, SV og Rødt foreslo i sine egne alternative statsbudsjetter.",
-  robots: UTKAST.partibudsjett ? SKJULT_FOR_SOK : undefined,
+  robots: UTKAST.budsjettavtalen ? SKJULT_FOR_SOK : undefined,
 };
 
 export default function AvtaleSide() {
@@ -26,10 +26,12 @@ export default function AvtaleSide() {
   // Kommentaren vises ikke etter lansering så lenge siden den ligger på er utkast.
   const kommentar = tilknyttetSide(d.topp.kommentarLenke);
   const visKommentar = kommentar && (DEMO || !kommentar.utkast);
+  // Etter lansering lenker siden ikke til budsjettsider som fortsatt er utkast (oversikten og MDG-siden).
+  const visAndreBudsjettsider = DEMO || !UTKAST.partibudsjett;
 
   return (
     <>
-      <Utkastlinje provedata={false} aar={TYPETILFELLE_AAR} />
+      {UTKAST.budsjettavtalen && <Utkastlinje provedata={false} aar={TYPETILFELLE_AAR} />}
 
       <div className="bg-rosa px-6 py-12 md:py-16">
         <div
@@ -38,7 +40,7 @@ export default function AvtaleSide() {
           }`}
         >
           <div>
-            <Tilbake aar={AAR} lenke="Partienes alternative budsjetter" />
+            {visAndreBudsjettsider && <Tilbake aar={AAR} lenke="Partienes alternative budsjetter" />}
             <h1 className="max-w-[760px] font-display text-[38px] leading-[1.03] text-black sm:text-[56px]">{d.topp.tittel}</h1>
             <div className="mt-6 max-w-[620px] space-y-4 text-[18px] leading-[1.55] text-black">
               {avsnitt(d.topp.ingress).map((a) => (
@@ -57,7 +59,7 @@ export default function AvtaleSide() {
                 </Link>
               </p>
             )}
-            {d.topp.mdgLenketekst?.trim() && (
+            {visAndreBudsjettsider && d.topp.mdgLenketekst?.trim() && (
               <p className={`max-w-[620px] text-[17px] leading-snug text-black ${visKommentar ? "mt-3" : "mt-7 border-t border-black pt-4"}`}>
                 <span className="mr-2 rounded bg-black px-1.5 py-0.5 text-[12.5px] font-semibold text-white">MDG</span>
                 <Link

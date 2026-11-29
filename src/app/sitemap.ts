@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...hentAlleTema().filter((t) => !t.utkast).map((t) => `/tema/${t.slug}`),
     ...(UTKAST.trappa ? [] : ["/trappa"]),
     ...(UTKAST.statsbudsjett ? [] : ["/statsbudsjett"]),
+    ...(UTKAST.budsjettavtalen ? [] : ["/statsbudsjett/partiene/avtalen"]),
   ];
   return [...new Set(stier)].map((sti) => ({ url: `${ADRESSE}${sti === "/" ? "" : sti}` }));
 }

@@ -683,7 +683,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
       const avtale = kloss.tavle === "budsjettavtalen" ? lesBudsjettavtalen() : null;
       const avtaleRader = avtale ? avtaleSaker(avtale) : [];
       // Etter lansering vises ikke en hovedsak som peker på noe som fortsatt er utkast.
-      const utkast = avtale ? UTKAST.partibudsjett : kar?.utkast === true;
+      const utkast = avtale ? UTKAST.budsjettavtalen : kar?.utkast === true;
       if (utkast && !DEMO && !ktx.visUtkast) return null;
       const tittel = kloss.tittel || avtale?.topp.tittel || kar?.tittel;
       if (!tittel) return null;

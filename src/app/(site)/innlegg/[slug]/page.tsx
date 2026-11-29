@@ -5,7 +5,7 @@ import { getAllSlugs, getPostBySlug } from "@/lib/posts";
 import { mdxComponents } from "@/components/MdxComponents";
 import { CATEGORIES } from "@/types/post";
 import type { Metadata } from "next";
-import { SKJULT_FOR_SOK } from "@/lib/utkast";
+import { DEMO, SKJULT_FOR_SOK } from "@/lib/utkast";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -36,7 +36,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function PostPage({ params }: PageProps) {
   const { slug } = await params;
   const post = getPostBySlug(slug);
-  if (!post) notFound();
+  // Eksempelinnleggene vises bare før lansering.
+  if (!post || !DEMO) notFound();
 
   const { content } = await compileMDX({
     source: post.content,

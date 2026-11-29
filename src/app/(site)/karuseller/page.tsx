@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import Klosser from "@/components/klosser/Klosser";
+import { hentAlleKaruseller } from "@/lib/karuseller";
+import { hentAlleSkraablikk } from "@/lib/skraablikk";
+import { DEMO } from "@/lib/utkast";
 
 // Alle karusellene og skråblikkene, med kildene bak hvert tall.
 
@@ -9,6 +13,9 @@ export const metadata: Metadata = {
 };
 
 export default function Karuseller() {
+  // Etter lansering: ingen tom side når alt fortsatt er utkast.
+  const publisert = hentAlleKaruseller().some((k) => !k.utkast) || hentAlleSkraablikk().some((s) => !s.utkast);
+  if (!DEMO && !publisert) notFound();
   return (
     <>
       <div className="px-6 pt-12 md:pt-16">

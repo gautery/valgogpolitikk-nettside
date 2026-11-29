@@ -33,7 +33,7 @@ export default function KommentarSide({ s }: { s: Side }) {
   const dato = (topp.overlinje ?? "").replace(/^\s*kommentar\s*[,:–—-]?\s*/i, "").trim();
   const tittel = utenMerke(topp.tittel || s.tittel, "Kommentar");
   // Lenker kommentaren til siden om budsjettavtalen, vises tavla ved siden av i stedet for en knapp.
-  const medTavle = tekster.some((t) => t.knappLenke === AVTALE_LENKE) && (DEMO || !UTKAST.partibudsjett);
+  const medTavle = tekster.some((t) => t.knappLenke === AVTALE_LENKE) && (DEMO || !UTKAST.budsjettavtalen);
   const avtale = medTavle ? lesBudsjettavtalen() : null;
   const nyhetsbrev = lesForside().seksjoner.filter((k) => k.type === "nyhetsbrev").slice(0, 1);
 

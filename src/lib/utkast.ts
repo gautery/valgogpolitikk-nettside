@@ -5,7 +5,10 @@
 export const UTKAST = {
   trappa: true,
   statsbudsjett: true,
+  // Parti for parti, lønnsmottaker, budsjettomaten og MDG-siden.
   partibudsjett: true,
+  // /statsbudsjett/partiene/avtalen («Budsjettavtalen: hvem fikk viljen sin?»).
+  budsjettavtalen: true,
 } as const;
 
 // Før lansering er hele nettstedet en demo: utkast vises da i lister og menyer,

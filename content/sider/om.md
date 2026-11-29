@@ -13,7 +13,7 @@ seksjoner:
 
 
       Valg og politikk er tydelig plassert til venstre politisk, og mener at
-      mange at utfordringene vi i dag står ovenfor er på grunn av feilslått
+      mange av utfordringene vi i dag står overfor er på grunn av feilslått
       politikk fra høyresida.
 
 
