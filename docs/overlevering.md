@@ -1087,3 +1087,16 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
 - Gaute valgte ny tittel. Byttet i `topp.tittel` (MDG-fila), `topp.mdgLenketekst` (hovedfila), søketittelen i
   `mdg/page.tsx`, kildetabellen og beskrivelsen i `.pages.yml`. Adressen er som før.
 - Blir MDG og regjeringen enige, passer ikke tittelen lenger. Forslag da: «Hva fikk MDG?».
+
+### Utkast til kommentaren «Avgiftspartiet MDG» (30. november 2026, kl. 13.26)
+
+- Ny side `content/sider/kommentar-mdg.md`, `utkast: true`. Adresse `/kommentar-mdg`. Gautes egen tekst. Skal
+  publiseres samtidig med MDG-sida, ikke før.
+- Claude la inn tallene i avgiftslista (fra MDGs tabell s. 8–9), rettet fire skrivefeil han hadde godkjent, strøk
+  «på ??» etter «en flyseteavgift» (budsjettet oppgir ingen sats per sete) og fylte «for eksempel ??» med elavgift
+  for datasentre (MDG 1,3, Sp 1,2, SV 1,0, Rødt 0,8 mrd.). Knappen «Se MDG sak for sak» og beskrivelsen er Claudes.
+- Tre påstander Claude har advart om, men IKKE endret: «samtlige av de andre partiene» (stemmer ikke for SV),
+  månedskortet «som de andre partiene lett kan bli med på» (Sp ville kutte 200 mill.), og «sannsynligvis» om
+  klimabelønningen (MDG sier det rett ut). «De rikeste kjører mest» mangler kilde.
+- Avgiftstallene for de tre partiene (opp / ned / utbetalt / netto, mrd.): MDG 43,9 / 8,4 / 15,3 / +20,1.
+  SV 10,5 / 7,2 / 0 / +3,3. Rødt 7,5 / 16,8 / 2,5 / −11,8. Partienes egne tall, oljenæringen utenfor.
