@@ -1070,3 +1070,14 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
 - Gaute: «det er jo bare meg». Linja «Dette er en kommentar. Den gir uttrykk for skribentens egne meninger. Om
   valgogpolitikk» under ingressen er tatt ut av `KommentarSide.tsx`. Merkelappen «Kommentar» over tittelen står.
   Gjelder alle sider med mal «kommentar». Ikke legg den inn igjen uten å spørre.
+
+### MDG-sida har grønn topp (30. november 2026, kl. 12.14)
+
+- Gaute ville vise med farge at sida handler om MDG. Han fikk fire forslag og valgte «hele toppen i MDG-grønn».
+- Ny farge `--color-mdg: #347103` i `globals.css` (klassen `bg-mdg`). Den er lest av mdg.no, der også `#133600`
+  (mørk) og `#e0ffb2` (lys) går igjen. Ingen offisiell profilhåndbok funnet.
+- Teksten i toppen er hvit (kontrast 6,0). Svart på denne grønne gir 3,5 og er for svakt til vanlig tekst.
+- Bare toppen er endret. Tabellen, merkene og resten av sida er som før. Sida er fortsatt utkast.
+- Gaute vurderer ny tittel i stedet for «Hva la MDG på bordet?» (forslag gitt: «Hva sa MDG nei til?», «Hva gikk MDG
+  fra?»). Tittelen står tre steder: `topp.tittel` i `content/budsjettavtalen-mdg.yml`, `topp.mdgLenketekst` i
+  `content/budsjettavtalen.yml`, og søketittelen i `mdg/page.tsx`.

@@ -21,6 +21,8 @@
   --color-hero: #000000;
   --color-rosa: #ff65c5;
   --color-rosa-dark: #f24bb5;
+  /* MDGs grønne, slik den brukes på mdg.no (november 2026). Hvit tekst oppå: kontrast 6,0. Svart tekst: 3,5, for svakt. */
+  --color-mdg: #347103;
   --font-sans: "Inter", system-ui, sans-serif;
   }
 

@@ -22,7 +22,8 @@ export const metadata: Metadata = sideMeta({
   artikkel: true,
 });
 
-const LENKE = "underline decoration-border-light underline-offset-[4px] hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
+// Lenka i den grønne toppen: hvit, og hvit ramme ved tastaturfokus.
+const LENKE = "underline decoration-white/60 underline-offset-[4px] hover:decoration-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white";
 
 export default function MdgSide() {
   const d = lesMdgBordet();
@@ -34,15 +35,16 @@ export default function MdgSide() {
     <>
       <Utkastlinje provedata={false} aar={TYPETILFELLE_AAR} />
 
-      <div className="bg-rosa px-6 py-12 md:py-16">
+      {/* Toppen er i MDGs grønne i stedet for rosa, for å vise at siden handler om MDG. Gaute valgte det 30. november 2026. */}
+      <div className="bg-mdg px-6 py-12 md:py-16">
         <div className="mx-auto max-w-[1100px]">
-          <p className="mb-5 text-[15px] font-semibold text-black">
+          <p className="mb-5 text-[15px] font-semibold text-white">
             <Link href={AVTALE_LENKE} className={LENKE}>
               {avtalen.topp.tittel}
             </Link>
           </p>
-          <h1 className="max-w-[760px] font-display text-[38px] leading-[1.03] text-black sm:text-[56px]">{d.topp.tittel}</h1>
-          <div className="mt-6 max-w-[620px] space-y-4 text-[18px] leading-[1.55] text-black">
+          <h1 className="max-w-[760px] font-display text-[38px] leading-[1.03] text-white sm:text-[56px]">{d.topp.tittel}</h1>
+          <div className="mt-6 max-w-[620px] space-y-4 text-[18px] leading-[1.55] text-white">
             {avsnitt(d.topp.ingress).map((a) => (
               <p key={a}>{a}</p>
             ))}
