@@ -14,7 +14,7 @@ import { Utkastlinje } from "@/components/partibudsjett/Felles";
 // nyhetsbrevet og «meld fra om feil» hentes fra hovedsiden om avtalen.
 
 export const metadata: Metadata = sideMeta({
-  tittel: "Hva la MDG på bordet? Budsjettavtalen for 2027",
+  tittel: "Hva sa MDG nei til? Budsjettavtalen for 2027",
   beskrivelse:
     "MDG støtter ikke budsjettavtalen mellom Ap, Sp, SV og Rødt. Her er det MDG foreslo i sitt alternative statsbudsjett, sak for sak, mot det som står i avtalen.",
   sti: "/statsbudsjett/partiene/avtalen/mdg",

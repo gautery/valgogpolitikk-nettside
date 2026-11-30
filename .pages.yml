@@ -348,7 +348,7 @@ content:
   - name: budsjettavtalen-mdg
     label: Budsjettavtalen – MDG
     description: >-
-      Teksten på siden /statsbudsjett/partiene/avtalen/mdg («Hva la MDG på bordet?»). Påmeldingen til
+      Teksten på siden /statsbudsjett/partiene/avtalen/mdg («Hva sa MDG nei til?»). Påmeldingen til
       nyhetsbrevet og «meld fra om feil» hentes fra «Budsjettavtalen». Tom linje gir nytt avsnitt.
     type: file
     path: content/budsjettavtalen-mdg.yml

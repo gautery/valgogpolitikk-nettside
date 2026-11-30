@@ -1081,3 +1081,9 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
 - Gaute vurderer ny tittel i stedet for «Hva la MDG på bordet?» (forslag gitt: «Hva sa MDG nei til?», «Hva gikk MDG
   fra?»). Tittelen står tre steder: `topp.tittel` i `content/budsjettavtalen-mdg.yml`, `topp.mdgLenketekst` i
   `content/budsjettavtalen.yml`, og søketittelen i `mdg/page.tsx`.
+
+### MDG-sida heter «Hva sa MDG nei til?» (30. november 2026, kl. 12.25)
+
+- Gaute valgte ny tittel. Byttet i `topp.tittel` (MDG-fila), `topp.mdgLenketekst` (hovedfila), søketittelen i
+  `mdg/page.tsx`, kildetabellen og beskrivelsen i `.pages.yml`. Adressen er som før.
+- Blir MDG og regjeringen enige, passer ikke tittelen lenger. Forslag da: «Hva fikk MDG?».

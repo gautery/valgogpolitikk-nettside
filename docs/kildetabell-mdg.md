@@ -1,4 +1,4 @@
-# Kildetabell: Hva la MDG på bordet?
+# Kildetabell: Hva sa MDG nei til?
 
 Denne fila viser hvilken linje i dokumentene hver sak på MDG-sida bygger på. Den lages automatisk av
 `scripts/kildetabell/lag_mdg.py` fra `content/budsjettavtalen-mdg.yml` (teksten på sida) og

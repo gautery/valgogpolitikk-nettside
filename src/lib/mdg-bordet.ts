@@ -3,7 +3,7 @@ import path from "path";
 import matter from "gray-matter";
 import type { MdgSak } from "@/components/partibudsjett/mdg-felles";
 
-// «Hva la MDG på bordet?»: MDGs alternative budsjett mot budsjettavtalen de fire andre
+// «Hva sa MDG nei til?»: MDGs alternative budsjett mot budsjettavtalen de fire andre
 // partiene inngikk. All tekst ligger i content/budsjettavtalen-mdg.yml og redigeres i
 // Pages CMS (se .pages.yml). Kildene til hver sak står i docs/kildetabell-mdg.md.
 
