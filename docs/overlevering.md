@@ -1120,3 +1120,11 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   økning 3,2), og MDG vil sette 40 prosent av CO2-avgiften i et omstillingsfond (verbal 7). Tallene går ikke helt
   opp (60 prosent av 24,3 = 14,6, ikke 15,3). Seks små poster (om lag 7 mrd.) er ikke på sida; Gaute mente det ikke
   var viktig.
+
+### MDG-sida sier om pengene hentes inn eller brukes (3. desember 2026, kl. 18.45)
+
+- Gaute: «Nå står bare summene, heller enn om de brukes eller hentes inn.» Alle beløp i parentes på MDG-sida har fått
+  retning, med fem faste ord: «henter inn» (mer skatt/avgift), «mindre i inntekter» (lavere skatt/avgift), «staten
+  beholder … i inntekter» (et kutt regjeringen foreslo, droppes), «koster» (mer brukt) og «sparer» (mindre brukt).
+  Ordene er forklart i metodeteksten. Beløp som allerede sto som «X kroner til …», er ikke endret.
+- Bruk de samme ordene i nye saker. Hovedsida for budsjettavtalen har IKKE fått dette ennå.
