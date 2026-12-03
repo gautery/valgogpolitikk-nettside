@@ -1171,3 +1171,11 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
 - **Ikke kontrollert:** MDG-sidas MDG-kolonne er fortsatt bare kontrollert av Claude mot MDGs budsjett, ikke av
   noen uavhengig. Innstillingens del om skatte- og avgiftssatser (Innst. 3 S) er ikke lest.
 - Nyhetsbildet 4.12: MDG støtter fortsatt ikke avtalen. Debatt og votering mandag 7. desember.
+
+## 4. desember 2026, ca. kl. 00.20: setningen om kontrollen 4. desember er tatt bort
+
+- Gaute: «Ikke ha med noe om kontroll.» Setningen om kontroll mot finansinnstillingen 4. desember er fjernet fra
+  metoden på begge budsjettsidene. Metodeteksten er nå ordrett som før. Ikke legg den inn igjen.
+- Innstillingen står fortsatt i kildelista på begge sidene (utleieboliger 200 mill. kroner bygger på den).
+- Den eldre setningen «Tallene … er kontrollert mot … 28. november 2026» står fortsatt. Gaute er spurt om den
+  også skal bort.
