@@ -1128,3 +1128,13 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   beholder … i inntekter» (et kutt regjeringen foreslo, droppes), «koster» (mer brukt) og «sparer» (mindre brukt).
   Ordene er forklart i metodeteksten. Beløp som allerede sto som «X kroner til …», er ikke endret.
 - Bruk de samme ordene i nye saker. Hovedsida for budsjettavtalen har IKKE fått dette ennå.
+
+### MDG-sida har samme oppsett og like kort metodetekst som hovedsida (3. desember 2026, kl. 18.52)
+
+- Gaute: «for mye tekst utenom den faktiske sammenligningen». Seksjonen «MDGs spor i avtalen» (`ogsaa`, fire punkter,
+  Claudes utkast) er tatt ut av `content/budsjettavtalen-mdg.yml`, slik han selv tok ut «Dette står også i avtalen» på
+  hovedsida. Teksten ligger i git-historikken (commit før denne). Feltet finnes fortsatt i Pages CMS og vises igjen
+  hvis det fylles ut. Ikke legg den inn igjen uten å spørre.
+- Metodeteksten er kortet fra fem til tre avsnitt og følger hovedsidas ordlyd. Forklaringen av de fem ordene
+  («henter inn» osv.) er erstattet av én setning: «Alle beløp er endringer fra regjeringens forslag.»
+- Rekkefølgen på begge sidene er nå: topp, sak for sak, det viktigste, nyhetsbrev og meld feil, metode og kilder.
