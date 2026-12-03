@@ -1138,3 +1138,12 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
 - Metodeteksten er kortet fra fem til tre avsnitt og følger hovedsidas ordlyd. Forklaringen av de fem ordene
   («henter inn» osv.) er erstattet av én setning: «Alle beløp er endringer fra regjeringens forslag.»
 - Rekkefølgen på begge sidene er nå: topp, sak for sak, det viktigste, nyhetsbrev og meld feil, metode og kilder.
+
+### Rettet: «Alle beløp er endringer fra regjeringens forslag» var for bastant (3. desember 2026, kl. 23.48)
+
+- Gaute spurte om det stemte. Sjekket: MDGs tabeller heter «Endringer» (kap./post, beløp i tusen), og forlikstabellen
+  er også endringer. Men tre typer tall på MDG-sida er IKKE endringer i 2027-budsjettet: (1) penger avtalen bevilger på
+  2026-budsjettet i nysalderingen (Enova 1,85 mrd., skogvern 300 mill., bistand 250 mill.), (2) satser, priser og beløp
+  per person (2,50 kr per liter, 499 kr, strømbonus 7 000 kr, 15 kr per kilo), (3) Husbankens låneramme (5 mrd.).
+- Setningen i metodeteksten er nå: «Beløp i millioner og milliarder er endringer fra regjeringens forslag for 2027,
+  unntatt der det står at pengene er bevilget på 2026-budsjettet.»
