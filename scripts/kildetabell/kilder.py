@@ -306,7 +306,7 @@ ANDEL = {
 ("Sykehusene", "Sp"): (1000, 2140, "1 000 av 2 140."),
 ("Sykehusene", "SV"): (1000, 1500, "1 000 av 1 500."),
 ("Bolig", "Sp"): (5, 10, "5 av 10 mrd. kroner i høyere låneramme."),
-("Bolig", "SV"): (451, 1205, "Virkning på budsjettet: 251 (låneramme) + 200 (utleieboliger), mot 1 005 + 200. Med 100 til utleieboliger, som i avtaleteksten: 29 prosent."),
+("Bolig", "SV"): (451, 1205, "Virkning på budsjettet: 251 (låneramme) + 200 (utleieboliger), mot 1 005 + 200. Avtaleteksten sa 100 til utleieboliger, men finansinnstillingen (Innst. 2 S (2026–2027)) sier 200 i både tabell og merknad."),
 ("Bolig", "Rødt"): (343, 594, "251 (låneramme) + 92 (utleieboliger, ikke mer enn Rødt krevde), mot 502 + 92."),
 ("Skatt på lønn", "Sp"): (None, None, "Trygdeavgiften: avtalen gir 2 470, Sp foreslo 1 232,5. Personfradraget: 975 av 4 900 kroner. Skatt på høye inntekter: 300 av 4 652."),
 ("Skatt på lønn", "SV"): (None, None, "SV foreslo å fjerne trinn 1, flytte trinn 2 og øke trinn 4 og 5. Avtalen øker trinn 4 og 5 med 0,1 prosentenhet (300). Resten av SVs opplegg er ikke med, og SV hadde ingen linje om trygdeavgift eller personfradrag."),

@@ -153,7 +153,7 @@ Grunnlag: [regjeringen.no] Helse- og omsorgsdepartementet 7.10.2026: «bevilgnin
 
 ## 9. Bolig
 
-**Avtalen på sida:** Husbanken får låne ut 5 mrd. kroner mer, som partiene anslår kan gi 1 100 boliger. Tilskuddet til kommunale utleieboliger kommer tilbake (200 mill. kroner i forlikstabellen, 100 mill. kroner i avtaleteksten). Regjeringen skal innen september 2027 foreslå at kommunene kan forby korttidsutleie.
+**Avtalen på sida:** Husbanken får låne ut 5 mrd. kroner mer, som partiene anslår kan gi 1 100 boliger. Tilskuddet til kommunale utleieboliger kommer tilbake (200 mill. kroner). Regjeringen skal innen september 2027 foreslå at kommunene kan forby korttidsutleie.
 
 Kilde: F: KDD 2412 90 «Øke lånerammen til Husbanken med 5 milliarder kroner», *251. KDD 581 76 «Tilskudd til utleieboliger i kommunene», 200. A punkt 30: «bevilges 100 mill. kroner til en ny tilskuddsordning for kommunale utleieboliger» (avviker fra tabellen). A punkt 60: «vil kunne utløse 1100 boliger». A punkt 12: korttidsutleie, «innen september 2027».
 
@@ -162,7 +162,7 @@ Kilde: F: KDD 2412 90 «Øke lånerammen til Husbanken med 5 milliarder kroner»
 Grunnlag: [avtaleteksten eller partienes budsjetter] A punkt 30: tilskuddsordningen ble avviklet i statsbudsjettet for 2024. Lånerammen: Teknisk Ukeblad («forblir lånerammen for Husbanken på stedet hvil»), ikke regjeringen.no.
 
 - **Sp: fikk noe.** På sida: «Husbanken får låne ut 10 mrd. kroner mer.» Kilde: Kap. 2412 post 90 «Øke rammen til Husbanken med 10 mrd., blant annet til en satsing på trygghetsboliger», 502. Andel: 50 prosent. 5 av 10 mrd. kroner i høyere låneramme.
-- **SV: fikk noe.** På sida: «Husbanken får låne ut 20 mrd. kroner mer, og 200 mill. kroner til kommunale utleieboliger.» Kilde: «Øke låneramma til Husbanken med 20 milliarder», 1 005. «Tilskudd til å bygge flere utleieboliger i kommunene», 200. Andel: 37 prosent. Virkning på budsjettet: 251 (låneramme) + 200 (utleieboliger), mot 1 005 + 200. Med 100 til utleieboliger, som i avtaleteksten: 29 prosent.
+- **SV: fikk noe.** På sida: «Husbanken får låne ut 20 mrd. kroner mer, og 200 mill. kroner til kommunale utleieboliger.» Kilde: «Øke låneramma til Husbanken med 20 milliarder», 1 005. «Tilskudd til å bygge flere utleieboliger i kommunene», 200. Andel: 37 prosent. Virkning på budsjettet: 251 (låneramme) + 200 (utleieboliger), mot 1 005 + 200. Avtaleteksten sa 100 til utleieboliger, men finansinnstillingen (Innst. 2 S (2026–2027)) sier 200 i både tabell og merknad.
 - **Rødt: fikk noe.** På sida: «Husbanken får låne ut 10 mrd. kroner mer, og 92 mill. kroner til kommunale utleieboliger.» Kilde: Kap. 2412 post 90 «Øke lånerammen for Husbanken med 10 mrd. kroner», 502. Kap. 581 post 78 «Gi tilskudd til bygging av 200 kommunale utleieboliger», 92. Andel: 58 prosent. 251 (låneramme) + 92 (utleieboliger, ikke mer enn Rødt krevde), mot 502 + 92.
 
 ## 10. Skatt på formue, utbytte og oppdrett

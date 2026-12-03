@@ -1147,3 +1147,27 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   per person (2,50 kr per liter, 499 kr, strømbonus 7 000 kr, 15 kr per kilo), (3) Husbankens låneramme (5 mrd.).
 - Setningen i metodeteksten er nå: «Beløp i millioner og milliarder er endringer fra regjeringens forslag for 2027,
   unntatt der det står at pengene er bevilget på 2026-budsjettet.»
+
+## 4. desember 2026, ca. kl. 00.15: kontroll mot finansinnstillingen (Innst. 2 S (2026–2027))
+
+- **Gjort:** Hele forlikstabellen (200 rader) er sammenlignet med tabellen de fire partiene har lagt inn i
+  finansinnstillingen (kapittel 3, hentet fra stortinget.no). 186 rader har samme tekst og samme beløp. Resten er
+  de samme pengene fordelt på flere poster (sykehusramma, konsulentkutt, UH-kutt, laboratorietakster,
+  arbeidsmarkedstiltak, Nav-opprydningen) eller småjusteringer: barnehage 242,0 → 241,7, distriktsboliger
+  11,0 → 11,4, personfradrag −841 → −840, Statsbygg 13,5 → 20,0, ny post Senter for samisk helseforskning 6,0.
+  Ingen av disse beløpene står på sidene. Diesel står fortsatt som 1 krone per liter (−1 850 mill.).
+- **Utleieboliger:** Innstillingen sier 200 mill. kroner både i tabellen og i merknaden («bevilges 200 mill. kroner
+  til en ny tilskuddsordning for kommunale utleieboliger»). Avtaleteksten fra 25.11 sa 100. Begge sidene sier nå
+  bare «(200 mill. kroner)». Notatene i `kilder.py` og `kilder_mdg.py` er oppdatert.
+- **Hovedtall:** Innstillingen sier 10 855,4 mill. i utgiftsendringer (forlikstabellen: 10 849,5) og 7 416 mill.
+  i økt oljepengebruk (7 411). «10,8 mrd.» i ingressen er IKKE endret (Gautes valg 28.11, og riktig for avtalen
+  slik den ble lagt fram). Gaute er spurt om han vil bytte til 10,9.
+- **Metode og kilder:** Begge sidene har fått en setning om kontrollen 4. desember og innstillingen som kilde.
+- **MDG-sida, «Det viktigste» punkt 4:** Sier nå at posten på døra, folkehøgskolestipendet og sykepenger for
+  VTA-ansatte står i avtalen, og at månedskort og marin verneplan står der delvis (som i tabellen).
+- **Posten på døra er IKKE endret til «delvis»:** Ved ny lesing er både MDGs forslag (verbal 13, «landsdekkende
+  tjeneste», treårig, 250 mill.) og avtalen («landsomfattende prøveprosjekt på inntil 3 år», 200 mill.)
+  landsdekkende. 200 av 250 er 80 prosent, altså «ligger i avtalen» etter regelen. Gaute er fortalt dette.
+- **Ikke kontrollert:** MDG-sidas MDG-kolonne er fortsatt bare kontrollert av Claude mot MDGs budsjett, ikke av
+  noen uavhengig. Innstillingens del om skatte- og avgiftssatser (Innst. 3 S) er ikke lest.
+- Nyhetsbildet 4.12: MDG støtter fortsatt ikke avtalen. Debatt og votering mandag 7. desember.

@@ -514,13 +514,13 @@ Kilde: F: KD 2410 50 «Folkehøgskoler: 40 % omgjøring for folkehøgskoleelever
 
 **Merke:** Ligger i liten grad i avtalen
 
-**Andel:** 18 prosent. 251 (låneramme) + 200 (utleieboliger), mot 1 000 + 500 + 200 + 804. Med 100 til utleieboliger, som i avtaleteksten: 14 prosent.
+**Andel:** 18 prosent. 251 (låneramme) + 200 (utleieboliger), mot 1 000 + 500 + 200 + 804. Avtaleteksten sa 100 til utleieboliger, men finansinnstillingen (Innst. 2 S (2026–2027)) sier 200 i både tabell og merknad.
 
 **MDG ville, på sida:** 1 mrd. kroner i tilskudd til leieboliger, 500 mill. kroner mer i bostøtte, 200 mill. kroner til arbeid med ikke-kommersielle boliger og mer utlån fra Husbanken.
 
 Kilde: Kap. 581 post 76 «Gjeninnfører tilskudd til leieboliger 1 000 000». Post 70 «Bostøtte 500 000». Post 78 «Tilskudd til boligtiltak 200 000», «boligsektor/ikke-kommersielle boliger». Kap. 2412 post 90 «Økt utlånsramme i Husbanken 804 000».
 
-**Avtalen, på sida:** Tilskuddet til kommunale utleieboliger kommer tilbake (200 mill. kroner i forlikstabellen, 100 mill. kroner i avtaleteksten). Husbanken får låne ut 5 mrd. kroner mer. Bostøtten øker ikke. Regjeringen skal utrede hvordan ikke-kommersielle boliger kan få plass i kommunenes arealplaner.
+**Avtalen, på sida:** Tilskuddet til kommunale utleieboliger kommer tilbake (200 mill. kroner). Husbanken får låne ut 5 mrd. kroner mer. Bostøtten øker ikke. Regjeringen skal utrede hvordan ikke-kommersielle boliger kan få plass i kommunenes arealplaner.
 
 Kilde: F: KDD 581 76 «Tilskudd til utleieboliger i kommunene», 200. A punkt 30: «bevilges 100 mill. kroner til en ny tilskuddsordning for kommunale utleieboliger». F: KDD 2412 90 «Øke lånerammen til Husbanken med 5 milliarder kroner». A punkt 26: «inkluderes i et arealformål i kommunale arealplaner». Ordet bostøtte finnes ikke i F eller A.
 

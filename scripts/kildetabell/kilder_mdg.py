@@ -207,7 +207,7 @@ ANDEL = {
 "Kommunene": (1852.7, 3152.7, "1 700 + 152,7, mot 3 000 + 152,7."),
 "Engangsstønad ved fødsel": (106, 390, "106 av 390."),
 "Folkehøgskole": (98.1, 98.1, "98,1 av 98,1."),
-"Bolig": (451, 2504, "251 (låneramme) + 200 (utleieboliger), mot 1 000 + 500 + 200 + 804. Med 100 til utleieboliger, som i avtaleteksten: 14 prosent."),
+"Bolig": (451, 2504, "251 (låneramme) + 200 (utleieboliger), mot 1 000 + 500 + 200 + 804. Avtaleteksten sa 100 til utleieboliger, men finansinnstillingen (Innst. 2 S (2026–2027)) sier 200 i både tabell og merknad."),
 "Posten på døra": (200, 250, "200 av 250."),
 "Rettshjelp og rettferdsvederlag": (60, 185, "40 + 20, mot 65 + 20 + 100."),
 "Erstatning til oljepionerene og Kielland-ofrene": (None, None, "2 av 2,8 mill. kroner til Kielland-nettverket. Ingenting til erstatning, som er hovedforslaget og står uten beløp hos MDG. Satt likt som Rødt på hovedsida, der det samme er 0,1 prosent."),
