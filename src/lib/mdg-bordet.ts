@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-import type { MdgSak } from "@/components/partibudsjett/mdg-felles";
+import { ANDRE, REKKEFOLGE, TEMAER, type MdgSak } from "@/components/partibudsjett/mdg-felles";
 
 // «Hva sa MDG nei til?»: MDGs alternative budsjett mot budsjettavtalen de fire andre
 // partiene inngikk. All tekst ligger i content/budsjettavtalen-mdg.yml og redigeres i
@@ -24,6 +24,22 @@ export function lesMdgBordet(): MdgInnhold {
 }
 
 // Saker uten tittel skal ikke velte siden mens de redigeres.
+// Sakene sorteres etter tema (TEMAER), og innenfor hvert tema etter merke: først det som ligger i
+// avtalen, sist det avtalen går motsatt vei på. Ellers beholdes rekkefølgen fra fila.
+// Gaute valgte denne sorteringen 3. desember 2026.
 export function mdgSaker(d: MdgInnhold): MdgSak[] {
-  return (d.saker?.liste ?? []).filter((s) => s?.tittel);
+  const temaNr = (s: MdgSak) => {
+    const i = (TEMAER as readonly string[]).indexOf(s.tema ?? "");
+    return i < 0 ? TEMAER.length : i;
+  };
+  const merkeNr = (s: MdgSak) => {
+    const i = REKKEFOLGE.indexOf(s.merke);
+    return i < 0 ? REKKEFOLGE.length : i;
+  };
+  return (d.saker?.liste ?? [])
+    .filter((s) => s?.tittel)
+    .map((s) => ({ ...s, tema: (TEMAER as readonly string[]).includes(s.tema ?? "") ? s.tema : ANDRE }))
+    .map((s, i) => ({ s, i }))
+    .sort((a, b) => temaNr(a.s) - temaNr(b.s) || merkeNr(a.s) - merkeNr(b.s) || a.i - b.i)
+    .map(({ s }) => s);
 }

@@ -24,9 +24,22 @@ type Props<T> = {
   tegnforklaring: ReactNode;
   /** Innholdet i kortet, under overskriften. */
   kort: (s: T) => ReactNode;
+  /** Valgfritt: tema saken hører til. Sakene må komme sortert etter tema; tavla får en overskrift per tema. */
+  gruppe?: (s: T) => string;
 };
 
-export default function SakBlar<T>({ saker, tittel, kolonner, hode, rad, radKlasse, tegnforklaring, kort }: Props<T>) {
+// Deler sakene i grupper som følger hverandre, og husker hvor i hele lista hver sak står.
+function grupper<T>(saker: T[], gruppe?: (s: T) => string) {
+  const ut: { navn: string; saker: { s: T; i: number }[] }[] = [];
+  saker.forEach((s, i) => {
+    const navn = gruppe ? gruppe(s) : "";
+    if (!ut.length || ut[ut.length - 1].navn !== navn) ut.push({ navn, saker: [] });
+    ut[ut.length - 1].saker.push({ s, i });
+  });
+  return ut;
+}
+
+export default function SakBlar<T>({ saker, tittel, kolonner, hode, rad, radKlasse, tegnforklaring, kort, gruppe }: Props<T>) {
   const [tekst, settTekst] = useState(false);
   const [nr, settNr] = useState(0);
   const topp = useRef<HTMLHeadingElement>(null);
@@ -52,6 +65,24 @@ export default function SakBlar<T>({ saker, tittel, kolonner, hode, rad, radKlas
 
   if (n === 0) return null;
   const valgt = tekst ? null : nr;
+  const deler = grupper(saker, gruppe);
+  const medGrupper = !!gruppe;
+  const Saktittel = medGrupper ? "h4" : "h3";
+
+  const knapp = (s: T, i: number) => (
+    <li key={tittel(s)} className="border-b border-border-light">
+      <button
+        type="button"
+        onClick={() => gaTil(i)}
+        aria-current={valgt === i ? "true" : undefined}
+        className={`${kolonner} w-full px-2 py-2.5 text-left hover:shadow-[inset_3px_0_0_#000] ${FOKUS} ${radKlasse?.(s) ?? "bg-white"} ${
+          valgt === i ? "shadow-[inset_3px_0_0_#000]" : ""
+        }`}
+      >
+        {rad(s)}
+      </button>
+    </li>
+  );
 
   return (
     <div className="lg:grid lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:items-start lg:gap-14">
@@ -60,22 +91,16 @@ export default function SakBlar<T>({ saker, tittel, kolonner, hode, rad, radKlas
           <span>Trykk på en sak</span>
           {hode}
         </div>
-        <ol>
-          {saker.map((s, i) => (
-            <li key={tittel(s)} className="border-b border-border-light">
-              <button
-                type="button"
-                onClick={() => gaTil(i)}
-                aria-current={valgt === i ? "true" : undefined}
-                className={`${kolonner} w-full px-2 py-2.5 text-left hover:shadow-[inset_3px_0_0_#000] ${FOKUS} ${radKlasse?.(s) ?? "bg-white"} ${
-                  valgt === i ? "shadow-[inset_3px_0_0_#000]" : ""
-                }`}
-              >
-                {rad(s)}
-              </button>
-            </li>
-          ))}
-        </ol>
+        {medGrupper ? (
+          deler.map((g) => (
+            <div key={g.navn}>
+              <h3 className="border-b border-black bg-surface px-2 pb-1.5 pt-5 text-[15px] font-bold text-black">{g.navn}</h3>
+              <ol>{g.saker.map(({ s, i }) => knapp(s, i))}</ol>
+            </div>
+          ))
+        ) : (
+          <ol>{saker.map((s, i) => knapp(s, i))}</ol>
+        )}
         {tegnforklaring}
         <button
           type="button"
@@ -88,21 +113,28 @@ export default function SakBlar<T>({ saker, tittel, kolonner, hode, rad, radKlas
       </div>
 
       {tekst ? (
-        <ol className="mt-8 border-t border-black lg:mt-0">
-          {saker.map((s) => (
-            <li key={tittel(s)} className="border-b border-border-light py-7">
-              <h3 className="font-display text-[24px] leading-tight text-black">{tittel(s)}</h3>
-              {kort(s)}
-            </li>
+        <div className="mt-8 border-t border-black lg:mt-0">
+          {deler.map((g) => (
+            <div key={g.navn || "alle"}>
+              {medGrupper && <h3 className="mt-10 font-display text-[28px] leading-tight text-black first:mt-6">{g.navn}</h3>}
+              <ol>
+                {g.saker.map(({ s }) => (
+                  <li key={tittel(s)} className="border-b border-border-light py-7">
+                    <Saktittel className="font-display text-[24px] leading-tight text-black">{tittel(s)}</Saktittel>
+                    {kort(s)}
+                  </li>
+                ))}
+              </ol>
+            </div>
           ))}
-        </ol>
+        </div>
       ) : (
         <div
           ref={kortet}
           className="mt-10 border-t border-black pt-6 lg:sticky lg:top-24 lg:mt-0 lg:max-h-[calc(100vh-7.5rem)] lg:self-start lg:overflow-y-auto lg:pr-1"
         >
           <p className="text-[14.5px] font-semibold text-text-muted">
-            Tema {nr + 1} av {n}
+            {medGrupper ? `${gruppe!(saker[nr])}, sak ${nr + 1} av ${n}` : `Tema ${nr + 1} av ${n}`}
           </p>
           <div aria-live="polite">
             <h3

@@ -1100,3 +1100,23 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   klimabelønningen (MDG sier det rett ut). «De rikeste kjører mest» mangler kilde.
 - Avgiftstallene for de tre partiene (opp / ned / utbetalt / netto, mrd.): MDG 43,9 / 8,4 / 15,3 / +20,1.
   SV 10,5 / 7,2 / 0 / +3,3. Rødt 7,5 / 16,8 / 2,5 / −11,8. Partienes egne tall, oljenæringen utenfor.
+
+### MDG-sida er sortert i temaer (3. desember 2026, kl. 18.37)
+
+- Gaute valgte «etter tema, med overskrifter», og innenfor hvert tema etter merke.
+- Nytt felt `tema` på hver sak i `content/budsjettavtalen-mdg.yml` (select i `.pages.yml`). Seks temaer, i denne
+  rekkefølgen: Klima og energi (7), Skatter og avgifter (11), Natur og hav (5), Samferdsel (5), Velferd (11),
+  Internasjonalt (3). Listen står i `TEMAER` i `mdg-felles.tsx` og må være lik verdiene i `.pages.yml`.
+- `mdgSaker()` i `src/lib/mdg-bordet.ts` sorterer: tema, så merke (ligger i avtalen → delvis → liten grad → ikke →
+  motsatt vei), så rekkefølgen i fila. Ukjent tema havner sist under «Andre saker».
+- `SakBlar` har fått valgfri `gruppe`: overskrift per tema i tavla (h3), i tekstvisningen (h3 + saker som h4), og
+  linja i kortet blir «Skatter og avgifter, sak 17 av 42». Hovedsida for budsjettavtalen bruker ikke `gruppe` og er
+  uendret («Tema 1 av 40»).
+- I Pages CMS heter feltet `tittel` nå «Tittel på saken» (het «Tema») i MDG-blokka, og lista viser «tema: tittel».
+- Gaute vil beholde «motsatt vei» på MDG-sida: begge sakene (drivstoff og CO2-avgift for fiskeflåten) er reelle
+  motsetninger.
+- MDG-tall avklart med Gaute: avgifter opp 43,9 mrd., tilbake 23,8 mrd. (klimabelønning 15,3 + kutt 8,4), netto 20,1.
+  Klimabelønningen finansieres av HELE CO2-avgiften (regjeringens forslag 21,1 mrd., kap. 5543 post 70, pluss MDGs
+  økning 3,2), og MDG vil sette 40 prosent av CO2-avgiften i et omstillingsfond (verbal 7). Tallene går ikke helt
+  opp (60 prosent av 24,3 = 14,6, ikke 15,3). Seks små poster (om lag 7 mrd.) er ikke på sida; Gaute mente det ikke
+  var viktig.

@@ -30,6 +30,7 @@ export default function MdgBordet({ saker }: { saker: MdgSak[] }) {
     <SakBlar
       saker={saker}
       tittel={(s) => s.tittel}
+      gruppe={(s) => s.tema ?? ""}
       kolonner={KOLONNER}
       hode={<span className="text-center">I avtalen?</span>}
       rad={(s) => (

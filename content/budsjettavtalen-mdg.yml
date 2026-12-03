@@ -10,6 +10,7 @@ saker:
   overskrift: Sak for sak
   liste:
   - tittel: Bensin og diesel
+    tema: Skatter og avgifter
     mdg: Øke veibruksavgiften med 2,50 kroner per liter på bensin og diesel (6 mrd. kroner) og øke CO2-avgiften
       (3,2 mrd. kroner). 15,3 mrd. kroner fra CO2-avgiften skal betales ut til alle innbyggere som klimabelønning,
       mest til dem som bor minst sentralt.
@@ -18,12 +19,14 @@ saker:
       som fulgt opp og står fortsatt.
     merke: motsatt vei
   - tittel: CO2-avgift for fiskeflåten
+    tema: Skatter og avgifter
     mdg: Halvere kompensasjonen havfiskeflåten får for CO2-avgiften (164 mill. kroner), og gi 500 mill.
       kroner i støtte til energisparing og nullutslipp for fiskefartøy.
     avtalen: Avgiften fjernes midlertidig (950 mill. kroner). Regjeringen skal kartlegge virkemidler for
       nullutslipp i fiskeflåten og vurdere avgiften på nytt senest i 2030.
     merke: motsatt vei
   - tittel: Oljeleting
+    tema: Klima og energi
     mdg: Stanse oljeleting i Arktis, ikke dele ut nye utvinningstillatelser i denne stortingsperioden
       og ikke godkjenne nye utbygginger. Regjeringen skal lage en plan for å avslutte utvinningen innen
       2040.
@@ -32,38 +35,45 @@ saker:
       eller utbygginger ellers.
     merke: liten grad
   - tittel: Skatt og avgift på oljenæringen
+    tema: Klima og energi
     mdg: Ny skatt på oljeselskapenes superprofitt (170 mrd. kroner etter MDGs eget, usikre anslag), produksjonsavgift
       på olje og gass (4,45 mrd. kroner) og høyere CO2-avgift på sokkelen (5,55 mrd. kroner).
     avtalen: CO2-avgiften på sokkelen øker med 124 kroner per tonn utover prisstigningen (anslått til
       200 mill. kroner). Ingen ny skatt og ingen produksjonsavgift.
     merke: ikke i avtalen
   - tittel: Havvind
+    tema: Klima og energi
     mdg: Sette av 5 mrd. kroner til investeringer i havvind, betalt med inntekter fra CO2-avgiften, og
       lyse ut minst 6 TWh havvind i 2027.
     avtalen: Ikke med.
     merke: ikke i avtalen
   - tittel: CO2-kompensasjon til industrien
+    tema: Klima og energi
     mdg: 'Avvikle CO2-kompensasjonen til industrien (7,5 mrd. kroner), men beholde 3,4 mrd. kroner som
       går til klima- og energitiltak. Netto kutt: 4,1 mrd. kroner.'
     avtalen: Ikke med.
     merke: ikke i avtalen
   - tittel: Strøm
+    tema: Klima og energi
     mdg: 'Bytte ut Norgespris med en strømbonus: 7 000 kroner til alle i prisområdene NO1, NO2 og NO5
       og 3 000 kroner i NO3. MDG kutter 3,5 mrd. kroner i Norgespris og bruker 3,1 mrd. kroner på bonusen.'
     avtalen: Ikke nevnt i avtalen. Norgespris øker til 45 øre.
     merke: ikke i avtalen
   - tittel: Energisparing
+    tema: Klima og energi
     mdg: 1 mrd. kroner til energisparing i husholdningene og 400 mill. kroner til kommunale bygg.
     avtalen: Ingen penger. Regjeringen skal bruke handlingsrommet i avtalen med Enova, slik at Enova støtter
       moden teknologi for mer effektiv energibruk, og utrede krav om solceller eller annen lokal energiproduksjon
       på nybygg.
     merke: ikke i avtalen
   - tittel: 'Enova: industri og tungtransport'
+    tema: Klima og energi
     mdg: 2 mrd. kroner til karbonfangst og lagring i industrien og 750 mill. kroner til utslippsfri tungtransport.
     avtalen: '1,85 mrd. kroner, bevilget på 2026-budsjettet: 1,1 mrd. kroner til å kutte utslipp fra industri
       og avfallsforbrenning, blant annet med karbonfangst, og 750 mill. kroner til tungtransporten.'
     merke: delvis
   - tittel: Avgifter på lastebiler og varebiler
+    tema: Skatter og avgifter
     mdg: Engangsavgift for lastebiler (565 mill. kroner), høyere vektårsavgift for lastebiler (1,6 mrd.
       kroner) og høyere engangsavgift for fossile varebiler.
     avtalen: Engangsavgiften for fossile varebiler øker med 30 000 kroner (105 mill. kroner), og miljødelen
@@ -71,43 +81,51 @@ saker:
       for fossile lastebiler og busser i budsjettet for 2028.
     merke: liten grad
   - tittel: Elavgift for datasentre
+    tema: Skatter og avgifter
     mdg: Høyere elavgift for datasentre (1,3 mrd. kroner).
     avtalen: Ingen høyere avgift nå. Regjeringen skal utrede en høyere sats og legge fram en vurdering
       senest i budsjettet for 2028.
     merke: ikke i avtalen
   - tittel: Toll på klær
+    tema: Skatter og avgifter
     mdg: Ikke kutte tollen på klær (675 mill. kroner), og innføre kontrollgebyr på småpakker (300 mill.
       kroner).
     avtalen: Regjeringens kutt i tollen er ikke med (675 mill. kroner). Gebyr på småpakker utredes til
       revidert budsjett for 2027.
     merke: delvis
   - tittel: Avgift på plast og tekstiler
+    tema: Skatter og avgifter
     mdg: Avgift på plastemballasje på 15 kroner per kilo (2,9 mrd. kroner) og tekstilavgift (10,2 mrd.
       kroner).
     avtalen: Ingen avgift nå. Avgift på plastemballasje skal utredes og sendes på høring senest i budsjettet
       for 2029. Tekstilavgift utredes til revidert budsjett for 2027.
     merke: ikke i avtalen
   - tittel: Flyavgifter
+    tema: Skatter og avgifter
     mdg: Ny flyseteavgift i stedet for dagens flypassasjeravgift (netto 8,7 mrd. kroner) og full moms
       på flyreiser (1,55 mrd. kroner). Kortbanenettet er unntatt fra seteavgiften.
     avtalen: Ikke med.
     merke: ikke i avtalen
   - tittel: Skogvern
+    tema: Natur og hav
     mdg: 1,5 mrd. kroner til frivillig skogvern.
     avtalen: 300 mill. kroner til frivillig skogvern, bevilget på 2026-budsjettet.
     merke: liten grad
   - tittel: Naturrestaurering
+    tema: Natur og hav
     mdg: 570 mill. kroner til naturrestaurering, og et nytt statlig naturfond etter modell av Enova.
     avtalen: '200 mill. kroner: 80 mill. til restaurering i statlig regi, 70 mill. i tilskudd og 50 mill.
       til private initiativer. Miljødirektoratet styrkes som fagmyndighet (1 mill. kroner). Ikke noe naturfond.'
     merke: delvis
   - tittel: Klima- og naturtiltak i kommunene
+    tema: Natur og hav
     mdg: 500 mill. kroner til Klimasats og 300 mill. kroner til Natursats, som skal være egne ordninger
       igjen (netto 667 mill. kroner mer enn regjeringen).
     avtalen: 50 mill. kroner til klima- og naturprogrammer. Pengene skal gå til tiltak som før lå under
       Klimasats og Natursats, ikke til klimatilpasning. Avtalen deler ikke ordningen opp igjen.
     merke: liten grad
   - tittel: Fjordene og Oslofjorden
+    tema: Natur og hav
     mdg: 1 mrd. kroner i statlig støtte til nitrogenrensing i kommunale renseanlegg, 75 mill. kroner til
       prosjektering i hele landet og 50 mill. kroner til å kjøpe strandsone til friluftsområder.
     avtalen: '25 mill. kroner til planlegging og prosjektering av nitrogenfjerning, som kommuner i hele
@@ -115,12 +133,14 @@ saker:
       vannmiljøtiltak. Ingen investeringsstøtte til renseanlegg.'
     merke: liten grad
   - tittel: Vern av havet
+    tema: Natur og hav
     mdg: Ny marin verneplan som verner minst 30 prosent av norske havområder innen 2030, også utenfor
       12 nautiske mil.
     avtalen: Regjeringen skal lage en ny marin verneplan som også gjelder utenfor 12 nautiske mil. Den
       skal etter planen være ferdig sommeren 2029 (3 mill. kroner). Målet om 30 prosent står ikke i avtalen.
     merke: delvis
   - tittel: Månedskort
+    tema: Samferdsel
     mdg: Nasjonalt månedskort til 499 kroner for voksne og 249 kroner for barn, unge, studenter og honnør
       fra 1. april (3,4 mrd. kroner).
     avtalen: 1,3 mrd. kroner til billigere månedskort. Målet er månedskort til 499 kroner i snitt i alle
@@ -128,75 +148,90 @@ saker:
       budsjett for 2027.
     merke: delvis
   - tittel: Kollektivtilbud og fylkesveier
+    tema: Samferdsel
     mdg: 2,8 mrd. kroner mer til fylkene (1,5 mrd. til fylkesveier og 1,3 mrd. til kollektivtilbud) og
       1,2 mrd. kroner til byvekstavtalene.
     avtalen: 300 mill. kroner mer til fylkene, fordelt etter fylkesveier. Kollektivtransportens behov
       for penger på lang sikt skal utredes til neste nasjonale transportplan.
     merke: liten grad
   - tittel: Jernbane
+    tema: Samferdsel
     mdg: 1,8 mrd. kroner til vedlikehold, 400 mill. kroner til Hamar stasjon og 120 mill. kroner til kryssingsspor
       på Ofotbanen.
     avtalen: 400 mill. kroner mer til fornying og 52 mill. kroner til kryssingsspor på Ofotbanen. Jernbane
       mellom Oslo og Stockholm skal utredes, også som høyhastighetsbane.
     merke: liten grad
   - tittel: Hurtigbåt
+    tema: Samferdsel
     mdg: 2 mrd. kroner til utslippsfrie hurtigbåter.
     avtalen: Ingen penger til nye båter. Avtalen har 125 mill. kroner til lavere billettpriser, og regjeringen
       skal foreslå virkemidler for nullutslippsfartøy i offentlige rederier senest i budsjettet for 2028.
     merke: ikke i avtalen
   - tittel: Veier
+    tema: Samferdsel
     mdg: Legge ned Nye Veier og flytte oppgavene til Statens vegvesen (netto kutt 5,3 mrd. kroner), og
       stanse anleggsstart på E39 (1,7 mrd. kroner).
     avtalen: Ikke med. Avtalen kutter 100 mill. kroner i vedlikehold og mindre investeringer på riksvei,
       og gir 20 mill. kroner til oppstart av E6 Langnesberga.
     merke: ikke i avtalen
   - tittel: Skatt på lønn
+    tema: Skatter og avgifter
     mdg: Droppe hele regjeringens kutt i trygdeavgiften (4,9 mrd. kroner), og senke inntektsskatten litt
       for dem som tjener 1 million kroner eller mindre og øke den for dem som tjener mer.
     avtalen: 'Halve kuttet i trygdeavgiften droppes (2,5 mrd. kroner): avgiften blir 7,5 prosent, ikke
       7,4. Personfradraget øker med 975 kroner, og trinn 4 og 5 øker med 0,1 prosentenhet.'
     merke: delvis
   - tittel: Skatt på formue og eiendom
+    tema: Skatter og avgifter
     mdg: Lavere formuesskatt (2,4 mrd. kroner), der alle verdsettelsesrabatter fjernes, og en ny nasjonal
       skatt på næringseiendom (5 mrd. kroner).
     avtalen: Ingen endring.
     merke: ikke i avtalen
   - tittel: Skatt på oppdrett
+    tema: Skatter og avgifter
     mdg: Grunnrenteskatt på havbruk på 40 prosent (2,5 mrd. kroner) og avgift på tapt fisk i oppdrett
       (1,45 mrd. kroner).
     avtalen: Ingen endring i satsene. Regjeringen skal sende regler for grunnrenteskatten på havbruk på
       høring.
     merke: ikke i avtalen
   - tittel: Moms på frukt, grønt og brukt
+    tema: Skatter og avgifter
     mdg: Fjerne momsen på frukt og grønt (5,5 mrd. kroner) og på brukthandel (600 mill. kroner).
     avtalen: Ingen endring.
     merke: ikke i avtalen
   - tittel: Kommunene
+    tema: Velferd
     mdg: 3 mrd. kroner mer til kommunene og 153 mill. kroner til ressurskrevende tjenester. Pengene til
       fylkene står under «Kollektivtilbud og fylkesveier».
     avtalen: 1,7 mrd. kroner mer til kommunene og 153 mill. kroner til ressurskrevende tjenester.
     merke: delvis
   - tittel: Barnetrygd
+    tema: Velferd
     mdg: Prisjustere barnetrygden (810 mill. kroner), og doble og skattlegge den fra 2028.
     avtalen: Ingen endring.
     merke: ikke i avtalen
   - tittel: Engangsstønad ved fødsel
+    tema: Velferd
     mdg: Øke engangsstønaden til 1 G (390 mill. kroner).
     avtalen: Regjeringens kutt er fjernet (106 mill. kroner).
     merke: delvis
   - tittel: Skolemat
+    tema: Velferd
     mdg: 220 mill. kroner til en tilskuddsordning for skolemat og 60 mill. kroner til skolefrukt.
     avtalen: Ikke med.
     merke: ikke i avtalen
   - tittel: Studiestøtte
+    tema: Velferd
     mdg: Øke basislånet for studenter til 1,4 G (683 mill. kroner).
     avtalen: Ikke med.
     merke: ikke i avtalen
   - tittel: Folkehøgskole
+    tema: Velferd
     mdg: Beholde stipendandelen på 40 prosent for folkehøgskoleelever (98 mill. kroner).
     avtalen: Stipendandelen beholdes på 40 prosent (98 mill. kroner).
     merke: ligger i avtalen
   - tittel: Bolig
+    tema: Velferd
     mdg: 1 mrd. kroner i tilskudd til leieboliger, 500 mill. kroner mer i bostøtte, 200 mill. kroner til
       arbeid med ikke-kommersielle boliger og mer utlån fra Husbanken.
     avtalen: Tilskuddet til kommunale utleieboliger kommer tilbake (200 mill. kroner i forlikstabellen,
@@ -204,35 +239,42 @@ saker:
       Regjeringen skal utrede hvordan ikke-kommersielle boliger kan få plass i kommunenes arealplaner.
     merke: liten grad
   - tittel: Posten på døra
+    tema: Velferd
     mdg: 250 mill. kroner til en prøveordning i tre år der Posten tilbyr dørterskeltjeneste i hele landet.
     avtalen: 200 mill. kroner til et landsdekkende prøveprosjekt i inntil tre år, der eldre over 75 år
       får posten levert på døra.
     merke: ligger i avtalen
   - tittel: Sykepenger for ansatte i VTA
+    tema: Velferd
     mdg: Ansatte i varig tilrettelagt arbeid skal unntas fra kuttet i sykepenger for uføre.
     avtalen: Ansatte i varig tilrettelagt arbeid beholder full rett til sykepenger (4 mill. kroner).
     merke: ligger i avtalen
   - tittel: Rettshjelp og rettferdsvederlag
+    tema: Velferd
     mdg: 65 mill. kroner til fri rettshjelp, 20 mill. kroner til Stortingets rettferdsvederlagsordning
       og 100 mill. kroner til en ny førstelinjetjeneste for fri rettshjelp.
     avtalen: 40 mill. kroner til rettshjelptiltak og 20 mill. kroner til Stortingets rettferdsvederlagsordning.
       Ingen førstelinjetjeneste.
     merke: delvis
   - tittel: Erstatning til oljepionerene og Kielland-ofrene
+    tema: Velferd
     mdg: Bedre kompensasjon til oljepionerene, 65 G til overlevende og etterlatte etter Kielland-ulykken,
       og 2,8 mill. kroner til Kielland-nettverket.
     avtalen: Ingen høyere erstatning. Kielland-nettverket får 2 mill. kroner i tilskudd.
     merke: ikke i avtalen
   - tittel: Bistand
+    tema: Internasjonalt
     mdg: 6,6 mrd. kroner mer til bistand og 3,5 mrd. kroner mer til klima- og naturtiltak i utlandet.
     avtalen: Ingen økning i budsjettet for 2027. Bistanden får 250 mill. kroner ekstra i nysalderingen
       av budsjettet for 2026.
     merke: ikke i avtalen
   - tittel: Ukraina
+    tema: Internasjonalt
     mdg: 15 mrd. kroner mer i militær støtte til Ukraina.
     avtalen: Ikke med.
     merke: ikke i avtalen
   - tittel: Kvoteflyktninger
+    tema: Internasjonalt
     mdg: Øke kvoten til 5 000 (1 mrd. kroner).
     avtalen: Ikke med.
     merke: ikke i avtalen

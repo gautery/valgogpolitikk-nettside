@@ -371,9 +371,17 @@ content:
             list:
               collapsible:
                 collapsed: true
-                summary: "{tittel}"
+                summary: "{tema}: {tittel}"
             fields:
-              - { name: tittel, label: Tema, type: string }
+              - { name: tittel, label: Tittel på saken, type: string }
+              - name: tema
+                label: Tema
+                description: >-
+                  Hvilken bolk saken står i på sida. Sakene sorteres automatisk: først etter tema, så etter
+                  merke (det som ligger i avtalen først). Rekkefølgen her i lista betyr derfor lite.
+                type: select
+                options:
+                  values: [Klima og energi, Skatter og avgifter, Natur og hav, Samferdsel, Velferd, Internasjonalt]
               - { name: mdg, label: MDG ville, type: text }
               - { name: avtalen, label: Avtalen, type: text }
               - name: merke

@@ -2,7 +2,12 @@
 // merkene sier ikke hva partiet «fikk», men om forslaget ligger i avtalen de andre inngikk.
 
 export type MdgMerke = "ligger i avtalen" | "delvis" | "liten grad" | "ikke i avtalen" | "motsatt vei";
-export type MdgSak = { tittel: string; mdg: string; avtalen: string; merke: MdgMerke };
+export type MdgSak = { tittel: string; tema?: string; mdg: string; avtalen: string; merke: MdgMerke };
+
+// Temaene sakene grupperes i, i denne rekkefølgen. Navnene må være de samme som i feltet «tema»
+// i content/budsjettavtalen-mdg.yml og i .pages.yml. En sak uten kjent tema havner under ANDRE.
+export const TEMAER = ["Klima og energi", "Skatter og avgifter", "Natur og hav", "Samferdsel", "Velferd", "Internasjonalt"] as const;
+export const ANDRE = "Andre saker";
 
 export const MERKER: Record<MdgMerke, { tekst: string; klasse: string }> = {
   "ligger i avtalen": { tekst: "Ligger i avtalen", klasse: "border-black bg-black text-white" },
