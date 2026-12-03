@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { sideMeta } from "@/lib/seo";
 import Link from "next/link";
 import NewsletterForm from "@/components/NewsletterForm";
-import { UTKAST } from "@/lib/utkast";
+import { DEMO, UTKAST } from "@/lib/utkast";
+import { tilknyttetSide, utenMerke } from "@/lib/sider";
 import { TYPETILFELLE_AAR } from "@/lib/partibudsjett";
 import { AVTALE_LENKE, avsnitt, lesBudsjettavtalen } from "@/lib/budsjettavtalen";
 import { lesMdgBordet, mdgSaker } from "@/lib/mdg-bordet";
@@ -30,6 +31,9 @@ export default function MdgSide() {
   const saker = mdgSaker(d);
   const avtalen = lesBudsjettavtalen();
   const opp = avtalen.oppdatering;
+  // Kommentaren vises så lenge denne siden selv er utkast. Etter lansering vises den bare hvis kommentaren er publisert.
+  const kommentar = tilknyttetSide(d.topp.kommentarLenke);
+  const visKommentar = kommentar && (DEMO || UTKAST.partibudsjett || !kommentar.utkast);
 
   return (
     <>
@@ -49,6 +53,14 @@ export default function MdgSide() {
               <p key={a}>{a}</p>
             ))}
           </div>
+          {visKommentar && (
+            <p className="mt-7 max-w-[620px] border-t border-white pt-4 text-[17px] leading-snug text-white">
+              <span className="mr-2 rounded bg-white px-1.5 py-0.5 text-[12.5px] font-semibold text-black">Kommentar</span>
+              <Link href={d.topp.kommentarLenke!.trim()} className={`font-extrabold ${LENKE}`} data-umami-event="mdg-kommentar">
+                {utenMerke(kommentar.tittel, "Kommentar")}
+              </Link>
+            </p>
+          )}
         </div>
       </div>
 

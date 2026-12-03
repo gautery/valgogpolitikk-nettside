@@ -6,14 +6,14 @@ topp:
     Her står det MDG foreslo i sitt eget alternative budsjett, satt opp mot det som står i avtalen. Det viser hva partiet har fått inn i avtalen, og hva det sier nei til.
 
     Sida oppdateres hvis MDG og regjeringen blir enige.
+  kommentarLenke: /kommentar-mdg
 saker:
   overskrift: Sak for sak
   liste:
   - tittel: Bensin og diesel
     tema: Skatter og avgifter
     mdg: Øke veibruksavgiften med 2,50 kroner per liter på bensin og diesel (henter inn 6 mrd. kroner)
-      og øke CO2-avgiften (henter inn 3,2 mrd. kroner). 15,3 mrd. kroner fra CO2-avgiften skal betales
-      ut til alle innbyggere som klimabelønning, mest til dem som bor minst sentralt.
+      og øke CO2-avgiften (henter inn 3,2 mrd. kroner). Pengene vil MDG dele ut igjen som klimabelønning.
     avtalen: Veibruksavgiften på diesel kuttes midlertidig med 1 krone per liter (1,85 mrd. kroner mindre
       i inntekter). Stortingets vedtak fra desember 2025 om at utslippene ikke skal øke når veibruksavgiften
       endres, regnes ikke som fulgt opp og står fortsatt.
@@ -203,6 +203,11 @@ saker:
     mdg: Fjerne momsen på frukt og grønt (5,5 mrd. kroner mindre i inntekter) og på brukthandel (600 mill.
       kroner mindre i inntekter).
     avtalen: Ingen endring.
+    merke: ikke i avtalen
+  - tittel: Klimabelønning
+    tema: Skatter og avgifter
+    mdg: Betale ut 15,3 mrd. kroner fra CO2-avgiften til alle innbyggere, mest til dem som bor minst sentralt.
+    avtalen: Ikke med.
     merke: ikke i avtalen
   - tittel: Kommunene
     tema: Velferd

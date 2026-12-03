@@ -1179,3 +1179,14 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
 - Innstillingen står fortsatt i kildelista på begge sidene (utleieboliger 200 mill. kroner bygger på den).
 - Den eldre setningen «Tallene … er kontrollert mot … 28. november 2026» står fortsatt. Gaute er spurt om den
   også skal bort.
+
+## 4. desember 2026, ca. kl. 01.10: klimabelønning som egen sak og lenke til kommentaren på MDG-sida
+
+- **Klimabelønning** er egen sak på MDG-sida (tema «Skatter og avgifter», «ikke i avtalen»), bestilt av Gaute.
+  Den ligger i fila rett etter «Moms på frukt, grønt og brukt», slik at den vises rett før «Bensin og diesel».
+  «Bensin og diesel» slutter nå med «Pengene vil MDG dele ut igjen som klimabelønning.» Sida har 43 saker.
+  `kilder_mdg.py` har egen oppføring, og «klimabelønning» står i `IKKE_I_AVTALEN`.
+- **Lenke til kommentaren:** nytt felt `topp.kommentarLenke` (`/kommentar-mdg`) i `content/budsjettavtalen-mdg.yml`
+  og i Pages CMS («Lenke til kommentar»). Vises nederst i den grønne toppen med merkelappen «Kommentar», som på
+  hovedsida. Regel: vises så lenge MDG-sida selv er utkast; etter publisering bare hvis kommentaren er publisert.
+- Begge sidene er fortsatt utkast. De skal publiseres sammen.

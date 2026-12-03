@@ -360,6 +360,10 @@ content:
         fields:
           - { name: tittel, label: Tittel, type: string }
           - { name: ingress, label: Ingress, type: text }
+          - name: kommentarLenke
+            label: Lenke til kommentar
+            description: F.eks. /kommentar-mdg. Tittelen hentes fra kommentarsiden. Tom gir ingen lenke.
+            type: string
       - name: saker
         label: Sak for sak
         type: object

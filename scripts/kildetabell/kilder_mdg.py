@@ -3,8 +3,11 @@
 # ordrett mot dokumentene av lag_mdg.py.
 K = {
 "Bensin og diesel": dict(
-  mdg="Avgiftstabellen: «Økt veibruksavgift på bensin med 2,50 per liter 1 590 000», «Økt veibruksavgift på diesel med 2,50 per liter 4 450 000», «Øker CO2-avgiften 3 200 000». «Klimabelønning - utbetaling av CO2-avgift til alle innbyggere», −15 326 000. «Vår modell gir progressivt mer til dem som bor mindre sentralt».",
+  mdg="Avgiftstabellen: «Økt veibruksavgift på bensin med 2,50 per liter 1 590 000», «Økt veibruksavgift på diesel med 2,50 per liter 4 450 000», «Øker CO2-avgiften 3 200 000». Klimabelønningen står som egen sak.",
   avtale="F: FIN 5538 71 «Midlertidig redusere veibruksavgiften på mineralolje og biodiesel med 1 kroner per liter», −1 850. A punkt 5: «Anmodningsvedtak nr. 48 (2025-2026) ikke utkvitteres». Vedtaket fra 5. desember 2025: «sørge for at klimagassutslippene ikke skal øke som følge av endringene i veibruksavgiften»."),
+"Klimabelønning": dict(
+  mdg="Avgiftstabellen: «Klimabelønning - utbetaling av CO2-avgift til alle innbyggere», −15 326 000. «Vår modell gir progressivt mer til dem som bor mindre sentralt».",
+  avtale="Finnes ikke i forlikstabellen eller avtaleteksten (søkt på ordet klimabelønning)."),
 "CO2-avgift for fiskeflåten": dict(
   mdg="Kap. 919 post 73 «CO2-kompensasjonen for havfiskeflåten −164 000 Halvering av kompensasjonen». Kap. 1428 post 50 «nullutslipp for fiskefartøy 500 000 Ny tilskuddsordning».",
   avtale="F: FIN 5543 70 «Midlertidig fjerning av CO2-avgift fiskeflåten», −950. A punkt 42: «kartlegge og vurdere virkemidler», «foreta en ny vurdering av CO2-avgift for fiskeflåten senest i 2030»."),
@@ -125,7 +128,7 @@ K = {
 }
 
 # Ord som ifølge kildelinjene over ikke finnes i avtaledokumentene. lag_mdg.py kontrollerer det.
-IKKE_I_AVTALEN = ["havvind", "CO2-kompensasjon", "Norgespris", "barnetrygd", "skolemat", "bostøtte", "Ukraina", "kvoteflyktning",
+IKKE_I_AVTALEN = ["klimabelønning", "havvind", "CO2-kompensasjon", "Norgespris", "barnetrygd", "skolemat", "bostøtte", "Ukraina", "kvoteflyktning",
                   "Nye Veier", "E39", "formue", "merverdiavgift", "flypassasjer", "flyset", "basislån", "studiestøtte", "høyprisbidrag", "produksjonsavgift",
                   "moms", "leting", "utvinningstillatelse", "PUD", "førstelinje", "oljepioner", "naturfond", "eiendomsskatt", "næringseiendom"]
 # Ord som ifølge sida ikke finnes i MDGs budsjett («Tannlege, barnehage og SFO var ikke MDGs krav»).

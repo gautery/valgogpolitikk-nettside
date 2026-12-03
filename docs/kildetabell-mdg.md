@@ -4,7 +4,7 @@ Denne fila viser hvilken linje i dokumentene hver sak på MDG-sida bygger på. D
 `scripts/kildetabell/lag_mdg.py` fra `content/budsjettavtalen-mdg.yml` (teksten på sida) og
 `scripts/kildetabell/kilder_mdg.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** 42. Ligger i avtalen: 3. Ligger delvis: 9. Ligger i liten grad: 8. Ligger ikke: 20. Avtalen går motsatt vei: 2.
+- **Saker:** 43. Ligger i avtalen: 3. Ligger delvis: 9. Ligger i liten grad: 8. Ligger ikke: 21. Avtalen går motsatt vei: 2.
 - **Sitater i «…»:** 186 av 186 funnet ordrett i dokumentene ved siste kjøring.
 - **Småposter:** 25 poster kontrollert med samme beløp i begge dokumentene.
 - Beløp i MDGs budsjett står i tusen kroner. Beløp fra forlikstabellen (F) står i mill. kroner. A er avtaleteksten.
@@ -40,9 +40,9 @@ satt på skjønn.
 
 
 
-**MDG ville, på sida:** Øke veibruksavgiften med 2,50 kroner per liter på bensin og diesel (henter inn 6 mrd. kroner) og øke CO2-avgiften (henter inn 3,2 mrd. kroner). 15,3 mrd. kroner fra CO2-avgiften skal betales ut til alle innbyggere som klimabelønning, mest til dem som bor minst sentralt.
+**MDG ville, på sida:** Øke veibruksavgiften med 2,50 kroner per liter på bensin og diesel (henter inn 6 mrd. kroner) og øke CO2-avgiften (henter inn 3,2 mrd. kroner). Pengene vil MDG dele ut igjen som klimabelønning.
 
-Kilde: Avgiftstabellen: «Økt veibruksavgift på bensin med 2,50 per liter 1 590 000», «Økt veibruksavgift på diesel med 2,50 per liter 4 450 000», «Øker CO2-avgiften 3 200 000». «Klimabelønning - utbetaling av CO2-avgift til alle innbyggere», −15 326 000. «Vår modell gir progressivt mer til dem som bor mindre sentralt».
+Kilde: Avgiftstabellen: «Økt veibruksavgift på bensin med 2,50 per liter 1 590 000», «Økt veibruksavgift på diesel med 2,50 per liter 4 450 000», «Øker CO2-avgiften 3 200 000». Klimabelønningen står som egen sak.
 
 **Avtalen, på sida:** Veibruksavgiften på diesel kuttes midlertidig med 1 krone per liter (1,85 mrd. kroner mindre i inntekter). Stortingets vedtak fra desember 2025 om at utslippene ikke skal øke når veibruksavgiften endres, regnes ikke som fulgt opp og står fortsatt.
 
@@ -426,7 +426,21 @@ Kilde: «Fjerne moms på frukt og grønt −5 500 000». «Fjerner MVA på brukt
 
 Kilde: Ingen linje om merverdiavgift i F eller A.
 
-## 29. Kommunene
+## 29. Klimabelønning
+
+**Merke:** Ligger ikke i avtalen
+
+
+
+**MDG ville, på sida:** Betale ut 15,3 mrd. kroner fra CO2-avgiften til alle innbyggere, mest til dem som bor minst sentralt.
+
+Kilde: Avgiftstabellen: «Klimabelønning - utbetaling av CO2-avgift til alle innbyggere», −15 326 000. «Vår modell gir progressivt mer til dem som bor mindre sentralt».
+
+**Avtalen, på sida:** Ikke med.
+
+Kilde: Finnes ikke i forlikstabellen eller avtaleteksten (søkt på ordet klimabelønning).
+
+## 30. Kommunene
 
 **Merke:** Ligger delvis i avtalen
 
@@ -440,7 +454,7 @@ Kilde: Kap. 571 post 60 «Innbyggertilskudd: Kommunene 3 000 000». Kap. 575 pos
 
 Kilde: F: KDD 571 62 «Økte frie midler til kommunene», 1 700. KDD 575 60 «Ressurskrevende tjenester», 152,7.
 
-## 30. Barnetrygd
+## 31. Barnetrygd
 
 **Merke:** Ligger ikke i avtalen
 
@@ -454,7 +468,7 @@ Kilde: Kap. 845 post 70 «Prisjustering av barnetrygden 810 000». «Fra 2028 vi
 
 Kilde: Ordet barnetrygd finnes ikke i F eller A.
 
-## 31. Engangsstønad ved fødsel
+## 32. Engangsstønad ved fødsel
 
 **Merke:** Ligger delvis i avtalen
 
@@ -468,7 +482,7 @@ Kilde: Kap. 2530 post 71 «Øke engangsstønaden til 1G 390 000».
 
 Kilde: F: BFD 2350 70 «Engangsstønad», 106.
 
-## 32. Skolemat
+## 33. Skolemat
 
 **Merke:** Ligger ikke i avtalen
 
@@ -482,7 +496,7 @@ Kilde: Kap. 714 post 75 «Tilskuddsordning for skolemat 220 000». Post 74 «Sub
 
 Kilde: Ordet skolemat finnes ikke i F eller A.
 
-## 33. Studiestøtte
+## 34. Studiestøtte
 
 **Merke:** Ligger ikke i avtalen
 
@@ -496,7 +510,7 @@ Kilde: Kap. 2410 post 50 «Øke årlig basislån for studenter til 1,4 G. 683 40
 
 Kilde: Ordene basislån og studiestøtte finnes ikke i F eller A.
 
-## 34. Folkehøgskole
+## 35. Folkehøgskole
 
 **Merke:** Ligger i avtalen
 
@@ -510,7 +524,7 @@ Kilde: Kap. 2410 post 50 «Beholde stipendandelen av basislånet på 40 pst. for
 
 Kilde: F: KD 2410 50 «Folkehøgskoler: 40 % omgjøring for folkehøgskoleelever», 98,1.
 
-## 35. Bolig
+## 36. Bolig
 
 **Merke:** Ligger i liten grad i avtalen
 
@@ -524,7 +538,7 @@ Kilde: Kap. 581 post 76 «Gjeninnfører tilskudd til leieboliger 1 000 000». Po
 
 Kilde: F: KDD 581 76 «Tilskudd til utleieboliger i kommunene», 200. A punkt 30: «bevilges 100 mill. kroner til en ny tilskuddsordning for kommunale utleieboliger». F: KDD 2412 90 «Øke lånerammen til Husbanken med 5 milliarder kroner». A punkt 26: «inkluderes i et arealformål i kommunale arealplaner». Ordet bostøtte finnes ikke i F eller A.
 
-## 36. Posten på døra
+## 37. Posten på døra
 
 **Merke:** Ligger i avtalen
 
@@ -538,7 +552,7 @@ Kilde: Kap. 1370 post 70 «Dørterskeltjeneste - prøveordning 250 000». Samfer
 
 Kilde: F: SD 1372 70 «Tilskudd til prøveordning (Posten)», 200. A punkt 28: «forsøket utvides til et landsomfattende prøveprosjekt på inntil 3 år», «post levert på døra, sammen med informasjon fra kommunen, til eldre over 75 år». 200 av 250 er 80 prosent.
 
-## 37. Sykepenger for ansatte i VTA
+## 38. Sykepenger for ansatte i VTA
 
 **Merke:** Ligger i avtalen
 
@@ -552,7 +566,7 @@ Kilde: Arbeids- og inkluderingsdepartementet, verbal 8: «sikre at arbeidstakere
 
 Kilde: F: AID 2650 70 «Fulle sjukepengerettigheter for personer med VTA», 3,8, og post 75, 0,2.
 
-## 38. Rettshjelp og rettferdsvederlag
+## 39. Rettshjelp og rettferdsvederlag
 
 **Merke:** Ligger delvis i avtalen
 
@@ -566,7 +580,7 @@ Kilde: Kap. 470 post 72 «Fri rettshjelp 65 000 Reverserer kutt». Kap. 471 post
 
 Kilde: F: JD 470 72 «Spesielle rettshjelpstiltak», 40. JD 471 73 «Stortingets rettferdsvederlagsordning», 20. Ingen linje om førstelinjetjeneste.
 
-## 39. Erstatning til oljepionerene og Kielland-ofrene
+## 40. Erstatning til oljepionerene og Kielland-ofrene
 
 **Merke:** Ligger ikke i avtalen
 
@@ -580,7 +594,7 @@ Kilde: Arbeids- og inkluderingsdepartementet, verbal 5: «forslag til bedre komp
 
 Kilde: F: ED 1800 73 «Tilskudd til Kielland-nettverket», 2. Ingen linje om erstatning.
 
-## 40. Bistand
+## 41. Bistand
 
 **Merke:** Ligger ikke i avtalen
 
@@ -594,7 +608,7 @@ Kilde: «6,6 milliarder mer til bistand, og 3,5 milliarder mer til klima- og nat
 
 Kilde: F: «Nysaldering Bistand», 250. Ingen linje om mer bistand i tabellen for 2027.
 
-## 41. Ukraina
+## 42. Ukraina
 
 **Merke:** Ligger ikke i avtalen
 
@@ -608,7 +622,7 @@ Kilde: Kap. 1750 post 79 «Støtte til Ukraina 15 000 000».
 
 Kilde: Ordet Ukraina finnes ikke i F eller A.
 
-## 42. Kvoteflyktninger
+## 43. Kvoteflyktninger
 
 **Merke:** Ligger ikke i avtalen
 
@@ -663,5 +677,5 @@ Linja i MDGs budsjett (beløp i tusen kroner) og linja i forlikstabellen (beløp
 
 ## Ord som er søkt etter uten treff
 
-- I forlikstabellen og avtaleteksten: havvind, CO2-kompensasjon, Norgespris, barnetrygd, skolemat, bostøtte, Ukraina, kvoteflyktning, Nye Veier, E39, formue, merverdiavgift, flypassasjer, flyset, basislån, studiestøtte, høyprisbidrag, produksjonsavgift, moms, leting, utvinningstillatelse, PUD, førstelinje, oljepioner, naturfond, eiendomsskatt, næringseiendom.
+- I forlikstabellen og avtaleteksten: klimabelønning, havvind, CO2-kompensasjon, Norgespris, barnetrygd, skolemat, bostøtte, Ukraina, kvoteflyktning, Nye Veier, E39, formue, merverdiavgift, flypassasjer, flyset, basislån, studiestøtte, høyprisbidrag, produksjonsavgift, moms, leting, utvinningstillatelse, PUD, førstelinje, oljepioner, naturfond, eiendomsskatt, næringseiendom.
 - I MDGs budsjett: tann, makspris, foreldrebetaling, barnehagepris, billigere barnehage, gratis SFO, halvdagsplass.
