@@ -1206,3 +1206,13 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   i stedet for dagens hovedsak, (2) publiser MDG-sida og `/kommentar-mdg` samtidig. MDG-sida styres i dag av
   `UTKAST.partibudsjett`, som også styrer oversikten over partibudsjettene. Den må få sitt eget flagg, ellers
   publiseres oversikten også. (3) slett `content/sider/forside-utkast.md`. Spør før noe av dette gjøres.
+
+## 4. desember 2026, ca. kl. 02.30: kommentaren «Avgiftspartiet MDG», flere eksempler lagt inn
+
+- Gaute ba om at jernbanevedlikehold, skogvern og energisparing i husholdninger og kommunale bygg legges inn
+  blant klimatiltakene «de andre vil kunne bli med på» (han tar eventuelt ut selv etterpå). Lagt til i samme
+  setning som datasenteravgiften. Ellers er teksten hans urørt.
+- Sagt til Gaute: Sp ville kutte 232 mill. i skogvern og hadde ikke penger til jernbanevedlikehold eller
+  energisparing i husholdninger i sitt alternative budsjett. Sp hadde 200 mill. til energitiltak i kommunale bygg.
+- Grunnlaget (gjennomgang av MDGs klimaforslag mot Sp, SV og Rødts alternative budsjetter) står i chatten 4.12
+  og bygger på `/tmp/sjekk/tekst/{mdg,sp,sv,rodt}.txt`.

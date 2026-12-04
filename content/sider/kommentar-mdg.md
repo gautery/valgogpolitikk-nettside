@@ -83,7 +83,9 @@ seksjoner:
 
 
       Av andre klimatiltak i MDG sitt alternative statsbudsjett som de andre vil
-      kunne bli med på ser jeg for eksempel høyere elavgift for datasentre. 
+      kunne bli med på ser jeg for eksempel høyere elavgift for datasentre, mer
+      til vedlikehold av jernbanen, skogvern og energisparing i husholdninger og
+      kommunale bygg.
 
 
       Det er rom for å finne sammen her, men om dette blir fire år der MDG
