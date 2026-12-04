@@ -1069,7 +1069,7 @@ components:
             type: string
 
       - name: hovedsak
-        label: Hovedsak (rosa felt øverst på forsiden)
+        label: Hovedsak (farget felt øverst på forsiden)
         fields:
           - name: karusell
             label: Karusell som hovedsak
@@ -1080,7 +1080,17 @@ components:
             description: Velg «budsjettavtalen» for å vise de første radene av tavla fra siden om budsjettavtalen. Tittel, ingress og knapp hentes derfra. La karusell-feltet stå tomt da.
             type: select
             options:
-              values: [budsjettavtalen]
+              values: [budsjettavtalen, mdg]
+          - name: tavleSaker
+            label: Saker i smakebiten (bare MDG)
+            description: Titlene på sakene fra MDG-siden, skrevet nøyaktig som der, i den rekkefølgen de skal stå. Tom gir de seks første.
+            type: string
+            list: true
+          - name: kompakt
+            label: Kompakt (lavt felt uten smakebit)
+            description: Til sak nummer to på forsiden. Viser tittel, teksten under og knappen.
+            type: boolean
+            default: false
           - name: tilknyttetMerke
             label: Tilknyttet sak, merkelapp
             description: F.eks. Kommentar. Tom gir «Kommentar».

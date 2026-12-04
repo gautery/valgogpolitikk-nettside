@@ -17,6 +17,8 @@ import { hentKildeoversikt } from "@/lib/kilder";
 import { hentAlleKaruseller, lesKarusell } from "@/lib/karuseller";
 import { AVTALE_LENKE, avsnitt, avtaleSaker, lesBudsjettavtalen } from "@/lib/budsjettavtalen";
 import TavleSmakebit from "@/components/partibudsjett/TavleSmakebit";
+import MdgSmakebit from "@/components/partibudsjett/MdgSmakebit";
+import { lesMdgBordet, mdgSaker, MDG_LENKE } from "@/lib/mdg-bordet";
 import { getAllPosts } from "@/lib/posts";
 import { erEkstern, lesInnstillinger, lesSide, tilknyttetSide, utenMerke } from "@/lib/sider";
 import { hentAlleTema } from "@/lib/tema";
@@ -698,22 +700,36 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
       // Tavla fra siden om budsjettavtalen: de seks første sakene som smakebit.
       const avtale = kloss.tavle === "budsjettavtalen" ? lesBudsjettavtalen() : null;
       const avtaleRader = avtale ? avtaleSaker(avtale) : [];
+      // «mdg»: noen få saker fra MDG-siden, i MDGs grønne i stedet for rosa.
+      const mdg = kloss.tavle === "mdg" ? lesMdgBordet() : null;
+      const mdgRader = mdg ? mdgSaker(mdg) : [];
+      const gronn = Boolean(mdg);
       // Etter lansering vises ikke en hovedsak som peker på noe som fortsatt er utkast.
-      const utkast = avtale ? UTKAST.budsjettavtalen : kar?.utkast === true;
-      if (utkast && !DEMO && !ktx.visUtkast) return null;
-      const tittel = kloss.tittel || avtale?.topp.tittel || kar?.tittel;
+      // Unntaket er sider som selv er utkast: der vises den, slik at en ny forside kan prøves ut.
+      const visUtkast = DEMO || ktx.visUtkast === true || ktx.utkastSide === true;
+      const utkast = avtale ? UTKAST.budsjettavtalen : mdg ? UTKAST.partibudsjett : kar?.utkast === true;
+      if (utkast && !visUtkast) return null;
+      const tittel = kloss.tittel || avtale?.topp.tittel || mdg?.topp.tittel || kar?.tittel;
       if (!tittel) return null;
-      const tekst = kloss.tekst || (avtale ? avsnitt(avtale.topp.ingress)[0] : kar?.ingress);
-      const lenke = kloss.knappLenke || (avtale ? AVTALE_LENKE : kar?.href);
+      const tekst =
+        kloss.tekst || (avtale ? avsnitt(avtale.topp.ingress)[0] : mdg ? avsnitt(mdg.topp.ingress)[0] : kar?.ingress);
+      const lenke = kloss.knappLenke || (avtale ? AVTALE_LENKE : mdg ? MDG_LENKE : kar?.href);
       const knapp =
-        kloss.knapp || (avtale ? `Se alle ${avtaleRader.length} sakene` : kar ? "Se hele karusellen" : undefined);
-      const harTavle = avtaleRader.length > 0;
+        kloss.knapp ||
+        (avtale
+          ? `Se alle ${avtaleRader.length} sakene`
+          : mdg
+            ? `Se alle ${mdgRader.length} sakene`
+            : kar
+              ? "Se hele karusellen"
+              : undefined);
+      const harTavle = avtaleRader.length > 0 || mdgRader.length > 0;
       // Tilknyttet sak, f.eks. en kommentar. Tittelen hentes fra siden hvis feltet står tomt,
       // og linja skjules etter lansering så lenge siden den peker på er utkast.
       const tilSide = tilknyttetSide(kloss.tilknyttetLenke);
       const tilTittel = kloss.tilknyttetTittel?.trim() || tilSide?.tittel;
       const tilknyttet =
-        Boolean(tilTittel && kloss.tilknyttetLenke?.trim()) && !(tilSide?.utkast && !DEMO && !ktx.visUtkast);
+        Boolean(tilTittel && kloss.tilknyttetLenke?.trim()) && !(tilSide?.utkast && !visUtkast);
       const slides = (kar?.slides ?? []).filter((sl) => sl.bilde).slice(0, 4);
       const rader = (kloss.tall ?? [])
         .map((t) => ({
@@ -724,21 +740,69 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
         .filter((t) => t.etikett && Number.isFinite(t.verdi) && t.verdi > 0);
       const maks = Math.max(1, ...rader.map((r) => r.verdi));
       const enhet = kloss.enhet ?? "%";
-      const fokus = "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black";
-      const knappStil = `rounded-[6px] bg-black px-6 py-3.5 text-[16px] font-semibold text-white hover:bg-white hover:text-black ${fokus}`;
+      // Grønt felt har hvit tekst og hvit knapp. Rosa felt har svart.
+      const farge = gronn ? "text-white" : "text-black";
+      const fokus = `focus-visible:outline-2 focus-visible:outline-offset-4 ${gronn ? "focus-visible:outline-white" : "focus-visible:outline-black"}`;
+      const knappStil = `rounded-[6px] px-6 py-3.5 text-[16px] font-semibold ${
+        gronn ? "bg-white text-black hover:bg-black hover:text-white" : "bg-black text-white hover:bg-white hover:text-black"
+      } ${fokus}`;
       const harKnapp = Boolean(knapp && lenke);
       const harSlides = slides.length > 0 && Boolean(lenke);
+      const tilknyttetLinje = (klasse: string) =>
+        tilknyttet && (
+          <p className={`border-t pt-4 text-[17px] leading-snug ${gronn ? "border-white" : "border-black"} ${farge} ${klasse}`}>
+            <span className={`mr-2 rounded px-1.5 py-0.5 text-[12.5px] font-semibold ${gronn ? "bg-white text-black" : "bg-black text-white"}`}>
+              {kloss.tilknyttetMerke?.trim() || "Kommentar"}
+            </span>
+            <Link
+              href={kloss.tilknyttetLenke!.trim()}
+              className={`font-extrabold underline underline-offset-4 ${fokus}`}
+              data-umami-event="forside-hovedsak-tilknyttet"
+            >
+              {utenMerke(tilTittel ?? "", kloss.tilknyttetMerke?.trim() || "Kommentar")}
+            </Link>
+          </p>
+        );
+      // Kompakt: lavt felt med tittel, kort tekst og knapp, til sak nummer to på forsiden.
+      if (kloss.kompakt) {
+        return (
+          <div className={`${gronn ? "bg-mdg" : "bg-rosa"} px-6 py-8 md:py-10`}>
+            <div className="mx-auto grid max-w-[1100px] grid-cols-1 gap-5 md:grid-cols-[minmax(0,1fr)_auto] md:items-center md:gap-10">
+              <div>
+                {kloss.overlinje && <p className={`mb-3 text-[15px] font-semibold ${farge}`}>{kloss.overlinje}</p>}
+                <h2 className={`font-display text-[26px] leading-[1.08] sm:text-[32px] ${farge}`}>{tittel}</h2>
+                {utkast && (
+                  <span className="mt-3 inline-block rounded bg-amber-100 px-1.5 py-0.5 text-[13px] text-amber-900">Utkast</span>
+                )}
+                {kloss.tekst?.trim() && (
+                  <div className={`mt-3 max-w-[620px] space-y-2 text-[16.5px] leading-[1.5] ${farge}`}>
+                    {avsnitt(kloss.tekst).map((a) => (
+                      <p key={a}>{a}</p>
+                    ))}
+                  </div>
+                )}
+              </div>
+              {harKnapp && (
+                <Link href={lenke!} className={`justify-self-start ${knappStil}`} data-umami-event="forside-hovedsak-knapp">
+                  {knapp}
+                </Link>
+              )}
+              {tilknyttetLinje("md:col-span-2")}
+            </div>
+          </div>
+        );
+      }
       return (
-        <div className="bg-rosa px-6 pb-10 pt-8 md:py-16">
+        <div className={`${gronn ? "bg-mdg" : "bg-rosa"} px-6 pb-10 pt-8 md:py-16`}>
           <div className="mx-auto grid max-w-[1100px] grid-cols-1 gap-7 md:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] md:items-center md:gap-16">
             <div>
-              {kloss.overlinje && <p className="mb-4 text-[15px] font-semibold text-black">{kloss.overlinje}</p>}
-              <h1 className="font-display text-[31px] leading-[1.06] text-black sm:text-[44px] lg:text-[52px]">{tittel}</h1>
+              {kloss.overlinje && <p className={`mb-4 text-[15px] font-semibold ${farge}`}>{kloss.overlinje}</p>}
+              <h1 className={`font-display text-[31px] leading-[1.06] sm:text-[44px] lg:text-[52px] ${farge}`}>{tittel}</h1>
               {utkast && (
                 <span className="mt-4 inline-block rounded bg-amber-100 px-1.5 py-0.5 text-[13px] text-amber-900">Utkast</span>
               )}
               {tekst && (
-                <div className={`mt-5 max-w-[520px] space-y-3 text-[18px] leading-[1.5] text-black ${harSlides || harTavle ? "hidden md:block" : ""}`}>
+                <div className={`mt-5 max-w-[520px] space-y-3 text-[18px] leading-[1.5] ${farge} ${harSlides || harTavle ? "hidden md:block" : ""}`}>
                   {avsnitt(tekst).map((a) => (
                     <p key={a}>{a}</p>
                   ))}
@@ -754,7 +818,9 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
                 </Link>
               )}
             </div>
-            {harTavle ? (
+            {mdg ? (
+              <MdgSmakebit titler={kloss.tavleSaker} hendelse="forside-hovedsak-mdg" />
+            ) : harTavle ? (
               <TavleSmakebit hendelse="forside-hovedsak-tavle" />
             ) : harSlides ? (
               <ul
@@ -822,20 +888,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
                 {knapp}
               </Link>
             )}
-            {tilknyttet && (
-              <p className="border-t border-black pt-4 text-[17px] leading-snug text-black md:col-span-2">
-                <span className="mr-2 rounded bg-black px-1.5 py-0.5 text-[12.5px] font-semibold text-white">
-                  {kloss.tilknyttetMerke?.trim() || "Kommentar"}
-                </span>
-                <Link
-                  href={kloss.tilknyttetLenke!.trim()}
-                  className={`font-extrabold underline underline-offset-4 ${fokus}`}
-                  data-umami-event="forside-hovedsak-tilknyttet"
-                >
-                  {utenMerke(tilTittel ?? "", kloss.tilknyttetMerke?.trim() || "Kommentar")}
-                </Link>
-              </p>
-            )}
+            {tilknyttetLinje("md:col-span-2")}
           </div>
         </div>
       );

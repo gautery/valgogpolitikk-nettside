@@ -214,9 +214,13 @@ export type Hovedsak = {
   karusell?: string;
   /**
    * «budsjettavtalen» viser de første radene av tavla fra siden om budsjettavtalen,
-   * og henter tittel, ingress og lenke derfra.
+   * og henter tittel, ingress og lenke derfra. «mdg» viser noen få saker fra MDG-siden, i grønt.
    */
   tavle?: string;
+  /** Med «mdg»: titlene på sakene som skal vises, i denne rekkefølgen. Tom gir de seks første. */
+  tavleSaker?: string[];
+  /** Lavt felt med tittel, kort tekst og knapp, uten smakebit. Til sak nummer to på forsiden. */
+  kompakt?: boolean;
   /** En sak som hører til hovedsaken, f.eks. en kommentar. Vises som egen linje under knappen. */
   tilknyttetMerke?: string;
   tilknyttetTittel?: string;

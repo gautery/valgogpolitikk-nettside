@@ -1190,3 +1190,19 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   og i Pages CMS («Lenke til kommentar»). Vises nederst i den grønne toppen med merkelappen «Kommentar», som på
   hovedsida. Regel: vises så lenge MDG-sida selv er utkast; etter publisering bare hvis kommentaren er publisert.
 - Begge sidene er fortsatt utkast. De skal publiseres sammen.
+
+## 4. desember 2026, ca. kl. 02.00: ny forside med MDG øverst er bygd, men IKKE lagt ut
+
+- Gaute valgte variant A (MDG stor og grønn øverst, budsjettavtalen som lavt rosa felt under) og ba om at den
+  bygges uten å legges ut. **Forsida (`content/forside.md`) er ikke endret.**
+- **Utkastet ligger på `/forside-utkast`** (`content/sider/forside-utkast.md`, `utkast: true`, noindex, ikke lenket
+  fra noe). Resten av sida er kopiert fra forsida 4.12 og følger ikke med hvis forsida endres.
+- **Koden:** klossen `hovedsak` har fått `tavle: mdg` (grønt felt, `MdgSmakebit` med sakene i `tavleSaker`, tittel
+  og lenke fra MDG-sida) og `kompakt: true` (lavt felt med tittel, `tekst` og knapp, h2). Feltene finnes i Pages CMS.
+  En hovedsak som peker på et utkast vises nå også på sider som selv er utkast (`ktx.utkastSide`), ellers som før.
+- **Tekstene i utkastet er Claudes plassholdere** (teksten under MDG-tittelen på PC, teksten i det rosa feltet) og
+  de seks sakene i smakebiten er valgt av Claude. Gaute skal se på dem.
+- **Når Gaute sier «legg ut»:** (1) flytt de to `hovedsak`-klossene fra utkastet til toppen av `content/forside.md`
+  i stedet for dagens hovedsak, (2) publiser MDG-sida og `/kommentar-mdg` samtidig. MDG-sida styres i dag av
+  `UTKAST.partibudsjett`, som også styrer oversikten over partibudsjettene. Den må få sitt eget flagg, ellers
+  publiseres oversikten også. (3) slett `content/sider/forside-utkast.md`. Spør før noe av dette gjøres.
