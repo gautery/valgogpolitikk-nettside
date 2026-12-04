@@ -1,11 +1,11 @@
 ---
 tittel: Avgiftspartiet MDG?
 beskrivelse: Kommentar om MDGs alternative statsbudsjett for 2027.
-utkast: true
+utkast: false
 oppdatert: 2026-12-04
 mal: kommentar
 seksjoner:
-  - overlinje: Kommentar, 04. november 2026
+  - overlinje: Kommentar, 04. desember 2026
     tittel: "Kommentar: Avgiftspartiet MDG?"
     ingress: >-
       Det kan se ut som at det er avgifter, og særlig synet på i hvilken grad
@@ -17,7 +17,7 @@ seksjoner:
     farge: mork
     type: toppfelt
   - tekst: >-
-      MDG sitt alternative statsbudsjett er fasinerende lesning. De skiller seg
+      MDG sitt alternative statsbudsjett er fascinerende lesning. De skiller seg
       ut fra de andre partiene med en enorm tro på at økte kostnader på
       klimaskadelige produkter skal redusere klimautslippene.
 
@@ -84,8 +84,8 @@ seksjoner:
 
 
       Av disse grunnene tror jeg at for at MDG skal finne seg til rette i dette
-      samarbeidet så er det er nødvendig at de lener seg mer på andre deler av
-      sitt alternative budsjettet.
+      samarbeidet så er det nødvendig at de lener seg mer på andre deler av
+      sitt alternative budsjett.
 
 
       I valgkampen snakket de om nasjonalt kollektivkort, inkludert tog, til

@@ -5,8 +5,10 @@
 export const UTKAST = {
   trappa: true,
   statsbudsjett: true,
-  // Parti for parti, lønnsmottaker, budsjettomaten og MDG-siden.
+  // Parti for parti, lønnsmottaker og budsjettomaten.
   partibudsjett: true,
+  // /statsbudsjett/partiene/avtalen/mdg («Hva sa MDG nei til?»). Publisert 4. desember 2026.
+  mdg: false,
   // /statsbudsjett/partiene/avtalen («Budsjettavtalen: hvem fikk viljen sin?»).
   budsjettavtalen: false,
   // /kilder (kildeovervåkningen), kildebåndet på forsiden og «Siste nytt fra kildene».

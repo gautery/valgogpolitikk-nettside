@@ -36,6 +36,7 @@ export default function AvtaleSide() {
   const visKommentar = kommentar && (DEMO || !kommentar.utkast);
   // Etter lansering lenker siden ikke til budsjettsider som fortsatt er utkast (oversikten og MDG-siden).
   const visAndreBudsjettsider = DEMO || !UTKAST.partibudsjett;
+  const visMdg = DEMO || !UTKAST.mdg;
 
   return (
     <>
@@ -69,7 +70,7 @@ export default function AvtaleSide() {
                 </Link>
               </p>
             )}
-            {visAndreBudsjettsider && d.topp.mdgLenketekst?.trim() && (
+            {visMdg && d.topp.mdgLenketekst?.trim() && (
               <p className={`max-w-[620px] text-[17px] leading-snug text-black ${visKommentar ? "mt-3" : "mt-7 border-t border-black pt-4"}`}>
                 <span className="mr-2 rounded bg-black px-1.5 py-0.5 text-[12.5px] font-semibold text-white">MDG</span>
                 <Link

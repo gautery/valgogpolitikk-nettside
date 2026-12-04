@@ -31,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...(UTKAST.trappa ? [] : ["/trappa"]),
     ...(UTKAST.statsbudsjett ? [] : ["/statsbudsjett"]),
     ...(UTKAST.budsjettavtalen ? [] : ["/statsbudsjett/partiene/avtalen"]),
+    ...(UTKAST.mdg ? [] : ["/statsbudsjett/partiene/avtalen/mdg"]),
   ];
   // «Sist endret» tas bare med for sider der datoen er satt for hånd i Pages CMS («Sist oppdatert»).
   // Den kan ikke leses fra git hos Vercel, og Google ser bort fra datoer som ikke stemmer.

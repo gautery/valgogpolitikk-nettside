@@ -1233,3 +1233,22 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
 - Kommentaren: Gaute har lagt inn et avsnitt om moms på frukt, grønt og brukthandel og endret tittelen til
   «Avgiftspartiet MDG?». Meldt til ham, ikke rettet: «lavere klimabelønning» (MDG vil innføre den), «redusert
   moms» (MDG vil fjerne den), og «04. november 2026» i linja over tittelen.
+
+## 4. desember 2026: MDG-sida, kommentaren og ny forside publisert
+
+- **Publisert samtidig:** `/statsbudsjett/partiene/avtalen/mdg` («Hva sa MDG nei til?»), `/kommentar-mdg`
+  («Avgiftspartiet MDG?») og ny topp på forsida (variant A: grønt MDG-felt øverst, budsjettavtalen som lavt rosa
+  felt under). Gaute ga klarsignal i chatten.
+- **Eget flagg:** `UTKAST.mdg = false` i `src/lib/utkast.ts`. `UTKAST.partibudsjett` er fortsatt `true` og gjelder
+  nå bare parti for parti, lønnsmottaker og budsjettomaten. Hovedsida om avtalen lenker til MDG-sida (`visMdg`),
+  men fortsatt ikke til oversikten over partibudsjettene.
+- **Forsida:** de to `hovedsak`-klossene fra utkastet står øverst i `content/forside.md`. Den gamle hovedsaken
+  (Gautes tre avsnitt om avtalen og smakebiten av tavla) er tatt ut av forsida. Teksten finnes fortsatt i ingressen
+  på sida om avtalen og i git-historikken. `content/sider/forside-utkast.md` er slettet.
+- **Fortsatt Claudes plassholdere på forsida:** teksten under MDG-tittelen (bare PC), setningen i det rosa feltet,
+  og valget av de seks sakene i smakebiten.
+- **Rettet i kommentaren (meldt til Gaute):** «04. november» → «04. desember», «fasinerende» → «fascinerende»,
+  «så er det er nødvendig» → «så er det nødvendig», «sitt alternative budsjettet» → «sitt alternative budsjett».
+- **Åpent på MDG-sida:** kilden «MDGs alternative statsbudsjett for 2027» mangler lenke (fant ingen offentlig
+  adresse 4.12), MDG-kolonnen er bare kontrollert av Claude, og tittel/ingress må oppdateres etter voteringen
+  mandag 7. desember.

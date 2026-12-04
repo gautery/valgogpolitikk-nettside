@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { sideMeta } from "@/lib/seo";
+import { artikkelData, sideMeta } from "@/lib/seo";
+import StrukturerteData from "@/components/StrukturerteData";
 import Link from "next/link";
 import NewsletterForm from "@/components/NewsletterForm";
 import { DEMO, UTKAST } from "@/lib/utkast";
@@ -14,14 +15,14 @@ import { Utkastlinje } from "@/components/partibudsjett/Felles";
 // content/budsjettavtalen-mdg.yml og redigeres i Pages CMS (se .pages.yml). Påmeldingen til
 // nyhetsbrevet og «meld fra om feil» hentes fra hovedsiden om avtalen.
 
-export const metadata: Metadata = sideMeta({
+const META = {
   tittel: "Hva sa MDG nei til? Budsjettavtalen for 2027",
   beskrivelse:
     "MDG støtter ikke budsjettavtalen mellom Ap, Sp, SV og Rødt. Her er det MDG foreslo i sitt alternative statsbudsjett, sak for sak, mot det som står i avtalen.",
   sti: "/statsbudsjett/partiene/avtalen/mdg",
-  skjult: UTKAST.partibudsjett,
-  artikkel: true,
-});
+};
+
+export const metadata: Metadata = sideMeta({ ...META, skjult: UTKAST.mdg, artikkel: true });
 
 // Lenka i den grønne toppen: hvit, og hvit ramme ved tastaturfokus.
 const LENKE = "underline decoration-white/60 underline-offset-[4px] hover:decoration-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white";
@@ -33,11 +34,11 @@ export default function MdgSide() {
   const opp = avtalen.oppdatering;
   // Kommentaren vises så lenge denne siden selv er utkast. Etter lansering vises den bare hvis kommentaren er publisert.
   const kommentar = tilknyttetSide(d.topp.kommentarLenke);
-  const visKommentar = kommentar && (DEMO || UTKAST.partibudsjett || !kommentar.utkast);
+  const visKommentar = kommentar && (DEMO || UTKAST.mdg || !kommentar.utkast);
 
   return (
     <>
-      <Utkastlinje provedata={false} aar={TYPETILFELLE_AAR} />
+      {UTKAST.mdg ? <Utkastlinje provedata={false} aar={TYPETILFELLE_AAR} /> : <StrukturerteData data={artikkelData(META)} />}
 
       {/* Toppen er i MDGs grønne i stedet for rosa, for å vise at siden handler om MDG. Gaute valgte det 30. november 2026. */}
       <div className="bg-mdg px-6 py-12 md:py-16">

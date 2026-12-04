@@ -707,7 +707,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
       // Etter lansering vises ikke en hovedsak som peker på noe som fortsatt er utkast.
       // Unntaket er sider som selv er utkast: der vises den, slik at en ny forside kan prøves ut.
       const visUtkast = DEMO || ktx.visUtkast === true || ktx.utkastSide === true;
-      const utkast = avtale ? UTKAST.budsjettavtalen : mdg ? UTKAST.partibudsjett : kar?.utkast === true;
+      const utkast = avtale ? UTKAST.budsjettavtalen : mdg ? UTKAST.mdg : kar?.utkast === true;
       if (utkast && !visUtkast) return null;
       const tittel = kloss.tittel || avtale?.topp.tittel || mdg?.topp.tittel || kar?.tittel;
       if (!tittel) return null;
