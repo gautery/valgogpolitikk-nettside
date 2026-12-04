@@ -36,15 +36,15 @@ seksjoner:
       - Avgift på plastemballasje (2,9 mrd): 15 kr per kilo
 
 
-      Særlig de tre øverste er ment å endre individuelle valg som hver og en av
-      oss gjør som forbrukere. Høyere priser betyr lavere forbruk. De fleste er
-      enige i det, men det er usikkert hvor store de effektene er.
+      Disse avgiftene er helt eller delvis rettet mot forbrukere, og er ment å
+      endre individuelle valg som hver og en av oss gjør som forbrukere. Høyere
+      priser betyr lavere forbruk. De fleste er enige i det, men det er usikkert
+      hvor store de effektene er.
 
 
       Det som er et større problem for denne tilnærmingen, og kanskje særlig i
       den koalisjonen som de er i nå, er at dette er en klimapolitikk som i
-      størst grad påvirker folk med lave og vanlige inntekter sitt forbruk. De
-      med høye inntekter bryr seg mindre om slike avgiftsøkninger.
+      størst grad påvirker folk med lave og vanlige inntekter sitt forbruk.
 
 
       De med bedre råd vil ikke bry seg så veldig mye om en flyseteavgift. Det
@@ -84,8 +84,8 @@ seksjoner:
 
 
       Av disse grunnene tror jeg at for at MDG skal finne seg til rette i dette
-      samarbeidet så er det nødvendig at de lener seg mer på andre deler av
-      sitt alternative budsjett.
+      samarbeidet så er det nødvendig at de lener seg mer på andre deler av sitt
+      alternative budsjett.
 
 
       I valgkampen snakket de om nasjonalt kollektivkort, inkludert tog, til
