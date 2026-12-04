@@ -1216,3 +1216,20 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   energisparing i husholdninger i sitt alternative budsjett. Sp hadde 200 mill. til energitiltak i kommunale bygg.
 - Grunnlaget (gjennomgang av MDGs klimaforslag mot Sp, SV og Rødts alternative budsjetter) står i chatten 4.12
   og bygger på `/tmp/sjekk/tekst/{mdg,sp,sv,rodt}.txt`.
+
+## 4. desember 2026, ca. kl. 02.45: lokalt utkast i Pages CMS, og en utrulling som feilet hos Vercel
+
+- **Pages CMS viser ikke alltid fila.** Har Gaute ulagrede endringer, lagrer Pages CMS dem som «Local draft» i
+  nettleseren (knappen «Draft» ved siden av «Save»). Da vises utkastet, ikke det som ligger i fila, selv etter at
+  sida er lastet på nytt. «Last Pages CMS på nytt» hjelper altså ikke når det står «Draft». Da må han enten lime
+  inn endringen selv og lagre, eller velge «Discard» (som kaster det han ikke har lagret). Lagrer han utkastet,
+  overskrives det Claude har endret i samme fil. Spør derfor om han har noe ulagret før du endrer en fil han
+  redigerer. Adressen til en side i CMS:
+  `app.pagescms.org/github/gautery/valgogpolitikk-nettside/master/collection/sider/entry/content/sider/<fil>.md`.
+- **Utrullingen av a746eca (Gautes lagring kl. 02.37) feilet hos Vercel** etter 20 sekunder: «Module not found» i
+  `[next]/internal/font/google/inter_…module.css`. Byggmaskinen fikk ikke hentet skrifttypen Inter fra Google
+  Fonts. Samme kode bygger feilfritt lokalt (`npm run build`). Løst ved å rulle ut på nytt med denne endringen.
+  Skjer det igjen: vurder å legge skrifttypen i repoet (`next/font/local`) så bygget ikke er avhengig av nettet.
+- Kommentaren: Gaute har lagt inn et avsnitt om moms på frukt, grønt og brukthandel og endret tittelen til
+  «Avgiftspartiet MDG?». Meldt til ham, ikke rettet: «lavere klimabelønning» (MDG vil innføre den), «redusert
+  moms» (MDG vil fjerne den), og «04. november 2026» i linja over tittelen.
