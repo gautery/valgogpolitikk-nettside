@@ -1,5 +1,5 @@
 ---
-tittel: Avgiftspartiet MDG
+tittel: Avgiftspartiet MDG?
 beskrivelse: Kommentar om MDGs alternative statsbudsjett for 2027.
 utkast: true
 oppdatert: 2026-12-04
@@ -63,11 +63,16 @@ seksjoner:
       hverdagen.
 
 
-      Så skal det være sagt at MDG også vil ha klimabelønning, som utgjør 15,3
-      mrd, litt over 1/3 av det de henter inn i økte avgifter. Den er innrettet
-      slik at den gir mest til de som bor minst sentralt. Dette er nettopp for å
-      dekke opp det at de som bor minst sentralt har større kostnader til
-      transport.
+      Så skal det være sagt at MDG også vil ha redusert moms på frukt, grønt og
+      brukthandel (til sammen rundt 6 mrd). Dette er samme logikk, men med
+      motsatt fortegn: de håper det blir lettere å velge disse varene om de blir
+      billigere.
+
+
+      I tillegg vil de ha lavere klimabelønning, som utgjør 15,3 mrd, litt over
+      1/3 av det de henter inn i økte avgifter. Den er innrettet slik at den gir
+      mest til de som bor minst sentralt. Dette er nettopp for å dekke opp det
+      at de som bor minst sentralt har større kostnader til transport.
 
 
       Likevel tror jeg at for at MDG skal finne seg til rette i dette
