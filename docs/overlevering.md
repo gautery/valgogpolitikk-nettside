@@ -1252,3 +1252,9 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
 - **Åpent på MDG-sida:** kilden «MDGs alternative statsbudsjett for 2027» mangler lenke (fant ingen offentlig
   adresse 4.12), MDG-kolonnen er bare kontrollert av Claude, og tittel/ingress må oppdateres etter voteringen
   mandag 7. desember.
+
+## 4. desember 2026, ca. kl. 03.30: «Det viktigste» på MDG-sida, to punkter skrevet om med Gaute
+
+- Punkt 1 «Størst avstand på drivstoff.» nevner ikke lenger klimabelønningen (bygd på Gautes formulering).
+- Nytt punkt 2 «Ingen klimabelønning.» (Gautes utkast, fylt ut av Claude og godkjent av Gaute). Gaute ville ikke
+  ha med sluttsetningen «Avtalen har ingen klimabelønning.» Ikke legg den inn igjen.
