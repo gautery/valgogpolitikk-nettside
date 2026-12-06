@@ -1,7 +1,7 @@
 ---
 tittel: FrP skuffer sine egne
 beskrivelse: Kommentar om FrPs alternative statsbudsjett for 2027.
-utkast: true
+utkast: false
 oppdatert: 2026-12-06
 mal: kommentar
 seksjoner:
