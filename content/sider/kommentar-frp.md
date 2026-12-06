@@ -122,7 +122,8 @@ seksjoner:
       fylkesveier «skal være kostnadsfri». 
 
 
-      **Til sammen: rundt 90 milliarder kroner i året.**
+      **Til sammen: rundt 90 milliarder kroner i året i løfter som ikke er nevnt
+      i FrP sitt statsbudsjett.**
     bakgrunn: hvit
     type: tekst
 ---
