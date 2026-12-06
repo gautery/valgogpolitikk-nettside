@@ -10,7 +10,7 @@ seksjoner:
     ingress: >-
       FrP skal være glad for at så få leser de alternative statsbudsjettene. FrP
       har mange dyre løfter, som de bruker kraftig retorikk rundt, men som ikke
-      følges opp i deres alternative statsbudsjett. Dagens næringslivs politiske
+      følges opp i deres alternative statsbudsjett. Dagens Næringslivs politiske
       kommentator virker oppriktig overrasket, men dette har jo vært typisk for
       FrP i mange år, også da de satt i regjering. Likevel slipper de billig
       unna i media.
@@ -22,8 +22,7 @@ seksjoner:
       **FrP om formuesskatten i valgkampen og ellers: «avvikle
       formuesskatten».**  
 
-      **FrP i sitt eget alternative statsbudsjett:** de reduserer satsen med
-      0,2% for folk med store formuer og 0,1% for folk med mindre formuer.
+      **FrP i sitt eget alternative statsbudsjett:** de reduserer satsen med 0,2 prosentpoeng for folk med store formuer og 0,1 prosentpoeng for folk med mindre formuer.
 
 
       **FrP på sosiale medier: «Bompenger er landeveisrøveri».**  
@@ -67,8 +66,8 @@ seksjoner:
 
 
       I tillegg har FrP noen fantasier om at det er mulig å spare 100 – 150
-      milliarder i offentlig sektor, ironisk nok hovedsaklig gjennom økt
-      rapportering (altså byråkrati). Når Dagens Næringsliv spør de om hva de
+      milliarder i offentlig sektor, ironisk nok hovedsakelig gjennom økt
+      rapportering (altså byråkrati). Når Dagens Næringsliv spør dem om hva de
       vil kutte, så nevner de bare en ting, og det er offentlige utvalg. De
       koster totalt rundt 140 millioner i året, og til og med FrP mener nok at
       noen utvalg er nødvendig. Så besparelsen er altså sannsynligvis på noen
@@ -78,9 +77,8 @@ seksjoner:
 
 
       Til tross for at Norges største parti på målingene lover enorme tiltak
-      uten inndekning, så er det sjelden vi lengre hører så mye snakk om dette.
-      I min kjappe opptelling kom jeg til cirka 90 milliarder i lovnader som
-      ikke er nevnt i budsjettet, og som de ikke vil ha inndekning for. Til
+      uten inndekning, så er det sjelden vi lenger hører så mye snakk om dette.
+      I min kjappe opptelling kom jeg til cirka 90 milliarder i lovnader som ikke er finansiert i budsjettet, og som de ikke vil ha inndekning for. Til
       sammenligning fikk Rødt, SV og Sp flyttet på litt over 10 milliarder i
       årets budsjettforhandlinger.
 
@@ -128,8 +126,10 @@ seksjoner:
       fylkesveier «skal være kostnadsfri». 
 
 
-      **Til sammen: rundt 90 milliarder kroner i året i løfter som ikke er nevnt
-      i FrP sitt statsbudsjett.**
+      **Til sammen: rundt 90 milliarder kroner i året i løfter som ikke er finansiert i FrP sitt statsbudsjett.**
+
+
+      Kilder: [FrPs partiprogram 2025–2029](https://www.frp.no/files/Program/2025/Program-2025-2029.pdf), [FrPs alternative statsbudsjett for 2027](https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf), [regjeringens forslag til statsbudsjett for 2027](https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175738/), [Finansdepartementets svar om FrPs kutt i formuesskatten](https://www.stortinget.no/globalassets/pdf/dokumentserien/2026-2027/dok15-202627-0819-vedlegg.pdf) og [SSB om eiendomsskatt](https://www.ssb.no/offentlig-sektor/kommunale-finanser/statistikk/eiendomsskatt).
     bakgrunn: hvit
     type: tekst
 ---

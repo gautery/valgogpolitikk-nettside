@@ -1308,3 +1308,13 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
 - **Større sumlinje:** et avsnitt der hele teksten er i fet skrift, merkes `data-hel-uthevet` i `Markdown` (`Avsnitt` og
   `Sterk` i `Klosser.tsx`). Kommentarsidene viser slike avsnitt i 23 px. Andre maler bruker ikke merket. Gaute kan altså
   løfte fram en setning ved å sette hele avsnittet i fet skrift i Pages CMS.
+
+## 6. desember 2026, kl. 16.42: rettelser i kommentaren om FrP, bestilt av Gaute
+
+- Skrivefeil: «Dagens Næringslivs», «hovedsakelig», «lenger», «spør dem». **«immune» skal stå** (Gaute sa uttrykkelig nei).
+- «0,2%» og «0,1%» er endret til prosentpoeng.
+- «ikke er nevnt i» er endret til «ikke er finansiert i» i brødteksten (cirka 90 milliarder) og i sumlinja. I punktene i
+  lista står «Ikke nevnt i budsjettet» fortsatt, der det er riktig.
+- Kildelinje nederst i lista med de fem viktigste: FrPs program, FrPs alternative budsjett, Prop. 1 S, Finansdepartementets
+  svar (Dok. 15:819) og SSB om eiendomsskatt. Ikke med: Nettavisen (19,8 mrd. i bompenger) og ferjesvaret (spm. 2770).
+- Ikke endret, fordi Gaute ikke ba om det: sitatet «Bompenger er landeveisrøveri» (innlegget sier «Det er landeveisrøveri»).
