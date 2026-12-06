@@ -1279,3 +1279,19 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   «publiser». Spør før noe publiseres.
 - Karusellen «FrP skuffer sine egne» (Figma `O76dyuoPJDdbqqSrMGyX24`) viser på siste slide til valgogpolitikk.no for
   «liste over flere løfter» og kommentaren. Kommentaren har foreløpig ingen slik liste.
+
+## 6. desember 2026, kl. 14.29: banneret i FrPs blå, og liste over løfter nederst i kommentaren
+
+- **Banneret:** nytt felt `farge` på klossen `banner` (`svart` eller `frp`, også i Pages CMS). `frp` gir `--color-frp: #004f80`
+  (lest av forsiden på FrPs alternative statsbudsjett for 2027, hvit tekst oppå har kontrast 8,6) og hvit merkelapp i
+  stedet for rosa. Banneret på forsida har `farge: frp`. Gaute ba om FrPs farge i stedet for svart. Det er fortsatt
+  skjult til kommentaren publiseres.
+- **Lista i `/kommentar-frp`:** ny tekstkloss nederst, «Løfter som ikke kom med i FrPs alternative budsjett», bestilt av
+  Gaute fordi siste slide i karusellen viser til en slik liste. **Teksten er Claudes, ikke Gautes.** Åtte løfter med
+  ordlyd fra programmet, beløp og kilde per linje, sum rundt 90 mrd. (rundt 70 uten dokumentavgift og toll), pluss
+  bompengegjelda på 72 mrd. som engangsbeløp.
+- **Egne utregninger i lista:** avkorting ca. 6 mrd. (FrPs 2023-budsjett: halvering fra 1. juli = 1,5 mrd.), resten av
+  grunnrenteskatten på havbruk ca. 1,8 mrd. (FrP: 25 → 15 prosent = 1,2 mrd.) og summen. Formuesskatten er satt til
+  rundt 36 mrd. (Prop. 1 LS har 36,6 i en tabell, uklart for hvilket år). Bompenger: 19,8 mrd. er regjeringens siste
+  anslag ifølge Nettavisen 26.11., statsbudsjettet i oktober hadde 19,44.
+- Kommentaren er fortsatt `utkast: true`. Gautes egen tekst er ikke rørt.

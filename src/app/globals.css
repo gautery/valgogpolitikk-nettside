@@ -23,6 +23,8 @@
   --color-rosa-dark: #f24bb5;
   /* MDGs grønne, slik den brukes på mdg.no (november 2026). Hvit tekst oppå: kontrast 6,0. Svart tekst: 3,5, for svakt. */
   --color-mdg: #347103;
+  /* FrPs blå, lest av forsiden på partiets alternative statsbudsjett for 2027. Hvit tekst oppå: kontrast 8,7. */
+  --color-frp: #004f80;
   --font-sans: "Inter", system-ui, sans-serif;
   }
 

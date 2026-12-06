@@ -31,4 +31,24 @@ seksjoner:
       Det er lett å være opposisjonsparti om du slipper unna med å bruke mange titalls milliarder mer enn alle andre, uten inndekning. Kanskje på tide at mediene og de andre partiene holder FrP ansvarlig for lovnadene deres?
     bakgrunn: hvit
     type: tekst
+  - overskrift: Løfter som ikke kom med i FrPs alternative budsjett
+    tekst: |-
+      Lista viser løfter fra FrPs partiprogram for 2025–2029 som ikke er finansiert i partiets alternative statsbudsjett for 2027, og hva de koster i året.
+
+      - **Resten av formuesskatten: ca. 25 mrd.** Programmet vil «avvikle formuesskatten». Den gir rundt 36 mrd. i året, og FrPs forslag kutter 11,5. Kilder: [Prop. 1 LS (2026–2027)](https://www.regjeringen.no/no/dokumenter/prop.-1-ls-20262027/id3176120/) og [Finansdepartementets svar på spørsmål 819](https://www.stortinget.no/globalassets/pdf/dokumentserien/2026-2027/dok15-202627-0819-vedlegg.pdf).
+      - **Eiendomsskatten: ca. 18 mrd.** Programmet vil «avvikle eiendomsskatten». Kommunene fikk inn 18,0 mrd. i 2025. Budsjettet nevner den ikke. Kilde: [SSB](https://www.ssb.no/offentlig-sektor/kommunale-finanser/statistikk/eiendomsskatt).
+      - **Resten av bompengene: ca. 18 mrd.** Programmet vil «fjerne dagens bompengeinnkreving». Regjeringen venter 19,8 mrd. i bompenger i 2027, og FrP kutter 1,7. Kilde: [Nettavisen](https://www.nettavisen.no/okonomi/frp-vil-kutte-bompengene-med-1-7-milliarder-kroner/s/80-95-281345).
+      - **Dokumentavgiften: 15,7 mrd.** Programmet ønsker «en fjerning av dokumentavgiften», først for førstegangsetablerere. Budsjettet nevner den ikke. Kilde: [Prop. 1 S (2026–2027)](https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175738/).
+      - **Avkorting for gifte og samboende: ca. 6 mrd.** Programmet vil «fjerne avkortning av alderspensjon for gifte og samboende», og det samme for uføre. Budsjettet nevner det ikke. Beløpet er regnet ut fra FrPs budsjett for 2023, der en halvering fra 1. juli kostet 1,5 mrd. Kilde: [FrPs alternative statsbudsjett for 2023](https://www.frp.no/files/alternativtstatsbudsjett-2023-web.pdf).
+      - **Tollsatsene: 3,5 mrd.** Programmet vil at norske tollsatser «fjernes over tid». Budsjettet nevner dem ikke. Kilde: [Prop. 1 S (2026–2027)](https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175738/).
+      - **Resten av grunnrenteskatten på havbruk: ca. 1,8 mrd.** Programmet vil «avvikle grunnrenteskatten» for havbruk. Budsjettet setter den ned fra 25 til 15 prosent, og det koster 1,2 mrd. Resten er regnet ut fra det. Kilde: [FrPs alternative statsbudsjett for 2027](https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf).
+      - **Gratis ferjer: ca. 1,3 mrd.** Programmet sier at ferger på riks- og fylkesveier «skal være kostnadsfri». Budsjettet nevner det ikke. Beløpet er i 2025-kroner. Kilde: [samferdselsministerens svar på spørsmål 2770](https://www.stortinget.no/globalassets/pdf/dokumentserien/2024-2025/dok15-202425-2770-vedlegg.pdf).
+
+      **Til sammen: rundt 90 milliarder kroner i året.** Dokumentavgiften skal ifølge programmet bort «på sikt» og tollsatsene «over tid». Uten de to er summen rundt 70 milliarder.
+
+      I tillegg vil programmet betale ned gjelda til bompengeselskapene. Den var på 72 milliarder kroner i 2025, og er et engangsbeløp. Kilde: [Altinget](https://www.altinget.no/lovebakken/artikkel/frp-staar-helt-alene-i-en-rekke-saker-her-er-25-eksempler).
+
+      Løfter uten prislapp er ikke med. Sitatene er fra [FrPs partiprogram for 2025–2029](https://www.frp.no/files/Program/2025/Program-2025-2029.pdf). Beløpene for avkorting og havbruk, og summen, er regnet ut av valgogpolitikk og er ikke offisielle anslag.
+    bakgrunn: hvit
+    type: tekst
 ---

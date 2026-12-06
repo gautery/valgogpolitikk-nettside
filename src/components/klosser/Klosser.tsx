@@ -705,14 +705,16 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
       const tittel = kloss.tittel?.trim() || side?.tittel;
       const visUtkast = DEMO || ktx.visUtkast === true || ktx.utkastSide === true;
       if (!lenke || !tittel || (side?.utkast && !visUtkast)) return null;
+      // Svart stripe har rosa merkelapp. I FrPs blå er merkelappen hvit, så rosa og blått ikke står mot hverandre.
+      const blaa = kloss.farge === "frp";
       return (
-        <div className="bg-black px-6">
+        <div className={`${blaa ? "bg-frp" : "bg-black"} px-6`}>
           <Link
             href={lenke}
             className="group mx-auto flex max-w-[1100px] items-center gap-3 py-3.5 text-white focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-white"
             data-umami-event="forside-banner"
           >
-            <span className="shrink-0 rounded bg-rosa px-1.5 py-0.5 text-[12.5px] font-semibold text-black">{merke}</span>
+            <span className={`shrink-0 rounded px-1.5 py-0.5 text-[12.5px] font-semibold text-black ${blaa ? "bg-white" : "bg-rosa"}`}>{merke}</span>
             <span className="min-w-0 text-[17px] font-extrabold leading-snug underline-offset-4 group-hover:underline">
               {utenMerke(tittel, merke)}
             </span>

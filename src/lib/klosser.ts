@@ -205,7 +205,7 @@ export type Fremhevet = {
 };
 
 /**
- * Smal svart stripe øverst på forsiden som peker til én sak, f.eks. en ny kommentar.
+ * Smal stripe (svart eller i FrPs blå) øverst på forsiden som peker til én sak, f.eks. en ny kommentar.
  * Skjules så lenge siden den peker på er utkast.
  */
 export type Banner = {
@@ -215,6 +215,8 @@ export type Banner = {
   /** Tom gir tittelen som står øverst på siden lenken peker på. */
   tittel?: string;
   lenke?: string;
+  /** Bakgrunnen. «frp» gir FrPs blå. Tom gir svart. */
+  farge?: "svart" | "frp";
 };
 
 /** Øverst på forsiden: én hovedsak. Enten en karusell med slidene til å sveipe i, eller ett funn med søyler. */

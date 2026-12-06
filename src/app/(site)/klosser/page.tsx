@@ -123,8 +123,8 @@ function katalog(): Oppføring[] {
     },
     {
       navn: "Banner",
-      bruk: "Smal svart stripe øverst på forsiden som peker til én sak, f.eks. en ny kommentar. Vises ikke så lenge siden den peker på er utkast.",
-      felt: "Merkelapp, tittel, lenke",
+      bruk: "Smal stripe (svart eller FrPs blå) øverst på forsiden som peker til én sak, f.eks. en ny kommentar. Vises ikke så lenge siden den peker på er utkast.",
+      felt: "Merkelapp, tittel, lenke, farge",
       kloss: { type: "banner" as const, merke: "Kommentar", tittel: "Tittelen på kommentaren står her", lenke: "/om" },
     },
     {

@@ -1069,7 +1069,7 @@ components:
             type: string
 
       - name: banner
-        label: Banner (smal svart stripe øverst på forsiden)
+        label: Banner (smal stripe øverst på forsiden)
         fields:
           - name: merke
             label: Merkelapp
@@ -1083,6 +1083,13 @@ components:
             label: Lenke
             description: F.eks. /kommentar-frp. Banneret vises ikke så lenge siden lenken peker på er utkast.
             type: string
+          - name: farge
+            label: Farge
+            description: «frp» gir FrPs blå med hvit merkelapp. «svart» gir svart med rosa merkelapp.
+            type: select
+            default: svart
+            options:
+              values: [svart, frp]
 
       - name: hovedsak
         label: Hovedsak (farget felt øverst på forsiden)
