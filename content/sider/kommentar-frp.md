@@ -19,15 +19,16 @@ seksjoner:
     farge: mork
     type: toppfelt
   - tekst: >-
-      FrP om formuesskatten i valgkampen og ellers: «avvikle formuesskatten».\
+      **FrP om formuesskatten i valgkampen og ellers: «avvikle
+      formuesskatten».**  
 
-      FrP i sitt eget alternative statsbudsjett: de reduserer satsen med 0,2%
-      for folk med store formuer og 0,1% for folk med mindre formuer.
+      **FrP i sitt eget alternative statsbudsjett:** de reduserer satsen med
+      0,2% for folk med store formuer og 0,1% for folk med mindre formuer.
 
 
-      FrP på sosiale medier: «Bompenger er landeveisrøveri».\
+      **FrP på sosiale medier: «Bompenger er landeveisrøveri».**  
 
-      FrP i sitt eget alternative statsbudsjett: de beholder mesteparten av
+      **FrP i sitt eget alternative statsbudsjett:** de beholder mesteparten av
       bompengene, totalt 18,1 av 19,8 milliarder forventet i 2027.
 
 
@@ -52,11 +53,11 @@ seksjoner:
       hvordan kunne dette stemme?
 
 
-      Det som bør bekymre alle som fortsatt håper på FrP, er at dette budsjettet
-      allerede inneholder mesteparten av de store kuttene som FrP har lovet:
-      kutt i bistand til 0,7%, kutt til penger i innvandring og integrering,
-      halvparten av kuttet i NRK (ca 4mrd igjen å kutte, ved privatisering av
-      NRK), og en del i kulturbudsjettet.
+      Det som bør bekymre alle som fortsatt håper på FrP er at dette budsjettet
+      allerede inneholder mesteparten av de store finansieringskildene/kuttene
+      som FrP har lovet: kutt i bistand til 0,7%, kutt til penger i innvandring
+      og integrering, halvparten av kuttet i NRK (ca 4mrd igjen å kutte, ved
+      privatisering av NRK), og en del i kulturbudsjettet.
 
 
       Med andre ord, FrP har ikke så mange andre plasser å hente penger, enn å
@@ -66,7 +67,8 @@ seksjoner:
 
 
       I tillegg har FrP noen fantasier om at det er mulig å spare 100 – 150
-      milliarder i offentlig sektor, men når Dagens Næringsliv spør de om hva de
+      milliarder i offentlig sektor, ironisk nok hovedsaklig gjennom økt
+      rapportering (altså byråkrati). Når Dagens Næringsliv spør de om hva de
       vil kutte, så nevner de bare en ting, og det er offentlige utvalg. De
       koster totalt rundt 140 millioner i året, og til og med FrP mener nok at
       noen utvalg er nødvendig. Så besparelsen er altså sannsynligvis på noen
