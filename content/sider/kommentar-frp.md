@@ -19,12 +19,16 @@ seksjoner:
     farge: mork
     type: toppfelt
   - tekst: >-
-      FrP om formuesskatten i valgkampen og ellers: «avvikle formuesskatten».
+      FrP om formuesskatten i valgkampen og ellers: «avvikle formuesskatten».\
+
       FrP i sitt eget alternative statsbudsjett: de reduserer satsen med 0,2%
-      for folk med store formuer og 0,1% for folk med mindre formuer. FrP på
-      sosiale medier: «Bompenger er landeveisrøveri». FrP i sitt eget
-      alternative statsbudsjett: de beholder mesteparten av bompengene, totalt
-      18,1 av 19,8 milliarder forventet i 2027.
+      for folk med store formuer og 0,1% for folk med mindre formuer.
+
+
+      FrP på sosiale medier: «Bompenger er landeveisrøveri».\
+
+      FrP i sitt eget alternative statsbudsjett: de beholder mesteparten av
+      bompengene, totalt 18,1 av 19,8 milliarder forventet i 2027.
 
 
       Dette er bare to eksempler på at å lese FrP sitt statsbudsjett er veldig

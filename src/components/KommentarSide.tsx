@@ -18,7 +18,16 @@ const BRODTEKST = [
   "[&>blockquote]:my-9 [&>blockquote]:border-l-[6px] [&>blockquote]:!border-rosa [&>blockquote]:pl-5 [&>blockquote]:!not-italic",
   "[&>blockquote]:font-display [&>blockquote]:text-[26px] [&>blockquote]:leading-[1.15] [&>blockquote]:text-black",
 ].join(" ");
-const INGRESS = "[&>p:first-child]:text-[21px] [&>p:first-child]:font-medium [&>p:first-child]:leading-[1.5] [&>p:first-child]:text-black";
+// Avsnitt der hele teksten er i fet skrift, vises litt større. Slik kan en enkelt setning løftes fram fra Pages CMS.
+const UTHEVET =
+  "[&>p[data-hel-uthevet]]:mt-8 [&>p[data-hel-uthevet]]:text-[23px] [&>p[data-hel-uthevet]]:leading-[1.35] [&>p[data-hel-uthevet]]:text-black";
+// Første avsnitt vises større. Åpner teksten med to avsnitt som begge har linjeskift (linjer satt opp mot hverandre),
+// får det andre samme størrelse som det første.
+const INGRESS = [
+  "[&>p:first-child]:text-[21px] [&>p:first-child]:font-medium [&>p:first-child]:leading-[1.5] [&>p:first-child]:text-black",
+  "[&>p:first-child:has(br)+p:has(br)]:text-[21px] [&>p:first-child:has(br)+p:has(br)]:font-medium",
+  "[&>p:first-child:has(br)+p:has(br)]:leading-[1.5] [&>p:first-child:has(br)+p:has(br)]:text-black",
+].join(" ");
 const FOKUS = "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black";
 
 /** Kommentaroppsettet passer når siden er ett toppfelt fulgt av rene tekstklosser. */
@@ -62,7 +71,7 @@ export default function KommentarSide({ s, del }: { s: Side; del?: { tittel: str
             {tekster.map((t, i) => (
               <div key={i} className={i > 0 ? "mt-10" : undefined}>
                 {t.overskrift && <h2 className="mb-4 font-display text-[28px] leading-[1.1] text-black">{t.overskrift}</h2>}
-                {t.tekst && <Markdown kilde={t.tekst} klasse={`${BRODTEKST} ${i === 0 ? INGRESS : ""}`} />}
+                {t.tekst && <Markdown kilde={t.tekst} klasse={`${BRODTEKST} ${UTHEVET} ${i === 0 ? INGRESS : ""}`} />}
                 {t.knapp && t.knappLenke && !(avtale && t.knappLenke === AVTALE_LENKE) && (
                   <Link
                     href={t.knappLenke}

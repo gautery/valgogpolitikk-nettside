@@ -1295,3 +1295,16 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   rundt 36 mrd. (Prop. 1 LS har 36,6 i en tabell, uklart for hvilket år). Bompenger: 19,8 mrd. er regjeringens siste
   anslag ifølge Nettavisen 26.11., statsbudsjettet i oktober hadde 19,44.
 - Kommentaren er fortsatt `utkast: true`. Gautes egen tekst er ikke rørt.
+
+## 6. desember 2026, kl. 16.28: linjer satt opp mot hverandre og større sumlinje i kommentaren om FrP
+
+- Gaute har redigert `/kommentar-frp` selv i Pages CMS (ingress i toppen, kortere liste uten kilder, ferjer «ca. 2 mrd.»).
+  Det er hans versjon som gjelder. Ikke legg kildene tilbake uten å spørre.
+- **Linjer mot hverandre øverst:** de fire setningene i første avsnitt står nå som to avsnitt med ett linjeskift i hvert
+  (løfte, så faktisk forslag). Ordlyden er uendret. Linjeskiftet er skrevet som `\` foran linjeskift i markdown. Pages CMS
+  kan skrive det om til to mellomrom ved neste lagring. Begge gir `<br>`.
+- **Regel i `KommentarSide.tsx`:** første avsnitt er stort som før. Har både første og andre avsnitt linjeskift, får det
+  andre samme størrelse (`p:first-child:has(br)+p:has(br)`). De publiserte kommentarene er uendret.
+- **Større sumlinje:** et avsnitt der hele teksten er i fet skrift, merkes `data-hel-uthevet` i `Markdown` (`Avsnitt` og
+  `Sterk` i `Klosser.tsx`). Kommentarsidene viser slike avsnitt i 23 px. Andre maler bruker ikke merket. Gaute kan altså
+  løfte fram en setning ved å sette hele avsnittet i fet skrift i Pages CMS.

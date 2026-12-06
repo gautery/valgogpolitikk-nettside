@@ -3,7 +3,7 @@ import Del from "@/components/Del";
 import SistOppdatert from "@/components/SistOppdatert";
 import Link from "next/link";
 import { compileMDX } from "next-mdx-remote/rsc";
-import type { ReactNode } from "react";
+import { Children, isValidElement, type ComponentProps, type ReactNode } from "react";
 import BookSpines from "@/components/BookSpines";
 import NewsletterForm from "@/components/NewsletterForm";
 import PostList from "@/components/PostList";
@@ -123,6 +123,18 @@ function Lenke({ href, className, children }: { href: string; className?: string
   );
 }
 
+function Sterk(p: ComponentProps<"strong">) {
+  return <strong className="font-semibold text-text-primary" {...p} />;
+}
+
+// Et avsnitt der hele teksten er satt i fet skrift, merkes med data-hel-uthevet.
+// Kommentarsidene viser slike avsnitt i litt større skrift. Andre sider bruker ikke merket.
+function Avsnitt(p: ComponentProps<"p">) {
+  const barn = Children.toArray(p.children).filter((b) => !(typeof b === "string" && b.trim() === ""));
+  const helUthevet = barn.length === 1 && isValidElement(barn[0]) && barn[0].type === Sterk;
+  return <p className="mb-4 last:mb-0" data-hel-uthevet={helUthevet ? "" : undefined} {...p} />;
+}
+
 // Markdown fra rik tekst-feltet i Pages CMS. «md» betyr ren markdown: ingen kode kjøres.
 export async function Markdown({ kilde, klasse }: { kilde: string; klasse?: string }) {
   const { content } = await compileMDX({
@@ -131,7 +143,7 @@ export async function Markdown({ kilde, klasse }: { kilde: string; klasse?: stri
     components: {
       h2: (p) => <h3 className="mb-3 mt-8 font-display text-xl text-text-primary" {...p} />,
       h3: (p) => <h4 className="mb-2 mt-6 text-[17px] font-semibold text-text-primary" {...p} />,
-      p: (p) => <p className="mb-4 last:mb-0" {...p} />,
+      p: Avsnitt,
       a: ({ href = "", children }) => (
         <Lenke href={href} className={lenkeStil}>
           {children}
@@ -139,7 +151,7 @@ export async function Markdown({ kilde, klasse }: { kilde: string; klasse?: stri
       ),
       ul: (p) => <ul className="mb-4 list-disc space-y-1.5 pl-5" {...p} />,
       ol: (p) => <ol className="mb-4 list-decimal space-y-1.5 pl-5" {...p} />,
-      strong: (p) => <strong className="font-semibold text-text-primary" {...p} />,
+      strong: Sterk,
       blockquote: (p) => <blockquote className="mb-4 border-l-2 border-accent pl-4 italic" {...p} />,
     },
   });
