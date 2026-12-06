@@ -122,6 +122,12 @@ function katalog(): Oppføring[] {
       kloss: { type: "siste_analyser", overskrift: "Analyser" },
     },
     {
+      navn: "Banner",
+      bruk: "Smal svart stripe øverst på forsiden som peker til én sak, f.eks. en ny kommentar. Vises ikke så lenge siden den peker på er utkast.",
+      felt: "Merkelapp, tittel, lenke",
+      kloss: { type: "banner" as const, merke: "Kommentar", tittel: "Tittelen på kommentaren står her", lenke: "/om" },
+    },
+    {
       navn: "Hovedsak",
       bruk: "Øverst på forsiden: én hovedsak. Skriv filnavnet til en karusell, så hentes tittel og slides derfra. Uten karusell: ett funn med søyler.",
       felt: "Karusell, liten tekst, tittel, tekst, søyler (hvem, tall, uthev), enhet, forklaring, knapp",

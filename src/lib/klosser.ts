@@ -204,6 +204,19 @@ export type Fremhevet = {
   seAlle?: string;
 };
 
+/**
+ * Smal svart stripe øverst på forsiden som peker til én sak, f.eks. en ny kommentar.
+ * Skjules så lenge siden den peker på er utkast.
+ */
+export type Banner = {
+  type: "banner";
+  /** Merkelappen foran tittelen. Tom gir «Kommentar». */
+  merke?: string;
+  /** Tom gir tittelen som står øverst på siden lenken peker på. */
+  tittel?: string;
+  lenke?: string;
+};
+
 /** Øverst på forsiden: én hovedsak. Enten en karusell med slidene til å sveipe i, eller ett funn med søyler. */
 export type Hovedsak = {
   type: "hovedsak";
@@ -267,6 +280,7 @@ export type Kloss =
   | FeiringKloss
   | Samarbeid
   | Fremhevet
+  | Banner
   | Hovedsak
   | Utforsk
   | OmMeg;

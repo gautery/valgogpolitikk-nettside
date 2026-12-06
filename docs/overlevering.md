@@ -1258,3 +1258,24 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
 - Punkt 1 «Størst avstand på drivstoff.» nevner ikke lenger klimabelønningen (bygd på Gautes formulering).
 - Nytt punkt 2 «Ingen klimabelønning.» (Gautes utkast, fylt ut av Claude og godkjent av Gaute). Gaute ville ikke
   ha med sluttsetningen «Avtalen har ingen klimabelønning.» Ikke legg den inn igjen.
+
+## 6. desember 2026, kl. 13.55: utkast til kommentaren «FrP skuffer sine egne», og ny kloss «banner»
+
+- **Ny side `content/sider/kommentar-frp.md`**, `utkast: true`, adresse `/kommentar-frp`. Teksten er Gautes egen, limt inn
+  uendret. Claude har bare fylt ut der det sto «??»: sitatet «avvikle formuesskatten» (FrPs program 2025–2029),
+  «18,1 av 19,8 milliarder» (bompenger med og uten FrPs kutt på 1,7 mrd.), «rundt 140 millioner i året» (989 mill.
+  på utvalg okt. 2017–sept. 2024, Støres svar til Listhaug) og «kanskje 70 millioner» (Claudes antakelse: halvparten
+  av utvalgene kuttes). Siden har ingen ingress og ingen knapp. Beskrivelsen for søkemotorer er Claudes.
+- **Meldt til Gaute, IKKE rettet:** «0,2%/0,1%» skal være prosentpoeng; «litt over 10 milliarder» (forliket er 13,35,
+  han har før brukt 10,8); «Norges største parti» gjelder målingene; «cirka 90 milliarder» inkluderer dokumentavgift
+  og toll som programmet vil fjerne «på sikt» (uten dem ca. 70); «krigsretorikk»; «kanskje mesteparten» om
+  bomstasjonene. Ikke bekreftet: at FrP bare nevnte offentlige utvalg til DN, og at Jacobsen tok «et par telefoner».
+  Skrivefeil er heller ikke rettet («immune», «lengre», «spør de»).
+- **Ny kloss `banner`** (`src/lib/klosser.ts`, `Klosser.tsx`, Pages CMS): smal svart stripe med rosa merkelapp,
+  tittel og pil. Felt: `merke` (tom gir «Kommentar»), `tittel` (tom gir tittelen på siden lenken peker på) og `lenke`.
+  Samme regel som tilknyttet sak i hovedsaken: skjules så lenge siden den peker på er utkast. Umami: `forside-banner`.
+- **Forsida:** `- type: banner` med `lenke: /kommentar-frp` står øverst i `content/forside.md`. Den vises IKKE nå.
+  Den kommer av seg selv når kommentaren får `utkast: false` (bryteren «Utkast» i Pages CMS). Gaute har ikke sagt
+  «publiser». Spør før noe publiseres.
+- Karusellen «FrP skuffer sine egne» (Figma `O76dyuoPJDdbqqSrMGyX24`) viser på siste slide til valgogpolitikk.no for
+  «liste over flere løfter» og kommentaren. Kommentaren har foreløpig ingen slik liste.

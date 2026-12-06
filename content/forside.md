@@ -1,6 +1,9 @@
 ---
 tittel: Forside
 seksjoner:
+- type: banner
+  merke: Kommentar
+  lenke: /kommentar-frp
 - type: hovedsak
   tavle: mdg
   overlinje: Norsk politikk med tall og kilder

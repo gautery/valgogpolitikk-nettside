@@ -1068,6 +1068,22 @@ components:
             description: Peker til /kilder.
             type: string
 
+      - name: banner
+        label: Banner (smal svart stripe øverst på forsiden)
+        fields:
+          - name: merke
+            label: Merkelapp
+            description: F.eks. Kommentar. Tom gir «Kommentar».
+            type: string
+          - name: tittel
+            label: Tittel
+            description: Tom gir tittelen som står øverst på siden lenken peker på.
+            type: string
+          - name: lenke
+            label: Lenke
+            description: F.eks. /kommentar-frp. Banneret vises ikke så lenge siden lenken peker på er utkast.
+            type: string
+
       - name: hovedsak
         label: Hovedsak (farget felt øverst på forsiden)
         fields:

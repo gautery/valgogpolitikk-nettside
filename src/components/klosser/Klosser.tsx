@@ -695,6 +695,35 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
       );
     }
 
+    case "banner": {
+      // Smal stripe øverst på forsiden som peker til én sak, f.eks. en ny kommentar.
+      // Som tilknyttet sak i hovedsaken: tittelen hentes fra siden hvis feltet står tomt,
+      // og stripa skjules etter lansering så lenge siden den peker på er utkast.
+      const lenke = kloss.lenke?.trim();
+      const side = tilknyttetSide(lenke);
+      const merke = kloss.merke?.trim() || "Kommentar";
+      const tittel = kloss.tittel?.trim() || side?.tittel;
+      const visUtkast = DEMO || ktx.visUtkast === true || ktx.utkastSide === true;
+      if (!lenke || !tittel || (side?.utkast && !visUtkast)) return null;
+      return (
+        <div className="bg-black px-6">
+          <Link
+            href={lenke}
+            className="group mx-auto flex max-w-[1100px] items-center gap-3 py-3.5 text-white focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-white"
+            data-umami-event="forside-banner"
+          >
+            <span className="shrink-0 rounded bg-rosa px-1.5 py-0.5 text-[12.5px] font-semibold text-black">{merke}</span>
+            <span className="min-w-0 text-[17px] font-extrabold leading-snug underline-offset-4 group-hover:underline">
+              {utenMerke(tittel, merke)}
+            </span>
+            <span aria-hidden="true" className="ml-auto shrink-0 text-[18px] leading-none">
+              →
+            </span>
+          </Link>
+        </div>
+      );
+    }
+
     case "hovedsak": {
       const kar = finnKarusell(kloss.karusell);
       // Tavla fra siden om budsjettavtalen: de seks første sakene som smakebit.
