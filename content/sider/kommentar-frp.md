@@ -19,10 +19,12 @@ seksjoner:
     farge: mork
     type: toppfelt
   - tekst: >-
-      **FrP om formuesskatten i valgkampen og ellers: «avvikle
-      formuesskatten».**  
+      **FrP om formuesskatten i valgkampen og ellers:** «avvikle
+      formuesskatten».  
 
-      **FrP i sitt eget alternative statsbudsjett:** de reduserer satsen med 0,2 prosentpoeng for folk med store formuer og 0,1 prosentpoeng for folk med mindre formuer.
+      **FrP i sitt eget alternative statsbudsjett:** de reduserer satsen med 0,2
+      prosentpoeng for folk med store formuer og 0,1 prosentpoeng for folk med
+      mindre formuer.
 
 
       **FrP på sosiale medier: «Bompenger er landeveisrøveri».**  
@@ -78,7 +80,8 @@ seksjoner:
 
       Til tross for at Norges største parti på målingene lover enorme tiltak
       uten inndekning, så er det sjelden vi lenger hører så mye snakk om dette.
-      I min kjappe opptelling kom jeg til cirka 90 milliarder i lovnader som ikke er finansiert i budsjettet, og som de ikke vil ha inndekning for. Til
+      I min kjappe opptelling kom jeg til cirka 90 milliarder i lovnader som
+      ikke er finansiert i budsjettet, og som de ikke vil ha inndekning for. Til
       sammenligning fikk Rødt, SV og Sp flyttet på litt over 10 milliarder i
       årets budsjettforhandlinger.
 
@@ -92,7 +95,9 @@ seksjoner:
     tekst: >-
       Lista viser løfter fra FrPs partiprogram for 2025–2029 som ikke er
       finansiert i partiets alternative statsbudsjett for 2027, og hva de koster
-      i året.
+      i året. FrP har i tillegg en del mer uspesifikke tiltak som ville ha
+      kostet penger om de skulle blitt gjennomført, men det er vanskelig å
+      tallfeste kostanden, og derfor er de ikke med.
 
 
       - **Resten av formuesskatten: ca. 25 mrd.** Programmet vil «avvikle
@@ -123,13 +128,23 @@ seksjoner:
       til 15 prosent, og det koster 1,2 mrd.
 
       - **Gratis ferjer: ca. 2 mrd.** Programmet sier at ferger på riks- og
-      fylkesveier «skal være kostnadsfri». 
+      fylkesveier «skal være kostnadsfri».
 
 
-      **Til sammen: rundt 90 milliarder kroner i året i løfter som ikke er finansiert i FrP sitt statsbudsjett.**
+      **Til sammen: rundt 90 milliarder kroner i året i løfter som ikke er
+      finansiert i FrP sitt statsbudsjett.**
 
 
-      Kilder: [FrPs partiprogram 2025–2029](https://www.frp.no/files/Program/2025/Program-2025-2029.pdf), [FrPs alternative statsbudsjett for 2027](https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf), [regjeringens forslag til statsbudsjett for 2027](https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175738/), [Finansdepartementets svar om FrPs kutt i formuesskatten](https://www.stortinget.no/globalassets/pdf/dokumentserien/2026-2027/dok15-202627-0819-vedlegg.pdf) og [SSB om eiendomsskatt](https://www.ssb.no/offentlig-sektor/kommunale-finanser/statistikk/eiendomsskatt).
+      Kilder: [FrPs partiprogram
+      2025–2029](https://www.frp.no/files/Program/2025/Program-2025-2029.pdf),
+      [FrPs alternative statsbudsjett for
+      2027](https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf),
+      [regjeringens forslag til statsbudsjett for
+      2027](https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175738/),
+      [Finansdepartementets svar om FrPs kutt i
+      formuesskatten](https://www.stortinget.no/globalassets/pdf/dokumentserien/2026-2027/dok15-202627-0819-vedlegg.pdf)
+      og [SSB om
+      eiendomsskatt](https://www.ssb.no/offentlig-sektor/kommunale-finanser/statistikk/eiendomsskatt).
     bakgrunn: hvit
     type: tekst
 ---
