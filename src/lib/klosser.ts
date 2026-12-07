@@ -30,7 +30,7 @@ export type Tekst = {
 /** Lovnader satt opp mot hva budsjettet gjør. Vises i kommentaroppsettet. */
 export type Motstilling = {
   type: "motstilling";
-  par?: { lovetEtikett?: string; lovet?: string; budsjettEtikett?: string; budsjett?: string }[];
+  par?: { navn?: string; lovetEtikett?: string; lovet?: string; budsjettEtikett?: string; budsjett?: string }[];
 };
 
 /** Liste over løfter med kostnad, sortert etter størrelse, med søyler. Vises i kommentaroppsettet. */

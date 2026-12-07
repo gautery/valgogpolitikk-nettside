@@ -51,45 +51,33 @@ export function passerSomKommentar(s: Side) {
   );
 }
 
-/** Lovnad og budsjett satt opp mot hverandre: lovnaden i hvitt, budsjettet i svart under. */
+/** Lovnad og budsjett satt opp mot hverandre, i ett lyst panel. Sakene står side om side på stor skjerm. */
 function MotstillingVisning({ par }: { par: NonNullable<Motstilling["par"]> }) {
   return (
-    <div className="mb-10 max-w-[660px] space-y-5">
-      {par.map((p, i) => (
-        <div
-          key={i}
-          className="overflow-hidden rounded-[6px] border border-black"
-        >
-          <div className="px-5 py-4">
-            {p.lovetEtikett && (
-              <p className="text-[14px] font-semibold text-text-secondary">
-                {p.lovetEtikett}
-              </p>
-            )}
-            <p className="mt-1 font-display text-[26px] leading-[1.15] text-black">
-              {p.lovet}
-            </p>
+    <div className="mb-10 max-w-[900px] rounded-[6px] bg-surface p-5 md:p-7">
+      <div className={`grid gap-8 ${par.length > 1 ? "md:grid-cols-2 md:gap-10" : ""}`}>
+        {par.map((p, i) => (
+          <div key={i}>
+            {p.navn && <h2 className="mb-4 font-display text-[24px] leading-[1.1] text-black">{p.navn}</h2>}
+            <p className="text-[14px] font-semibold text-black">Lovet</p>
+            <p className="mt-1 text-[19px] font-medium leading-[1.4] text-black">{p.lovet}</p>
+            {p.lovetEtikett && <p className="mt-1 text-[14px] leading-[1.4] text-text-muted">{p.lovetEtikett}</p>}
+            <div className="my-4 border-t border-border-light" />
+            <p className="text-[14px] font-semibold text-black">Budsjettet</p>
+            <p className="mt-1 text-[19px] leading-[1.4] text-black">{p.budsjett}</p>
+            {p.budsjettEtikett && <p className="mt-1 text-[14px] leading-[1.4] text-text-muted">{p.budsjettEtikett}</p>}
           </div>
-          <div className="bg-black px-5 py-4 text-white">
-            {p.budsjettEtikett && (
-              <p className="text-[14px] font-semibold text-rosa">
-                {p.budsjettEtikett}
-              </p>
-            )}
-            <p className="mt-1 text-[19px] leading-[1.45]">{p.budsjett}</p>
-          </div>
-        </div>
-      ))}
+        ))}
+      </div>
     </div>
   );
 }
 
-/** Løftene sortert etter kostnad, med en søyle som viser størrelsen. På mobil står hver rad som et kort. */
+/** Løftene sortert etter kostnad. På mobil står hver rad som et kort. */
 function LoftetabellVisning({ t }: { t: Loftetabell }) {
   const rader = [...(t.rader ?? [])].sort(
     (a, b) => (b.mrd ?? 0) - (a.mrd ?? 0),
   );
-  const storst = Math.max(1, ...rader.map((r) => r.mrd ?? 0));
   return (
     <section id="lofter" className="scroll-mt-24">
       {t.overskrift && (
@@ -120,17 +108,6 @@ function LoftetabellVisning({ t }: { t: Loftetabell }) {
                 <p className="mt-1 text-[19px] font-semibold text-black">
                   {r.belop}
                 </p>
-                <div
-                  aria-hidden="true"
-                  className="mt-2 h-2 rounded-full bg-surface-light"
-                >
-                  <div
-                    className="h-2 rounded-full bg-black"
-                    style={{
-                      width: `${Math.max(3, ((r.mrd ?? 0) / storst) * 100)}%`,
-                    }}
-                  />
-                </div>
               </div>
               <div>
                 <p className="text-[13px] font-semibold text-text-secondary md:hidden">

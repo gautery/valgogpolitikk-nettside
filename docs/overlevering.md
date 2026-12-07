@@ -1435,3 +1435,11 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   brødteksten lenker til lista (`#lofter`).
 - Ikke gjort: tallboks øverst. `mrd`-feltet (tall) styrer sortering og søylelengde; «Kostnad slik den vises» er det som
   står i teksten.
+
+## 7. desember 2026, ca. kl. 21.45: ryddigere motstilling og uten søyler i løftelista
+
+- `motstilling` er nå ett lyst panel (`bg-surface`) i stedet for svarte bokser. Hver sak har et kort navn (`navn`, nytt felt:
+  «Formuesskatten», «Bompengene»), en «Lovet»-linje og en «Budsjettet»-linje med fast tekststørrelse. De lange etikettene
+  (`lovetEtikett`, `budsjettEtikett`) er flyttet til liten grå kildelinje under hver. Sakene står side om side fra `md`.
+  «Lovet» og «Budsjettet» er faste ord i koden, ikke felt.
+- Søylene i `loftetabell` er fjernet. `mrd` brukes bare til sortering.

@@ -19,12 +19,14 @@ seksjoner:
     farge: mork
     type: toppfelt
   - par:
-      - lovetEtikett: FrP om formuesskatten i valgkampen og ellers
+      - navn: Formuesskatten
+        lovetEtikett: FrP om formuesskatten i valgkampen og ellers
         lovet: «avvikle formuesskatten».
         budsjettEtikett: FrP i sitt eget alternative statsbudsjett
         budsjett: de reduserer satsen med 0,2 prosentpoeng for folk med store formuer og 0,1
           prosentpoeng for folk med mindre formuer.
-      - lovetEtikett: FrP på sosiale medier
+      - navn: Bompengene
+        lovetEtikett: FrP på sosiale medier
         lovet: «Bompenger er landeveisrøveri».
         budsjettEtikett: FrP i sitt eget alternative statsbudsjett
         budsjett: de beholder mesteparten av bompengene, totalt 18,1 av 19,8 milliarder

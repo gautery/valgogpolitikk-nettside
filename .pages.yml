@@ -873,7 +873,7 @@ components:
 
       - name: motstilling
         label: Lovnad mot budsjett (kun på kommentarsider)
-        description: Hvert par viser hva partiet sier, og hva budsjettet deres gjør. Lovnaden vises i hvitt og budsjettet i svart under.
+        description: Hver sak viser hva partiet har lovet og hva budsjettet deres gjør, i ett lyst felt. Flere saker står side om side på stor skjerm.
         fields:
           - name: par
             label: Par
@@ -881,17 +881,21 @@ components:
             list:
               collapsible:
                 collapsed: true
-                summary: "{lovetEtikett}"
+                summary: "{navn}"
             fields:
+              - name: navn
+                label: Kort navn på saken
+                description: F.eks. «Formuesskatten». Vises som overskrift over lovnaden og budsjettet.
+                type: string
               - name: lovetEtikett
-                label: Hvem sier det og hvor
+                label: Kilde for lovnaden (liten tekst)
                 description: F.eks. «FrP på sosiale medier».
                 type: string
               - name: lovet
                 label: Lovnaden
                 type: text
               - name: budsjettEtikett
-                label: Hvem og hvor budsjettet står
+                label: Kilde for budsjettet (liten tekst)
                 description: F.eks. «FrP i sitt eget alternative statsbudsjett».
                 type: string
               - name: budsjett
@@ -900,7 +904,7 @@ components:
 
       - name: loftetabell
         label: Løfteliste med kostnader (kun på kommentarsider)
-        description: 'Radene sorteres automatisk etter kostnad, størst øverst. Søylene viser størrelsen. Lenker du til siden med #lofter, hopper den ned hit.'
+        description: 'Radene sorteres automatisk etter kostnad, størst øverst. Lenker du til siden med #lofter, hopper den ned hit.'
         fields:
           - name: overskrift
             label: Overskrift
@@ -924,7 +928,7 @@ components:
                 description: F.eks. «ca. 25 mrd.».
                 type: string
               - name: mrd
-                label: Kostnad i milliarder (tall, brukes til sortering og søyle)
+                label: Kostnad i milliarder (tall, brukes til sortering)
                 type: number
               - name: programmet
                 label: Hva programmet sier
