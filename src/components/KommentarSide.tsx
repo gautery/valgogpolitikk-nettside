@@ -191,6 +191,16 @@ export default function KommentarSide({
               {topp.ingress}
             </p>
           )}
+          {topp.hoppTekst && topp.hoppLenke && (
+            <Link
+              href={topp.hoppLenke}
+              className={`mt-6 flex max-w-[660px] items-start gap-3 rounded-[6px] border border-black px-4 py-3 text-[17px] font-semibold leading-[1.35] text-black hover:bg-surface ${FOKUS}`}
+              data-umami-event="kommentar-hopp"
+            >
+              <span aria-hidden="true" className="mt-px shrink-0">↓</span>
+              <span>{topp.hoppTekst}</span>
+            </Link>
+          )}
           {del && (
             <Del
               tittel={del.tittel}

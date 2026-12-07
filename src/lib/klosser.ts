@@ -12,6 +12,9 @@ export type Toppfelt = {
   bokrygger?: boolean;
   farge?: "mork" | "rosa";
   konfetti?: boolean;
+  /** Lenke rett under ingressen på kommentarsider, f.eks. til et avsnitt lenger ned på siden (#lofter). */
+  hoppTekst?: string;
+  hoppLenke?: string;
 };
 
 export type Tekst = {

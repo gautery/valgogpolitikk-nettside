@@ -836,6 +836,14 @@ components:
           - name: konfetti
             label: Konfetti når siden åpnes
             type: boolean
+          - name: hoppTekst
+            label: Lenketekst under ingressen (kun på kommentarsider)
+            description: F.eks. «Trykk her for å gå til …». Tom lar lenken utgå.
+            type: string
+          - name: hoppLenke
+            label: Hvor lenken går (kun på kommentarsider)
+            description: '#lofter hopper ned til løftelista på samme side. Eller en adresse som /kilder.'
+            type: string
           - name: farge
             label: Bakgrunn
             description: «rosa» er samme farge som profilbildet på Instagram. Passer best øverst på forsiden.

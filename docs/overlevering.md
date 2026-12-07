@@ -1443,3 +1443,10 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   (`lovetEtikett`, `budsjettEtikett`) er flyttet til liten grå kildelinje under hver. Sakene står side om side fra `md`.
   «Lovet» og «Budsjettet» er faste ord i koden, ikke felt.
 - Søylene i `loftetabell` er fjernet. `mrd` brukes bare til sortering.
+
+## 7. desember 2026, ca. kl. 21.55: lenke under ingressen på kommentaren om FrP
+
+- Nye valgfrie felt på `toppfelt` (bare brukt av kommentaroppsettet): `hoppTekst` og `hoppLenke`. Vises som en omrammet lenke
+  med pil ned mellom ingressen og «Del»-knappen (`KommentarSide.tsx`). På `/kommentar-frp`: tekst «Trykk her for å gå til FrPs
+  løfter på 90 milliarder, som de ikke prioriterer i sitt eget budsjett.» (Gautes ord), `hoppLenke: '#lofter'`.
+- Samme dag, tidligere: Vercel-utrullingen av forrige endring feilet én gang, og en tom commit utløste ny bygging som gikk bra.

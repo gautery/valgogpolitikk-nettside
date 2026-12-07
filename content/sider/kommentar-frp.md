@@ -16,6 +16,8 @@ seksjoner:
       unna i media.
     bokrygger: false
     konfetti: false
+    hoppTekst: Trykk her for å gå til FrPs løfter på 90 milliarder, som de ikke prioriterer i sitt eget budsjett.
+    hoppLenke: '#lofter'
     farge: mork
     type: toppfelt
   - par:
