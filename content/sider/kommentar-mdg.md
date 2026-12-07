@@ -1,12 +1,12 @@
 ---
-tittel: Avgiftspartiet MDG?
+tittel: 'Avgifter som klimapolitikk: her er de rødgrønne uenige'
 beskrivelse: Kommentar om MDGs alternative statsbudsjett for 2027.
 utkast: false
 oppdatert: 2026-12-04
 mal: kommentar
 seksjoner:
   - overlinje: Kommentar, 04. desember 2026
-    tittel: "Kommentar: Avgiftspartiet MDG?"
+    tittel: "Kommentar: Avgifter som klimapolitikk: her er de rødgrønne uenige"
     ingress: >-
       Det kan se ut som at det er avgifter, og særlig synet på i hvilken grad
       avgifter på privat forbruk skal brukes for å få folk til å endre adferd,

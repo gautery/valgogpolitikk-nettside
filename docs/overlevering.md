@@ -1415,3 +1415,10 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
 - `utkast: false` i `content/sider/kommentar-mdg-enighet.md` (Gaute sa ja). Lenke til Hilde Øvrebekks kommentar i
   Stavanger Aftenblad lagt rundt «Hilde Øvrebekk i Stavanger Aftenblad». Bannerne på forsida (denne og FrP) vises nå.
 - Teksten er ellers Gautes egen. Setningen om SVs seiere er fjernet av ham etter faktasjekken.
+
+## 7. desember 2026, ca. kl. 15.40: ny tittel på kommentaren om MDGs alternative budsjett
+
+- Gaute syntes «Avgiftspartiet MDG?» ga et skjevt inntrykk og valgte forslag 2: «Avgifter som klimapolitikk: her er de
+  rødgrønne uenige». Endret `tittel` og toppfeltets `tittel` i `content/sider/kommentar-mdg.md`. Adressen
+  `/kommentar-mdg` er beholdt. Forsida og MDG-sida henter tittelen derfra. Teksten er ikke endret.
+- Eldre dagboknotater over bruker fortsatt den gamle tittelen, og er ikke endret.
