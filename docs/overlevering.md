@@ -1380,3 +1380,13 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
 - Gaute er spurt om «Iskanten» (delvis) og «CO2-pris på sokkelen» (liten grad) skal ha samme merke. De er også
   satt på skjønn. Ikke endret.
 - Nytt valg i en nedtrekksliste: Gaute må laste Pages CMS på nytt før han lagrer MDG-fila.
+
+## 7. desember 2026, ca. kl. 14.45: ny kommentar «Fornuftige grep for klima i ny budsjettavtale» (utkast)
+
+- Ny side `content/sider/kommentar-mdg-enighet.md` (`/kommentar-mdg-enighet`) med Gautes tekst, `utkast: true`.
+  Utkastet vises ikke i nettstedskartet og er merket som utkast. Sett `utkast: false` når den skal ut.
+- Teksten er hans egen og er ikke endret, bortsett fra én tydelig skrivefeil: «CO»-avgiften» er rettet til
+  «CO2-avgiften».
+- Ikke rettet, spurt om: «og at ??grønn bok» (uferdig setning), «holdes på å trappe ned» (trolig «holder på å»)
+  og «som i tur kan gi» (trolig «som igjen» eller «i sin tur»).
+- Ikke lagt til: knapp til MDG-sida, lenke fra forsida eller fra MDG-sida.
