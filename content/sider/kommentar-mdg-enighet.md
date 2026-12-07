@@ -54,7 +54,7 @@ seksjoner:
       At Norge subsidierer kjøp av dem kan også bidra til penger til bedriftene
       som utvikler dem, som i tur kan gi mer mulighet for dem til å investere i
       teknologi. Dette var jo tanken bak den enormt kostbare subsidieringen av
-      elbiler som nå holdes på å trappe ned, fordi den i stor grad har lyktes
+      elbiler som nå holder på å trappes ned, fordi den i stor grad har lyktes
       med teknologiutviklingen.
 
 
@@ -67,9 +67,10 @@ seksjoner:
 
       Det er ikke det samme som om det hadde stått at det ikke ville være lov
       til å lete eller utvinne petroleum der. Da er det viktig å se hvor det per
-      i dag er lov med slik aktivitet, og det er i store deler av området.
-      Derfor ser ikke dette ut som den store oljeseieren, som det kanskje kunne
-      virke til å være med første øyekast.
+      i dag er lov med slik aktivitet, og det er i store deler av området. I
+      tillegg er dette en avtale som løper ut med Støre-regjeringen. Derfor ser
+      ikke dette ut som den store oljeseieren, som det kanskje kunne virke til å
+      være med første øyekast.
 
 
       Det ligger nok an til en fremtidig kamp i revidert budsjett, da
