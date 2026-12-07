@@ -8,9 +8,9 @@ seksjoner:
   - overlinje: Kommentar, 07. desember 2026
     tittel: "Kommentar: Fornuftige grep for klima i ny budsjettavtale"
     ingress: >-
-      Endelig ble det en budsjettenighet mellom MDG og de andre partiene. Grepene
-      som ble tatt for å sikre enighet med MDG ser ut til å være gode, med effekt
-      hovedsakelig på lang sikt.
+      Endelig ble det en budsjettenighet mellom MDG og de andre partiene.
+      Grepene som ble tatt for å sikre enighet med MDG er i hovedsak gode, men
+      flyttingen av iskanten ser ikke ut til å være en stor klimaseier for MDG.
     bokrygger: false
     konfetti: false
     farge: mork
@@ -24,7 +24,7 @@ seksjoner:
       Et av de tiltakene som koster lite, men som kan gi stort utbytte, både for
       det planetære klimaet og for forhandlingsklimaet de neste fem
       forhandlingsrundene er at det skal opprettes et teknisk beregningsutvalg
-      for klimautslipp og at ??grønn bok.
+      for klimautslipp og at beregningene for grønn bok får bedre modeller.
 
 
       Dette vil bidra til at forhandlingspartnerne får et kunnskapsgrunnlag som
@@ -54,35 +54,34 @@ seksjoner:
       At Norge subsidierer kjøp av dem kan også bidra til penger til bedriftene
       som utvikler dem, som i tur kan gi mer mulighet for dem til å investere i
       teknologi. Dette var jo tanken bak den enormt kostbare subsidieringen av
-      elbiler som nå holdes på å trappe ned, fordi den i stor grad har lyktes med
-      teknologiutviklingen.
+      elbiler som nå holdes på å trappe ned, fordi den i stor grad har lyktes
+      med teknologiutviklingen.
 
 
-      Så er det flyttingen av iskanten. Det er et vanskelig tema å vurdere,
-      fordi størrelsen på klimaseieren avhenger av hvordan en vurderer blant
-      annet bransjeinteresse for utvikling av disse feltene.
+      Så er det flyttingen av iskanten. Her er det mange elementer å vurdere,
+      men det kanskje mest tungtveiende argumentet foreløpig kommer fra Hilde
+      Øvrebekk i Stavanger Aftenblad, som påpeker at avtalen sier at regjeringen
+      ikke skal *utvide* området hvor det letes eller utvinnes petroleum (de
+      såkalte TFO-områdene).
 
 
-      Det som kan sies sikkert er at det er snakk om et stort område, med særlig
-      sårbar natur. Det er også en seier som enkelt kan reverseres av fremtidige
-      regjeringer. Derfor er ikke kampen om dette området vunnet for alltid.
+      Det er ikke det samme som om det hadde stått at det ikke ville være lov
+      til å lete eller utvinne petroleum der. Da er det viktig å se hvor det per
+      i dag er lov med slik aktivitet, og det er i store deler av området.
+      Derfor ser ikke dette ut som den store oljeseieren, som det kanskje kunne
+      virke til å være med første øyekast.
 
 
-      Her er nok MDG avhengig av at dette er en klimaseier som Ap tar eierskap
-      til, og argumenterer for på egenhånd. Det så vi allerede tegn til i dag da
-      Jonas Gahr Støre ble intervjuet, der han forsvarte grepet og blant annet
-      pekte på at området var særlig sårbart.
-
-
-      Det ligger nok an til en fremtidig kamp i revidert budsjett, da Regjeringen
-      skal legge frem et mål for opptrapping av CO2-avgiften på sokkelen frem til
-      2035. Marie Sneve Martinussen sa at hun hadde noen forslag til hvordan
-      fremtidige forhandlinger kunne gjennomføres på en bedre måte, forhåpentligvis
-      er de på plass innen da!
+      Det ligger nok an til en fremtidig kamp i revidert budsjett, da
+      Regjeringen skal legge frem et mål for opptrapping av CO2-avgiften på
+      sokkelen frem til 2035. Marie Sneve Martinussen sa at hun hadde noen
+      forslag til hvordan fremtidige forhandlinger kunne gjennomføres på en
+      bedre måte, forhåpentligvis er de på plass innen da.
 
 
       Oppsummert syns jeg altså at dette er forsiktige, men fornuftige grep, som
-      det er vanskelig å se at tråkker over grensene til noen av partiene.
+      det er vanskelig å se at tråkker over grensene til noen av de partiene som
+      opprinnelig ble enig om et budsjett.
     bakgrunn: hvit
     type: tekst
 ---
