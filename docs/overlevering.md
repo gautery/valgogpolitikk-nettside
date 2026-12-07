@@ -1485,3 +1485,9 @@ Gaute ba om at sida «Avtalen» skulle få med de samme sakene som MDG-sida og i
 
 - Klimainvesteringsfondet: MDG satt til «fikk det» (2 000 mot 2 000, samme regnemåte som Sp). `kilder_mdg.py` ANDEL rettet.
 - CO2-pris på sokkelen: MDG beholder «fikk lite» som vurdering, med forklaring på sida (200 mot 5 550 er under 5 prosent).
+
+## 7. desember 2026, ca. kl. 22.55: merke for «fikk mer enn de ba om»
+
+- Nytt valgfritt felt `mer` (boolean) på `krav` i `budsjettavtalen.yml`, bare sammen med `fikk det` (`lag.py` gir feil ellers). Merket er en full sirkel med ring rundt (`Merke` i `avtale-felles.tsx`), egen linje i tegnforklaringen, og «Fikk mer enn de ba om» i kortet. Regel: avtalen gir minst 10 prosent mer enn partiet krevde til samme formål.
+- Satt på 11 celler: Månedskort (Rødt, SV), Sykehusene (SV, Rødt), CO2-avgift for fiskeflåten (Sp), Posten (SV), Bredbånd og nærbutikker (SV, Rødt), Rettshjelp (Sp), Klimainvesteringsfondet (Sp), Investeringer i landbruket (Sp). Andre «fikk det»-celler er gått gjennom for hånd og er like eller under kravet.
+- Nytt checkbox-felt i `.pages.yml`.

@@ -48,7 +48,7 @@ function Kort({ s }: { s: AvtaleSak }) {
               <strong className="font-semibold text-black">{k.parti} ville:</strong> {k.krav}
             </p>
             <span className={`inline-block shrink-0 rounded-[3px] border px-2 py-0.5 text-[12.5px] font-semibold leading-tight ${(UTFALL[k.utfall] ?? UTFALL["fikk ikke"]).klasse}`}>
-              {(UTFALL[k.utfall] ?? UTFALL["fikk ikke"]).tekst}
+              {k.mer ? "Fikk mer enn de ba om" : (UTFALL[k.utfall] ?? UTFALL["fikk ikke"]).tekst}
             </span>
           </li>
         ))}

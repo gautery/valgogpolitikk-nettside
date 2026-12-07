@@ -2,7 +2,8 @@
 // Brukes av siden (Avtale.tsx) og av hovedsaken på forsiden (Klosser.tsx).
 
 export type Utfall = "fikk det" | "fikk noe" | "fikk lite" | "fikk ikke" | "ville ikke prioritere" | "nytt tiltak";
-export type Krav = { parti: string; krav: string; utfall: Utfall };
+/** mer: avtalen gir minst 10 prosent mer enn partiet krevde til samme formål (bare sammen med «fikk det»). */
+export type Krav = { parti: string; krav: string; utfall: Utfall; mer?: boolean };
 export type AvtaleSak = {
   tittel: string;
   /** Valgfri forklaring uten fagord. Vises øverst i kortet, rett under linja om hvem som fikk hva. */
@@ -40,7 +41,7 @@ export function vinner(s: AvtaleSak): { ap: boolean; tekst: string } {
 
 // Merket i tavla: fylt sirkel = fikk det, halv = fikk noe, kvart = fikk lite, tom = fikk ikke,
 // firkant med kryss = avtalen bruker penger på noe partiet ville kutte i eller bruke på noe annet, strek = ingen krav med. Grensene står i docs/kildetabell-budsjettavtalen.md.
-export function Merke({ u }: { u?: Utfall }) {
+export function Merke({ u, mer }: { u?: Utfall; mer?: boolean }) {
   if (!u) return <span aria-hidden="true" className="block h-px w-2.5 bg-text-muted" />;
   if (u === "nytt tiltak") {
     return (
@@ -55,6 +56,14 @@ export function Merke({ u }: { u?: Utfall }) {
       <svg aria-hidden="true" viewBox="0 0 18 18" className="h-[18px] w-[18px]">
         <rect x="2" y="2" width="14" height="14" rx="2" fill="#fff" stroke="#000" strokeWidth="1.5" />
         <path d="M6 6l6 6M12 6l-6 6" stroke="#000" strokeWidth="1.75" strokeLinecap="round" />
+      </svg>
+    );
+  }
+  if (u === "fikk det" && mer) {
+    return (
+      <svg aria-hidden="true" viewBox="0 0 18 18" className="h-[18px] w-[18px]">
+        <circle cx="9" cy="9" r="8" fill="none" stroke="#000" strokeWidth="1.2" />
+        <circle cx="9" cy="9" r="5.2" fill="#000" />
       </svg>
     );
   }
@@ -77,6 +86,7 @@ export function Merke({ u }: { u?: Utfall }) {
 // Innholdet i én rad: saken og ett merke per parti. Raden selv (knapp eller vanlig linje) lager den som bruker den.
 export function RadInnhold({ s }: { s: AvtaleSak }) {
   const utfall = (parti: string) => s.krav.find((k) => k.parti === parti)?.utfall;
+  const mer = (parti: string) => !!s.krav.find((k) => k.parti === parti)?.mer;
   return (
     <>
       <span className="pr-3 text-[15px] font-semibold leading-snug text-black">
@@ -85,9 +95,10 @@ export function RadInnhold({ s }: { s: AvtaleSak }) {
       </span>
       {REKKEFOLGE.map((p) => (
         <span key={p} className="flex justify-center">
-          <Merke u={utfall(p)} />
+          <Merke u={utfall(p)} mer={mer(p)} />
           <span className="sr-only">
-            {p}: {utfall(p) ?? "ingen krav med"}.
+            {p}: {utfall(p) ?? "ingen krav med"}
+            {mer(p) ? ", og mer enn kravet" : ""}.
           </span>
         </span>
       ))}
@@ -100,6 +111,9 @@ export function Tegnforklaring({ className = "" }: { className?: string }) {
     <ul className={`flex flex-wrap gap-x-5 gap-y-2 text-[13.5px] ${className}`}>
       <li className="flex items-center gap-1.5">
         <Merke u="fikk det" /> Fikk det
+      </li>
+      <li className="flex items-center gap-1.5">
+        <Merke u="fikk det" mer /> Fikk mer enn de ba om
       </li>
       <li className="flex items-center gap-1.5">
         <Merke u="fikk noe" /> Fikk noe

@@ -336,6 +336,10 @@ content:
                     type: select
                     options:
                       values: [fikk det, fikk noe, fikk lite, fikk ikke, ville ikke prioritere, nytt tiltak]
+                  - name: mer
+                    label: Fikk mer enn de ba om
+                    description: Bare sammen med «fikk det». Kryss av når avtalen gir minst 10 prosent mer enn partiet krevde til samme formål. Merket blir en full sirkel med ring rundt.
+                    type: boolean
       - name: metode
         label: «Slik har vi gjort det»
         type: object

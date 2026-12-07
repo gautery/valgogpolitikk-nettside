@@ -100,6 +100,8 @@ for i, s in enumerate(saker, 1):
     for p in PARTIER:
         if p in krav:
             c = krav[p]; teller[c["utfall"]] += 1
+            if c.get("mer") and c["utfall"] != "fikk det":
+                feil.append(f"{s['tittel']} / {p}: «mer enn kravet» bare sammen med «fikk det»")
             ut += [f"- **{p}: {c['utfall']}.** På sida: «{c['krav']}» Kilde: {k[p]}{andel(s['tittel'], p, c['utfall'])}"]
         else:
             ut += [f"- **{p}: ingen krav.** {k.get(p + '_ingen', 'Ingen linje funnet i budsjettet.')}"]

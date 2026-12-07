@@ -94,9 +94,11 @@ saker:
     - parti: Rødt
       krav: Fryse prisen på månedskort (1 mrd. kroner).
       utfall: fikk det
+      mer: true
     - parti: SV
       krav: Stoppe prisøkningen på 160 kroner (620 mill. kroner).
       utfall: fikk det
+      mer: true
     - parti: MDG
       krav: Nasjonalt månedskort til 499 kroner for voksne og 249 kroner for barn, unge, studenter og
         honnør fra 1. april (koster 3,4 mrd. kroner).
@@ -173,9 +175,11 @@ saker:
     - parti: SV
       krav: 1,5 mrd. kroner til sykehusøkonomi og grunnbemanning.
       utfall: fikk det
+      mer: true
     - parti: Rødt
       krav: 1,26 mrd. kroner til bemanning og lavere rentekostnader.
       utfall: fikk det
+      mer: true
   - tittel: Bolig
     tema: Velferd
     avtalen: Husbanken får låne ut 5 mrd. kroner mer, som partiene anslår kan gi 1 100 boliger. Tilskuddet
@@ -279,6 +283,7 @@ saker:
     - parti: Sp
       krav: Fjerne avgiften for fiske og fangst (595 mill. kroner).
       utfall: fikk det
+      mer: true
     - parti: SV
       krav: Kutte CO2-kompensasjonen til trålere (332 mill. kroner).
       utfall: ville ikke prioritere
@@ -398,6 +403,7 @@ saker:
     - parti: SV
       krav: Levering på døra og lørdagsavis (250 mill. kroner).
       utfall: fikk det
+      mer: true
     - parti: Rødt
       krav: Reversere kuttet i Posten, prøveprosjekt med levering på døra og lørdagsavis (566 mill. kroner).
       utfall: fikk noe
@@ -447,9 +453,11 @@ saker:
     - parti: SV
       krav: Reversere kuttet i Merkur (39 mill. kroner).
       utfall: fikk det
+      mer: true
     - parti: Rødt
       krav: Reversere kuttet i Merkur (39 mill. kroner).
       utfall: fikk det
+      mer: true
   - tittel: Politi
     tema: Andre saker
     avtalen: 50 mill. kroner til flere ansatte i politidistriktene.
@@ -580,6 +588,7 @@ saker:
     - parti: Sp
       krav: 20 mill. kroner mer til rettshjelptiltak.
       utfall: fikk det
+      mer: true
     - parti: SV
       krav: Beholde rettferdsvederlaget (20 mill. kroner), 40 mill. kroner til rettshjelptiltak og høyere
         inntektsgrense for fri rettshjelp (100 mill. kroner).
@@ -636,6 +645,7 @@ saker:
     - parti: Sp
       krav: 1,6 mrd. kroner mer til Klimainvesteringsfondet enn regjeringen foreslo.
       utfall: fikk det
+      mer: true
     - parti: MDG
       krav: 2 mrd. kroner i risikokapital til Klimainvesteringsfondet i Norfund, som investerer i fornybar
         energi i utviklingsland. Det utløser 18 mrd. kroner til i kapital, altså 20 mrd. kroner i alt.
@@ -715,6 +725,7 @@ saker:
     - parti: Sp
       krav: 200 mill. kroner til investeringer i fjøs.
       utfall: fikk det
+      mer: true
   - tittel: Skolemat
     tema: Velferd
     avtalen: Ikke med.
