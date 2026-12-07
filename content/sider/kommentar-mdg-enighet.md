@@ -21,8 +21,8 @@ seksjoner:
       hvorvidt tiltakene faktisk monner.
 
 
-      Et av de tiltakene som koster lite, men som kan gi stort utbytte, både for
-      det planetære klimaet og for forhandlingsklimaet de neste fem
+      Et av de tiltakene som koster lite, men som kan gi godt utbytte på sikt,
+      både for det planetære klimaet og for forhandlingsklimaet de neste fem
       forhandlingsrundene er at det skal opprettes et teknisk beregningsutvalg
       for klimautslipp og at beregningene for grønn bok får bedre modeller.
 
@@ -73,7 +73,7 @@ seksjoner:
 
       Det er likevel en mulig seier, men det avhenger blant annet om det faktisk
       ville vært noen interesse for de områdene der MDG har fått gjennomslag for
-      at det ikke skal letes ett olje. Det er vanskelig å få oversikt over, så
+      at det ikke skal letes etter olje. Det er vanskelig å få oversikt over, så
       det er fortsatt noe uklart.
 
 
