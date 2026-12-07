@@ -1361,3 +1361,11 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
 - Gaute ba om at det også står på forsida at sida er oppdatert etter budsjettenigheten. Linja over tittelen i det
   grønne feltet (`overlinje` i den første `hovedsak`-klossen i `content/forside.md`) er endret fra «Norsk politikk
   med tall og kilder» til «Oppdatert etter ny budsjettenighet 7. desember». Bytt tilbake når saken ikke er ny lenger.
+
+## 7. desember 2026, ca. kl. 14.00: «Utslippene skal regnes på» som egen sak på MDG-sida
+
+- Gaute ba om at det som handler om å regne nøyere på utslippene, står i en egen sak og tas ut av andre saker der
+  det ikke er nødvendig. Saken «Utslippskutt i 2027» er gjort om til «Utslippene skal regnes på» (ekspertutvalget,
+  teknisk beregningsutvalg, Grønn bok og Bionova-modellen). Setningen «CO2-avgiften øker ikke, og dieselkuttet
+  står» er tatt ut derfra, fordi det står i «Bensin og diesel» og i «Det viktigste». Ingen andre saker nevnte
+  beregningene. Fortsatt 47 saker.

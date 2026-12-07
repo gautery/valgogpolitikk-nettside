@@ -23,9 +23,9 @@ K = {
 "Klimainvesteringsfondet": dict(
   mdg="Kap. 165 post 71 «Klimainvesteringsfondet 2 000 000». «2 milliarder i risikokapital utløser ytterligere 18 milliarder».",
   avtale="Avtalen 7.12.2026, side 4, under Omprioritering av bistandsmidler i nysalderingsprop og forlik: 2000 millioner i økt investering Klimainvesteringsfondet, herunder 500 millioner over strek. Samme side: Nysaldering Klimainvesteringsfondet, 250."),
-"Utslippskutt i 2027": dict(
-  mdg="Fra forhandlingene, ikke fra MDGs alternative budsjett. NRK (saken om at Ap mangler flertall, rundt 1.12.2026): MDG krever konkrete tiltak som sikrer utslippskutt i Norge i 2027. NRK 7.12.2026: partiet leverte sju endringsforslag, blant annet økt CO2-avgift.",
-  avtale="Avtalen 7.12.2026, verbal 3 (teknisk beregningsutvalg for klimagassutslipp) og verbal 4 (hurtigarbeidende ekspertutvalg som skal vurdere utslippstallene som følger av statsbudsjettet for 2027, regjeringen tilbake senest i RNB 2027). Verbal 2 og 6 gjelder beregningsverktøy i Grønn bok og en modell for Bionova. Ingen endring i CO2-avgiften eller veibruksavgiften i tabellen for 2027."),
+"Utslippene skal regnes på": dict(
+  mdg="Fra forhandlingene, ikke fra MDGs alternative budsjett. Dagsavisen (rundt 29.11.2026): MDGs påstand er at budsjettavtalen vil føre til økte utslipp neste år. NRK (saken om at Ap mangler flertall, rundt 1.12.2026): MDG krever konkrete tiltak som sikrer utslippskutt i Norge i 2027.",
+  avtale="Avtalen 7.12.2026, verbal 3 (teknisk beregningsutvalg for klimagassutslipp) og verbal 4 (hurtigarbeidende ekspertutvalg som skal vurdere utslippstallene som følger av statsbudsjettet for 2027, regjeringen tilbake senest i RNB 2027). Verbal 2: videreutvikle beregningsverktøyene i Grønn bok, herunder effekter av lavere kollektivpriser. Verbal 6: modell som beregner utslippskutt fra Bionova."),
 "CO2-pris på sokkelen": dict(
   mdg="«Økt CO2-avgift på sokkelen 5 550 000».",
   avtale="Avtalen 7.12.2026, verbal 5: mål for opptrapping av CO2-pris på sokkelen frem til 2035 legges frem i RNB 2027. F: FIN 5508 70 «Øke CO2-avgiften på sokkelen med 124 kroner i 2027 utover prisstigning til 1 251 kroner», *200, uendret i avtalen 7.12."),
@@ -210,7 +210,7 @@ ANDEL = {
 "Enova: industri og tungtransport": (4100, 2750, "1 100 + 3 000 etter 7.12.2026, mot 2 000 + 750. Før MDG ble med: 1 850, som ga 67 prosent."),
 "Iskanten": (None, None, "MDG krevde forbud mot all olje- og gassvirksomhet der det er is minst 0,5 prosent av dagene i april. Avtalen stanser utvidelse av TFO-området og nummerert konsesjonsrunde der i denne stortingsperioden, og flytter iskantsonen til 0,5 prosent ved neste revisjon. Ikke noe forbud mot all virksomhet."),
 "Klimainvesteringsfondet": (2000, 20000, "2 av 20 mrd. kroner i samlet investering. Over budsjettet: 500 av 2 000 mill. kroner, som er 25 prosent og også gir liten grad."),
-"Utslippskutt i 2027": (None, None, "MDG krevde tiltak som kutter utslipp i 2027. Avtalen gir utvalg og beregninger, ingen nye avgifter. Enova-pengene står som egen sak."),
+"Utslippene skal regnes på": (None, None, "MDG krevde tiltak som kutter utslipp i 2027. Avtalen gir utvalg og beregninger av utslippene. Enova-pengene og avgiftene står i egne saker."),
 "CO2-pris på sokkelen": (None, None, "MDG foreslo 5,55 mrd. kroner i høyere avgift i 2027. Avtalen gir et mål for opptrapping fram til 2035, ingen endring i 2027."),
 "Avgifter på lastebiler og varebiler": (150, 2190, "105 + 45, mot 565 + 1 625. Engangsavgift for lastebiler skal foreslås i budsjettet for 2028."),
 "Toll på klær": (675, 975, "675 av 675 + 300."),

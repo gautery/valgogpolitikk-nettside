@@ -76,19 +76,19 @@ Kilde: Kap. 165 post 71 «Klimainvesteringsfondet 2 000 000». «2 milliarder i 
 
 Kilde: Avtalen 7.12.2026, side 4, under Omprioritering av bistandsmidler i nysalderingsprop og forlik: 2000 millioner i økt investering Klimainvesteringsfondet, herunder 500 millioner over strek. Samme side: Nysaldering Klimainvesteringsfondet, 250.
 
-## 4. Utslippskutt i 2027
+## 4. Utslippene skal regnes på
 
 **Merke:** Ligger i liten grad i avtalen
 
-**Andel:** vurdering, ikke regnet i penger. MDG krevde tiltak som kutter utslipp i 2027. Avtalen gir utvalg og beregninger, ingen nye avgifter. Enova-pengene står som egen sak.
+**Andel:** vurdering, ikke regnet i penger. MDG krevde tiltak som kutter utslipp i 2027. Avtalen gir utvalg og beregninger av utslippene. Enova-pengene og avgiftene står i egne saker.
 
-**MDG ville, på sida:** I forhandlingene krevde MDG tiltak som sikrer kutt i norske utslipp allerede i 2027, blant annet høyere CO2-avgift.
+**MDG ville, på sida:** MDG mente budsjettavtalen øker utslippene, og krevde i forhandlingene tiltak som sikrer kutt i 2027.
 
-Kilde: Fra forhandlingene, ikke fra MDGs alternative budsjett. NRK (saken om at Ap mangler flertall, rundt 1.12.2026): MDG krever konkrete tiltak som sikrer utslippskutt i Norge i 2027. NRK 7.12.2026: partiet leverte sju endringsforslag, blant annet økt CO2-avgift.
+Kilde: Fra forhandlingene, ikke fra MDGs alternative budsjett. Dagsavisen (rundt 29.11.2026): MDGs påstand er at budsjettavtalen vil føre til økte utslipp neste år. NRK (saken om at Ap mangler flertall, rundt 1.12.2026): MDG krever konkrete tiltak som sikrer utslippskutt i Norge i 2027.
 
-**Avtalen, på sida:** Et hurtigarbeidende ekspertutvalg skal vurdere hva budsjettet betyr for utslippene. Regjeringen skal komme tilbake til Stortinget med beregninger og oppfølging senest i revidert budsjett for 2027. Det opprettes også et teknisk beregningsutvalg for klimagassutslipp. CO2-avgiften øker ikke, og dieselkuttet står.
+**Avtalen, på sida:** Et hurtigarbeidende ekspertutvalg skal vurdere utslippene som følger av budsjettet for 2027. Regjeringen skal legge fram beregninger og forslag til oppfølging senest i revidert budsjett for 2027. Det opprettes også et teknisk beregningsutvalg for klimagassutslipp. Regjeringen skal i tillegg forbedre beregningene i Grønn bok, blant annet av hva lavere kollektivpriser betyr, og lage en modell for utslippskutt fra Bionova.
 
-Kilde: Avtalen 7.12.2026, verbal 3 (teknisk beregningsutvalg for klimagassutslipp) og verbal 4 (hurtigarbeidende ekspertutvalg som skal vurdere utslippstallene som følger av statsbudsjettet for 2027, regjeringen tilbake senest i RNB 2027). Verbal 2 og 6 gjelder beregningsverktøy i Grønn bok og en modell for Bionova. Ingen endring i CO2-avgiften eller veibruksavgiften i tabellen for 2027.
+Kilde: Avtalen 7.12.2026, verbal 3 (teknisk beregningsutvalg for klimagassutslipp) og verbal 4 (hurtigarbeidende ekspertutvalg som skal vurdere utslippstallene som følger av statsbudsjettet for 2027, regjeringen tilbake senest i RNB 2027). Verbal 2: videreutvikle beregningsverktøyene i Grønn bok, herunder effekter av lavere kollektivpriser. Verbal 6: modell som beregner utslippskutt fra Bionova.
 
 ## 5. CO2-pris på sokkelen
 
