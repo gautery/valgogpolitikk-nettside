@@ -1398,3 +1398,14 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   «forsikte», rettet), `lenke: /kommentar-mdg-enighet`. FrP-banneret er uendret.
 - Banneret vises ikke så lenge kommentarsida er utkast (`utkast: true`). Det kommer av seg selv når Gaute slår av
   «Utkast» i Pages CMS. Testet lokalt med utkast av (ikke pushet): to banner, ingen sidelengs rulling ved 390/320/1280.
+
+## 7. desember 2026, ca. kl. 15.15: rettinger i kommentaren «Fornuftige grep for klima i ny budsjettavtale» (fortsatt utkast)
+
+- På Gautes bestilling i `content/sider/kommentar-mdg-enighet.md`: «og det er i store deler av området» → «og det er også i
+  områder som ligger innenfor den nye iskantsonen», med hans nye setning om SVs midlertidige seiere og TFO-områder;
+  «løper ut med Støre-regjeringen» → «løper ut med stortingsperioden i 2029»; «i tur» → «i sin tur»; «ble enig» →
+  «ble enige»; «med første øyekast» → «ved første øyekast». Utkastet er ikke publisert.
+- Faktasjekk av setningen om SV: SV fikk stoppet *nummererte* konsesjonsrunder (26. runde utsatt ut 2025, i
+  statsbudsjettet for 2023), og fikk i revidert 2022 tre blokker ved iskanten tatt ut av en TFO-runde. TFO-rundene
+  fortsatte. Setningen sier «stoppet videre utlysning av TFO-områder», og det stemmer ikke. Gaute er varslet og har
+  fått et forslag til ny formulering; teksten er ikke endret.

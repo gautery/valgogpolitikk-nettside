@@ -52,7 +52,7 @@ seksjoner:
 
 
       At Norge subsidierer kjøp av dem kan også bidra til penger til bedriftene
-      som utvikler dem, som i tur kan gi mer mulighet for dem til å investere i
+      som utvikler dem, som i sin tur kan gi mer mulighet for dem til å investere i
       teknologi. Dette var jo tanken bak den enormt kostbare subsidieringen av
       elbiler som nå holder på å trappes ned, fordi den i stor grad har lyktes
       med teknologiutviklingen.
@@ -67,10 +67,12 @@ seksjoner:
 
       Det er ikke det samme som om det hadde stått at det ikke ville være lov
       til å lete eller utvinne petroleum der. Da er det viktig å se hvor det per
-      i dag er lov med slik aktivitet, og det er i store deler av området. I
-      tillegg er dette en avtale som løper ut med Støre-regjeringen. Derfor ser
-      ikke dette ut som den store oljeseieren, som det kanskje kunne virke til å
-      være med første øyekast.
+      i dag er lov med slik aktivitet, og det er også i områder som ligger
+      innenfor den nye iskantsonen. Slik sett ligner de på noen av de
+      midlertidige seierne SV har fått, da de har fått stoppet videre utlysning
+      av slike såkalte TFO-områder. I tillegg er dette en avtale som løper ut med
+      stortingsperioden i 2029. Derfor ser ikke dette ut som den store
+      oljeseieren, som det kanskje kunne virke til å være ved første øyekast.
 
 
       Det ligger nok an til en fremtidig kamp i revidert budsjett, da
@@ -82,7 +84,7 @@ seksjoner:
 
       Oppsummert syns jeg altså at dette er forsiktige, men fornuftige grep, som
       det er vanskelig å se at tråkker over grensene til noen av de partiene som
-      opprinnelig ble enig om et budsjett.
+      opprinnelig ble enige om et budsjett.
     bakgrunn: hvit
     type: tekst
 ---
