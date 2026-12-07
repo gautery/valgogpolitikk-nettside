@@ -1355,3 +1355,9 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   henter tittelen automatisk.
 - Nytt felt `topp.overlinje` på MDG-sida («Oppdatert etter ny budsjettenighet 7. desember»), redigerbart i Pages
   CMS, vises som liten hvit linje over tittelen. Forsidas linje over tittelen er ikke endret.
+
+## 7. desember 2026, ca. kl. 13.55: forsida sier at MDG-saken er oppdatert
+
+- Gaute ba om at det også står på forsida at sida er oppdatert etter budsjettenigheten. Linja over tittelen i det
+  grønne feltet (`overlinje` i den første `hovedsak`-klossen i `content/forside.md`) er endret fra «Norsk politikk
+  med tall og kilder» til «Oppdatert etter ny budsjettenighet 7. desember». Bytt tilbake når saken ikke er ny lenger.

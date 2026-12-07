@@ -7,7 +7,7 @@ seksjoner:
   farge: frp
 - type: hovedsak
   tavle: mdg
-  overlinje: Norsk politikk med tall og kilder
+  overlinje: Oppdatert etter ny budsjettenighet 7. desember
   tekst: MDG sa først nei til budsjettavtalen, men ble med 7. desember. Her står det MDG foreslo, satt
     opp mot det som står i avtalen.
   tavleSaker:
