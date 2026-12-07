@@ -3,6 +3,11 @@ tittel: Forside
 seksjoner:
 - type: banner
   merke: Kommentar
+  tittel: 'Avtale mellom MDG og de andre: fornuftige men forsiktige grep for klima'
+  lenke: /kommentar-mdg-enighet
+  farge: svart
+- type: banner
+  merke: Kommentar
   lenke: /kommentar-frp
   farge: frp
 - type: hovedsak

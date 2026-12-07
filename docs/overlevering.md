@@ -1390,3 +1390,11 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
 - Ikke rettet, spurt om: «og at ??grønn bok» (uferdig setning), «holdes på å trappe ned» (trolig «holder på å»)
   og «som i tur kan gi» (trolig «som igjen» eller «i sin tur»).
 - Ikke lagt til: knapp til MDG-sida, lenke fra forsida eller fra MDG-sida.
+
+## 7. desember 2026, ca. kl. 15.10: banner på forsida til kommentaren om budsjettenigheten
+
+- Gaute ba om et ekstra banner over FrP-banneret. Nytt `banner` først i `content/forside.md`: svart med rosa merkelapp,
+  `tittel` satt for hånd til «Avtale mellom MDG og de andre: fornuftige men forsiktige grep for klima» (Gaute skrev
+  «forsikte», rettet), `lenke: /kommentar-mdg-enighet`. FrP-banneret er uendret.
+- Banneret vises ikke så lenge kommentarsida er utkast (`utkast: true`). Det kommer av seg selv når Gaute slår av
+  «Utkast» i Pages CMS. Testet lokalt med utkast av (ikke pushet): to banner, ingen sidelengs rulling ved 390/320/1280.
