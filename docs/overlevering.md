@@ -1409,3 +1409,9 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   statsbudsjettet for 2023), og fikk i revidert 2022 tre blokker ved iskanten tatt ut av en TFO-runde. TFO-rundene
   fortsatte. Setningen sier «stoppet videre utlysning av TFO-områder», og det stemmer ikke. Gaute er varslet og har
   fått et forslag til ny formulering; teksten er ikke endret.
+
+## 7. desember 2026, ca. kl. 15.25: kommentaren «Fornuftige grep for klima i ny budsjettavtale» er publisert
+
+- `utkast: false` i `content/sider/kommentar-mdg-enighet.md` (Gaute sa ja). Lenke til Hilde Øvrebekks kommentar i
+  Stavanger Aftenblad lagt rundt «Hilde Øvrebekk i Stavanger Aftenblad». Bannerne på forsida (denne og FrP) vises nå.
+- Teksten er ellers Gautes egen. Setningen om SVs seiere er fjernet av ham etter faktasjekken.

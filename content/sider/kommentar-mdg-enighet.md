@@ -1,7 +1,7 @@
 ---
 tittel: Fornuftige grep for klima i ny budsjettavtale
 beskrivelse: Kommentar om budsjettenigheten mellom MDG og de andre partiene 7. desember.
-utkast: true
+utkast: false
 oppdatert: 2026-12-07
 mal: kommentar
 seksjoner:
@@ -59,8 +59,8 @@ seksjoner:
 
 
       Så er det flyttingen av iskanten. Her er det mange elementer å vurdere,
-      men det kanskje mest tungtveiende argumentet foreløpig kommer fra Hilde
-      Øvrebekk i Stavanger Aftenblad, som påpeker at avtalen sier at regjeringen
+      men det kanskje mest tungtveiende argumentet foreløpig kommer fra [Hilde
+      Øvrebekk i Stavanger Aftenblad](https://www.aftenbladet.no/meninger/kommentar/i/Xo82xE/mdg-fikk-ikke-stans-i-oljeaktivitet-i-iskanten), som påpeker at avtalen sier at regjeringen
       ikke skal *utvide* området hvor det letes eller utvinnes petroleum (de
       såkalte TFO-områdene).
 
