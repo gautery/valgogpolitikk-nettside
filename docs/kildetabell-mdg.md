@@ -4,7 +4,7 @@ Denne fila viser hvilken linje i dokumentene hver sak på MDG-sida bygger på. D
 `scripts/kildetabell/lag_mdg.py` fra `content/budsjettavtalen-mdg.yml` (teksten på sida) og
 `scripts/kildetabell/kilder_mdg.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** 47. Ligger i avtalen: 3. Ligger delvis: 9. Ligger i liten grad: 12. Ligger ikke: 20. Avtalen går motsatt vei: 2.
+- **Saker:** 47. Ligger i avtalen: 4. Ligger delvis: 9. Ligger i liten grad: 11. Ligger ikke: 20. Avtalen går motsatt vei: 2.
 - **Sitater i «…»:** 191 av 191 funnet ordrett i dokumentene ved siste kjøring.
 - **Småposter:** 25 poster kontrollert med samme beløp i begge dokumentene.
 - Beløp i MDGs budsjett står i tusen kroner. Beløp fra forlikstabellen (F) står i mill. kroner. A er avtaleteksten.
@@ -64,9 +64,9 @@ Kilde: Avtalen 7.12.2026, verbal 1: TFO-området skal ikke utvides til områder 
 
 ## 3. Klimainvesteringsfondet
 
-**Merke:** Ligger i liten grad i avtalen
+**Merke:** Ligger i avtalen
 
-**Andel:** 10 prosent. 2 av 20 mrd. kroner i samlet investering. Over budsjettet: 500 av 2 000 mill. kroner, som er 25 prosent og også gir liten grad.
+**Andel:** 100 prosent. 2 000 i økt investering mot MDGs 2 000 i risikokapital, som ifølge MDG utløser 18 mrd. kroner til i samlet kapital. Av de 2 000 er 500 over budsjettet (25 prosent), resten er omprioritert bistand.
 
 **MDG ville, på sida:** 2 mrd. kroner i risikokapital til Klimainvesteringsfondet i Norfund, som investerer i fornybar energi i utviklingsland. Det utløser 18 mrd. kroner til i kapital, altså 20 mrd. kroner i alt.
 
@@ -100,7 +100,7 @@ Kilde: Avtalen 7.12.2026, verbal 3 (teknisk beregningsutvalg for klimagassutslip
 
 Kilde: «Økt CO2-avgift på sokkelen 5 550 000».
 
-**Avtalen, på sida:** Regjeringen skal legge fram et mål for opptrapping av CO2-prisen på sokkelen fram til 2035, i revidert budsjett for 2027. Avgiften for 2027 er uendret fra avtalen 25. november (henter inn 200 mill. kroner).
+**Avtalen, på sida:** Regjeringen skal legge fram et mål for opptrapping av CO2-prisen på sokkelen fram til 2035, i revidert budsjett for 2027. Avgiften for 2027 er uendret fra avtalen 25. november (henter inn 200 mill. kroner). Merket er en vurdering: avtalen har et mål om opptrapping fram til 2035, men ingen økning i 2027. I penger er det 200 mill. kroner mot MDGs 5,55 mrd. kroner, under 5 prosent.
 
 Kilde: Avtalen 7.12.2026, verbal 5: mål for opptrapping av CO2-pris på sokkelen frem til 2035 legges frem i RNB 2027. F: FIN 5508 70 «Øke CO2-avgiften på sokkelen med 124 kroner i 2027 utover prisstigning til 1 251 kroner», *200, uendret i avtalen 7.12.
 

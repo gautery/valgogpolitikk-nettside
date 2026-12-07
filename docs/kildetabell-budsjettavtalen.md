@@ -4,7 +4,7 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 `scripts/kildetabell/lag.py` fra `content/budsjettavtalen.yml` (teksten på sida) og
 `scripts/kildetabell/kilder.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** 44. **Celler med krav:** 129 (fikk det 29, fikk noe 32, fikk lite 18, fikk ikke 38, ville ikke prioritere 11, nytt tiltak 1). **Celler uten krav:** 47.
+- **Saker:** 44. **Celler med krav:** 129 (fikk det 30, fikk noe 32, fikk lite 17, fikk ikke 38, ville ikke prioritere 11, nytt tiltak 1). **Celler uten krav:** 47.
 - **Sitater i «…»:** 291 av 291 funnet ordrett i dokumentene ved siste kjøring.
 - **«Regjeringen foreslo»:** 16 saker bygger på tall fra Gul bok 2027 mot saldert budsjett 2026, 9 på regjeringen.no, 6 på avtaleteksten eller partienes budsjetter, 8 følger av forlikstabellen, og 5 er ikke kontrollert. Typen står i klammer under hver sak.
 - **Tall fra Gul bok og Blå bok:** 21 tallpar kontrollert mot datafilene ved siste kjøring.
@@ -284,7 +284,7 @@ Grunnlag: Økningen på 124 kroner per tonn kom med avtalen 25. november, se for
 - **Sp: ingen krav.** Søkt etter CO2-avgift, sokkel. Ingen treff.
 - **SV: fikk lite.** På sida: «Øke CO2-avgiften på sokkelen til 1 900 kroner per tonn (henter inn 1,1 mrd. kroner).» Kilde: Tabellen «Skatter og avgifter på sokkelen»: «Øke CO2 avgiften på sokkelen til 1900 kroner tonnet», påløpt 1 235, bokført 1 130. Andel: 18 prosent. 200 mot 1 130 (bokført).
 - **Rødt: fikk lite.** På sida: «Øke CO2-avgiften på sokkelen med 50 prosent (henter inn 900 mill. kroner).» Kilde: Kap. 5508 post 70 «Øke CO2-avgiften på sokkelen med 50 % fra 2026-nivå», 900. Pengene går til Oljefondet og påvirker ikke balansen i statsbudsjettet. Andel: 22 prosent. 200 mot 900.
-- **MDG: fikk lite.** På sida: «Høyere CO2-avgift på sokkelen allerede i 2027 (henter inn 5,55 mrd. kroner).» Kilde: «Økt CO2-avgift på sokkelen 5 550 000». Andel: vurdering, ikke regnet i penger. MDG foreslo 5,55 mrd. kroner i høyere avgift i 2027. Avtalen gir et mål for opptrapping fram til 2035, ingen endring i 2027.
+- **MDG: fikk lite.** På sida: «Høyere CO2-avgift på sokkelen allerede i 2027 (henter inn 5,55 mrd. kroner). Merket er en vurdering: avtalen har et mål om opptrapping fram til 2035, men ingen økning i 2027. I penger er det 200 mill. kroner mot MDGs 5,55 mrd. kroner, under 5 prosent.» Kilde: «Økt CO2-avgift på sokkelen 5 550 000». Andel: vurdering, ikke regnet i penger. MDG foreslo 5,55 mrd. kroner i høyere avgift i 2027. Avtalen gir et mål for opptrapping fram til 2035, ingen endring i 2027.
 
 ## 17. Utslippene skal regnes på
 
@@ -599,7 +599,7 @@ Grunnlag: Ikke kontrollert mot statsbudsjettet.
 - **Sp: fikk det.** På sida: «1,6 mrd. kroner mer til Klimainvesteringsfondet enn regjeringen foreslo.» Kilde: Kap. 165 post 71 og 91, Klimainvesteringsfondet i Norfund, risikokapital 400 og kapitalpåfylling 1 200. Tekst: «øke bevilgning til Klimainvesteringsfondet med 1,6 mrd. kr. utover regjeringens forslag». Andel: 100 prosent. Avtalen har 2 000 i økt investering, men det teller ikke mer enn de 1 600 Sp krevde. Av de 2 000 er 500 over budsjettet, resten er omprioritert bistand.
 - **SV: ingen krav.** SV flytter 417 mill. kroner innen Norfund-posten (netto 0) og skriver at fondet «bør ut av bistandsbudsjettet». Ingen krav om mer penger.
 - **Rødt: ingen krav.** Rødt flytter 208 mill. kroner innen Norfund-posten (netto 0) og kritiserer kapitalinnsprøytninger til Norfund. Ingen krav om mer penger.
-- **MDG: fikk lite.** På sida: «2 mrd. kroner i risikokapital til Klimainvesteringsfondet i Norfund, som investerer i fornybar energi i utviklingsland. Det utløser 18 mrd. kroner til i kapital, altså 20 mrd. kroner i alt.» Kilde: Kap. 165 post 71 «Klimainvesteringsfondet 2 000 000». «2 milliarder i risikokapital utløser ytterligere 18 milliarder». Andel: 10 prosent. 2 av 20 mrd. kroner i samlet investering. Over budsjettet: 500 av 2 000 mill. kroner, som er 25 prosent og også gir liten grad.
+- **MDG: fikk det.** På sida: «2 mrd. kroner i risikokapital til Klimainvesteringsfondet i Norfund, som investerer i fornybar energi i utviklingsland. Det utløser 18 mrd. kroner til i kapital, altså 20 mrd. kroner i alt.» Kilde: Kap. 165 post 71 «Klimainvesteringsfondet 2 000 000». «2 milliarder i risikokapital utløser ytterligere 18 milliarder». Andel: 100 prosent. 2 000 i økt investering mot MDGs 2 000 i risikokapital, som ifølge MDG utløser 18 mrd. kroner til i samlet kapital. Av de 2 000 er 500 over budsjettet (25 prosent), resten er omprioritert bistand.
 
 ## 38. Folkehøgskole
 

@@ -1480,3 +1480,8 @@ Gaute ba om at sida «Avtalen» skulle få med de samme sakene som MDG-sida og i
 ## 7. desember 2026, ca. kl. 22.10: Iskanten, MDG «fikk lite»
 
 - MDG på Iskanten satt til «fikk lite» (hovedsida) og «liten grad» (MDG-sida), likt som SV. Gaute: SV og MDG kan ikke se ulike ut her.
+
+## 7. desember 2026, ca. kl. 22.15: Klimainvesteringsfondet og CO2-pris på sokkelen
+
+- Klimainvesteringsfondet: MDG satt til «fikk det» (2 000 mot 2 000, samme regnemåte som Sp). `kilder_mdg.py` ANDEL rettet.
+- CO2-pris på sokkelen: MDG beholder «fikk lite» som vurdering, med forklaring på sida (200 mot 5 550 er under 5 prosent).

@@ -319,7 +319,9 @@ saker:
       krav: Øke CO2-avgiften på sokkelen med 50 prosent (henter inn 900 mill. kroner).
       utfall: fikk lite
     - parti: MDG
-      krav: Høyere CO2-avgift på sokkelen allerede i 2027 (henter inn 5,55 mrd. kroner).
+      krav: 'Høyere CO2-avgift på sokkelen allerede i 2027 (henter inn 5,55 mrd. kroner). Merket er en
+        vurdering: avtalen har et mål om opptrapping fram til 2035, men ingen økning i 2027. I penger
+        er det 200 mill. kroner mot MDGs 5,55 mrd. kroner, under 5 prosent.'
       utfall: fikk lite
   - tittel: Utslippene skal regnes på
     tema: Nytt 7. desember
@@ -637,7 +639,7 @@ saker:
     - parti: MDG
       krav: 2 mrd. kroner i risikokapital til Klimainvesteringsfondet i Norfund, som investerer i fornybar
         energi i utviklingsland. Det utløser 18 mrd. kroner til i kapital, altså 20 mrd. kroner i alt.
-      utfall: fikk lite
+      utfall: fikk det
   - tittel: Folkehøgskole
     tema: Velferd
     avtalen: Stipendandelen for elevene beholdes på 40 prosent (98 mill. kroner).
