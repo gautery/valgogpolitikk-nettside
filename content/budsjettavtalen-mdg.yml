@@ -1,15 +1,57 @@
 topp:
   tittel: Hva sa MDG nei til?
   ingress: |-
-    Miljøpartiet De Grønne forhandlet om statsbudsjettet for 2027 sammen med Ap, Sp, SV og Rødt, men støtter ikke avtalen de fire andre la fram 25. november 2026. Uten MDG har avtalen ikke flertall.
+    Miljøpartiet De Grønne forhandlet om statsbudsjettet for 2027 sammen med Ap, Sp, SV og Rødt, men støttet ikke avtalen de fire andre la fram 25. november 2026. 7. desember ble MDG likevel med, etter nye forhandlinger.
 
-    Her står det MDG foreslo i sitt eget alternative budsjett, sammenlignet med regjerings forslag, og det som står i budsjettavtalen.
+    Her står det MDG foreslo i sitt eget alternative budsjett, sammenlignet med regjeringens forslag, og det som står i budsjettavtalen.
 
-    Sida oppdateres hvis MDG og regjeringen blir enige.
+    Det som kom inn i avtalen 7. desember, står øverst i lista.
   kommentarLenke: /kommentar-mdg
 saker:
   overskrift: Sak for sak
+  nyttTekst: Disse punktene kom inn i avtalen da MDG ble med 7. desember 2026.
   liste:
+  - tittel: 'Enova: industri og tungtransport'
+    tema: Nytt 7. desember
+    mdg: 2 mrd. kroner til karbonfangst og lagring i industrien og 750 mill. kroner til utslippsfri tungtransport.
+    avtalen: '4,1 mrd. kroner, bevilget på 2026-budsjettet: 1,1 mrd. kroner til å kutte utslipp fra industri
+      og avfallsforbrenning, blant annet med karbonfangst, og 3 mrd. kroner til utslippsfri tungtransport
+      og anleggsmaskiner. Før MDG ble med, var beløpet til tungtransport 750 mill. kroner. Enova skal
+      prioritere tiltak som gir kutt allerede i 2027.'
+    merke: ligger i avtalen
+  - tittel: Iskanten
+    tema: Nytt 7. desember
+    mdg: Stanse oljeleting i Arktis. I forhandlingene krevde MDG ingen nye oljelisenser der det er havis
+      minst 0,5 prosent av dagene i april, og forbud mot all olje- og gassvirksomhet i dette området.
+    avtalen: Området der oljeselskapene kan få nye tillatelser i modne områder (TFO), skal ikke utvides
+      til hav med is mer enn 0,5 prosent av dagene i april. Arealet skal heller ikke lyses ut i en nummerert
+      konsesjonsrunde. Begge deler gjelder denne stortingsperioden. Når forvaltningsplanene for havområdene
+      revideres, skal iskantsonen settes ved 0,5 prosent. I dag går grensa ved 15 prosent. Avtalen har
+      ikke noe forbud mot all olje- og gassvirksomhet i området.
+    merke: delvis
+  - tittel: Klimainvesteringsfondet
+    tema: Nytt 7. desember
+    mdg: 2 mrd. kroner i risikokapital til Klimainvesteringsfondet i Norfund, som investerer i fornybar
+      energi i utviklingsland. Det utløser 18 mrd. kroner til i kapital, altså 20 mrd. kroner i alt.
+    avtalen: 2 mrd. kroner i økt investering i fondet, hvorav 500 mill. kroner som vanlig bevilgning over
+      budsjettet. Pengene hentes ved å omprioritere bistandsmidler.
+    merke: liten grad
+  - tittel: Utslippskutt i 2027
+    tema: Nytt 7. desember
+    mdg: I forhandlingene krevde MDG tiltak som sikrer kutt i norske utslipp allerede i 2027, blant annet
+      høyere CO2-avgift.
+    avtalen: Et hurtigarbeidende ekspertutvalg skal vurdere hva budsjettet betyr for utslippene. Regjeringen
+      skal komme tilbake til Stortinget med beregninger og oppfølging senest i revidert budsjett for 2027.
+      Det opprettes også et teknisk beregningsutvalg for klimagassutslipp. CO2-avgiften øker ikke, og
+      dieselkuttet står.
+    merke: liten grad
+  - tittel: CO2-pris på sokkelen
+    tema: Nytt 7. desember
+    mdg: Høyere CO2-avgift på sokkelen allerede i 2027 (henter inn 5,55 mrd. kroner).
+    avtalen: Regjeringen skal legge fram et mål for opptrapping av CO2-prisen på sokkelen fram til 2035,
+      i revidert budsjett for 2027. Avgiften for 2027 er uendret fra avtalen 25. november (henter inn
+      200 mill. kroner).
+    merke: liten grad
   - tittel: Bensin og diesel
     tema: Skatter og avgifter
     mdg: Øke veibruksavgiften med 2,50 kroner per liter på bensin og diesel (henter inn 6 mrd. kroner)
@@ -31,8 +73,8 @@ saker:
       og ikke godkjenne nye utbygginger. Regjeringen skal lage en plan for å avslutte utvinningen innen
       2040.
     avtalen: Det skal ikke åpnes for petroleumsvirksomhet langs iskantsonen og rundt Bjørnøya før en ny
-      marin verneplan er ferdig, etter planen sommeren 2029. Avtalen sier ikke noe om leting, tillatelser
-      eller utbygginger ellers.
+      marin verneplan er ferdig, etter planen sommeren 2029. 7. desember kom også en ny grense ved iskanten,
+      se «Iskanten». Avtalen sier ellers ikke noe om leting, tillatelser eller utbygginger.
     merke: liten grad
   - tittel: Skatt og avgift på oljenæringen
     tema: Klima og energi
@@ -67,12 +109,6 @@ saker:
       moden teknologi for mer effektiv energibruk, og utrede krav om solceller eller annen lokal energiproduksjon
       på nybygg.
     merke: ikke i avtalen
-  - tittel: 'Enova: industri og tungtransport'
-    tema: Klima og energi
-    mdg: 2 mrd. kroner til karbonfangst og lagring i industrien og 750 mill. kroner til utslippsfri tungtransport.
-    avtalen: '1,85 mrd. kroner, bevilget på 2026-budsjettet: 1,1 mrd. kroner til å kutte utslipp fra industri
-      og avfallsforbrenning, blant annet med karbonfangst, og 750 mill. kroner til tungtransporten.'
-    merke: delvis
   - tittel: Avgifter på lastebiler og varebiler
     tema: Skatter og avgifter
     mdg: Engangsavgift for lastebiler (henter inn 565 mill. kroner), høyere vektårsavgift for lastebiler
@@ -275,9 +311,9 @@ saker:
   - tittel: Bistand
     tema: Internasjonalt
     mdg: 6,6 mrd. kroner mer til bistand og 3,5 mrd. kroner mer til klima- og naturtiltak i utlandet.
-    avtalen: Ingen økning i budsjettet for 2027. Bistanden får 250 mill. kroner ekstra i nysalderingen
-      av budsjettet for 2026.
-    merke: ikke i avtalen
+    avtalen: Ingen økning i budsjettet for 2027. Bistanden får 600 mill. kroner ekstra i nysalderingen
+      av budsjettet for 2026. Før MDG ble med, var beløpet 250 mill. kroner.
+    merke: liten grad
   - tittel: Ukraina
     tema: Internasjonalt
     mdg: 15 mrd. kroner mer i militær støtte til Ukraina.
@@ -302,21 +338,23 @@ viktigste:
       Når pengene deles ut igjen, kommer de som slipper ut lite, best ut.'
   - tittel: Natur og klima ligger i avtalen, men med mindre penger.
     tekst: Skogvernet får 300 mill. kroner mot MDGs 1,5 mrd. kroner, og naturrestaurering får 200 mill.
-      kroner mot 570 mill. kroner. Enova får 1,85 mrd. kroner til industri og tungtransport, mot 2,75
-      mrd. kroner hos MDG.
+      kroner mot 570 mill. kroner. Enova fikk 1,85 mrd. kroner til industri og tungtransport, mot 2,75
+      mrd. kroner hos MDG. Etter at MDG ble med 7. desember, er beløpet 4,1 mrd. kroner.
   - tittel: Lite på olje.
     tekst: MDG ville stanse oljeleting i Arktis, stoppe nye tillatelser og innføre nye skatter og avgifter
       på næringen. Avtalen holder iskantsonen og området rundt Bjørnøya stengt til en ny marin verneplan
-      er ferdig, og øker CO2-avgiften på sokkelen.
+      er ferdig, og øker CO2-avgiften på sokkelen. 7. desember kom en ny og strengere grense ved iskanten
+      i tillegg.
   - tittel: Flere av MDGs forslag står helt eller delvis i avtalen.
     tekst: Posten på døra, stipendet til folkehøgskoleelever og sykepenger for ansatte i VTA står i avtalen.
-      Månedskort til 499 kroner og ny marin verneplan står der delvis. MDG støtter likevel ikke avtalen.
+      Månedskort til 499 kroner og ny marin verneplan står der delvis. MDG støttet likevel ikke avtalen
+      før 7. desember.
 ogsaa:
   punkter: []
 metode:
   overskrift: Gjennomgangen er basert på MDGs alternative statsbudsjett
   tekst: |-
-    Gjennomgangen tar utgangspunkt i MDGs alternative statsbudsjett. Partiet kan ha kommet med andre forslag til kompromiss i selve forhandlingsrundene.
+    Gjennomgangen tar utgangspunkt i MDGs alternative statsbudsjett. Partiet kan ha kommet med andre forslag til kompromiss i selve forhandlingsrundene. Sakene under «Nytt 7. desember» bygger på avtalen de fem partiene la fram 7. desember 2026. Det MDG krevde i forhandlingene, er hentet fra NRK og E24.
 
     «Ligger i avtalen» betyr at avtalen har 75 prosent eller mer av beløpet MDG foreslo. «Delvis» betyr over 25 prosent, «i liten grad» betyr over 5 prosent, og «ligger ikke i avtalen» betyr 5 prosent eller mindre. Krysset betyr at avtalen gjør det motsatte av det MDG foreslo. Der et forslag ikke kan måles i penger, er merket satt på skjønn. Beløp i millioner og milliarder er endringer fra regjeringens forslag for 2027, unntatt der det står at pengene er bevilget på 2026-budsjettet.
 kilder:
@@ -328,5 +366,8 @@ kilder:
   lenke: https://res.cloudinary.com/arbeiderpartiet/image/upload/fl_attachment:forlik-2027/v1/ievv_filestore/369f5e542ca140dba7aa199162ba9a5ee3893501418c4a7a9569fecaa2c173b7
 - tekst: 'Avtale og verbaler: avtaleteksten med 70 verbalforslag og merknader (PDF)'
   lenke: https://res.cloudinary.com/arbeiderpartiet/image/upload/fl_attachment:avtale-og-verbaler/v1/ievv_filestore/5008405142dd4554a48e2c798b595371f3afdf21ec294ef89ad4e32b1da0db59
+- tekst: 'Budsjettavtale om statsbudsjettet for 2027, 7. desember 2026: avtalen mellom de fem partiene,
+    med nye verbalforslag og tall'
+  lenke: ''
 - tekst: 'Innst. 2 S (2026–2027): finansinnstillingen, avgitt 30. november 2026'
   lenke: https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-002s/

@@ -26,6 +26,9 @@ type Props<T> = {
   kort: (s: T) => ReactNode;
   /** Valgfritt: tema saken hører til. Sakene må komme sortert etter tema; tavla får en overskrift per tema. */
   gruppe?: (s: T) => string;
+  /** Valgfritt: egne farger på overskriften til en gruppe i tavla (ellers grå), og en kort forklaring under den. */
+  gruppeKlasse?: (navn: string) => string | undefined;
+  gruppeTekst?: (navn: string) => string | undefined;
 };
 
 // Deler sakene i grupper som følger hverandre, og husker hvor i hele lista hver sak står.
@@ -39,7 +42,7 @@ function grupper<T>(saker: T[], gruppe?: (s: T) => string) {
   return ut;
 }
 
-export default function SakBlar<T>({ saker, tittel, kolonner, hode, rad, radKlasse, tegnforklaring, kort, gruppe }: Props<T>) {
+export default function SakBlar<T>({ saker, tittel, kolonner, hode, rad, radKlasse, tegnforklaring, kort, gruppe, gruppeKlasse, gruppeTekst }: Props<T>) {
   const [tekst, settTekst] = useState(false);
   const [nr, settNr] = useState(0);
   const topp = useRef<HTMLHeadingElement>(null);
@@ -94,7 +97,10 @@ export default function SakBlar<T>({ saker, tittel, kolonner, hode, rad, radKlas
         {medGrupper ? (
           deler.map((g) => (
             <div key={g.navn}>
-              <h3 className="border-b border-black bg-surface px-2 pb-1.5 pt-5 text-[15px] font-bold text-black">{g.navn}</h3>
+              <h3 className={`border-b border-black px-2 text-[15px] font-bold ${gruppeKlasse?.(g.navn) ?? "bg-surface pb-1.5 pt-5 text-black"}`}>{g.navn}</h3>
+              {gruppeTekst?.(g.navn) && (
+                <p className="border-b border-border-light px-2 py-2 text-[13.5px] leading-snug text-text-secondary">{gruppeTekst(g.navn)}</p>
+              )}
               <ol>{g.saker.map(({ s, i }) => knapp(s, i))}</ol>
             </div>
           ))
@@ -117,6 +123,7 @@ export default function SakBlar<T>({ saker, tittel, kolonner, hode, rad, radKlas
           {deler.map((g) => (
             <div key={g.navn || "alle"}>
               {medGrupper && <h3 className="mt-10 font-display text-[28px] leading-tight text-black first:mt-6">{g.navn}</h3>}
+              {medGrupper && gruppeTekst?.(g.navn) && <p className="mt-2 text-[15px] leading-snug text-text-secondary">{gruppeTekst(g.navn)}</p>}
               <ol>
                 {g.saker.map(({ s }) => (
                   <li key={tittel(s)} className="border-b border-border-light py-7">

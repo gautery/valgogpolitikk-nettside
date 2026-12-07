@@ -1318,3 +1318,31 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
 - Kildelinje nederst i lista med de fem viktigste: FrPs program, FrPs alternative budsjett, Prop. 1 S, Finansdepartementets
   svar (Dok. 15:819) og SSB om eiendomsskatt. Ikke med: Nettavisen (19,8 mrd. i bompenger) og ferjesvaret (spm. 2770).
 - Ikke endret, fordi Gaute ikke ba om det: sitatet «Bompenger er landeveisrøveri» (innlegget sier «Det er landeveisrøveri»).
+
+## 7. desember 2026, ca. kl. 13.50: MDG ble med på avtalen, «Nytt 7. desember» på MDG-sida
+
+- **Hva som skjedde:** Ap, Sp, SV, Rødt og MDG ble enige om morgenen 7. desember. Gaute la ved dokumentet
+  «Budsjettavtale med alle fem partiene» (16 sider, bilde-PDF med sidene rotert 90 grader, uten tekstlag). Det er
+  lest med OCR (engelsk språkpakke, så æ/ø/å er feil) til `/tmp/sjekk/tekst/avtale5.txt`. Side 1, 4, 5, 11, 12 og 13
+  er sett på som bilde. Offentlig lenke til dokumentet mangler.
+- **Innholdet:** avtaleteksten er uendret, med MDG som femte underskriver. Åtte nye verbaler/merknader (iskanten ved
+  0,5 prosent, Enova 3 mrd. til tungtransport og anleggsmaskiner, ekspertutvalg og teknisk beregningsutvalg for
+  utslipp, mål for CO2-pris på sokkelen til 2035, Grønn bok, Bionova). Samlet størrelse 13 350 → 18 054 mill.
+  Hele økningen er engangspenger på 2026-budsjettet. 2027-tabellen er lik finansinnstillingen. Dieselkuttet og
+  CO2-avgiften for fiskeflåten er uendret.
+- **MDG-sida (bestilt av Gaute):** nytt tema `Nytt 7. desember` (`NYTT` i `mdg-felles.tsx`), først i lista, med
+  grønn overskrift (`bg-mdg`), lysegrønne rader (`#edf5e4`) og en forklaring fra `saker.nyttTekst` (redigerbar i
+  Pages CMS). Fem saker: «Enova: industri og tungtransport» (flyttet dit, nå 4,1 mrd. og «ligger i avtalen»),
+  «Iskanten» (delvis), «Klimainvesteringsfondet», «Utslippskutt i 2027» og «CO2-pris på sokkelen» (liten grad).
+  Sida har 47 saker. `SakBlar` har fått `gruppeKlasse` og `gruppeTekst`.
+- **MDG-kolonnen i to av de nye sakene bygger på nyhetssaker** (E24 og NRK om kravene i forhandlingene), ikke på
+  MDGs alternative budsjett. Det står i metodeteksten. Merkene på «Iskanten», «Utslippskutt i 2027» og «CO2-pris på
+  sokkelen» er skjønn.
+- **Rettet fordi det ikke lenger stemte:** ingressen på MDG-sida (også «regjerings» → «regjeringens»),
+  beskrivelsen for søkemotorer, tre setninger i «Det viktigste» på MDG-sida, «Oljeleting» (peker til Iskanten),
+  «Bistand» (600 mill., «liten grad»), avsnittet «Uten MDG har avtalen ikke flertall …» i ingressen på sida om
+  avtalen, teksten ved nyhetsbrevet, og teksten i det grønne feltet på forsida. Smakebiten på forsida viser nå
+  Iskanten og Enova i stedet for Oljeleting og Posten på døra.
+- **IKKE gjort, venter på Gaute:** sida om budsjettavtalen (Sp, SV, Rødt) bruker fortsatt tallene fra 25.11
+  (Enova 1,85 mrd., bistand 250 mill., landbruk 100 mill., «13,4 mrd. med engangspengene»). Den må oppdateres
+  med 7.12-tallene (18,1 mrd.). Tittelen «Hva sa MDG nei til?» er ikke endret. Stortingets votering er ikke bekreftet.

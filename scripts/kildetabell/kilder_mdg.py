@@ -13,10 +13,22 @@ K = {
   avtale="F: FIN 5543 70 «Midlertidig fjerning av CO2-avgift fiskeflåten», −950. A punkt 42: «kartlegge og vurdere virkemidler», «foreta en ny vurdering av CO2-avgift for fiskeflåten senest i 2030»."),
 "Oljeleting": dict(
   mdg="«Stanse oljeleting i Arktis, av hensyn til natur, klima og omstilling». Energidepartementet, verbal 4: «avstå fra å tildele nye utvinningstillatelser for petroleumsvirksomhet på norsk kontinentalsokkel i inneværende stortingsperiode». Verbal 3: «mål om utfasing av utvinning innen 2040». Kap. 2440 post 30 «Reduserte oljeinvesteringer fordi vi ikke godkjenner nye PUD», 2 000 000.",
-  avtale="A punkt 36: «skal det ikke åpnes for petroleumsvirksomhet langs iskantsonen og i området rundt Bjørnøya», «med sikte på at ny marin verneplan er ferdig innen sommeren 2029». Ingen linje om leting, utvinningstillatelser eller utbygginger i F eller A."),
+  avtale="A punkt 36: «skal det ikke åpnes for petroleumsvirksomhet langs iskantsonen og i området rundt Bjørnøya», «med sikte på at ny marin verneplan er ferdig innen sommeren 2029». Ingen linje om leting, utvinningstillatelser eller utbygginger i F eller A. Avtalen 7.12.2026 har ny grense ved iskanten, se saken Iskanten."),
 "Skatt og avgift på oljenæringen": dict(
   mdg="«Høyprisbidrag - skatt på oljeselskapenes superprofitt 170 000 000». «Innfører en produksjonsavgift på olje og gass 4 450 000». «Økt CO2-avgift på sokkelen 5 550 000». Om anslaget på 170 mrd.: «derfor er den heftet med stor usikkerhet».",
   avtale="F: FIN 5508 70 «Øke CO2-avgiften på sokkelen med 124 kroner i 2027 utover prisstigning til 1 251 kroner», *200 (beløpet står med stjerne i tabellen). Ingen linje om høyprisbidrag eller produksjonsavgift."),
+"Iskanten": dict(
+  mdg="«Stanse oljeleting i Arktis, av hensyn til natur, klima og omstilling». Kravet i forhandlingene er hentet fra E24 7.12.2026 (MDGs forslag): ingen nye oljelisenser i områder med minst 0,5 prosent isfrekvens i april, og all olje- og gassaktivitet forbudt i sonen. Står ikke i MDGs alternative budsjett.",
+  avtale="Avtalen 7.12.2026, verbal 1: TFO-området skal ikke utvides til områder der det forekommer havis mer enn 0,5 prosent av dagene i april (isdata 1996-2025) i inneværende stortingsperiode, arealet skal ikke utlyses i en ordinær nummerert konsesjonsrunde i samme periode, og SVO Iskantsonen skal legges ved 0,5 prosent ved neste revisjon av forvaltningsplanene. Dagens grense på 15 prosent: NRK 7.12.2026. Dokumentet er en bilde-PDF, så ordlyden er ikke maskinkontrollert."),
+"Klimainvesteringsfondet": dict(
+  mdg="Kap. 165 post 71 «Klimainvesteringsfondet 2 000 000». «2 milliarder i risikokapital utløser ytterligere 18 milliarder».",
+  avtale="Avtalen 7.12.2026, side 4, under Omprioritering av bistandsmidler i nysalderingsprop og forlik: 2000 millioner i økt investering Klimainvesteringsfondet, herunder 500 millioner over strek. Samme side: Nysaldering Klimainvesteringsfondet, 250."),
+"Utslippskutt i 2027": dict(
+  mdg="Fra forhandlingene, ikke fra MDGs alternative budsjett. NRK (saken om at Ap mangler flertall, rundt 1.12.2026): MDG krever konkrete tiltak som sikrer utslippskutt i Norge i 2027. NRK 7.12.2026: partiet leverte sju endringsforslag, blant annet økt CO2-avgift.",
+  avtale="Avtalen 7.12.2026, verbal 3 (teknisk beregningsutvalg for klimagassutslipp) og verbal 4 (hurtigarbeidende ekspertutvalg som skal vurdere utslippstallene som følger av statsbudsjettet for 2027, regjeringen tilbake senest i RNB 2027). Verbal 2 og 6 gjelder beregningsverktøy i Grønn bok og en modell for Bionova. Ingen endring i CO2-avgiften eller veibruksavgiften i tabellen for 2027."),
+"CO2-pris på sokkelen": dict(
+  mdg="«Økt CO2-avgift på sokkelen 5 550 000».",
+  avtale="Avtalen 7.12.2026, verbal 5: mål for opptrapping av CO2-pris på sokkelen frem til 2035 legges frem i RNB 2027. F: FIN 5508 70 «Øke CO2-avgiften på sokkelen med 124 kroner i 2027 utover prisstigning til 1 251 kroner», *200, uendret i avtalen 7.12."),
 "Havvind": dict(
   mdg="«Avsetning til framtidige investeringer i havvind* 5 000 000». «*Tiltaket er foreslått finansiert med inntektene fra CO2-avgiften». Energidepartementet, verbal 11: «gir minst 6 TWh havvind i løpet av 2027».",
   avtale="Ordet havvind finnes ikke i F eller A."),
@@ -31,7 +43,7 @@ K = {
   avtale="Ingen linje i F. A punkt 38: «utnytte handlingsrommet i styringsavtalen, slik at Enova i tilstrekkelig grad støtter moden teknologi som bidrar til mer effektiv energibruk». A punkt 4: «utrede krav som stimulerer til solceller eller annen lokalproduksjon av energi på nybygg»."),
 "Enova: industri og tungtransport": dict(
   mdg="Kap. 1428 post 50 «Punktutslipp i industrien 2 000 000 Karbonfangst og lagring» og «Enova Landtransport - utslippsfri tungtransport 750 000».",
-  avtale="F: «Nysaldering Enova - blandede og biogene utslipp», 1 100. «Nysaldering Enova - tungtransport», 750. Ordet karbonfangst står ikke i avtaledokumentene, se kildetabellen for hovedsida."),
+  avtale="Avtalen 7.12.2026, side 4: «Nysaldering Enova - blandede og biogene utslipp», 1 100. «Nysaldering Enova - tungtransport», 3 000 (750 i forlikstabellen 25.11). Verbal 7 og 8 samme sted: 3 mrd. kroner til tungtransport og anleggsmaskiner, anslått til 126 000 tonn CO2 i året, og tiltak som gir raske utslippskutt i 2027. Ordet karbonfangst står ikke i avtaledokumentene, se kildetabellen for hovedsida."),
 "Avgifter på lastebiler og varebiler": dict(
   mdg="«Innføre engangsavgift for lastebil - CO2-komponent på 1 000 kr per g/km 565 000». «Øke den miljødifferensierte vektårsavgiften for lastebiler 1 625 000». «Øke CO2-komponenten i engangsavgiften for varebiler til samme nivå som for personbiler», −250 000 (MDG regner med færre solgte fossile varebiler).",
   avtale="F: FIN 5536 71 «Øke engangsavgiften for fossile varebiler med 30 000 kr», 105. FIN 5536 73 «100 % økning i den miljødifferensierte komponenten i vektårsavgiften for lastebil», 45. A punkt 70: «innføring av engangsavgift for fossile lastebiler, busser og andre tunge kjøretøy i statsbudsjettet for 2028»."),
@@ -118,7 +130,7 @@ K = {
   avtale="F: ED 1800 73 «Tilskudd til Kielland-nettverket», 2. Ingen linje om erstatning."),
 "Bistand": dict(
   mdg="«6,6 milliarder mer til bistand, og 3,5 milliarder mer til klima- og naturtiltak utenlands».",
-  avtale="F: «Nysaldering Bistand», 250. Ingen linje om mer bistand i tabellen for 2027."),
+  avtale="Avtalen 7.12.2026, side 4: Nysaldering Bistand, 600. I forlikstabellen 25.11: «Nysaldering Bistand», 250. Ingen linje om mer bistand i tabellen for 2027."),
 "Ukraina": dict(
   mdg="Kap. 1750 post 79 «Støtte til Ukraina 15 000 000».",
   avtale="Ordet Ukraina finnes ikke i F eller A."),
@@ -195,7 +207,11 @@ K["Folkehøgskole"] = dict(
 ANDEL = {
 "Oljeleting": (None, None, "MDG foreslo stans i leting i Arktis, ingen nye tillatelser, ingen nye utbygginger og en plan for utfasing. Avtalen har en midlertidig sperre for to områder, i tråd med rammene i forvaltningsplanene."),
 "Skatt og avgift på oljenæringen": (200, 180000, "200 i høyere CO2-avgift, mot 170 000 + 4 450 + 5 550. Av CO2-avgiften alene: 4 prosent."),
-"Enova: industri og tungtransport": (1850, 2750, "1 100 + 750, mot 2 000 + 750."),
+"Enova: industri og tungtransport": (4100, 2750, "1 100 + 3 000 etter 7.12.2026, mot 2 000 + 750. Før MDG ble med: 1 850, som ga 67 prosent."),
+"Iskanten": (None, None, "MDG krevde forbud mot all olje- og gassvirksomhet der det er is minst 0,5 prosent av dagene i april. Avtalen stanser utvidelse av TFO-området og nummerert konsesjonsrunde der i denne stortingsperioden, og flytter iskantsonen til 0,5 prosent ved neste revisjon. Ikke noe forbud mot all virksomhet."),
+"Klimainvesteringsfondet": (2000, 20000, "2 av 20 mrd. kroner i samlet investering. Over budsjettet: 500 av 2 000 mill. kroner, som er 25 prosent og også gir liten grad."),
+"Utslippskutt i 2027": (None, None, "MDG krevde tiltak som kutter utslipp i 2027. Avtalen gir utvalg og beregninger, ingen nye avgifter. Enova-pengene står som egen sak."),
+"CO2-pris på sokkelen": (None, None, "MDG foreslo 5,55 mrd. kroner i høyere avgift i 2027. Avtalen gir et mål for opptrapping fram til 2035, ingen endring i 2027."),
 "Avgifter på lastebiler og varebiler": (150, 2190, "105 + 45, mot 565 + 1 625. Engangsavgift for lastebiler skal foreslås i budsjettet for 2028."),
 "Toll på klær": (675, 975, "675 av 675 + 300."),
 "Skogvern": (300, 1500, "300 av 1 500."),
@@ -214,6 +230,6 @@ ANDEL = {
 "Posten på døra": (200, 250, "200 av 250."),
 "Rettshjelp og rettferdsvederlag": (60, 185, "40 + 20, mot 65 + 20 + 100."),
 "Erstatning til oljepionerene og Kielland-ofrene": (None, None, "2 av 2,8 mill. kroner til Kielland-nettverket. Ingenting til erstatning, som er hovedforslaget og står uten beløp hos MDG. Satt likt som Rødt på hovedsida, der det samme er 0,1 prosent."),
-"Bistand": (250, 6600, "250 i nysalderingen for 2026, mot 6 600."),
+"Bistand": (600, 6600, "600 i nysalderingen for 2026 etter 7.12.2026, mot 6 600. Før MDG ble med: 250, som ga 4 prosent."),
 "Sykepenger for ansatte i VTA": (None, None, "Hele tiltaket er med."),
 }

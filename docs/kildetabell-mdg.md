@@ -4,8 +4,8 @@ Denne fila viser hvilken linje i dokumentene hver sak på MDG-sida bygger på. D
 `scripts/kildetabell/lag_mdg.py` fra `content/budsjettavtalen-mdg.yml` (teksten på sida) og
 `scripts/kildetabell/kilder_mdg.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** 43. Ligger i avtalen: 3. Ligger delvis: 9. Ligger i liten grad: 8. Ligger ikke: 21. Avtalen går motsatt vei: 2.
-- **Sitater i «…»:** 186 av 186 funnet ordrett i dokumentene ved siste kjøring.
+- **Saker:** 47. Ligger i avtalen: 4. Ligger delvis: 9. Ligger i liten grad: 12. Ligger ikke: 20. Avtalen går motsatt vei: 2.
+- **Sitater i «…»:** 191 av 191 funnet ordrett i dokumentene ved siste kjøring.
 - **Småposter:** 25 poster kontrollert med samme beløp i begge dokumentene.
 - Beløp i MDGs budsjett står i tusen kroner. Beløp fra forlikstabellen (F) står i mill. kroner. A er avtaleteksten.
 
@@ -34,7 +34,77 @@ satt på skjønn.
 - Sida er ikke gått gjennom av en uavhengig kontrollør.
 - Finansinnstillingen (Innst. 2 S (2026–2027)) er ikke kommet.
 
-## 1. Bensin og diesel
+## 1. Enova: industri og tungtransport
+
+**Merke:** Ligger i avtalen
+
+**Andel:** 149 prosent. 1 100 + 3 000 etter 7.12.2026, mot 2 000 + 750. Før MDG ble med: 1 850, som ga 67 prosent.
+
+**MDG ville, på sida:** 2 mrd. kroner til karbonfangst og lagring i industrien og 750 mill. kroner til utslippsfri tungtransport.
+
+Kilde: Kap. 1428 post 50 «Punktutslipp i industrien 2 000 000 Karbonfangst og lagring» og «Enova Landtransport - utslippsfri tungtransport 750 000».
+
+**Avtalen, på sida:** 4,1 mrd. kroner, bevilget på 2026-budsjettet: 1,1 mrd. kroner til å kutte utslipp fra industri og avfallsforbrenning, blant annet med karbonfangst, og 3 mrd. kroner til utslippsfri tungtransport og anleggsmaskiner. Før MDG ble med, var beløpet til tungtransport 750 mill. kroner. Enova skal prioritere tiltak som gir kutt allerede i 2027.
+
+Kilde: Avtalen 7.12.2026, side 4: «Nysaldering Enova - blandede og biogene utslipp», 1 100. «Nysaldering Enova - tungtransport», 3 000 (750 i forlikstabellen 25.11). Verbal 7 og 8 samme sted: 3 mrd. kroner til tungtransport og anleggsmaskiner, anslått til 126 000 tonn CO2 i året, og tiltak som gir raske utslippskutt i 2027. Ordet karbonfangst står ikke i avtaledokumentene, se kildetabellen for hovedsida.
+
+## 2. Iskanten
+
+**Merke:** Ligger delvis i avtalen
+
+**Andel:** vurdering, ikke regnet i penger. MDG krevde forbud mot all olje- og gassvirksomhet der det er is minst 0,5 prosent av dagene i april. Avtalen stanser utvidelse av TFO-området og nummerert konsesjonsrunde der i denne stortingsperioden, og flytter iskantsonen til 0,5 prosent ved neste revisjon. Ikke noe forbud mot all virksomhet.
+
+**MDG ville, på sida:** Stanse oljeleting i Arktis. I forhandlingene krevde MDG ingen nye oljelisenser der det er havis minst 0,5 prosent av dagene i april, og forbud mot all olje- og gassvirksomhet i dette området.
+
+Kilde: «Stanse oljeleting i Arktis, av hensyn til natur, klima og omstilling». Kravet i forhandlingene er hentet fra E24 7.12.2026 (MDGs forslag): ingen nye oljelisenser i områder med minst 0,5 prosent isfrekvens i april, og all olje- og gassaktivitet forbudt i sonen. Står ikke i MDGs alternative budsjett.
+
+**Avtalen, på sida:** Området der oljeselskapene kan få nye tillatelser i modne områder (TFO), skal ikke utvides til hav med is mer enn 0,5 prosent av dagene i april. Arealet skal heller ikke lyses ut i en nummerert konsesjonsrunde. Begge deler gjelder denne stortingsperioden. Når forvaltningsplanene for havområdene revideres, skal iskantsonen settes ved 0,5 prosent. I dag går grensa ved 15 prosent. Avtalen har ikke noe forbud mot all olje- og gassvirksomhet i området.
+
+Kilde: Avtalen 7.12.2026, verbal 1: TFO-området skal ikke utvides til områder der det forekommer havis mer enn 0,5 prosent av dagene i april (isdata 1996-2025) i inneværende stortingsperiode, arealet skal ikke utlyses i en ordinær nummerert konsesjonsrunde i samme periode, og SVO Iskantsonen skal legges ved 0,5 prosent ved neste revisjon av forvaltningsplanene. Dagens grense på 15 prosent: NRK 7.12.2026. Dokumentet er en bilde-PDF, så ordlyden er ikke maskinkontrollert.
+
+## 3. Klimainvesteringsfondet
+
+**Merke:** Ligger i liten grad i avtalen
+
+**Andel:** 10 prosent. 2 av 20 mrd. kroner i samlet investering. Over budsjettet: 500 av 2 000 mill. kroner, som er 25 prosent og også gir liten grad.
+
+**MDG ville, på sida:** 2 mrd. kroner i risikokapital til Klimainvesteringsfondet i Norfund, som investerer i fornybar energi i utviklingsland. Det utløser 18 mrd. kroner til i kapital, altså 20 mrd. kroner i alt.
+
+Kilde: Kap. 165 post 71 «Klimainvesteringsfondet 2 000 000». «2 milliarder i risikokapital utløser ytterligere 18 milliarder».
+
+**Avtalen, på sida:** 2 mrd. kroner i økt investering i fondet, hvorav 500 mill. kroner som vanlig bevilgning over budsjettet. Pengene hentes ved å omprioritere bistandsmidler.
+
+Kilde: Avtalen 7.12.2026, side 4, under Omprioritering av bistandsmidler i nysalderingsprop og forlik: 2000 millioner i økt investering Klimainvesteringsfondet, herunder 500 millioner over strek. Samme side: Nysaldering Klimainvesteringsfondet, 250.
+
+## 4. Utslippskutt i 2027
+
+**Merke:** Ligger i liten grad i avtalen
+
+**Andel:** vurdering, ikke regnet i penger. MDG krevde tiltak som kutter utslipp i 2027. Avtalen gir utvalg og beregninger, ingen nye avgifter. Enova-pengene står som egen sak.
+
+**MDG ville, på sida:** I forhandlingene krevde MDG tiltak som sikrer kutt i norske utslipp allerede i 2027, blant annet høyere CO2-avgift.
+
+Kilde: Fra forhandlingene, ikke fra MDGs alternative budsjett. NRK (saken om at Ap mangler flertall, rundt 1.12.2026): MDG krever konkrete tiltak som sikrer utslippskutt i Norge i 2027. NRK 7.12.2026: partiet leverte sju endringsforslag, blant annet økt CO2-avgift.
+
+**Avtalen, på sida:** Et hurtigarbeidende ekspertutvalg skal vurdere hva budsjettet betyr for utslippene. Regjeringen skal komme tilbake til Stortinget med beregninger og oppfølging senest i revidert budsjett for 2027. Det opprettes også et teknisk beregningsutvalg for klimagassutslipp. CO2-avgiften øker ikke, og dieselkuttet står.
+
+Kilde: Avtalen 7.12.2026, verbal 3 (teknisk beregningsutvalg for klimagassutslipp) og verbal 4 (hurtigarbeidende ekspertutvalg som skal vurdere utslippstallene som følger av statsbudsjettet for 2027, regjeringen tilbake senest i RNB 2027). Verbal 2 og 6 gjelder beregningsverktøy i Grønn bok og en modell for Bionova. Ingen endring i CO2-avgiften eller veibruksavgiften i tabellen for 2027.
+
+## 5. CO2-pris på sokkelen
+
+**Merke:** Ligger i liten grad i avtalen
+
+**Andel:** vurdering, ikke regnet i penger. MDG foreslo 5,55 mrd. kroner i høyere avgift i 2027. Avtalen gir et mål for opptrapping fram til 2035, ingen endring i 2027.
+
+**MDG ville, på sida:** Høyere CO2-avgift på sokkelen allerede i 2027 (henter inn 5,55 mrd. kroner).
+
+Kilde: «Økt CO2-avgift på sokkelen 5 550 000».
+
+**Avtalen, på sida:** Regjeringen skal legge fram et mål for opptrapping av CO2-prisen på sokkelen fram til 2035, i revidert budsjett for 2027. Avgiften for 2027 er uendret fra avtalen 25. november (henter inn 200 mill. kroner).
+
+Kilde: Avtalen 7.12.2026, verbal 5: mål for opptrapping av CO2-pris på sokkelen frem til 2035 legges frem i RNB 2027. F: FIN 5508 70 «Øke CO2-avgiften på sokkelen med 124 kroner i 2027 utover prisstigning til 1 251 kroner», *200, uendret i avtalen 7.12.
+
+## 6. Bensin og diesel
 
 **Merke:** Avtalen går motsatt vei
 
@@ -48,7 +118,7 @@ Kilde: Avgiftstabellen: «Økt veibruksavgift på bensin med 2,50 per liter 1 59
 
 Kilde: F: FIN 5538 71 «Midlertidig redusere veibruksavgiften på mineralolje og biodiesel med 1 kroner per liter», −1 850. A punkt 5: «Anmodningsvedtak nr. 48 (2025-2026) ikke utkvitteres». Vedtaket fra 5. desember 2025: «sørge for at klimagassutslippene ikke skal øke som følge av endringene i veibruksavgiften».
 
-## 2. CO2-avgift for fiskeflåten
+## 7. CO2-avgift for fiskeflåten
 
 **Merke:** Avtalen går motsatt vei
 
@@ -62,7 +132,7 @@ Kilde: Kap. 919 post 73 «CO2-kompensasjonen for havfiskeflåten −164 000 Halv
 
 Kilde: F: FIN 5543 70 «Midlertidig fjerning av CO2-avgift fiskeflåten», −950. A punkt 42: «kartlegge og vurdere virkemidler», «foreta en ny vurdering av CO2-avgift for fiskeflåten senest i 2030».
 
-## 3. Oljeleting
+## 8. Oljeleting
 
 **Merke:** Ligger i liten grad i avtalen
 
@@ -72,11 +142,11 @@ Kilde: F: FIN 5543 70 «Midlertidig fjerning av CO2-avgift fiskeflåten», −95
 
 Kilde: «Stanse oljeleting i Arktis, av hensyn til natur, klima og omstilling». Energidepartementet, verbal 4: «avstå fra å tildele nye utvinningstillatelser for petroleumsvirksomhet på norsk kontinentalsokkel i inneværende stortingsperiode». Verbal 3: «mål om utfasing av utvinning innen 2040». Kap. 2440 post 30 «Reduserte oljeinvesteringer fordi vi ikke godkjenner nye PUD», 2 000 000.
 
-**Avtalen, på sida:** Det skal ikke åpnes for petroleumsvirksomhet langs iskantsonen og rundt Bjørnøya før en ny marin verneplan er ferdig, etter planen sommeren 2029. Avtalen sier ikke noe om leting, tillatelser eller utbygginger ellers.
+**Avtalen, på sida:** Det skal ikke åpnes for petroleumsvirksomhet langs iskantsonen og rundt Bjørnøya før en ny marin verneplan er ferdig, etter planen sommeren 2029. 7. desember kom også en ny grense ved iskanten, se «Iskanten». Avtalen sier ellers ikke noe om leting, tillatelser eller utbygginger.
 
-Kilde: A punkt 36: «skal det ikke åpnes for petroleumsvirksomhet langs iskantsonen og i området rundt Bjørnøya», «med sikte på at ny marin verneplan er ferdig innen sommeren 2029». Ingen linje om leting, utvinningstillatelser eller utbygginger i F eller A.
+Kilde: A punkt 36: «skal det ikke åpnes for petroleumsvirksomhet langs iskantsonen og i området rundt Bjørnøya», «med sikte på at ny marin verneplan er ferdig innen sommeren 2029». Ingen linje om leting, utvinningstillatelser eller utbygginger i F eller A. Avtalen 7.12.2026 har ny grense ved iskanten, se saken Iskanten.
 
-## 4. Skatt og avgift på oljenæringen
+## 9. Skatt og avgift på oljenæringen
 
 **Merke:** Ligger ikke i avtalen
 
@@ -90,7 +160,7 @@ Kilde: «Høyprisbidrag - skatt på oljeselskapenes superprofitt 170 000 000». 
 
 Kilde: F: FIN 5508 70 «Øke CO2-avgiften på sokkelen med 124 kroner i 2027 utover prisstigning til 1 251 kroner», *200 (beløpet står med stjerne i tabellen). Ingen linje om høyprisbidrag eller produksjonsavgift.
 
-## 5. Havvind
+## 10. Havvind
 
 **Merke:** Ligger ikke i avtalen
 
@@ -104,7 +174,7 @@ Kilde: «Avsetning til framtidige investeringer i havvind* 5 000 000». «*Tilta
 
 Kilde: Ordet havvind finnes ikke i F eller A.
 
-## 6. CO2-kompensasjon til industrien
+## 11. CO2-kompensasjon til industrien
 
 **Merke:** Ligger ikke i avtalen
 
@@ -118,7 +188,7 @@ Kilde: «Avvikler CO2-kompensasjonsordningen −7 520 324». «Opprettholder del
 
 Kilde: Ordet CO2-kompensasjon finnes ikke i F eller A.
 
-## 7. Strøm
+## 12. Strøm
 
 **Merke:** Ligger ikke i avtalen
 
@@ -132,7 +202,7 @@ Kilde: Kap. 1820 post 75 «Norgespris: Kutte regjeringens ordning −3 500 000»
 
 Kilde: Ingen linje i F. Ordet Norgespris finnes ikke i A. Økningen til 45 øre ligger i regjeringens forslag, se kildetabellen for hovedsida.
 
-## 8. Energisparing
+## 13. Energisparing
 
 **Merke:** Ligger ikke i avtalen
 
@@ -146,21 +216,7 @@ Kilde: Kap. 1825 post 50 «Energieffektivisering i husholdningene 1 000 000». P
 
 Kilde: Ingen linje i F. A punkt 38: «utnytte handlingsrommet i styringsavtalen, slik at Enova i tilstrekkelig grad støtter moden teknologi som bidrar til mer effektiv energibruk». A punkt 4: «utrede krav som stimulerer til solceller eller annen lokalproduksjon av energi på nybygg».
 
-## 9. Enova: industri og tungtransport
-
-**Merke:** Ligger delvis i avtalen
-
-**Andel:** 67 prosent. 1 100 + 750, mot 2 000 + 750.
-
-**MDG ville, på sida:** 2 mrd. kroner til karbonfangst og lagring i industrien og 750 mill. kroner til utslippsfri tungtransport.
-
-Kilde: Kap. 1428 post 50 «Punktutslipp i industrien 2 000 000 Karbonfangst og lagring» og «Enova Landtransport - utslippsfri tungtransport 750 000».
-
-**Avtalen, på sida:** 1,85 mrd. kroner, bevilget på 2026-budsjettet: 1,1 mrd. kroner til å kutte utslipp fra industri og avfallsforbrenning, blant annet med karbonfangst, og 750 mill. kroner til tungtransporten.
-
-Kilde: F: «Nysaldering Enova - blandede og biogene utslipp», 1 100. «Nysaldering Enova - tungtransport», 750. Ordet karbonfangst står ikke i avtaledokumentene, se kildetabellen for hovedsida.
-
-## 10. Avgifter på lastebiler og varebiler
+## 14. Avgifter på lastebiler og varebiler
 
 **Merke:** Ligger i liten grad i avtalen
 
@@ -174,7 +230,7 @@ Kilde: «Innføre engangsavgift for lastebil - CO2-komponent på 1 000 kr per g/
 
 Kilde: F: FIN 5536 71 «Øke engangsavgiften for fossile varebiler med 30 000 kr», 105. FIN 5536 73 «100 % økning i den miljødifferensierte komponenten i vektårsavgiften for lastebil», 45. A punkt 70: «innføring av engangsavgift for fossile lastebiler, busser og andre tunge kjøretøy i statsbudsjettet for 2028».
 
-## 11. Elavgift for datasentre
+## 15. Elavgift for datasentre
 
 **Merke:** Ligger ikke i avtalen
 
@@ -188,7 +244,7 @@ Kilde: Kap. 5541 post 70 «Økt elavgift for datasentre 1 320 000».
 
 Kilde: Ingen linje i F. A punkt 32: «utrede en høyere el-avgiftssats for datasentre», vurdering «senest innen statsbudsjettet for 2028».
 
-## 12. Toll på klær
+## 16. Toll på klær
 
 **Merke:** Ligger delvis i avtalen
 
@@ -202,7 +258,7 @@ Kilde: «Økt tollavgift for tekstiler 675 000». «Innfører kontrollgebyr på 
 
 Kilde: F: FIN 5511 70 «Reversere reduksjonen i tollavgift på klær og tekstiler», 675. A punkt 37: «vedtak 1140 om kontrollgebyr for lavverdivarer», «utredningen skal legges fram i forbindelse med revidert nasjonalbudsjett 2027».
 
-## 13. Avgift på plast og tekstiler
+## 17. Avgift på plast og tekstiler
 
 **Merke:** Ligger ikke i avtalen
 
@@ -216,7 +272,7 @@ Kilde: «Innfører en avgift på plastemballasje på 15 kr per kg 2 900 000». �
 
 Kilde: Ingen linje i F. A punkt 13: «utrede og sende på høring en avgift på plastemballasje senest innen statsbudsjettet for 2029». A punkt 37: «vedtak 1141 om å utrede en tekstilavgift», «utredningen skal legges fram i forbindelse med revidert nasjonalbudsjett 2027».
 
-## 14. Flyavgifter
+## 18. Flyavgifter
 
 **Merke:** Ligger ikke i avtalen
 
@@ -230,7 +286,7 @@ Kilde: «Innfører en flysetavgift, unntatt for kortbanenettet 10 625 000». «A
 
 Kilde: Ingen linje om flyavgifter i F eller A.
 
-## 15. Skogvern
+## 19. Skogvern
 
 **Merke:** Ligger i liten grad i avtalen
 
@@ -244,7 +300,7 @@ Kilde: Kap. 1420 post 32 «Skogvern 1 500 000». «med 1,5 milliarder til frivil
 
 Kilde: F: «Nysaldering Frivillig skogvern», 300.
 
-## 16. Naturrestaurering
+## 20. Naturrestaurering
 
 **Merke:** Ligger delvis i avtalen
 
@@ -258,7 +314,7 @@ Kilde: Satsingstabellen: Naturrestaurering, 570 000 («bevilgningene i tabellene
 
 Kilde: F: KLD 1420 31 «Naturrestaurering: Tiltak for naturrestaurering i statlig regi», 80. KLD 1420 80 «Naturrestaurering: Tilskudd til naturrestaurering», 70, og «Tilskudd til naturrestaurering i private initiativer», 50. KLD 1420 31 «Styrke Miljødirektoratet som nasjonal fagmyndighet for naturrestaurering i Norge», 1.
 
-## 17. Klima- og naturtiltak i kommunene
+## 21. Klima- og naturtiltak i kommunene
 
 **Merke:** Ligger i liten grad i avtalen
 
@@ -272,7 +328,7 @@ Kilde: Kap. 1420 post 61 «Klimasats 500 000». Post 60 «Natursats 300 000». P
 
 Kilde: F: KLD 1420 67 «Tilskudd til klima og naturprogrammer (tidligere klima- og natursats)», 50. A punkt 56: «tiltak som tidligere lå under Natursats og Klimasats. Bevilgningen skal ikke benyttes til klimatilpasning».
 
-## 18. Fjordene og Oslofjorden
+## 22. Fjordene og Oslofjorden
 
 **Merke:** Ligger i liten grad i avtalen
 
@@ -286,7 +342,7 @@ Kilde: «Statlig investeringsstøtte til nitrogenrensing i kommunale renseanlegg
 
 Kilde: F: KLD 1420 80 «Tilskudd til kommuner for planlegging og prosjektering av nitrogenfjerning», 25. KLD 1420 30 «Oslofjorden: Bevaring av viktige friluftsområder for allmennheten», 50. KLD 1420 80 «Oslofjorden: Tilskudd for vannmiljøtiltak», 50. A punkt 25: «også kommuner i andre deler av landet kan søke på midlene».
 
-## 19. Vern av havet
+## 23. Vern av havet
 
 **Merke:** Ligger delvis i avtalen
 
@@ -300,7 +356,7 @@ Kilde: Klima- og miljødepartementet, verbal 10: «etablere en ny marin vernepla
 
 Kilde: A punkt 36: «utarbeide en ny marin verneplan som inkluderer områder utenfor 12 nautiske mil», «ferdig innen sommeren 2029». F: KLD «Utvikle marine verneplaner», 3.
 
-## 20. Månedskort
+## 24. Månedskort
 
 **Merke:** Ligger delvis i avtalen
 
@@ -314,7 +370,7 @@ Kilde: «Innføre nasjonalt månedskort i Norge, til 499 kr for voksne og 249 kr
 
 Kilde: F: SD 1330 62 «Tilskudd til redusert pris månedskort», 1 310. A punkt 27: «fra våren 2027 til 499 kroner i gjennomsnitt», «legge fram konkrete modeller for et nasjonalt reisekort».
 
-## 21. Kollektivtilbud og fylkesveier
+## 25. Kollektivtilbud og fylkesveier
 
 **Merke:** Ligger i liten grad i avtalen
 
@@ -328,7 +384,7 @@ Kilde: Kap. 572 post 60 «Innbyggertilskudd: Fylkene 2 800 000». «1,5 milliard
 
 Kilde: F: KDD 572 60 «Økte frie midler til fylkeskommunen (fordeles etter fylkesveinøkkel)», 300. A punkt 11: «kollektivtransportens langsiktige finansieringsbehov utredes som del av kunnskapsgrunnlaget for NTP 2029-2040».
 
-## 22. Jernbane
+## 26. Jernbane
 
 **Merke:** Ligger i liten grad i avtalen
 
@@ -342,7 +398,7 @@ Kilde: Kap. 1352 post 71 «Jernbanevedlikehold 1 800 000». Post 73 «Bygging av
 
 Kilde: F: SD 1352 72 «Fornying av jernbanen», 400. SD 1352 73 «Oppstart av kryssingsspor på Ofotbanen (Søsterbekk)», 52. A punkt 54: «konseptvalgutredning med oppstart i 2027 for jernbaneforbindelsen Oslo–Stockholm, den skal inkludere høyhastighetsløsninger».
 
-## 23. Hurtigbåt
+## 27. Hurtigbåt
 
 **Merke:** Ligger ikke i avtalen
 
@@ -356,7 +412,7 @@ Kilde: «Fullfinansierer hurtigbåtprogrammet for utslippsfrie hurtigbåter 2 00
 
 Kilde: F: SD 572 60 «Tilskudd for å redusere billettprisen på Hurtigbåt fra 1. juli», 125. A punkt 66: «virkemidler som kan sikre nullutslippsfartøy i offentlige rederier, og komme tilbake til Stortinget senest i statsbudsjettet for 2028».
 
-## 24. Veier
+## 28. Veier
 
 **Merke:** Ligger ikke i avtalen
 
@@ -370,7 +426,7 @@ Kilde: «Legger ned Nye Veier AS og overfører oppgavene til Statens Vegvesen -5
 
 Kilde: F, inndekninger: SD «Redusert vedlikehold riksvei», 67,6, og «Redusere mindre investeringer på riksvei», 32,4. F: SD 1320 30 «Oppstart E6 Langnesberga», 20. Ingen linje om Nye Veier eller E39.
 
-## 25. Skatt på lønn
+## 29. Skatt på lønn
 
 **Merke:** Ligger delvis i avtalen
 
@@ -384,7 +440,7 @@ Kilde: Kap. 5700 post 71 «Reverserer regjeringens kutt i trygdeavgiften 4 930 0
 
 Kilde: F: FIN 5700 71 «Øke trygdeavgiften i lønn/trygd og næringsinntekt med 0,1 pst.-enheter sammenliknet med regjeringens forslag», 2 470. FIN 5501 72 «Øke personfradraget med 975 kroner», −841. FIN 5501 70 «Øke satsen i trinn 4 og 5 med 0,1 %-enheter», 300.
 
-## 26. Skatt på formue og eiendom
+## 30. Skatt på formue og eiendom
 
 **Merke:** Ligger ikke i avtalen
 
@@ -398,7 +454,7 @@ Kilde: «Redusert formueskatt −2 400 000». Vedlegg III: «Alle verdsettelsesr
 
 Kilde: Ingen linje om formuesskatt eller skatt på eiendom i F eller A.
 
-## 27. Skatt på oppdrett
+## 31. Skatt på oppdrett
 
 **Merke:** Ligger ikke i avtalen
 
@@ -412,7 +468,7 @@ Kilde: «Økt grunnrenteskatt på havbruk til 40% effektiv skattesats 2 500 000�
 
 Kilde: Ingen linje i F. A punkt 34: «sende høringsnotat om inntektsfastsettelsen i grunnrenteskatten på havbruk på høring».
 
-## 28. Moms på frukt, grønt og brukt
+## 32. Moms på frukt, grønt og brukt
 
 **Merke:** Ligger ikke i avtalen
 
@@ -426,7 +482,7 @@ Kilde: «Fjerne moms på frukt og grønt −5 500 000». «Fjerner MVA på brukt
 
 Kilde: Ingen linje om merverdiavgift i F eller A.
 
-## 29. Klimabelønning
+## 33. Klimabelønning
 
 **Merke:** Ligger ikke i avtalen
 
@@ -440,7 +496,7 @@ Kilde: Avgiftstabellen: «Klimabelønning - utbetaling av CO2-avgift til alle in
 
 Kilde: Finnes ikke i forlikstabellen eller avtaleteksten (søkt på ordet klimabelønning).
 
-## 30. Kommunene
+## 34. Kommunene
 
 **Merke:** Ligger delvis i avtalen
 
@@ -454,7 +510,7 @@ Kilde: Kap. 571 post 60 «Innbyggertilskudd: Kommunene 3 000 000». Kap. 575 pos
 
 Kilde: F: KDD 571 62 «Økte frie midler til kommunene», 1 700. KDD 575 60 «Ressurskrevende tjenester», 152,7.
 
-## 31. Barnetrygd
+## 35. Barnetrygd
 
 **Merke:** Ligger ikke i avtalen
 
@@ -468,7 +524,7 @@ Kilde: Kap. 845 post 70 «Prisjustering av barnetrygden 810 000». «Fra 2028 vi
 
 Kilde: Ordet barnetrygd finnes ikke i F eller A.
 
-## 32. Engangsstønad ved fødsel
+## 36. Engangsstønad ved fødsel
 
 **Merke:** Ligger delvis i avtalen
 
@@ -482,7 +538,7 @@ Kilde: Kap. 2530 post 71 «Øke engangsstønaden til 1G 390 000».
 
 Kilde: F: BFD 2350 70 «Engangsstønad», 106.
 
-## 33. Skolemat
+## 37. Skolemat
 
 **Merke:** Ligger ikke i avtalen
 
@@ -496,7 +552,7 @@ Kilde: Kap. 714 post 75 «Tilskuddsordning for skolemat 220 000». Post 74 «Sub
 
 Kilde: Ordet skolemat finnes ikke i F eller A.
 
-## 34. Studiestøtte
+## 38. Studiestøtte
 
 **Merke:** Ligger ikke i avtalen
 
@@ -510,7 +566,7 @@ Kilde: Kap. 2410 post 50 «Øke årlig basislån for studenter til 1,4 G. 683 40
 
 Kilde: Ordene basislån og studiestøtte finnes ikke i F eller A.
 
-## 35. Folkehøgskole
+## 39. Folkehøgskole
 
 **Merke:** Ligger i avtalen
 
@@ -524,7 +580,7 @@ Kilde: Kap. 2410 post 50 «Beholde stipendandelen av basislånet på 40 pst. for
 
 Kilde: F: KD 2410 50 «Folkehøgskoler: 40 % omgjøring for folkehøgskoleelever», 98,1.
 
-## 36. Bolig
+## 40. Bolig
 
 **Merke:** Ligger i liten grad i avtalen
 
@@ -538,7 +594,7 @@ Kilde: Kap. 581 post 76 «Gjeninnfører tilskudd til leieboliger 1 000 000». Po
 
 Kilde: F: KDD 581 76 «Tilskudd til utleieboliger i kommunene», 200. A punkt 30: «bevilges 100 mill. kroner til en ny tilskuddsordning for kommunale utleieboliger». F: KDD 2412 90 «Øke lånerammen til Husbanken med 5 milliarder kroner». A punkt 26: «inkluderes i et arealformål i kommunale arealplaner». Ordet bostøtte finnes ikke i F eller A.
 
-## 37. Posten på døra
+## 41. Posten på døra
 
 **Merke:** Ligger i avtalen
 
@@ -552,7 +608,7 @@ Kilde: Kap. 1370 post 70 «Dørterskeltjeneste - prøveordning 250 000». Samfer
 
 Kilde: F: SD 1372 70 «Tilskudd til prøveordning (Posten)», 200. A punkt 28: «forsøket utvides til et landsomfattende prøveprosjekt på inntil 3 år», «post levert på døra, sammen med informasjon fra kommunen, til eldre over 75 år». 200 av 250 er 80 prosent.
 
-## 38. Sykepenger for ansatte i VTA
+## 42. Sykepenger for ansatte i VTA
 
 **Merke:** Ligger i avtalen
 
@@ -566,7 +622,7 @@ Kilde: Arbeids- og inkluderingsdepartementet, verbal 8: «sikre at arbeidstakere
 
 Kilde: F: AID 2650 70 «Fulle sjukepengerettigheter for personer med VTA», 3,8, og post 75, 0,2.
 
-## 39. Rettshjelp og rettferdsvederlag
+## 43. Rettshjelp og rettferdsvederlag
 
 **Merke:** Ligger delvis i avtalen
 
@@ -580,7 +636,7 @@ Kilde: Kap. 470 post 72 «Fri rettshjelp 65 000 Reverserer kutt». Kap. 471 post
 
 Kilde: F: JD 470 72 «Spesielle rettshjelpstiltak», 40. JD 471 73 «Stortingets rettferdsvederlagsordning», 20. Ingen linje om førstelinjetjeneste.
 
-## 40. Erstatning til oljepionerene og Kielland-ofrene
+## 44. Erstatning til oljepionerene og Kielland-ofrene
 
 **Merke:** Ligger ikke i avtalen
 
@@ -594,21 +650,21 @@ Kilde: Arbeids- og inkluderingsdepartementet, verbal 5: «forslag til bedre komp
 
 Kilde: F: ED 1800 73 «Tilskudd til Kielland-nettverket», 2. Ingen linje om erstatning.
 
-## 41. Bistand
+## 45. Bistand
 
-**Merke:** Ligger ikke i avtalen
+**Merke:** Ligger i liten grad i avtalen
 
-**Andel:** 4 prosent. 250 i nysalderingen for 2026, mot 6 600.
+**Andel:** 9 prosent. 600 i nysalderingen for 2026 etter 7.12.2026, mot 6 600. Før MDG ble med: 250, som ga 4 prosent.
 
 **MDG ville, på sida:** 6,6 mrd. kroner mer til bistand og 3,5 mrd. kroner mer til klima- og naturtiltak i utlandet.
 
 Kilde: «6,6 milliarder mer til bistand, og 3,5 milliarder mer til klima- og naturtiltak utenlands».
 
-**Avtalen, på sida:** Ingen økning i budsjettet for 2027. Bistanden får 250 mill. kroner ekstra i nysalderingen av budsjettet for 2026.
+**Avtalen, på sida:** Ingen økning i budsjettet for 2027. Bistanden får 600 mill. kroner ekstra i nysalderingen av budsjettet for 2026. Før MDG ble med, var beløpet 250 mill. kroner.
 
-Kilde: F: «Nysaldering Bistand», 250. Ingen linje om mer bistand i tabellen for 2027.
+Kilde: Avtalen 7.12.2026, side 4: Nysaldering Bistand, 600. I forlikstabellen 25.11: «Nysaldering Bistand», 250. Ingen linje om mer bistand i tabellen for 2027.
 
-## 42. Ukraina
+## 46. Ukraina
 
 **Merke:** Ligger ikke i avtalen
 
@@ -622,7 +678,7 @@ Kilde: Kap. 1750 post 79 «Støtte til Ukraina 15 000 000».
 
 Kilde: Ordet Ukraina finnes ikke i F eller A.
 
-## 43. Kvoteflyktninger
+## 47. Kvoteflyktninger
 
 **Merke:** Ligger ikke i avtalen
 

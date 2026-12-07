@@ -369,6 +369,10 @@ content:
         type: object
         fields:
           - { name: overskrift, label: Overskrift, type: string }
+          - name: nyttTekst
+            label: Forklaring under «Nytt 7. desember»
+            description: Kort tekst under den grønne overskriften i lista. Tom gir ingen tekst.
+            type: string
           - name: liste
             label: Saker
             type: object
@@ -385,7 +389,7 @@ content:
                   merke (det som ligger i avtalen først). Rekkefølgen her i lista betyr derfor lite.
                 type: select
                 options:
-                  values: [Klima og energi, Skatter og avgifter, Natur og hav, Samferdsel, Velferd, Internasjonalt]
+                  values: ["Nytt 7. desember", Klima og energi, Skatter og avgifter, Natur og hav, Samferdsel, Velferd, Internasjonalt]
               - { name: mdg, label: MDG ville, type: text }
               - { name: avtalen, label: Avtalen, type: text }
               - name: merke

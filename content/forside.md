@@ -8,15 +8,15 @@ seksjoner:
 - type: hovedsak
   tavle: mdg
   overlinje: Norsk politikk med tall og kilder
-  tekst: MDG støtter ikke budsjettavtalen, og uten MDG har den ikke flertall. Her står det MDG foreslo,
-    satt opp mot det som står i avtalen.
+  tekst: MDG sa først nei til budsjettavtalen, men ble med 7. desember. Her står det MDG foreslo, satt
+    opp mot det som står i avtalen.
   tavleSaker:
+  - Iskanten
+  - 'Enova: industri og tungtransport'
   - Bensin og diesel
   - Klimabelønning
   - Månedskort
-  - Oljeleting
   - Flyavgifter
-  - Posten på døra
   tilknyttetMerke: Kommentar
   tilknyttetLenke: /kommentar-mdg
 - type: hovedsak

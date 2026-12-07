@@ -1,7 +1,7 @@
 "use client";
 
 import SakBlar from "./SakBlar";
-import { Merke, merke, MERKER, REKKEFOLGE, type MdgSak } from "./mdg-felles";
+import { Merke, merke, MERKER, NYTT, REKKEFOLGE, type MdgSak } from "./mdg-felles";
 
 // MDGs forslag sak for sak, mot budsjettavtalen. Rammen (tavle, kort, forrige og neste)
 // ligger i SakBlar.tsx. Teksten ligger i content/budsjettavtalen-mdg.yml.
@@ -25,12 +25,16 @@ function Kort({ s }: { s: MdgSak }) {
   );
 }
 
-export default function MdgBordet({ saker }: { saker: MdgSak[] }) {
+// Det som kom inn 7. desember står i MDGs grønne, så det skiller seg fra resten av lista.
+export default function MdgBordet({ saker, nyttTekst }: { saker: MdgSak[]; nyttTekst?: string }) {
   return (
     <SakBlar
       saker={saker}
       tittel={(s) => s.tittel}
       gruppe={(s) => s.tema ?? ""}
+      gruppeKlasse={(navn) => (navn === NYTT ? "bg-mdg py-2 text-white" : undefined)}
+      gruppeTekst={(navn) => (navn === NYTT ? nyttTekst?.trim() || undefined : undefined)}
+      radKlasse={(s) => (s.tema === NYTT ? "bg-[#edf5e4]" : "bg-white")}
       kolonner={KOLONNER}
       hode={<span className="text-center">I avtalen?</span>}
       rad={(s) => (

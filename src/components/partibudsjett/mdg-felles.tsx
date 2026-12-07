@@ -6,7 +6,9 @@ export type MdgSak = { tittel: string; tema?: string; mdg: string; avtalen: stri
 
 // Temaene sakene grupperes i, i denne rekkefølgen. Navnene må være de samme som i feltet «tema»
 // i content/budsjettavtalen-mdg.yml og i .pages.yml. En sak uten kjent tema havner under ANDRE.
-export const TEMAER = ["Klima og energi", "Skatter og avgifter", "Natur og hav", "Samferdsel", "Velferd", "Internasjonalt"] as const;
+// NYTT er det som kom inn i avtalen da MDG ble med 7. desember 2026. Det står først og har egen farge.
+export const NYTT = "Nytt 7. desember";
+export const TEMAER = [NYTT, "Klima og energi", "Skatter og avgifter", "Natur og hav", "Samferdsel", "Velferd", "Internasjonalt"] as const;
 export const ANDRE = "Andre saker";
 
 export const MERKER: Record<MdgMerke, { tekst: string; klasse: string }> = {

@@ -18,7 +18,7 @@ import { Utkastlinje } from "@/components/partibudsjett/Felles";
 const META = {
   tittel: "Hva sa MDG nei til? Budsjettavtalen for 2027",
   beskrivelse:
-    "MDG støtter ikke budsjettavtalen mellom Ap, Sp, SV og Rødt. Her er det MDG foreslo i sitt alternative statsbudsjett, sak for sak, mot det som står i avtalen.",
+    "MDG sa først nei til budsjettavtalen mellom Ap, Sp, SV og Rødt, og ble med 7. desember 2026. Her er det MDG foreslo, sak for sak, mot det som står i avtalen.",
   sti: "/statsbudsjett/partiene/avtalen/mdg",
 };
 
@@ -69,7 +69,7 @@ export default function MdgSide() {
         <div className="mx-auto max-w-[1100px]">
           <h2 className="font-display text-[28px] leading-[1.1] text-black sm:text-[34px]">{d.saker.overskrift}</h2>
           <div className="mt-6">
-            <MdgBordet saker={saker} />
+            <MdgBordet saker={saker} nyttTekst={d.saker.nyttTekst} />
           </div>
         </div>
       </section>
