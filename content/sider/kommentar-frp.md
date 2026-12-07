@@ -18,21 +18,19 @@ seksjoner:
     konfetti: false
     farge: mork
     type: toppfelt
+  - par:
+      - lovetEtikett: FrP om formuesskatten i valgkampen og ellers
+        lovet: «avvikle formuesskatten».
+        budsjettEtikett: FrP i sitt eget alternative statsbudsjett
+        budsjett: de reduserer satsen med 0,2 prosentpoeng for folk med store formuer og 0,1
+          prosentpoeng for folk med mindre formuer.
+      - lovetEtikett: FrP på sosiale medier
+        lovet: «Bompenger er landeveisrøveri».
+        budsjettEtikett: FrP i sitt eget alternative statsbudsjett
+        budsjett: de beholder mesteparten av bompengene, totalt 18,1 av 19,8 milliarder
+          forventet i 2027.
+    type: motstilling
   - tekst: >-
-      **FrP om formuesskatten i valgkampen og ellers:** «avvikle
-      formuesskatten».  
-
-      **FrP i sitt eget alternative statsbudsjett:** de reduserer satsen med 0,2
-      prosentpoeng for folk med store formuer og 0,1 prosentpoeng for folk med
-      mindre formuer.
-
-
-      **FrP på sosiale medier: «Bompenger er landeveisrøveri».**  
-
-      **FrP i sitt eget alternative statsbudsjett:** de beholder mesteparten av
-      bompengene, totalt 18,1 av 19,8 milliarder forventet i 2027.
-
-
       Dette er bare to eksempler på at å lese FrP sitt statsbudsjett er veldig
       avslørende. FrP bruker ord som ganske direkte må kalles ransretorikk, men
       så ser vi at de likevel selv syns at det blir feil prioritering å slutte
@@ -80,7 +78,7 @@ seksjoner:
 
       Til tross for at Norges største parti på målingene lover enorme tiltak
       uten inndekning, så er det sjelden vi lenger hører så mye snakk om dette.
-      I min kjappe opptelling kom jeg til cirka 90 milliarder i lovnader som
+      I min kjappe opptelling kom jeg til [cirka 90 milliarder](#lofter) i lovnader som
       ikke er finansiert i budsjettet, og som de ikke vil ha inndekning for. Til
       sammenligning fikk Rødt, SV og Sp flyttet på litt over 10 milliarder i
       årets budsjettforhandlinger.
@@ -98,43 +96,51 @@ seksjoner:
       i året. FrP har i tillegg en del mer uspesifikke tiltak som ville ha
       kostet penger om de skulle blitt gjennomført, men det er vanskelig å
       tallfeste kostanden, og derfor er de ikke med.
-
-
-      - **Resten av formuesskatten: ca. 25 mrd.** Programmet vil «avvikle
-      formuesskatten». Den gir rundt 36 mrd. i året, og FrPs forslag kutter
-      11,5. 
-
-      - **Eiendomsskatten: ca. 18 mrd.** Programmet vil «avvikle
-      eiendomsskatten». Kommunene fikk inn 18,0 mrd. i 2025. Ikke nevnt i
-      budsjettet.
-
-      - **Resten av bompengene: ca. 18 mrd.** Programmet vil «fjerne dagens
-      bompengeinnkreving». Regjeringen venter 19,8 mrd. i bompenger i 2027, og
-      FrP kutter 1,7 totalt.
-
-      - **Dokumentavgiften: 15,7 mrd.** Programmet ønsker «en fjerning av
-      dokumentavgiften», først for førstegangsetablerere. Det er ikke nevnt i
-      budsjettet deres.
-
-      - **Avkorting for gifte og samboende: ca. 6-7 mrd.** Programmet vil
-      «fjerne avkortning av alderspensjon for gifte og samboende», og det samme
-      for uføre. Heller ikke nevnt i budsjettet.
-
-      - **Tollsatsene: 3,5 mrd.** Programmet vil at norske tollsatser «fjernes
-      over tid». Ikke nevnt i budsjettet.
-
-      - **Resten av grunnrenteskatten på havbruk: ca. 1,8 mrd.** Programmet vil
-      «avvikle grunnrenteskatten» for havbruk. Budsjettet setter den ned fra 25
-      til 15 prosent, og det koster 1,2 mrd.
-
-      - **Gratis ferjer: ca. 2 mrd.** Programmet sier at ferger på riks- og
-      fylkesveier «skal være kostnadsfri».
-
-
+    rader:
+      - navn: Resten av formuesskatten
+        belop: ca. 25 mrd.
+        mrd: 25
+        programmet: «avvikle formuesskatten». Den gir rundt 36 mrd. i året.
+        budsjettet: FrPs forslag kutter 11,5 mrd.
+      - navn: Eiendomsskatten
+        belop: ca. 18 mrd.
+        mrd: 18
+        programmet: «avvikle eiendomsskatten». Kommunene fikk inn 18,0 mrd. i 2025.
+        budsjettet: Ikke nevnt i budsjettet.
+      - navn: Resten av bompengene
+        belop: ca. 18 mrd.
+        mrd: 18
+        programmet: «fjerne dagens bompengeinnkreving». Regjeringen venter 19,8 mrd. i bompenger i 2027.
+        budsjettet: FrP kutter 1,7 mrd. totalt.
+      - navn: Dokumentavgiften
+        belop: 15,7 mrd.
+        mrd: 15.7
+        programmet: «en fjerning av dokumentavgiften», først for førstegangsetablerere.
+        budsjettet: Det er ikke nevnt i budsjettet deres.
+      - navn: Avkorting for gifte og samboende
+        belop: ca. 6-7 mrd.
+        mrd: 6.5
+        programmet: «fjerne avkortning av alderspensjon for gifte og samboende», og det samme for uføre.
+        budsjettet: Heller ikke nevnt i budsjettet.
+      - navn: Tollsatsene
+        belop: 3,5 mrd.
+        mrd: 3.5
+        programmet: norske tollsatser «fjernes over tid».
+        budsjettet: Ikke nevnt i budsjettet.
+      - navn: Gratis ferjer
+        belop: ca. 2 mrd.
+        mrd: 2
+        programmet: ferger på riks- og fylkesveier «skal være kostnadsfri».
+        budsjettet: ""
+      - navn: Resten av grunnrenteskatten på havbruk
+        belop: ca. 1,8 mrd.
+        mrd: 1.8
+        programmet: «avvikle grunnrenteskatten» for havbruk.
+        budsjettet: Budsjettet setter den ned fra 25 til 15 prosent, og det koster 1,2 mrd.
+    sum: >-
       **Til sammen: rundt 90 milliarder kroner i året i løfter som ikke er
       finansiert i FrP sitt statsbudsjett.**
-
-
+    kilder: >-
       Kilder: [FrPs partiprogram
       2025–2029](https://www.frp.no/files/Program/2025/Program-2025-2029.pdf),
       [FrPs alternative statsbudsjett for
@@ -145,6 +151,5 @@ seksjoner:
       formuesskatten](https://www.stortinget.no/globalassets/pdf/dokumentserien/2026-2027/dok15-202627-0819-vedlegg.pdf)
       og [SSB om
       eiendomsskatt](https://www.ssb.no/offentlig-sektor/kommunale-finanser/statistikk/eiendomsskatt).
-    bakgrunn: hvit
-    type: tekst
+    type: loftetabell
 ---

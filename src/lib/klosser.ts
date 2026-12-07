@@ -27,6 +27,22 @@ export type Tekst = {
   bakgrunn?: Bakgrunn;
 };
 
+/** Lovnader satt opp mot hva budsjettet gjør. Vises i kommentaroppsettet. */
+export type Motstilling = {
+  type: "motstilling";
+  par?: { lovetEtikett?: string; lovet?: string; budsjettEtikett?: string; budsjett?: string }[];
+};
+
+/** Liste over løfter med kostnad, sortert etter størrelse, med søyler. Vises i kommentaroppsettet. */
+export type Loftetabell = {
+  type: "loftetabell";
+  overskrift?: string;
+  tekst?: string;
+  rader?: { navn?: string; mrd?: number; belop?: string; programmet?: string; budsjettet?: string }[];
+  sum?: string;
+  kilder?: string;
+};
+
 export type Nokkeltall = {
   type: "nokkeltall";
   overskrift?: string;
@@ -265,6 +281,8 @@ export type Samarbeid = {
 export type Kloss =
   | Toppfelt
   | Tekst
+  | Motstilling
+  | Loftetabell
   | Nokkeltall
   | Bilde
   | Datawrapper

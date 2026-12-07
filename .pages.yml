@@ -871,6 +871,75 @@ components:
           - name: bakgrunn
             component: bakgrunn
 
+      - name: motstilling
+        label: Lovnad mot budsjett (kun på kommentarsider)
+        description: Hvert par viser hva partiet sier, og hva budsjettet deres gjør. Lovnaden vises i hvitt og budsjettet i svart under.
+        fields:
+          - name: par
+            label: Par
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{lovetEtikett}"
+            fields:
+              - name: lovetEtikett
+                label: Hvem sier det og hvor
+                description: F.eks. «FrP på sosiale medier».
+                type: string
+              - name: lovet
+                label: Lovnaden
+                type: text
+              - name: budsjettEtikett
+                label: Hvem og hvor budsjettet står
+                description: F.eks. «FrP i sitt eget alternative statsbudsjett».
+                type: string
+              - name: budsjett
+                label: Hva budsjettet gjør
+                type: text
+
+      - name: loftetabell
+        label: Løfteliste med kostnader (kun på kommentarsider)
+        description: 'Radene sorteres automatisk etter kostnad, størst øverst. Søylene viser størrelsen. Lenker du til siden med #lofter, hopper den ned hit.'
+        fields:
+          - name: overskrift
+            label: Overskrift
+            type: string
+          - name: tekst
+            label: Innledning
+            type: rich-text
+          - name: rader
+            label: Løfter
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{navn}: {belop}"
+            fields:
+              - name: navn
+                label: Navn på løftet
+                type: string
+              - name: belop
+                label: Kostnad slik den vises
+                description: F.eks. «ca. 25 mrd.».
+                type: string
+              - name: mrd
+                label: Kostnad i milliarder (tall, brukes til sortering og søyle)
+                type: number
+              - name: programmet
+                label: Hva programmet sier
+                type: text
+              - name: budsjettet
+                label: Hva budsjettet gjør
+                type: text
+          - name: sum
+            label: Sum
+            description: 'F.eks. «**Til sammen: rundt 90 milliarder kroner i året …**».'
+            type: rich-text
+          - name: kilder
+            label: Kilder
+            type: rich-text
+
       - name: nokkeltall
         label: Nøkkeltall
         fields:

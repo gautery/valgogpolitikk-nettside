@@ -2,8 +2,12 @@ import Link from "next/link";
 import Del from "@/components/Del";
 import Klosser, { Markdown } from "@/components/klosser/Klosser";
 import TavleSmakebit from "@/components/partibudsjett/TavleSmakebit";
-import { AVTALE_LENKE, avtaleSaker, lesBudsjettavtalen } from "@/lib/budsjettavtalen";
-import type { Tekst, Toppfelt } from "@/lib/klosser";
+import {
+  AVTALE_LENKE,
+  avtaleSaker,
+  lesBudsjettavtalen,
+} from "@/lib/budsjettavtalen";
+import type { Loftetabell, Motstilling, Tekst, Toppfelt } from "@/lib/klosser";
 import { norskDato } from "@/lib/seo";
 import { lesForside, utenMerke, type Side } from "@/lib/sider";
 import { DEMO, UTKAST } from "@/lib/utkast";
@@ -28,63 +32,248 @@ const INGRESS = [
   "[&>p:first-child:has(br)+p:has(br)]:text-[21px] [&>p:first-child:has(br)+p:has(br)]:font-medium",
   "[&>p:first-child:has(br)+p:has(br)]:leading-[1.5] [&>p:first-child:has(br)+p:has(br)]:text-black",
 ].join(" ");
-const FOKUS = "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black";
+const FOKUS =
+  "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black";
 
 /** Kommentaroppsettet passer når siden er ett toppfelt fulgt av rene tekstklosser. */
 export function passerSomKommentar(s: Side) {
   const [topp, ...resten] = s.seksjoner;
-  return s.mal === "kommentar" && topp?.type === "toppfelt" && resten.length > 0 && resten.every((k) => k.type === "tekst" && !k.graf);
+  return (
+    s.mal === "kommentar" &&
+    topp?.type === "toppfelt" &&
+    resten.length > 0 &&
+    resten.every(
+      (k) =>
+        (k.type === "tekst" && !k.graf) ||
+        k.type === "motstilling" ||
+        k.type === "loftetabell",
+    )
+  );
 }
 
-export default function KommentarSide({ s, del }: { s: Side; del?: { tittel: string; lenke: string } }) {
+/** Lovnad og budsjett satt opp mot hverandre: lovnaden i hvitt, budsjettet i svart under. */
+function MotstillingVisning({ par }: { par: NonNullable<Motstilling["par"]> }) {
+  return (
+    <div className="mb-10 max-w-[660px] space-y-5">
+      {par.map((p, i) => (
+        <div
+          key={i}
+          className="overflow-hidden rounded-[6px] border border-black"
+        >
+          <div className="px-5 py-4">
+            {p.lovetEtikett && (
+              <p className="text-[14px] font-semibold text-text-secondary">
+                {p.lovetEtikett}
+              </p>
+            )}
+            <p className="mt-1 font-display text-[26px] leading-[1.15] text-black">
+              {p.lovet}
+            </p>
+          </div>
+          <div className="bg-black px-5 py-4 text-white">
+            {p.budsjettEtikett && (
+              <p className="text-[14px] font-semibold text-rosa">
+                {p.budsjettEtikett}
+              </p>
+            )}
+            <p className="mt-1 text-[19px] leading-[1.45]">{p.budsjett}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+/** Løftene sortert etter kostnad, med en søyle som viser størrelsen. På mobil står hver rad som et kort. */
+function LoftetabellVisning({ t }: { t: Loftetabell }) {
+  const rader = [...(t.rader ?? [])].sort(
+    (a, b) => (b.mrd ?? 0) - (a.mrd ?? 0),
+  );
+  const storst = Math.max(1, ...rader.map((r) => r.mrd ?? 0));
+  return (
+    <section id="lofter" className="scroll-mt-24">
+      {t.overskrift && (
+        <h2 className="mb-4 font-display text-[28px] leading-[1.1] text-black">
+          {t.overskrift}
+        </h2>
+      )}
+      {t.tekst && <Markdown kilde={t.tekst} klasse={BRODTEKST} />}
+      <div className="mt-6 max-w-[900px] border-t-2 border-black">
+        <div
+          aria-hidden="true"
+          className="hidden grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)_minmax(0,1.3fr)] gap-x-8 border-b border-black py-2 text-[14px] font-semibold text-text-secondary md:grid"
+        >
+          <span>Løfte og kostnad per år</span>
+          <span>Programmet sier</span>
+          <span>FrPs budsjett</span>
+        </div>
+        <ol>
+          {rader.map((r, i) => (
+            <li
+              key={i}
+              className="grid gap-x-8 gap-y-3 border-b border-black py-5 md:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)_minmax(0,1.3fr)]"
+            >
+              <div>
+                <p className="font-display text-[21px] leading-[1.15] text-black">
+                  {r.navn}
+                </p>
+                <p className="mt-1 text-[19px] font-semibold text-black">
+                  {r.belop}
+                </p>
+                <div
+                  aria-hidden="true"
+                  className="mt-2 h-2 rounded-full bg-surface-light"
+                >
+                  <div
+                    className="h-2 rounded-full bg-black"
+                    style={{
+                      width: `${Math.max(3, ((r.mrd ?? 0) / storst) * 100)}%`,
+                    }}
+                  />
+                </div>
+              </div>
+              <div>
+                <p className="text-[13px] font-semibold text-text-secondary md:hidden">
+                  Programmet sier
+                </p>
+                <p className="text-[16.5px] leading-[1.5] text-text-primary">
+                  {r.programmet || "–"}
+                </p>
+              </div>
+              <div>
+                <p className="text-[13px] font-semibold text-text-secondary md:hidden">
+                  FrPs budsjett
+                </p>
+                <p className="text-[16.5px] leading-[1.5] text-text-primary">
+                  {r.budsjettet || "–"}
+                </p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+      {t.sum && (
+        <Markdown
+          kilde={t.sum}
+          klasse="mt-6 max-w-[660px] text-black [&>p]:mb-0 [&_strong]:font-display [&_strong]:text-[26px] [&_strong]:leading-[1.15]"
+        />
+      )}
+      {t.kilder && (
+        <Markdown
+          kilde={t.kilder}
+          klasse="mt-6 max-w-[660px] text-[15px] leading-[1.6] text-text-secondary"
+        />
+      )}
+    </section>
+  );
+}
+
+export default function KommentarSide({
+  s,
+  del,
+}: {
+  s: Side;
+  del?: { tittel: string; lenke: string };
+}) {
   const topp = s.seksjoner[0] as Toppfelt;
-  const tekster = s.seksjoner.slice(1) as Tekst[];
+  const tekster = s.seksjoner.slice(1) as (Tekst | Motstilling | Loftetabell)[];
   // «Kommentar, 29. november 2026» → «29. november 2026». Merkelappen står for seg.
-  const dato = (topp.overlinje ?? "").replace(/^\s*kommentar\s*[,:–—-]?\s*/i, "").trim();
+  const dato = (topp.overlinje ?? "")
+    .replace(/^\s*kommentar\s*[,:–—-]?\s*/i, "")
+    .trim();
   const tittel = utenMerke(topp.tittel || s.tittel, "Kommentar");
   // Lenker kommentaren til siden om budsjettavtalen, vises tavla ved siden av i stedet for en knapp.
-  const medTavle = tekster.some((t) => t.knappLenke === AVTALE_LENKE) && (DEMO || !UTKAST.budsjettavtalen);
+  const medTavle =
+    tekster.some((t) => t.type === "tekst" && t.knappLenke === AVTALE_LENKE) &&
+    (DEMO || !UTKAST.budsjettavtalen);
   const avtale = medTavle ? lesBudsjettavtalen() : null;
-  const nyhetsbrev = lesForside().seksjoner.filter((k) => k.type === "nyhetsbrev").slice(0, 1);
+  const nyhetsbrev = lesForside()
+    .seksjoner.filter((k) => k.type === "nyhetsbrev")
+    .slice(0, 1);
 
   return (
     <>
       <header className="border-b border-black bg-white px-6 pb-9 pt-10 md:pb-12 md:pt-14">
         <div className="mx-auto max-w-[1100px]">
           <p className="mb-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[15px] font-semibold text-black">
-            <span className="rounded bg-black px-2 py-0.5 text-[13px] text-white">Kommentar</span>
-            {dato && (norskDato(dato) ? <time dateTime={norskDato(dato)}>{dato}</time> : <span>{dato}</span>)}
+            <span className="rounded bg-black px-2 py-0.5 text-[13px] text-white">
+              Kommentar
+            </span>
+            {dato &&
+              (norskDato(dato) ? (
+                <time dateTime={norskDato(dato)}>{dato}</time>
+              ) : (
+                <span>{dato}</span>
+              ))}
           </p>
-          <h1 className="max-w-[860px] font-display text-[38px] leading-[1.03] text-black sm:text-[54px] lg:text-[64px]">{tittel}</h1>
-          {topp.ingress && <p className="mt-6 max-w-[660px] text-[20px] leading-[1.5] text-black">{topp.ingress}</p>}
-          {del && <Del tittel={del.tittel} lenke={del.lenke} sted="topp" klasse="mt-6" />}
+          <h1 className="max-w-[860px] font-display text-[38px] leading-[1.03] text-black sm:text-[54px] lg:text-[64px]">
+            {tittel}
+          </h1>
+          {topp.ingress && (
+            <p className="mt-6 max-w-[660px] text-[20px] leading-[1.5] text-black">
+              {topp.ingress}
+            </p>
+          )}
+          {del && (
+            <Del
+              tittel={del.tittel}
+              lenke={del.lenke}
+              sted="topp"
+              klasse="mt-6"
+            />
+          )}
         </div>
       </header>
 
       <div className="bg-white px-6 py-10 md:py-14">
         <div
           className={`mx-auto grid max-w-[1100px] grid-cols-1 gap-12 ${
-            avtale ? "lg:grid-cols-[minmax(0,660px)_minmax(0,1fr)] lg:gap-16" : ""
+            avtale
+              ? "lg:grid-cols-[minmax(0,660px)_minmax(0,1fr)] lg:gap-16"
+              : ""
           }`}
         >
           <article>
-            {tekster.map((t, i) => (
-              <div key={i} className={i > 0 ? "mt-10" : undefined}>
-                {t.overskrift && <h2 className="mb-4 font-display text-[28px] leading-[1.1] text-black">{t.overskrift}</h2>}
-                {t.tekst && <Markdown kilde={t.tekst} klasse={`${BRODTEKST} ${UTHEVET} ${i === 0 ? INGRESS : ""}`} />}
-                {t.knapp && t.knappLenke && !(avtale && t.knappLenke === AVTALE_LENKE) && (
-                  <Link
-                    href={t.knappLenke}
-                    className={`mt-8 inline-block rounded-[6px] bg-black px-6 py-3.5 text-[16px] font-semibold text-white hover:bg-text-secondary ${FOKUS}`}
-                  >
-                    {t.knapp}
-                  </Link>
-                )}
-              </div>
-            ))}
+            {tekster.map((t, i) =>
+              t.type === "motstilling" ? (
+                <div key={i} className={i > 0 ? "mt-10" : undefined}>
+                  <MotstillingVisning par={t.par ?? []} />
+                </div>
+              ) : t.type === "loftetabell" ? (
+                <div key={i} className={i > 0 ? "mt-10" : undefined}>
+                  <LoftetabellVisning t={t} />
+                </div>
+              ) : (
+                <div key={i} className={i > 0 ? "mt-10" : undefined}>
+                  {t.overskrift && (
+                    <h2 className="mb-4 font-display text-[28px] leading-[1.1] text-black">
+                      {t.overskrift}
+                    </h2>
+                  )}
+                  {t.tekst && (
+                    <Markdown
+                      kilde={t.tekst}
+                      klasse={`${BRODTEKST} ${UTHEVET} ${i === 0 ? INGRESS : ""}`}
+                    />
+                  )}
+                  {t.knapp &&
+                    t.knappLenke &&
+                    !(avtale && t.knappLenke === AVTALE_LENKE) && (
+                      <Link
+                        href={t.knappLenke}
+                        className={`mt-8 inline-block rounded-[6px] bg-black px-6 py-3.5 text-[16px] font-semibold text-white hover:bg-text-secondary ${FOKUS}`}
+                      >
+                        {t.knapp}
+                      </Link>
+                    )}
+                </div>
+              ),
+            )}
             {del && (
               <div className="mt-12 border-t border-black pt-6">
-                <h2 className="mb-4 font-display text-[24px] leading-[1.1] text-black">Del denne kommentaren</h2>
+                <h2 className="mb-4 font-display text-[24px] leading-[1.1] text-black">
+                  Del denne kommentaren
+                </h2>
                 <Del tittel={del.tittel} lenke={del.lenke} sted="bunn" apen />
               </div>
             )}
@@ -92,9 +281,14 @@ export default function KommentarSide({ s, del }: { s: Side; del?: { tittel: str
 
           {avtale && (
             <aside className="border-t border-black pt-6 lg:sticky lg:top-24 lg:self-start lg:border-t-0 lg:pt-0">
-              <p className="text-[13px] font-semibold text-text-secondary">Bakgrunn</p>
+              <p className="text-[13px] font-semibold text-text-secondary">
+                Bakgrunn
+              </p>
               <h2 className="mb-4 mt-1 font-display text-[24px] leading-[1.1] text-black">
-                <Link href={AVTALE_LENKE} className={`underline-offset-4 hover:underline ${FOKUS}`}>
+                <Link
+                  href={AVTALE_LENKE}
+                  className={`underline-offset-4 hover:underline ${FOKUS}`}
+                >
                   {avtale.topp.tittel}
                 </Link>
               </h2>

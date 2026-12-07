@@ -1422,3 +1422,16 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   rødgrønne uenige». Endret `tittel` og toppfeltets `tittel` i `content/sider/kommentar-mdg.md`. Adressen
   `/kommentar-mdg` er beholdt. Forsida og MDG-sida henter tittelen derfra. Teksten er ikke endret.
 - Eldre dagboknotater over bruker fortsatt den gamle tittelen, og er ikke endret.
+
+## 7. desember 2026, ca. kl. 21.30: ny layout på kommentaren «FrP skuffer sine egne»
+
+- To nye byggeklosser som bare virker på kommentarsider (`passerSomKommentar` i `src/components/KommentarSide.tsx` godtar dem nå):
+  `motstilling` (lovnad i hvitt, budsjett i svart under) og `loftetabell` (løfter sortert etter `mrd`, søyle, kolonnene
+  «Programmet sier» og «FrPs budsjett»; på mobil står hver rad som et kort). Typer i `src/lib/klosser.ts`, felt i `.pages.yml`.
+- `content/sider/kommentar-frp.md`: de to første avsnittene (lovnad/budsjett) er flyttet til en `motstilling`-kloss, og
+  punktlista nederst er blitt en `loftetabell`. Ordene er Gautes. Endret: setningene i lista er delt mellom kolonnene
+  «Programmet sier» og «FrPs budsjett», og «mrd.» er lagt til der enheten manglet («kutter 11,5», «kutter 1,7 totalt»).
+  «Gratis ferjer» har ingen setning om budsjettet i originalen og viser derfor «–». Tallet «cirka 90 milliarder» i
+  brødteksten lenker til lista (`#lofter`).
+- Ikke gjort: tallboks øverst. `mrd`-feltet (tall) styrer sortering og søylelengde; «Kostnad slik den vises» er det som
+  står i teksten.
