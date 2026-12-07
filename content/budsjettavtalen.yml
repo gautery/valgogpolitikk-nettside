@@ -45,8 +45,10 @@ oppdatering:
   epost: valgogpolitikk@proton.me
 saker:
   overskrift: Sak for sak
+  nyttTekst: Disse sakene kom inn eller endret seg da MDG ble med 7. desember 2026.
   liste:
   - tittel: Strøm
+    tema: Klima og energi
     avtalen: Ikke nevnt i avtalen. Norgespris øker til 45 øre.
     regjeringen: Norgespris opp fra 40 til 45 øre.
     krav:
@@ -65,6 +67,7 @@ saker:
         og 3 000 kroner i NO3. MDG kutter 3,5 mrd. kroner i Norgespris og bruker 3,1 mrd. kroner på bonusen.'
       utfall: fikk ikke
   - tittel: Tannlege
+    tema: Velferd
     avtalen: Alle over 75 år får 75 prosent rabatt fra 1. juli (1,9 mrd. kroner). Folketrygden sparer
       samtidig 265 mill. kroner i refusjoner. Partiene har som mål at hele befolkningen er omfattet i
       2033. Regjeringen skal foreslå hvordan tannregulering kan bli gratis til og med 18 år fra 2028.
@@ -79,6 +82,7 @@ saker:
         store behov (1,2 mrd. kroner).
       utfall: fikk noe
   - tittel: Månedskort
+    tema: Samferdsel
     avtalen: 1,3 mrd. kroner til billigere månedskort i kollektivtrafikken. Målet er månedskort til 499
       kroner i snitt i alle fylker fra våren 2027.
     regjeringen: 620 mill. kroner i tilskudd, som i saldert budsjett for 2026. Den ekstra rabatten fra
@@ -98,6 +102,7 @@ saker:
         honnør fra 1. april (koster 3,4 mrd. kroner).
       utfall: fikk noe
   - tittel: Barnehagepris
+    tema: Velferd
     avtalen: Prisen går ned med 200 kroner i måneden fra 1. august (242 mill. kroner).
     regjeringen: 1 200 kroner i måneden, som i 2026.
     krav:
@@ -105,6 +110,7 @@ saker:
       krav: 600 kroner lavere pris fra 1. august (1,1 mrd. kroner).
       utfall: fikk noe
   - tittel: Ansatte i barnehagene
+    tema: Velferd
     avtalen: 500 mill. kroner til flere ansatte.
     regjeringen: 800 mill. kroner til toppet bemanning, som i 2026.
     krav:
@@ -118,6 +124,7 @@ saker:
       krav: Ett ekstra årsverk i alle barnehager med over 50 barn (800 mill. kroner).
       utfall: fikk noe
   - tittel: SFO
+    tema: Velferd
     avtalen: Gratis halvdagsplass i 4. klasse i de minst sentrale kommunene (sentralitetssone 4–6) fra
       1. august (328 mill. kroner). Ingen penger til flere ansatte.
     regjeringen: Gratis halvdagsplass bare for 1.–3. klasse.
@@ -130,6 +137,7 @@ saker:
       krav: 700 flere ansatte i SFO, til barn som trenger ekstra oppfølging (517 mill. kroner).
       utfall: fikk ikke
   - tittel: Kommunene
+    tema: Velferd
     avtalen: '2 mrd. kroner mer i frie midler: 1,7 mrd. til kommunene og 0,3 mrd. til fylkene, fordelt
       etter fylkesveier. Grunnskoletilskuddet øker til 1 mill. kroner per skole. I tillegg kommer 153
       mill. kroner til ressurskrevende tjenester, og kuttet i vertskommunetilskuddet halveres (109 mill.
@@ -153,6 +161,7 @@ saker:
       krav: 3 mrd. kroner mer til kommunene og 153 mill. kroner til ressurskrevende tjenester.
       utfall: fikk noe
   - tittel: Sykehusene
+    tema: Velferd
     avtalen: '1,7 mrd. kroner mer: 1 mrd. kroner for 2027, delvis som midlertidig støtte til helseforetak
       med særlig vanskelig økonomi, og 700 mill. kroner ekstra som engangsbevilgning på 2026-budsjettet
       etter at MDG ble med.'
@@ -168,6 +177,7 @@ saker:
       krav: 1,26 mrd. kroner til bemanning og lavere rentekostnader.
       utfall: fikk det
   - tittel: Bolig
+    tema: Velferd
     avtalen: Husbanken får låne ut 5 mrd. kroner mer, som partiene anslår kan gi 1 100 boliger. Tilskuddet
       til kommunale utleieboliger kommer tilbake (200 mill. kroner). Regjeringen skal innen september
       2027 foreslå at kommunene kan forby korttidsutleie.
@@ -187,6 +197,7 @@ saker:
         boliger og mer utlån fra Husbanken.
       utfall: fikk lite
   - tittel: Skatt på formue, utbytte og oppdrett
+    tema: Skatter og avgifter
     avtalen: Ingen endring i satsene. Regjeringen skal sende regler for grunnrenteskatten på havbruk på
       høring.
     regjeringen: Ingen endring i skatten på formue og utbytte.
@@ -202,6 +213,7 @@ saker:
         (5 mrd. kroner) og øke skatten på havbruk (2,5 mrd. kroner).
       utfall: fikk ikke
   - tittel: Skatt på lønn
+    tema: Skatter og avgifter
     forklaring: Lønnsmottakere får mindre skattelette enn regjeringen foreslo, og den blir jevnere fordelt.
       Regjeringens kutt i trygdeavgiften ga mest i kroner til dem med høyest lønn. Avtalen halverer det
       kuttet og senker i stedet skatten med om lag 215 kroner for alle. Tjener du 600 000 kroner, betaler
@@ -228,6 +240,7 @@ saker:
         dem som tjener mer.
       utfall: fikk noe
   - tittel: Moms på mat
+    tema: Skatter og avgifter
     avtalen: Ingen endring.
     regjeringen: 15 prosent, som i dag.
     krav:
@@ -238,6 +251,7 @@ saker:
       krav: Fjerne momsen på frukt og grønt (5,5 mrd. kroner mindre i inntekter).
       utfall: fikk ikke
   - tittel: Bensin og diesel
+    tema: Skatter og avgifter
     avtalen: Veibruksavgiften på diesel kuttes midlertidig med 1 krone per liter (1,85 mrd. kroner). Bensin
       er ikke med.
     regjeringen: Lavere veibruksavgift og høyere CO2-avgift.
@@ -257,6 +271,7 @@ saker:
         og øke CO2-avgiften (henter inn 3,2 mrd. kroner). Pengene vil MDG dele ut igjen som klimabelønning.
       utfall: ville ikke prioritere
   - tittel: CO2-avgift for fiskeflåten
+    tema: Skatter og avgifter
     avtalen: Avgiften fjernes midlertidig (950 mill. kroner). Regjeringen skal vurdere den på nytt senest
       i 2030.
     regjeringen: Fortsatt CO2-avgift for fiskeflåten, og mindre i kompensasjon.
@@ -275,6 +290,7 @@ saker:
         500 mill. kroner i støtte til energisparing og nullutslipp for fiskefartøy.
       utfall: ville ikke prioritere
   - tittel: Iskanten
+    tema: Nytt 7. desember
     avtalen: Området der oljeselskapene kan få nye tillatelser i modne områder (TFO), skal ikke utvides
       til hav med is mer enn 0,5 prosent av dagene i april. Arealet skal heller ikke lyses ut i en nummerert
       konsesjonsrunde. Begge deler gjelder denne stortingsperioden. Når forvaltningsplanene for havområdene
@@ -290,6 +306,7 @@ saker:
         havis minst 0,5 prosent av dagene i april, og forbud mot all olje- og gassvirksomhet i dette området.
       utfall: fikk noe
   - tittel: CO2-pris på sokkelen
+    tema: Nytt 7. desember
     avtalen: Regjeringen skal legge fram et mål for opptrapping av CO2-prisen på sokkelen fram til 2035,
       i revidert budsjett for 2027. Avgiften for 2027 er uendret fra avtalen 25. november (henter inn
       200 mill. kroner).
@@ -305,6 +322,7 @@ saker:
       krav: Høyere CO2-avgift på sokkelen allerede i 2027 (henter inn 5,55 mrd. kroner).
       utfall: fikk lite
   - tittel: Utslippene skal regnes på
+    tema: Nytt 7. desember
     avtalen: Et hurtigarbeidende ekspertutvalg skal vurdere utslippene som følger av budsjettet for 2027.
       Regjeringen skal legge fram beregninger og forslag til oppfølging senest i revidert budsjett for
       2027. Det opprettes også et teknisk beregningsutvalg for klimagassutslipp. Regjeringen skal i tillegg
@@ -317,6 +335,7 @@ saker:
         i 2027.
       utfall: nytt tiltak
   - tittel: Toll på klær
+    tema: Skatter og avgifter
     avtalen: Regjeringens kutt i tollen er ikke med (675 mill. kroner). Toll eller gebyr på lavverdivarer
       skal utredes i revidert budsjett for 2027.
     regjeringen: Lavere toll på klær og tekstiler.
@@ -335,6 +354,7 @@ saker:
         på småpakker (henter inn 300 mill. kroner).
       utfall: fikk noe
   - tittel: Våpengebyr
+    tema: Andre saker
     avtalen: Inntektene fra våpengebyrene kuttes med 166 mill. kroner, til 46 mill. kroner. Det er lavere
       enn i 2026.
     regjeringen: Våpengebyrer for 212 mill. kroner, opp fra 137 mill. kroner i 2026.
@@ -346,6 +366,7 @@ saker:
       krav: Mindre økning i våpengebyrene (90 mill. kroner).
       utfall: fikk det
   - tittel: Elavgift for datasentre
+    tema: Skatter og avgifter
     avtalen: Ingen høyere avgift nå. Regjeringen skal utrede en høyere sats og legge fram en vurdering
       senest i budsjettet for 2028.
     regjeringen: Høyere elavgift for datasentre var ikke med.
@@ -363,6 +384,7 @@ saker:
       krav: Høyere elavgift for datasentre (henter inn 1,3 mrd. kroner).
       utfall: fikk ikke
   - tittel: Posten og lørdagsavisen
+    tema: Velferd
     avtalen: 200 mill. kroner til et landsdekkende prøveprosjekt der eldre over 75 år får posten levert
       på døra, og 75 mill. kroner til lørdagsavis der det ikke finnes avisbud.
     regjeringen: Kjøpet av posttjenester kuttes med 491 mill. kroner, og postombæringen går ned til én
@@ -382,6 +404,7 @@ saker:
         landet.
       utfall: fikk det
   - tittel: Jernbane
+    tema: Samferdsel
     avtalen: 400 mill. kroner mer til fornying og 52 mill. kroner til kryssingsspor på Ofotbanen. Styringen
       av jernbanesektoren skal evalueres eksternt i 2027.
     regjeringen: Fornyingen kuttes fra 7,9 til 7,2 mrd. kroner.
@@ -401,6 +424,7 @@ saker:
         kryssingsspor på Ofotbanen.
       utfall: fikk lite
   - tittel: Hurtigbåt
+    tema: Samferdsel
     avtalen: 125 mill. kroner til lavere billettpriser i andre halvår 2027. Målet er å halvere prisene.
     regjeringen: Tilskuddet var ikke med.
     krav:
@@ -411,6 +435,7 @@ saker:
       krav: 2 mrd. kroner til utslippsfrie hurtigbåter.
       utfall: fikk ikke
   - tittel: Bredbånd og nærbutikker
+    tema: Andre saker
     avtalen: 50 mill. kroner til bredbånd i distriktene og 50 mill. kroner til Merkur-ordningen for distriktsbutikker.
     regjeringen: Merkur-ordningen kuttes fra 99 til 63 mill. kroner.
     krav:
@@ -424,6 +449,7 @@ saker:
       krav: Reversere kuttet i Merkur (39 mill. kroner).
       utfall: fikk det
   - tittel: Politi
+    tema: Andre saker
     avtalen: 50 mill. kroner til flere ansatte i politidistriktene.
     regjeringen: 26,1 mrd. kroner til politiet, opp fra 25,5 mrd. kroner.
     krav:
@@ -435,6 +461,7 @@ saker:
         og domstoler.
       utfall: ville ikke prioritere
   - tittel: Barnetrygd
+    tema: Velferd
     avtalen: Ingen endring.
     regjeringen: Barnetrygden prisjusteres ikke.
     krav:
@@ -448,6 +475,7 @@ saker:
       krav: Prisjustere barnetrygden (koster 810 mill. kroner), og doble og skattlegge den fra 2028.
       utfall: fikk ikke
   - tittel: Engangsstønad ved fødsel
+    tema: Velferd
     avtalen: Regjeringens kutt er fjernet (106 mill. kroner).
     regjeringen: Engangsstønaden kuttes fra 730 til 612 mill. kroner.
     krav:
@@ -464,6 +492,7 @@ saker:
       krav: Øke engangsstønaden til 1 G (koster 390 mill. kroner).
       utfall: fikk noe
   - tittel: Minstepensjon, uføre og AAP
+    tema: Velferd
     avtalen: Ingen økning i minstesatsene, og ingen endring for unge på AAP.
     regjeringen: Ingen økning utover vanlig regulering. Kuttet for unge på AAP står.
     krav:
@@ -476,6 +505,7 @@ saker:
         AAP (680 mill. kroner).
       utfall: fikk ikke
   - tittel: Studiestøtte
+    tema: Velferd
     avtalen: Ikke med.
     regjeringen: Økningen partiene krevde, var ikke med.
     krav:
@@ -489,6 +519,7 @@ saker:
       krav: Øke basislånet for studenter til 1,4 G (koster 683 mill. kroner).
       utfall: fikk ikke
   - tittel: Bostøtte
+    tema: Velferd
     avtalen: Ikke med.
     regjeringen: 4,2 mrd. kroner til bostøtte, om lag som i 2026.
     krav:
@@ -502,6 +533,7 @@ saker:
       krav: 500 mill. kroner mer i bostøtte.
       utfall: fikk ikke
   - tittel: Sykepenger for uføre i jobb
+    tema: Velferd
     avtalen: Kuttet står (34 mill. kroner).
     regjeringen: Uføre i jobb mister retten til sykepenger utover de 16 dagene arbeidsgiveren betaler,
       og til foreldrepenger og pleiepenger.
@@ -513,6 +545,7 @@ saker:
       krav: Reversere kuttet (38 mill. kroner).
       utfall: fikk ikke
   - tittel: Sykepenger for ansatte i VTA
+    tema: Velferd
     avtalen: Ansatte i varig tilrettelagt arbeid beholder full rett til sykepenger (4 mill. kroner). Regjeringen
       varslet dette unntaket selv i november.
     regjeringen: Kuttet i sykepenger gjaldt først også dem.
@@ -527,6 +560,7 @@ saker:
       krav: Ansatte i varig tilrettelagt arbeid skal unntas fra kuttet i sykepenger for uføre.
       utfall: fikk det
   - tittel: Egenandeler på helse
+    tema: Velferd
     avtalen: Uføre slipper egenandel på blå resept (233 mill. kroner). Egenandelene for helsetjenester
       og medisiner fryses (190 mill. kroner).
     regjeringen: Fritaket og frysen var ikke med.
@@ -535,6 +569,7 @@ saker:
       krav: Fritak for uføre (233 mill. kroner) og frikort allerede ved 2 500 kroner (1,5 mrd. kroner).
       utfall: fikk lite
   - tittel: Rettshjelp og rettferdsvederlag
+    tema: Velferd
     avtalen: 40 mill. kroner til rettshjelptiltak og 20 mill. kroner til Stortingets rettferdsvederlagsordning.
       Regjeringen skal foreslå hvordan formålet med ordningen kan videreføres.
     regjeringen: Rettshjelptiltakene kuttes fra 96 til 65 mill. kroner, og rettferdsvederlaget fra 38
@@ -555,6 +590,7 @@ saker:
         og 100 mill. kroner til en ny førstelinjetjeneste for fri rettshjelp.
       utfall: fikk noe
   - tittel: Erstatning til oljepionerene og Kielland-ofrene
+    tema: Velferd
     avtalen: Ingen høyere erstatning. Kielland-nettverket får 2 mill. kroner i tilskudd.
     regjeringen: Erstatningsordning på 8 G for oljepionerene.
     krav:
@@ -570,6 +606,7 @@ saker:
         og 2,8 mill. kroner til Kielland-nettverket.
       utfall: fikk ikke
   - tittel: Bistand
+    tema: Internasjonalt
     avtalen: Ingen økning i budsjettet for 2027. Bistanden får 600 mill. kroner ekstra i nysalderingen
       av budsjettet for 2026. Før MDG ble med, var beløpet 250 mill. kroner. I tillegg flyttes 2 mrd.
       kroner innen bistanden til Klimainvesteringsfondet.
@@ -589,6 +626,7 @@ saker:
       krav: 6,6 mrd. kroner mer til bistand og 3,5 mrd. kroner mer til klima- og naturtiltak i utlandet.
       utfall: fikk lite
   - tittel: Klimainvesteringsfondet
+    tema: Nytt 7. desember
     avtalen: 2 mrd. kroner i økt investering i fondet, hvorav 500 mill. kroner som vanlig bevilgning over
       budsjettet. Pengene hentes ved å omprioritere bistandsmidler.
     regjeringen: Ikke økt investering i fondet.
@@ -601,6 +639,7 @@ saker:
         energi i utviklingsland. Det utløser 18 mrd. kroner til i kapital, altså 20 mrd. kroner i alt.
       utfall: fikk lite
   - tittel: Folkehøgskole
+    tema: Velferd
     avtalen: Stipendandelen for elevene beholdes på 40 prosent (98 mill. kroner).
     regjeringen: Stipendandelen ned til 15 prosent.
     krav:
@@ -617,6 +656,7 @@ saker:
       krav: Beholde stipendandelen på 40 prosent for folkehøgskoleelever (koster 98 mill. kroner).
       utfall: fikk det
   - tittel: Leksehjelp
+    tema: Velferd
     avtalen: Ikke med. Kuttet står.
     regjeringen: Kutt i leksehjelpen.
     krav:
@@ -624,6 +664,7 @@ saker:
       krav: Reversere kuttet (654 mill. kroner).
       utfall: fikk ikke
   - tittel: Skogvern og natur
+    tema: Natur og hav
     avtalen: 300 mill. kroner til frivillig skogvern, bevilget på 2026-budsjettet. 200 mill. kroner til
       naturrestaurering og 100 mill. kroner til Oslofjorden i 2027.
     regjeringen: Skogvernet kuttes fra 380 til 253 mill. kroner.
@@ -641,6 +682,7 @@ saker:
       krav: 1,5 mrd. kroner til frivillig skogvern og 570 mill. kroner til naturrestaurering.
       utfall: fikk lite
   - tittel: Enova
+    tema: Nytt 7. desember
     avtalen: '4,1 mrd. kroner, bevilget på 2026-budsjettet: 1,1 mrd. kroner til å kutte utslipp fra industri
       og avfallsforbrenning, blant annet med karbonfangst, og 3 mrd. kroner til utslippsfri tungtransport
       og anleggsmaskiner. Før MDG ble med, var beløpet til tungtransport 750 mill. kroner. Enova skal
@@ -663,6 +705,7 @@ saker:
         tungtransport.
       utfall: fikk noe
   - tittel: Investeringer i landbruket
+    tema: Andre saker
     avtalen: 300 mill. kroner i investeringsmidler, bevilget på 2026-budsjettet. Før MDG ble med, var
       beløpet 100 mill. kroner.
     regjeringen: Økningen var ikke med.
@@ -671,6 +714,7 @@ saker:
       krav: 200 mill. kroner til investeringer i fjøs.
       utfall: fikk det
   - tittel: Skolemat
+    tema: Velferd
     avtalen: Ikke med.
     regjeringen: Gratis skolemat var ikke med.
     krav:
@@ -684,6 +728,7 @@ saker:
       krav: 220 mill. kroner til en tilskuddsordning for skolemat og 60 mill. kroner til skolefrukt.
       utfall: fikk ikke
   - tittel: Kvoteflyktninger
+    tema: Internasjonalt
     avtalen: Ikke med.
     regjeringen: Kvoten er 100 plasser i 2026.
     krav:

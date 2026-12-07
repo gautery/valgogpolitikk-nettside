@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 import type { AvtaleSak } from "@/components/partibudsjett/avtale-felles";
+import { ANDRE, TEMAER } from "@/components/partibudsjett/mdg-felles";
 
 // Budsjettavtalen mot partienes egne alternative budsjetter. All tekst ligger i
 // content/budsjettavtalen.yml og redigeres i Pages CMS (se .pages.yml).
@@ -23,7 +24,7 @@ export type AvtaleInnhold = {
     mdgLenketekst?: string;
   };
   viktigste: { overskrift: string; punkter: { tittel: string; tekst: string }[] };
-  saker: { overskrift: string; liste: AvtaleSak[] };
+  saker: { overskrift: string; nyttTekst?: string; liste: AvtaleSak[] };
   /** Påmelding til nyhetsbrevet og «meld fra om feil», under «Det viktigste». */
   oppdatering?: {
     tittel?: string;
@@ -51,4 +52,19 @@ export const avsnitt = (t: string) => (t ?? "").split(/\n+/).map((a) => a.trim()
 // Saker uten krav eller med tomme felt skal ikke velte siden mens de redigeres.
 export function avtaleSaker(d: AvtaleInnhold): AvtaleSak[] {
   return (d.saker?.liste ?? []).filter((s) => s?.tittel).map((s) => ({ ...s, krav: (s.krav ?? []).filter((k) => k?.parti) }));
+}
+
+// Sakene i tavla sorteres etter tema (samme temaer som på MDG-sida), og innenfor hvert tema i rekkefølgen fra fila.
+// Forsidens smakebit bruker avtaleSaker (fila-rekkefølge), ikke denne.
+export function sorterteAvtaleSaker(d: AvtaleInnhold): AvtaleSak[] {
+  const temaer = TEMAER as readonly string[];
+  const nr = (s: AvtaleSak) => {
+    const i = temaer.indexOf(s.tema ?? "");
+    return i < 0 ? temaer.length : i;
+  };
+  return avtaleSaker(d)
+    .map((s) => ({ ...s, tema: temaer.includes(s.tema ?? "") ? s.tema : ANDRE }))
+    .map((s, i) => ({ s, i }))
+    .sort((a, b) => nr(a.s) - nr(b.s) || a.i - b.i)
+    .map(({ s }) => s);
 }

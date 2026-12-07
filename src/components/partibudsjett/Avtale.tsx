@@ -1,6 +1,7 @@
 "use client";
 
 import SakBlar from "./SakBlar";
+import { NYTT } from "./mdg-felles";
 import { KOLONNER, RadInnhold, REKKEFOLGE, Tegnforklaring, vinner, type AvtaleSak, type Utfall } from "./avtale-felles";
 
 export type { AvtaleSak };
@@ -56,11 +57,14 @@ function Kort({ s }: { s: AvtaleSak }) {
   );
 }
 
-export default function Avtale({ saker }: { saker: AvtaleSak[] }) {
+export default function Avtale({ saker, nyttTekst }: { saker: AvtaleSak[]; nyttTekst?: string }) {
   return (
     <SakBlar
       saker={saker}
       tittel={(s) => s.tittel}
+      gruppe={(s) => s.tema ?? ""}
+      gruppeKlasse={(navn) => (navn === NYTT ? "bg-mdg py-2 text-white" : undefined)}
+      gruppeTekst={(navn) => (navn === NYTT ? nyttTekst?.trim() || undefined : undefined)}
       kolonner={KOLONNER}
       hode={REKKEFOLGE.map((p) => (
         <span key={p} className="text-center">

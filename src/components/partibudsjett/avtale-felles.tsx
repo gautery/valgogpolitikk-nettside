@@ -7,6 +7,8 @@ export type AvtaleSak = {
   tittel: string;
   /** Valgfri forklaring uten fagord. Vises øverst i kortet, rett under linja om hvem som fikk hva. */
   forklaring?: string;
+  /** Bolken saken står i (se TEMAER i mdg-felles.tsx). Tom eller ukjent = «Andre saker». */
+  tema?: string;
   avtalen: string;
   regjeringen: string;
   krav: Krav[];

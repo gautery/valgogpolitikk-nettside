@@ -9,7 +9,7 @@ import SistOppdatert from "@/components/SistOppdatert";
 import { artikkelData, datoFelt, NETTSTED, sideMeta } from "@/lib/seo";
 import { tilknyttetSide, utenMerke } from "@/lib/sider";
 import { AAR, TYPETILFELLE_AAR } from "@/lib/partibudsjett";
-import { avsnitt, avtaleSaker, lesBudsjettavtalen } from "@/lib/budsjettavtalen";
+import { avsnitt, sorterteAvtaleSaker, lesBudsjettavtalen } from "@/lib/budsjettavtalen";
 import Avtale from "@/components/partibudsjett/Avtale";
 import { MDG_LENKE } from "@/lib/mdg-bordet";
 import { Tilbake, Utkastlinje } from "@/components/partibudsjett/Felles";
@@ -30,7 +30,7 @@ export const metadata: Metadata = sideMeta({ ...META, skjult: UTKAST.budsjettavt
 
 export default function AvtaleSide() {
   const d = lesBudsjettavtalen();
-  const saker = avtaleSaker(d);
+  const saker = sorterteAvtaleSaker(d);
   // Kommentaren vises ikke etter lansering så lenge siden den ligger på er utkast.
   const kommentar = tilknyttetSide(d.topp.kommentarLenke);
   const visKommentar = kommentar && (DEMO || !kommentar.utkast);
@@ -104,7 +104,7 @@ export default function AvtaleSide() {
         <div className="mx-auto max-w-[1100px]">
           <h2 className="font-display text-[28px] leading-[1.1] text-black sm:text-[34px]">{d.saker.overskrift}</h2>
           <div className="mt-6">
-            <Avtale saker={saker} />
+            <Avtale saker={saker} nyttTekst={d.saker.nyttTekst} />
           </div>
         </div>
       </section>

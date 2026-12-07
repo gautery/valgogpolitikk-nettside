@@ -288,6 +288,7 @@ content:
         type: object
         fields:
           - { name: overskrift, label: Overskrift, type: string }
+          - { name: nyttTekst, label: Forklaring under «Nytt 7. desember», type: text }
           - name: liste
             label: Saker
             type: object
@@ -296,7 +297,15 @@ content:
                 collapsed: true
                 summary: "{tittel}"
             fields:
-              - { name: tittel, label: Tema, type: string }
+              - { name: tittel, label: Tittel på saken, type: string }
+              - name: tema
+                label: Tema
+                description: >-
+                  Hvilken bolk saken står i på sida. Sakene sorteres etter tema, og innenfor hvert tema i den
+                  rekkefølgen de har her i lista.
+                type: select
+                options:
+                  values: ["Nytt 7. desember", Klima og energi, Skatter og avgifter, Natur og hav, Samferdsel, Velferd, Internasjonalt, Andre saker]
               - name: forklaring
                 label: Kort forklart (valgfritt)
                 description: Hva saken betyr i praksis, uten fagord. Vises øverst i kortet, rett under linja om hvem som fikk hva.
@@ -315,7 +324,7 @@ content:
                     label: Parti
                     type: select
                     options:
-                      values: [Sp, SV, Rødt]
+                      values: [Sp, SV, Rødt, MDG]
                   - { name: krav, label: Hva partiet ville, type: text }
                   - name: utfall
                     label: Utfall
@@ -326,7 +335,7 @@ content:
                       partiet ville kutte i eller bruke på noe annet. Andelen står i docs/kildetabell-budsjettavtalen.md.
                     type: select
                     options:
-                      values: [fikk det, fikk noe, fikk lite, fikk ikke, ville ikke prioritere]
+                      values: [fikk det, fikk noe, fikk lite, fikk ikke, ville ikke prioritere, nytt tiltak]
       - name: metode
         label: «Slik har vi gjort det»
         type: object

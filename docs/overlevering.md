@@ -1470,3 +1470,9 @@ Gaute ba om at sida «Avtalen» skulle få med de samme sakene som MDG-sida og i
   (7. desember-avtalen og MDGs budsjett, uten lenke), forsidefeltet, meta-beskrivelsen i `avtalen/page.tsx`.
 - **Kontroll:** `lag.py` (nå med MDG som parti, `avtale5.txt` som kilde): 44 saker, 129 krav, sitater 291/291. `lag_mdg.py`: 47 saker, 191/191.
 - Ikke lagt inn (ikke bedt om): engangslinjene idrett 100, til fordeling 300, ungdom og fritid 50, krisesenter 5, Caritas 5.
+
+## 7. desember 2026, ca. kl. 22.00: lista på avtale-sida sortert etter tema, som på MDG-sida
+
+- Ny `tema` per sak i `content/budsjettavtalen.yml` (select i Pages CMS) og `saker.nyttTekst`. Temaene er de samme som på MDG-sida (`TEMAER` i `mdg-felles.tsx`) pluss «Andre saker». `sorterteAvtaleSaker()` i `src/lib/budsjettavtalen.ts` sorterer etter tema og beholder fil-rekkefølgen innenfor hvert tema. «Nytt 7. desember» (grønn overskrift) står først: Enova, Iskanten, Klimainvesteringsfondet, Utslippene skal regnes på, CO2-pris på sokkelen.
+- Forsidens og kommentarenes smakebit bruker fortsatt `avtaleSaker` (fil-rekkefølge).
+- Rettet i `.pages.yml` etter forrige endring: `parti` mangler ikke lenger MDG, `utfall` har `nytt tiltak`.
