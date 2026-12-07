@@ -4,8 +4,8 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 `scripts/kildetabell/lag.py` fra `content/budsjettavtalen.yml` (teksten på sida) og
 `scripts/kildetabell/kilder.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** 44. **Celler med krav:** 129 (fikk det 30, fikk noe 32, fikk lite 17, fikk ikke 38, ville ikke prioritere 11, nytt tiltak 1). **Celler uten krav:** 47.
-- **Sitater i «…»:** 291 av 291 funnet ordrett i dokumentene ved siste kjøring.
+- **Saker:** 44. **Celler med krav:** 130 (fikk det 31, fikk noe 32, fikk lite 17, fikk ikke 38, ville ikke prioritere 11, nytt tiltak 1). **Celler uten krav:** 46.
+- **Sitater i «…»:** 293 av 293 funnet ordrett i dokumentene ved siste kjøring.
 - **«Regjeringen foreslo»:** 16 saker bygger på tall fra Gul bok 2027 mot saldert budsjett 2026, 9 på regjeringen.no, 6 på avtaleteksten eller partienes budsjetter, 8 følger av forlikstabellen, og 5 er ikke kontrollert. Typen står i klammer under hver sak.
 - **Tall fra Gul bok og Blå bok:** 21 tallpar kontrollert mot datafilene ved siste kjøring.
 - Beløp er i millioner kroner. F er forlikstabellen, A er avtaleteksten med verbalforslag.
@@ -160,7 +160,7 @@ Grunnlag: [regjeringen.no] Helse- og omsorgsdepartementet 7.10.2026: «bevilgnin
 - **Sp: fikk det.** På sida: «2,1 mrd. kroner til å kutte sykehusenes rentekostnader og styrke tilbudet.» Kilde: Kap. 732 post 72-75 «Kutte rentekostnadene til helseforetakene og styrke tjenestetilbudet», 2 140. Andel: 79 prosent. 1 000 + 700 (7.12.) av 2 140.
 - **SV: fikk det.** På sida: «1,5 mrd. kroner til sykehusøkonomi og grunnbemanning.» Kilde: HOD 732 72-75 «Styrket sykehusøkonomi og økt grunnbemanning», 1 500. Andel: 100 prosent. 1 000 + 700 (7.12.), men ikke mer enn de 1 500 SV krevde.
 - **Rødt: fikk det.** På sida: «1,26 mrd. kroner til bemanning og lavere rentekostnader.» Kilde: Kap. 732 post 72-75 «Styrke sykehusøkonomien og bedre bemanningen», 1 000. Satsingstabell «Styrke sykehusøkonomien: Øke bemanninga og redusere rentekostnader», 1 260.
-- **MDG: ingen krav.** MDG har 75 mill. kroner til polikliniske tjenester på lokalsykehus, et annet tiltak enn sykehusrammen. Ingen krav om selve rammen.
+- **MDG: fikk det.** På sida: «500 mill. kroner til polikliniske tjenester på lokalsykehus, genterapi, mer bemanning på føde- og barselsinstitusjoner og flere døgnplasser i psykisk helsevern.» Kilde: Helse og omsorg: tekst «sykehus er ikke butikk». Post 732 70 «Polikliniske tjenester på lokalsykehus» 75 000. Samlet 500 000 til polikliniske tjenester, genterapi, bemanning på føde- og barselsinstitusjoner og døgnplasser i psykisk helsevern. Ingen krav om selve sykehusrammen. Andel: 100 prosent. Vurdering av formål: avtalen har 1 700 til sykehusene, mer enn MDGs 500, men pengene er ikke øremerket til MDGs formål.
 
 ## 9. Bolig
 

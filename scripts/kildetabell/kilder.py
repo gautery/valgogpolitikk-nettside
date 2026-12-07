@@ -371,7 +371,9 @@ for _t in ("Tannlege", "Barnehagepris", "Ansatte i barnehagene", "SFO", "Sykehus
     K[_t]["MDG_ingen"] = "Søkt i MDGs alternative budsjett etter saken. Ingen linje funnet."
 K["Ansatte i barnehagene"]["MDG_ingen"] = "MDG har 115 mill. kroner til pedagogtetthet og grunnbemanning i barnehager i levekårsutsatte områder, et annet tiltak enn tilskuddet til toppet bemanning. Ingen krav om selve tilskuddet."
 K["SFO"]["MDG_ingen"] = "Søkt etter gratis SFO, foreldrebetaling. MDG har 50 mill. kroner til lesestoff, utstyr og leker på SFO, et annet tiltak."
-K["Sykehusene"]["MDG_ingen"] = "MDG har 75 mill. kroner til polikliniske tjenester på lokalsykehus, et annet tiltak enn sykehusrammen. Ingen krav om selve rammen."
+del K["Sykehusene"]["MDG_ingen"]
+K["Sykehusene"]["MDG"] = "Helse og omsorg: tekst «sykehus er ikke butikk». Post 732 70 «Polikliniske tjenester på lokalsykehus» 75 000. Samlet 500 000 til polikliniske tjenester, genterapi, bemanning på føde- og barselsinstitusjoner og døgnplasser i psykisk helsevern. Ingen krav om selve sykehusrammen."
+ANDEL[("Sykehusene", "MDG")] = (500, 500, "Vurdering av formål: avtalen har 1 700 til sykehusene, mer enn MDGs 500, men pengene er ikke øremerket til MDGs formål.")
 K["Sykepenger for uføre i jobb"]["MDG_ingen"] = "MDGs krav gjelder bare ansatte i varig tilrettelagt arbeid og står som egen sak («Sykepenger for ansatte i VTA»)."
 K["Tannlege"]["MDG_ingen"] = "Søkt etter tannhelse, tannlege. Ingen treff."
 K["Barnehagepris"]["MDG_ingen"] = "Søkt etter barnehagepris, makspris, foreldrebetaling. Ingen treff."
