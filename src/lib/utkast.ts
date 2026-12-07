@@ -7,7 +7,7 @@ export const UTKAST = {
   statsbudsjett: true,
   // Parti for parti, lønnsmottaker og budsjettomaten.
   partibudsjett: true,
-  // /statsbudsjett/partiene/avtalen/mdg («Hva sa MDG nei til?»). Publisert 4. desember 2026.
+  // /statsbudsjett/partiene/avtalen/mdg («Hva fikk MDG gjennomslag for?»). Publisert 4. desember 2026.
   mdg: false,
   // /statsbudsjett/partiene/avtalen («Budsjettavtalen: hvem fikk viljen sin?»).
   budsjettavtalen: false,

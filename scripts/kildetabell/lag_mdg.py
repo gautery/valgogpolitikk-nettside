@@ -91,7 +91,7 @@ ut += ["", "## Ord som er søkt etter uten treff", "",
        f"- I forlikstabellen og avtaleteksten: {', '.join(IKKE_I_AVTALEN)}.",
        f"- I MDGs budsjett: {', '.join(IKKE_HOS_MDG)}.", ""]
 
-hode = f"""# Kildetabell: Hva sa MDG nei til?
+hode = f"""# Kildetabell: Hva fikk MDG gjennomslag for?
 
 Denne fila viser hvilken linje i dokumentene hver sak på MDG-sida bygger på. Den lages automatisk av
 `scripts/kildetabell/lag_mdg.py` fra `content/budsjettavtalen-mdg.yml` (teksten på sida) og

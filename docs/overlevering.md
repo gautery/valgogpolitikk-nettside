@@ -1346,3 +1346,12 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
 - **IKKE gjort, venter på Gaute:** sida om budsjettavtalen (Sp, SV, Rødt) bruker fortsatt tallene fra 25.11
   (Enova 1,85 mrd., bistand 250 mill., landbruk 100 mill., «13,4 mrd. med engangspengene»). Den må oppdateres
   med 7.12-tallene (18,1 mrd.). Tittelen «Hva sa MDG nei til?» er ikke endret. Stortingets votering er ikke bekreftet.
+
+## 7. desember 2026, ca. kl. 13.50: MDG-sida heter «Hva fikk MDG gjennomslag for?»
+
+- Gaute valgte tittelen (hans utkast var «Hva fikk MDG gjennomslag for, og ikke? (oppdatert etter ny
+  budsjettenighet)», og han valgte den korte varianten blant fire forslag). Endret i `content/budsjettavtalen-mdg.yml`,
+  lenketeksten på sida om avtalen (`topp.mdgLenketekst`), sidetittelen for søkemotorer og kildetabellen. Forsida
+  henter tittelen automatisk.
+- Nytt felt `topp.overlinje` på MDG-sida («Oppdatert etter ny budsjettenighet 7. desember»), redigerbart i Pages
+  CMS, vises som liten hvit linje over tittelen. Forsidas linje over tittelen er ikke endret.

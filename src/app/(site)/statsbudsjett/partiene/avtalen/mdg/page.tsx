@@ -16,7 +16,7 @@ import { Utkastlinje } from "@/components/partibudsjett/Felles";
 // nyhetsbrevet og «meld fra om feil» hentes fra hovedsiden om avtalen.
 
 const META = {
-  tittel: "Hva sa MDG nei til? Budsjettavtalen for 2027",
+  tittel: "Hva fikk MDG gjennomslag for? Budsjettavtalen for 2027",
   beskrivelse:
     "MDG sa først nei til budsjettavtalen mellom Ap, Sp, SV og Rødt, og ble med 7. desember 2026. Her er det MDG foreslo, sak for sak, mot det som står i avtalen.",
   sti: "/statsbudsjett/partiene/avtalen/mdg",
@@ -48,6 +48,9 @@ export default function MdgSide() {
               {avtalen.topp.tittel}
             </Link>
           </p>
+          {d.topp.overlinje?.trim() && (
+            <p className="mb-3 text-[15px] font-semibold text-white">{d.topp.overlinje.trim()}</p>
+          )}
           <h1 className="max-w-[760px] font-display text-[38px] leading-[1.03] text-white sm:text-[56px]">{d.topp.tittel}</h1>
           <div className="mt-6 max-w-[620px] space-y-4 text-[18px] leading-[1.55] text-white">
             {avsnitt(d.topp.ingress).map((a) => (

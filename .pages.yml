@@ -348,7 +348,7 @@ content:
   - name: budsjettavtalen-mdg
     label: Budsjettavtalen – MDG
     description: >-
-      Teksten på siden /statsbudsjett/partiene/avtalen/mdg («Hva sa MDG nei til?»). Påmeldingen til
+      Teksten på siden /statsbudsjett/partiene/avtalen/mdg («Hva fikk MDG gjennomslag for?»). Påmeldingen til
       nyhetsbrevet og «meld fra om feil» hentes fra «Budsjettavtalen». Tom linje gir nytt avsnitt.
     type: file
     path: content/budsjettavtalen-mdg.yml
@@ -359,6 +359,10 @@ content:
         type: object
         fields:
           - { name: tittel, label: Tittel, type: string }
+          - name: overlinje
+            label: Liten linje over tittelen
+            description: F.eks. «Oppdatert etter ny budsjettenighet 7. desember». Tom gir ingen linje.
+            type: string
           - { name: ingress, label: Ingress, type: text }
           - name: kommentarLenke
             label: Lenke til kommentar
