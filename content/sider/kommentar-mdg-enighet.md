@@ -9,8 +9,11 @@ seksjoner:
     tittel: "Kommentar: Fornuftige grep for klima i ny budsjettavtale"
     ingress: >-
       Endelig ble det en budsjettenighet mellom MDG og de andre partiene.
-      Grepene som ble tatt for å sikre enighet med MDG er i hovedsak gode, men
-      flyttingen av iskanten ser ikke ut til å være en stor klimaseier for MDG.
+      Grepene som ble tatt for å sikre enighet med MDG er i hovedsak gode men
+      forsiktige grep. Det er uklart hvor mye oljeleting flyttingen av iskanten
+      vil bidra til å utsette eller forhindre, men det er verdt å merke seg at
+      avtalen ikke utelukker leting eller utvinning i disse områdene om de
+      allerede har fått tillatelse.
     bokrygger: false
     konfetti: false
     farge: mork
@@ -60,9 +63,10 @@ seksjoner:
 
       Så er det flyttingen av iskanten. Her er det mange elementer å vurdere,
       men det kanskje mest tungtveiende argumentet foreløpig kommer fra [Hilde
-      Øvrebekk i Stavanger Aftenblad](https://www.aftenbladet.no/meninger/kommentar/i/Xo82xE/mdg-fikk-ikke-stans-i-oljeaktivitet-i-iskanten), som påpeker at avtalen sier at regjeringen
-      ikke skal *utvide* området hvor det letes eller utvinnes petroleum (de
-      såkalte TFO-områdene).
+      Øvrebekk i Stavanger
+      Aftenblad](https://www.aftenbladet.no/meninger/kommentar/i/Xo82xE/mdg-fikk-ikke-stans-i-oljeaktivitet-i-iskanten),
+      som påpeker at avtalen sier at regjeringen ikke skal *utvide* området hvor
+      det letes eller utvinnes petroleum (de såkalte TFO-områdene).
 
 
       Det er ikke det samme som om det hadde stått at det ikke ville være lov
