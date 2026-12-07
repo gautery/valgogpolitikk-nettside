@@ -43,7 +43,15 @@ seksjoner:
       gevinsten er.
 
 
-      Likevel, et slikt utvalg virker til å være en god investering i bedre
+      Det kan også bli noe navlebeskuende i et land som har noen unike
+      forutsetninger for å drive god klimapolitikk, nemlig et enormt oljefond og
+      penger å investere i teknologiutvikling. Da er det ikke sikkert at mer
+      fokus på kjappe kutt i Norge er det verden trenger av Norge i
+      klimapolitikken.
+
+
+      Likevel, om det blir brukt fornuftig i den offentlige debatten, så virket
+      et slikt utvalg virker til å være en god investering i bedre
       klimapolitikk.
 
 
