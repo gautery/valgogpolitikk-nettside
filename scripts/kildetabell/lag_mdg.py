@@ -13,7 +13,7 @@ from kilder_mdg import K, IKKE_I_AVTALEN, IKKE_HOS_MDG, VERBALER, SMAAPOSTER, AN
 rot = Path(__file__).resolve().parents[2]
 d = yaml.safe_load((rot / "content/budsjettavtalen-mdg.yml").read_text(encoding="utf-8"))
 saker = d["saker"]["liste"]
-MERKER = {"ligger i avtalen": "Ligger i avtalen", "delvis": "Ligger delvis i avtalen", "liten grad": "Ligger i liten grad i avtalen", "ikke i avtalen": "Ligger ikke i avtalen", "motsatt vei": "Avtalen går motsatt vei"}
+MERKER = {"ligger i avtalen": "Ligger i avtalen", "delvis": "Ligger delvis i avtalen", "liten grad": "Ligger i liten grad i avtalen", "nytt tiltak": "Nytt tiltak i avtalen", "ikke i avtalen": "Ligger ikke i avtalen", "motsatt vei": "Avtalen går motsatt vei"}
 
 feil = []
 if {s["tittel"] for s in saker} != set(K):

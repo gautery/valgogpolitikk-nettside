@@ -1,7 +1,8 @@
 // Felles for MDG-siden: typene og merkene i tavla. MDG er ikke part i budsjettavtalen, så
 // merkene sier ikke hva partiet «fikk», men om forslaget ligger i avtalen de andre inngikk.
 
-export type MdgMerke = "ligger i avtalen" | "delvis" | "liten grad" | "ikke i avtalen" | "motsatt vei";
+// «nytt tiltak» = kom inn i forhandlingene 7. desember og sto ikke i MDGs alternative budsjett.
+export type MdgMerke = "ligger i avtalen" | "delvis" | "liten grad" | "nytt tiltak" | "ikke i avtalen" | "motsatt vei";
 export type MdgSak = { tittel: string; tema?: string; mdg: string; avtalen: string; merke: MdgMerke };
 
 // Temaene sakene grupperes i, i denne rekkefølgen. Navnene må være de samme som i feltet «tema»
@@ -15,14 +16,24 @@ export const MERKER: Record<MdgMerke, { tekst: string; klasse: string }> = {
   "ligger i avtalen": { tekst: "Ligger i avtalen", klasse: "border-black bg-black text-white" },
   delvis: { tekst: "Ligger delvis i avtalen", klasse: "border-black bg-white text-black" },
   "liten grad": { tekst: "Ligger i liten grad i avtalen", klasse: "border-black border-dashed bg-white text-black" },
+  "nytt tiltak": { tekst: "Nytt tiltak i avtalen", klasse: "border-mdg bg-mdg text-white" },
   "ikke i avtalen": { tekst: "Ligger ikke i avtalen", klasse: "border-border bg-surface text-text-muted" },
   "motsatt vei": { tekst: "Avtalen går motsatt vei", klasse: "border-black bg-[#ffd1ee] text-black" },
 };
-export const REKKEFOLGE: MdgMerke[] = ["ligger i avtalen", "delvis", "liten grad", "ikke i avtalen", "motsatt vei"];
+export const REKKEFOLGE: MdgMerke[] = ["ligger i avtalen", "delvis", "liten grad", "nytt tiltak", "ikke i avtalen", "motsatt vei"];
 export const merke = (m?: string) => MERKER[m as MdgMerke] ?? MERKER["ikke i avtalen"];
 
 // Fylt sirkel = ligger i avtalen, halv = delvis, kvart = liten grad, tom = ikke, kryss = avtalen går motsatt vei.
+// Grønn rute med pluss = nytt tiltak.
 export function Merke({ m }: { m?: string }) {
+  if (m === "nytt tiltak") {
+    return (
+      <svg aria-hidden="true" viewBox="0 0 18 18" className="h-[18px] w-[18px]">
+        <rect x="2" y="2" width="14" height="14" rx="2" fill="#347103" stroke="#347103" strokeWidth="1.5" />
+        <path d="M9 5.5v7M5.5 9h7" stroke="#fff" strokeWidth="1.75" strokeLinecap="round" />
+      </svg>
+    );
+  }
   if (m === "motsatt vei") {
     return (
       <svg aria-hidden="true" viewBox="0 0 18 18" className="h-[18px] w-[18px]">

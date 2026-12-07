@@ -1369,3 +1369,14 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   teknisk beregningsutvalg, Grønn bok og Bionova-modellen). Setningen «CO2-avgiften øker ikke, og dieselkuttet
   står» er tatt ut derfra, fordi det står i «Bensin og diesel» og i «Det viktigste». Ingen andre saker nevnte
   beregningene. Fortsatt 47 saker.
+
+## 7. desember 2026, ca. kl. 14.10: nytt merke «nytt tiltak» på MDG-sida
+
+- Gaute mente «Utslippene skal regnes på» ikke bør merkes «liten grad», men som et helt nytt tiltak. Nytt merke
+  `nytt tiltak` («Nytt tiltak i avtalen», grønn rute med pluss) i `mdg-felles.tsx`, `.pages.yml` og `lag_mdg.py`.
+  Brukes foreløpig bare på den saken. Metodeteksten har fått én setning om merket.
+- Bakgrunn: «liten grad» var Claudes skjønn, målt mot MDGs krav om utslippskutt i 2027. Saken sto ikke i MDGs
+  alternative budsjett, så sammenligningen var svak.
+- Gaute er spurt om «Iskanten» (delvis) og «CO2-pris på sokkelen» (liten grad) skal ha samme merke. De er også
+  satt på skjønn. Ikke endret.
+- Nytt valg i en nedtrekksliste: Gaute må laste Pages CMS på nytt før han lagrer MDG-fila.

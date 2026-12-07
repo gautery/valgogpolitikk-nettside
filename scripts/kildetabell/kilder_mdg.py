@@ -210,7 +210,7 @@ ANDEL = {
 "Enova: industri og tungtransport": (4100, 2750, "1 100 + 3 000 etter 7.12.2026, mot 2 000 + 750. Før MDG ble med: 1 850, som ga 67 prosent."),
 "Iskanten": (None, None, "MDG krevde forbud mot all olje- og gassvirksomhet der det er is minst 0,5 prosent av dagene i april. Avtalen stanser utvidelse av TFO-området og nummerert konsesjonsrunde der i denne stortingsperioden, og flytter iskantsonen til 0,5 prosent ved neste revisjon. Ikke noe forbud mot all virksomhet."),
 "Klimainvesteringsfondet": (2000, 20000, "2 av 20 mrd. kroner i samlet investering. Over budsjettet: 500 av 2 000 mill. kroner, som er 25 prosent og også gir liten grad."),
-"Utslippene skal regnes på": (None, None, "MDG krevde tiltak som kutter utslipp i 2027. Avtalen gir utvalg og beregninger av utslippene. Enova-pengene og avgiftene står i egne saker."),
+"Utslippene skal regnes på": (None, None, "Merket «nytt tiltak» (Gaute 7.12.2026): beregningene sto ikke i MDGs alternative budsjett, og kan ikke måles mot et forslag derfra."),
 "CO2-pris på sokkelen": (None, None, "MDG foreslo 5,55 mrd. kroner i høyere avgift i 2027. Avtalen gir et mål for opptrapping fram til 2035, ingen endring i 2027."),
 "Avgifter på lastebiler og varebiler": (150, 2190, "105 + 45, mot 565 + 1 625. Engangsavgift for lastebiler skal foreslås i budsjettet for 2028."),
 "Toll på klær": (675, 975, "675 av 675 + 300."),

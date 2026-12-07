@@ -4,7 +4,7 @@ Denne fila viser hvilken linje i dokumentene hver sak på MDG-sida bygger på. D
 `scripts/kildetabell/lag_mdg.py` fra `content/budsjettavtalen-mdg.yml` (teksten på sida) og
 `scripts/kildetabell/kilder_mdg.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** 47. Ligger i avtalen: 4. Ligger delvis: 9. Ligger i liten grad: 12. Ligger ikke: 20. Avtalen går motsatt vei: 2.
+- **Saker:** 47. Ligger i avtalen: 4. Ligger delvis: 9. Ligger i liten grad: 11. Ligger ikke: 20. Avtalen går motsatt vei: 2.
 - **Sitater i «…»:** 191 av 191 funnet ordrett i dokumentene ved siste kjøring.
 - **Småposter:** 25 poster kontrollert med samme beløp i begge dokumentene.
 - Beløp i MDGs budsjett står i tusen kroner. Beløp fra forlikstabellen (F) står i mill. kroner. A er avtaleteksten.
@@ -78,9 +78,9 @@ Kilde: Avtalen 7.12.2026, side 4, under Omprioritering av bistandsmidler i nysal
 
 ## 4. Utslippene skal regnes på
 
-**Merke:** Ligger i liten grad i avtalen
+**Merke:** Nytt tiltak i avtalen
 
-**Andel:** vurdering, ikke regnet i penger. MDG krevde tiltak som kutter utslipp i 2027. Avtalen gir utvalg og beregninger av utslippene. Enova-pengene og avgiftene står i egne saker.
+**Andel:** vurdering, ikke regnet i penger. Merket «nytt tiltak» (Gaute 7.12.2026): beregningene sto ikke i MDGs alternative budsjett, og kan ikke måles mot et forslag derfra.
 
 **MDG ville, på sida:** MDG mente budsjettavtalen øker utslippene, og krevde i forhandlingene tiltak som sikrer kutt i 2027.
 

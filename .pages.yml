@@ -401,10 +401,11 @@ content:
                 description: >-
                   «ligger i avtalen» = 75 prosent av beløpet eller mer, eller hele tiltaket. «delvis» = over 25
                   prosent. «liten grad» = over 5 prosent, til og med 25. «ikke i avtalen» = 5 prosent eller
-                  mindre, eller bare en utredning. «motsatt vei» = avtalen gjør det motsatte.
+                  mindre, eller bare en utredning. «motsatt vei» = avtalen gjør det motsatte. «nytt tiltak» =
+                  kom inn i forhandlingene 7. desember og sto ikke i MDGs alternative budsjett.
                 type: select
                 options:
-                  values: [ligger i avtalen, delvis, liten grad, ikke i avtalen, motsatt vei]
+                  values: [ligger i avtalen, delvis, liten grad, nytt tiltak, ikke i avtalen, motsatt vei]
       - name: viktigste
         label: Det viktigste
         type: object
