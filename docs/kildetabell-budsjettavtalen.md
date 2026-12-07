@@ -4,7 +4,7 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 `scripts/kildetabell/lag.py` fra `content/budsjettavtalen.yml` (teksten på sida) og
 `scripts/kildetabell/kilder.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** 44. **Celler med krav:** 129 (fikk det 29, fikk noe 33, fikk lite 17, fikk ikke 38, ville ikke prioritere 11, nytt tiltak 1). **Celler uten krav:** 47.
+- **Saker:** 44. **Celler med krav:** 129 (fikk det 29, fikk noe 32, fikk lite 18, fikk ikke 38, ville ikke prioritere 11, nytt tiltak 1). **Celler uten krav:** 47.
 - **Sitater i «…»:** 291 av 291 funnet ordrett i dokumentene ved siste kjøring.
 - **«Regjeringen foreslo»:** 16 saker bygger på tall fra Gul bok 2027 mot saldert budsjett 2026, 9 på regjeringen.no, 6 på avtaleteksten eller partienes budsjetter, 8 følger av forlikstabellen, og 5 er ikke kontrollert. Typen står i klammer under hver sak.
 - **Tall fra Gul bok og Blå bok:** 21 tallpar kontrollert mot datafilene ved siste kjøring.
@@ -269,7 +269,7 @@ Grunnlag: Dagens grense på 15 prosent er fra NRK 7.12.2026. Ikke kontrollert mo
 - **Sp: ingen krav.** Søkt etter Arktis, iskant, leting, utvinningstillatelse.
 - **SV: fikk lite.** På sida: «Ingen nye olje- og gassprosjekter i Arktis.» Kilde: Alternativt budsjett, tekst: «SV sier nei til nye olje og gassprosjekter i Arktis». Ingen budsjettlinje. Andel: vurdering, ikke regnet i penger. Kravet kan ikke måles i penger. Avtalen stanser bare utvidelse av TFO-området mot is og utlysing i nummerert runde i denne stortingsperioden. Tillatelser som allerede er gitt, og nye prosjekter i resten av Arktis, er ikke stoppet.
 - **Rødt: ingen krav.** Søkt etter Arktis, iskant, leting, utvinningstillatelse, konsesjonsrunde.
-- **MDG: fikk noe.** På sida: «Stanse oljeleting i Arktis. I forhandlingene krevde MDG ingen nye oljelisenser der det er havis minst 0,5 prosent av dagene i april, og forbud mot all olje- og gassvirksomhet i dette området.» Kilde: «Stanse oljeleting i Arktis, av hensyn til natur, klima og omstilling». Kravet i forhandlingene er hentet fra E24 7.12.2026 (MDGs forslag): ingen nye oljelisenser i områder med minst 0,5 prosent isfrekvens i april, og all olje- og gassaktivitet forbudt i sonen. Står ikke i MDGs alternative budsjett. Andel: vurdering, ikke regnet i penger. MDG krevde forbud mot all olje- og gassvirksomhet der det er is minst 0,5 prosent av dagene i april. Avtalen stanser utvidelse av TFO-området og nummerert konsesjonsrunde der i denne stortingsperioden, og flytter iskantsonen til 0,5 prosent ved neste revisjon. Ikke noe forbud mot all virksomhet.
+- **MDG: fikk lite.** På sida: «Stanse oljeleting i Arktis. I forhandlingene krevde MDG ingen nye oljelisenser der det er havis minst 0,5 prosent av dagene i april, og forbud mot all olje- og gassvirksomhet i dette området.» Kilde: «Stanse oljeleting i Arktis, av hensyn til natur, klima og omstilling». Kravet i forhandlingene er hentet fra E24 7.12.2026 (MDGs forslag): ingen nye oljelisenser i områder med minst 0,5 prosent isfrekvens i april, og all olje- og gassaktivitet forbudt i sonen. Står ikke i MDGs alternative budsjett. Andel: vurdering, ikke regnet i penger. MDG krevde forbud mot all olje- og gassvirksomhet der det er is minst 0,5 prosent av dagene i april. Avtalen stanser utvidelse av TFO-området og nummerert konsesjonsrunde der i denne stortingsperioden, og flytter iskantsonen til 0,5 prosent ved neste revisjon. Ikke noe forbud mot all virksomhet.
 
 ## 16. CO2-pris på sokkelen
 

@@ -1476,3 +1476,7 @@ Gaute ba om at sida «Avtalen» skulle få med de samme sakene som MDG-sida og i
 - Ny `tema` per sak i `content/budsjettavtalen.yml` (select i Pages CMS) og `saker.nyttTekst`. Temaene er de samme som på MDG-sida (`TEMAER` i `mdg-felles.tsx`) pluss «Andre saker». `sorterteAvtaleSaker()` i `src/lib/budsjettavtalen.ts` sorterer etter tema og beholder fil-rekkefølgen innenfor hvert tema. «Nytt 7. desember» (grønn overskrift) står først: Enova, Iskanten, Klimainvesteringsfondet, Utslippene skal regnes på, CO2-pris på sokkelen.
 - Forsidens og kommentarenes smakebit bruker fortsatt `avtaleSaker` (fil-rekkefølge).
 - Rettet i `.pages.yml` etter forrige endring: `parti` mangler ikke lenger MDG, `utfall` har `nytt tiltak`.
+
+## 7. desember 2026, ca. kl. 22.10: Iskanten, MDG «fikk lite»
+
+- MDG på Iskanten satt til «fikk lite» (hovedsida) og «liten grad» (MDG-sida), likt som SV. Gaute: SV og MDG kan ikke se ulike ut her.

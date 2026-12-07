@@ -4,7 +4,7 @@ Denne fila viser hvilken linje i dokumentene hver sak på MDG-sida bygger på. D
 `scripts/kildetabell/lag_mdg.py` fra `content/budsjettavtalen-mdg.yml` (teksten på sida) og
 `scripts/kildetabell/kilder_mdg.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** 47. Ligger i avtalen: 3. Ligger delvis: 10. Ligger i liten grad: 11. Ligger ikke: 20. Avtalen går motsatt vei: 2.
+- **Saker:** 47. Ligger i avtalen: 3. Ligger delvis: 9. Ligger i liten grad: 12. Ligger ikke: 20. Avtalen går motsatt vei: 2.
 - **Sitater i «…»:** 191 av 191 funnet ordrett i dokumentene ved siste kjøring.
 - **Småposter:** 25 poster kontrollert med samme beløp i begge dokumentene.
 - Beløp i MDGs budsjett står i tusen kroner. Beløp fra forlikstabellen (F) står i mill. kroner. A er avtaleteksten.
@@ -50,7 +50,7 @@ Kilde: Avtalen 7.12.2026, side 4: «Nysaldering Enova - blandede og biogene utsl
 
 ## 2. Iskanten
 
-**Merke:** Ligger delvis i avtalen
+**Merke:** Ligger i liten grad i avtalen
 
 **Andel:** vurdering, ikke regnet i penger. MDG krevde forbud mot all olje- og gassvirksomhet der det er is minst 0,5 prosent av dagene i april. Avtalen stanser utvidelse av TFO-området og nummerert konsesjonsrunde der i denne stortingsperioden, og flytter iskantsonen til 0,5 prosent ved neste revisjon. Ikke noe forbud mot all virksomhet.
 
