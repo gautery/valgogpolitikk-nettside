@@ -4,7 +4,7 @@ Denne fila viser hvilken linje i dokumentene hver sak på MDG-sida bygger på. D
 `scripts/kildetabell/lag_mdg.py` fra `content/budsjettavtalen-mdg.yml` (teksten på sida) og
 `scripts/kildetabell/kilder_mdg.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** 47. Ligger i avtalen: 4. Ligger delvis: 9. Ligger i liten grad: 11. Ligger ikke: 20. Avtalen går motsatt vei: 2.
+- **Saker:** 47. Ligger i avtalen: 3. Ligger delvis: 10. Ligger i liten grad: 11. Ligger ikke: 20. Avtalen går motsatt vei: 2.
 - **Sitater i «…»:** 191 av 191 funnet ordrett i dokumentene ved siste kjøring.
 - **Småposter:** 25 poster kontrollert med samme beløp i begge dokumentene.
 - Beløp i MDGs budsjett står i tusen kroner. Beløp fra forlikstabellen (F) står i mill. kroner. A er avtaleteksten.
@@ -36,9 +36,9 @@ satt på skjønn.
 
 ## 1. Enova: industri og tungtransport
 
-**Merke:** Ligger i avtalen
+**Merke:** Ligger delvis i avtalen
 
-**Andel:** 149 prosent. 1 100 + 3 000 etter 7.12.2026, mot 2 000 + 750. Før MDG ble med: 1 850, som ga 67 prosent.
+**Andel:** 67 prosent. Industri: 1 100 av 2 000. Tungtransport: 750, men avtalen gir 3 000 etter 7.12.2026, og det teller ikke mer enn MDG krevde. Før MDG ble med: 1 850, som også ga 67 prosent.
 
 **MDG ville, på sida:** 2 mrd. kroner til karbonfangst og lagring i industrien og 750 mill. kroner til utslippsfri tungtransport.
 

@@ -27,7 +27,7 @@ seksjoner:
 - type: hovedsak
   tavle: budsjettavtalen
   kompakt: true
-  tekst: Ap, Sp, SV og Rødt ble enige 25. november. Se hva hvert parti fikk gjennom, sak for sak.
+  tekst: Ap, Sp, SV, Rødt og MDG er enige. Se hva hvert parti fikk gjennom, sak for sak.
   tilknyttetMerke: Kommentar
   tilknyttetLenke: /kommentar-budsjettavtalen
 - type: fremhevet

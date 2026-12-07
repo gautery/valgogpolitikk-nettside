@@ -15,6 +15,7 @@ const UTFALL: Record<Utfall, { tekst: string; klasse: string }> = {
   "fikk lite": { tekst: "Fikk lite", klasse: "border-black border-dashed bg-white text-black" },
   "fikk ikke": { tekst: "Fikk ikke", klasse: "border-border bg-surface text-text-muted" },
   "ville ikke prioritere": { tekst: "Ville ikke prioritere", klasse: "border-black bg-[#ffd1ee] text-black" },
+  "nytt tiltak": { tekst: "Nytt tiltak", klasse: "border-mdg bg-mdg text-white" },
 };
 
 function Prikk({ ap }: { ap: boolean }) {

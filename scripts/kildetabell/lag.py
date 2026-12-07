@@ -12,7 +12,7 @@ from kilder import K, REG, REG_TYPE, ANDEL, FORKLARING
 rot = Path(__file__).resolve().parents[2]
 d = yaml.safe_load((rot / "content/budsjettavtalen.yml").read_text(encoding="utf-8"))
 saker = d["saker"]["liste"]
-PARTIER = ("Sp", "SV", "Rødt")
+PARTIER = ("Sp", "SV", "Rødt", "MDG")
 
 feil = []
 if {s["tittel"] for s in saker} != set(K):
@@ -32,13 +32,13 @@ if len(sys.argv) > 1:
     def norm(t):
         return re.sub(r"\s+", " ", t.replace("-\n", "").replace("­", "")).strip()
     tekst = {n: norm((mappe / f).read_text(encoding="utf-8")) for n, f in
-             [("Sp", "sp_r.txt"), ("SV", "sv_r.txt"), ("Rødt", "rodt_r.txt"), ("F", "forlik.txt"), ("A", "avtale.txt")]}
+             [("Sp", "sp_r.txt"), ("SV", "sv_r.txt"), ("Rødt", "rodt_r.txt"), ("MDG", "mdg_r.txt"), ("F", "forlik.txt"), ("A", "avtale.txt"), ("A5", "avtale5.txt")]}
     sitater = funnet = 0
     for tittel, k in K.items():
         for felt, t in k.items():
             if felt.endswith("_ingen") or felt == "reg":
                 continue
-            kilder = [felt] if felt in PARTIER else ["F", "A"]
+            kilder = [felt] if felt in PARTIER else ["F", "A", "A5"]
             for sit in re.findall(r"«([^»]+)»", t):
                 for bit in [x.strip() for x in sit.split("…") if len(x.strip()) > 8]:
                     sitater += 1
@@ -65,7 +65,7 @@ if len(sys.argv) > 1 and (Path(sys.argv[1]) / "gulbok2027.json").exists():
                 talltreff += 1
             else:
                 feil.append(f"{tittel}: tallene for kap. {kap} post {post} stemmer ikke med datafilene")
-teller = {"fikk det": 0, "fikk noe": 0, "fikk lite": 0, "fikk ikke": 0, "ville ikke prioritere": 0}
+teller = {"fikk det": 0, "fikk noe": 0, "fikk lite": 0, "fikk ikke": 0, "ville ikke prioritere": 0, "nytt tiltak": 0}
 
 def andel(tittel, parti, utfall):
     """Teksten «Andel: …» for en celle, og kontroll av at utfallet følger regelen."""
@@ -111,7 +111,7 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 `scripts/kildetabell/lag.py` fra `content/budsjettavtalen.yml` (teksten på sida) og
 `scripts/kildetabell/kilder.py` (kildelinjene). Ikke rediger fila for hånd.
 
-- **Saker:** {len(saker)}. **Celler med krav:** {sum(teller.values())} (fikk det {teller['fikk det']}, fikk noe {teller['fikk noe']}, fikk lite {teller['fikk lite']}, fikk ikke {teller['fikk ikke']}, ville ikke prioritere {teller['ville ikke prioritere']}). **Celler uten krav:** {len(saker) * 3 - sum(teller.values())}.
+- **Saker:** {len(saker)}. **Celler med krav:** {sum(teller.values())} (fikk det {teller['fikk det']}, fikk noe {teller['fikk noe']}, fikk lite {teller['fikk lite']}, fikk ikke {teller['fikk ikke']}, ville ikke prioritere {teller['ville ikke prioritere']}, nytt tiltak {teller['nytt tiltak']}). **Celler uten krav:** {len(saker) * len(PARTIER) - sum(teller.values())}.
 - **Sitater i «…»:** {f'{funnet} av {sitater} funnet ordrett i dokumentene ved siste kjøring.' if sitater is not None else 'ikke kontrollert i denne kjøringen.'}
 - **«Regjeringen foreslo»:** {regtall['Gul bok 2027 mot saldert budsjett 2026']} saker bygger på tall fra Gul bok 2027 mot saldert budsjett 2026, {regtall['regjeringen.no']} på regjeringen.no, {regtall['avtaleteksten eller partienes budsjetter']} på avtaleteksten eller partienes budsjetter, {regtall['følger av forlikstabellen']} følger av forlikstabellen, og {regtall['ikke kontrollert']} er ikke kontrollert. Typen står i klammer under hver sak.
 - **Tall fra Gul bok og Blå bok:** {f'{talltreff} tallpar kontrollert mot datafilene ved siste kjøring.' if talltreff is not None else 'ikke kontrollert i denne kjøringen.'}
@@ -124,6 +124,8 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 - Senterpartiets alternative statsbudsjett 2027, 76 sider: senterpartiet.no/aktuelt/sp-varsler-hard-kamp-mot-sentralisering
 - SVs alternative statsbudsjett 2027: sv.no/wp-content/uploads/2026/11/alt-statsbudsjett-2027-interaktiv.pdf
 - Rødts alternative statsbudsjett 2027, 64 sider: roedt.no/budsjett2027
+- MDGs alternative statsbudsjett 2027 (OCR av PDF)
+- «Budsjettavtale om statsbudsjettet for 2027» av 7. desember 2026, avtalen mellom de fem partiene (bilde-PDF, OCR; ingen offentlig lenke funnet): sakene som kom inn da og de endrede tallene. Ordlyden i OCR-teksten er ikke alltid ordrett.
 
 ## Slik er utfallet satt
 
@@ -131,6 +133,7 @@ Denne fila viser hvilken linje i dokumentene hver celle i tavla bygger på. Den 
 - **Fikk noe:** mer enn 25 prosent, men mindre enn 75.
 - **Fikk lite:** mer enn 5 prosent, til og med 25.
 - **Fikk ikke:** 5 prosent eller mindre, ingenting, eller bare en utredning.
+- **Nytt tiltak:** kom inn i forhandlingene 7. desember og sto ikke i noe alternativt budsjett (gjelder bare MDG).
 - **Ville ikke prioritere:** avtalen bruker penger på noe partiet ville kutte i eller bruke på noe annet. Het «motsatt vei» til 29. november 2026.
 
 Andelen er det avtalen gir til de formålene partiet krevde penger til, delt på summen partiet krevde. Avtalen

@@ -338,3 +338,89 @@ ANDEL = {
 FORKLARING = {
 "Skatt på lønn": "Regnet mot regjeringens forslag. Trygdeavgiften blir 0,1 prosentenhet høyere: 0,001 × lønna. Personfradraget øker med 975 kroner, og skatten på alminnelig inntekt er 22 prosent: 975 × 0,22 = 214,50 kroner lavere skatt for alle. Netto: 0,001 × lønna − 214,50. Ved 600 000 kroner: 600 − 214,50 = 385,50 kroner mer i skatt. Null ved 214 500 kroner i lønn. Trinn 4 og 5 kommer i tillegg for de høyeste lønningene. Samlet: 2 470 + 300 − 841 = 1 929 mill. kroner. Regjeringens kutt i trygdeavgiften (7,6 til 7,4 prosent) er 0,2 prosent av lønna og gir derfor mest i kroner til dem med høyest lønn. Regjeringens forslag hadde også 4,9 prosent høyere personfradrag. Det er ikke med i regnestykket, fordi avtalen ikke endrer det.",
 }
+
+
+# ---- 7. desember 2026: MDG i avtalen, nye saker og endrede tall ----
+# MDGs kildelinjer hentes fra kilder_mdg.py (samme linjer som på MDG-sida), slik at sidene ikke sier ulikt.
+import kilder_mdg as _m
+_M = _m.K
+_MA = _m.ANDEL
+MDG_KOBLING = {
+    "Strøm": "Strøm", "Månedskort": "Månedskort", "Skatt på lønn": "Skatt på lønn", "Bensin og diesel": "Bensin og diesel",
+    "CO2-avgift for fiskeflåten": "CO2-avgift for fiskeflåten", "Toll på klær": "Toll på klær",
+    "Elavgift for datasentre": "Elavgift for datasentre", "Jernbane": "Jernbane", "Hurtigbåt": "Hurtigbåt", "Kommunene": "Kommunene",
+    "Barnetrygd": "Barnetrygd", "Engangsstønad ved fødsel": "Engangsstønad ved fødsel", "Studiestøtte": "Studiestøtte",
+    "Sykepenger for ansatte i VTA": "Sykepenger for ansatte i VTA", "Rettshjelp og rettferdsvederlag": "Rettshjelp og rettferdsvederlag",
+    "Erstatning til oljepionerene og Kielland-ofrene": "Erstatning til oljepionerene og Kielland-ofrene", "Bistand": "Bistand",
+    "Folkehøgskole": "Folkehøgskole", "Skolemat": "Skolemat", "Kvoteflyktninger": "Kvoteflyktninger", "Bolig": "Bolig",
+    "Posten og lørdagsavisen": "Posten på døra", "Moms på mat": "Moms på frukt, grønt og brukt",
+}
+for _t, _s in MDG_KOBLING.items():
+    K[_t]["MDG"] = _M[_s]["mdg"]
+    if _s in _MA:
+        ANDEL[(_t, "MDG")] = _MA[_s]
+K["Bostøtte"]["MDG"] = "Boligtabellen i MDGs budsjett: post 70 «Bostøtte 500 000»."
+K["Skatt på formue, utbytte og oppdrett"]["MDG"] = _M["Skatt på formue og eiendom"]["mdg"] + " " + _M["Skatt på oppdrett"]["mdg"]
+K["Skogvern og natur"]["MDG"] = _M["Skogvern"]["mdg"] + " " + _M["Naturrestaurering"]["mdg"]
+ANDEL[("Skogvern og natur", "MDG")] = (501, 2070, "Skogvern: 300 av 1 500. Naturrestaurering: 201 av 570. Fjordene og Oslofjorden står ikke med her: MDGs krav der gjelder nitrogenrensing og er et annet tiltak.")
+ANDEL[("Bolig", "MDG")] = (451, 2004, "251 (låneramme) + 200 (utleieboliger), mot 1 000 + 200 + 804. Bostøtten (500) står som egen sak. Avtaleteksten sa 100 til utleieboliger, men finansinnstillingen (Innst. 2 S (2026–2027)) sier 200 i både tabell og merknad.")
+K["Enova"]["MDG"] = _M["Enova: industri og tungtransport"]["mdg"]
+ANDEL[("Enova", "MDG")] = (1850, 2750, "Industri: 1 100 av 2 000. Tungtransport: 750, men avtalen gir 3 000 og det teller ikke mer enn MDG krevde. Før MDG ble med: 1 850, som også ga 67 prosent.")
+for _t in ("Tannlege", "Barnehagepris", "Ansatte i barnehagene", "SFO", "Sykehusene", "Sykepenger for uføre i jobb", "Politi", "Leksehjelp",
+           "Minstepensjon, uføre og AAP", "Egenandeler på helse", "Våpengebyr", "Bredbånd og nærbutikker"):
+    K[_t]["MDG_ingen"] = "Søkt i MDGs alternative budsjett etter saken. Ingen linje funnet."
+K["Ansatte i barnehagene"]["MDG_ingen"] = "MDG har 115 mill. kroner til pedagogtetthet og grunnbemanning i barnehager i levekårsutsatte områder, et annet tiltak enn tilskuddet til toppet bemanning. Ingen krav om selve tilskuddet."
+K["SFO"]["MDG_ingen"] = "Søkt etter gratis SFO, foreldrebetaling. MDG har 50 mill. kroner til lesestoff, utstyr og leker på SFO, et annet tiltak."
+K["Sykehusene"]["MDG_ingen"] = "MDG har 75 mill. kroner til polikliniske tjenester på lokalsykehus, et annet tiltak enn sykehusrammen. Ingen krav om selve rammen."
+K["Sykepenger for uføre i jobb"]["MDG_ingen"] = "MDGs krav gjelder bare ansatte i varig tilrettelagt arbeid og står som egen sak («Sykepenger for ansatte i VTA»)."
+K["Tannlege"]["MDG_ingen"] = "Søkt etter tannhelse, tannlege. Ingen treff."
+K["Barnehagepris"]["MDG_ingen"] = "Søkt etter barnehagepris, makspris, foreldrebetaling. Ingen treff."
+
+# Endrede tall etter avtalen 7. desember 2026 (avtale5.txt er OCR av bilde-PDF-en).
+K["Enova"]["avtale"] = ("F oppsummering 25.11.2026: «Nysaldering Enova - blandede og biogene utslipp», 1 100. «Nysaldering Enova - tungtransport», 750. "
+    "Avtalen 7.12.2026: «Nysaldering Enova - tungtransport», 3 000. Uttrykket blandede og biogene utslipp brukes i Enovas styringsavtale om utslipp fra industri og avfallsforbrenning (CO2-fangst).")
+K["Bistand"]["avtale"] = ("F oppsummering 25.11.2026: «Nysaldering Bistand», 250. Avtalen 7.12.2026: «Nysaldering Bistand (obs fordeling under)», 600, og «2000 millioner» til Klimainvesteringsfondet omprioritert fra bistandsmidler. "
+    "Ingen linje om bistand i 2027-tabellen. Ordet bistand finnes ikke i A.")
+K["Investeringer i landbruket"]["avtale"] = "F oppsummering 25.11.2026: «Nysaldering Investeringsmidler landbruket», 100. Avtalen 7.12.2026: «Nysaldering Investeringsmidler landbruket», 300."
+K["Sykehusene"]["avtale"] += " Avtalen 7.12.2026: «Sykehusramme», 700 (engangsbevilgning, ikke i 2027-tabellen)."
+K["Kommunene"]["avtale"] += " Avtalen 7.12.2026 (bilde-PDF, ordlyden ikke maskinkontrollert): økte frie midler til fylkeskommunen, 300, og «Rassikring fylkeskommuner», 190."
+ANDEL[("Kommunene", "Sp")] = (2562.1, 4374.7, "1 700 + 300 + 152,7 + 109,4 + 300 (7.12.) = 2 562,1. Krevd: 3 003,5 i nye frie midler (3 793,5 minus 790 som flyttes) + 1 000 + 152,7 + 218,5.")
+ANDEL[("Kommunene", "SV")] = (2452.7, 4652.7, "1 700 + 300 + 152,7 + 300 (7.12.), mot 4 000 + 500 + 152,7.")
+ANDEL[("Kommunene", "Rødt")] = (2562.1, 6468, "1 700 + 300 + 152,7 + 109,4 + 300 (7.12.), mot 4 096 + 1 000 + 1 000 + 153 + 219.")
+ANDEL[("Sykehusene", "Sp")] = (1700, 2140, "1 000 + 700 (7.12.) av 2 140.")
+ANDEL[("Sykehusene", "SV")] = (1500, 1500, "1 000 + 700 (7.12.), men ikke mer enn de 1 500 SV krevde.")
+ANDEL[("Bistand", "SV")] = (600, 4521, "600 i nysalderingen for 2026 (250 før 7.12.), mot 4 521 i SVs ramme for 2027.")
+ANDEL[("Bistand", "Rødt")] = (600, 3938, "600 i nysalderingen for 2026 (250 før 7.12.), mot 3 938.")
+ANDEL[("Enova", "SV")] = (2100, 3000, "Industri: 1 100 av 2 000. Lastebiler: avtalen gir 3 000 til tungtransport og anleggsmaskiner, men det teller ikke mer enn de 1 000 SV krevde. Før 7.12.: 1 850, 62 prosent.")
+ANDEL[("Enova", "Rødt")] = (600, 1600, "Industri 200, lastebiler 200 og byggeplasser (anleggsmaskiner) 200 av det Rødt krevde er dekket. Strømsparing (1 000) er ikke med. Før 7.12.: 400 av 1 600, 25 prosent.")
+ANDEL[("Investeringer i landbruket", "Sp")] = (200, 200, "Avtalen har 300 (100 før 7.12.), men det teller ikke mer enn de 200 Sp krevde.")
+
+# Nye saker 7. desember 2026
+K["Iskanten"] = dict(avtale=_M["Iskanten"]["avtale"], reg="Dagens grense på 15 prosent er fra NRK 7.12.2026. Ikke kontrollert mot forvaltningsplanene.",
+    SV="Alternativt budsjett, tekst: «SV sier nei til nye olje og gassprosjekter i Arktis». Ingen budsjettlinje.",
+    MDG=_M["Iskanten"]["mdg"],
+    Sp_ingen="Søkt etter Arktis, iskant, leting, utvinningstillatelse.", Rødt_ingen="Søkt etter Arktis, iskant, leting, utvinningstillatelse, konsesjonsrunde.")
+K["CO2-pris på sokkelen"] = dict(avtale=_M["CO2-pris på sokkelen"]["avtale"], reg="Økningen på 124 kroner per tonn kom med avtalen 25. november, se forlikstabellen.",
+    SV="Tabellen «Skatter og avgifter på sokkelen»: «Øke CO2 avgiften på sokkelen til 1900 kroner tonnet», påløpt 1 235, bokført 1 130.",
+    Rødt="Kap. 5508 post 70 «Øke CO2-avgiften på sokkelen med 50 % fra 2026-nivå», 900. Pengene går til Oljefondet og påvirker ikke balansen i statsbudsjettet.",
+    MDG=_M["CO2-pris på sokkelen"]["mdg"], Sp_ingen="Søkt etter CO2-avgift, sokkel. Ingen treff.")
+K["Utslippene skal regnes på"] = dict(avtale=_M["Utslippene skal regnes på"]["avtale"], reg="Ikke kontrollert mot Prop. 1 S.",
+    MDG=_M["Utslippene skal regnes på"]["mdg"],
+    Sp_ingen="Søkt etter Grønn bok, beregningsutvalg, ekspertutvalg, utslippsregnskap.", SV_ingen="Søkt etter Grønn bok, beregningsutvalg, ekspertutvalg, utslippsregnskap. SVs «klimabudsjett» er en tiltaksliste.",
+    Rødt_ingen="Søkt etter Grønn bok, beregningsutvalg, ekspertutvalg, utslippsregnskap.")
+K["Klimainvesteringsfondet"] = dict(avtale=_M["Klimainvesteringsfondet"]["avtale"], reg="Ikke kontrollert mot statsbudsjettet.",
+    Sp="Kap. 165 post 71 og 91, Klimainvesteringsfondet i Norfund, risikokapital 400 og kapitalpåfylling 1 200. Tekst: «øke bevilgning til Klimainvesteringsfondet med 1,6 mrd. kr. utover regjeringens forslag».",
+    MDG=_M["Klimainvesteringsfondet"]["mdg"],
+    SV_ingen="SV flytter 417 mill. kroner innen Norfund-posten (netto 0) og skriver at fondet «bør ut av bistandsbudsjettet». Ingen krav om mer penger.",
+    Rødt_ingen="Rødt flytter 208 mill. kroner innen Norfund-posten (netto 0) og kritiserer kapitalinnsprøytninger til Norfund. Ingen krav om mer penger.")
+REG["Iskanten"] = ("Ingen endring: iskantsonen går ved 15 prosent.", "U", K["Iskanten"]["reg"])
+REG["CO2-pris på sokkelen"] = ("Økningen var ikke med.", "F", STD)
+REG["Utslippene skal regnes på"] = ("Ikke med.", "U", K["Utslippene skal regnes på"]["reg"])
+REG["Klimainvesteringsfondet"] = ("Ikke økt investering i fondet.", "U", K["Klimainvesteringsfondet"]["reg"])
+ANDEL[("Iskanten", "SV")] = (None, None, "Kravet kan ikke måles i penger. Avtalen stanser bare utvidelse av TFO-området mot is og utlysing i nummerert runde i denne stortingsperioden. Tillatelser som allerede er gitt, og nye prosjekter i resten av Arktis, er ikke stoppet.")
+ANDEL[("Iskanten", "MDG")] = _MA["Iskanten"]
+ANDEL[("CO2-pris på sokkelen", "SV")] = (200, 1130, "200 mot 1 130 (bokført).")
+ANDEL[("CO2-pris på sokkelen", "Rødt")] = (200, 900, "200 mot 900.")
+ANDEL[("CO2-pris på sokkelen", "MDG")] = _MA["CO2-pris på sokkelen"]
+ANDEL[("Klimainvesteringsfondet", "Sp")] = (1600, 1600, "Avtalen har 2 000 i økt investering, men det teller ikke mer enn de 1 600 Sp krevde. Av de 2 000 er 500 over budsjettet, resten er omprioritert bistand.")
+ANDEL[("Klimainvesteringsfondet", "MDG")] = _MA["Klimainvesteringsfondet"]

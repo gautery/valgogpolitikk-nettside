@@ -207,7 +207,7 @@ K["Folkehøgskole"] = dict(
 ANDEL = {
 "Oljeleting": (None, None, "MDG foreslo stans i leting i Arktis, ingen nye tillatelser, ingen nye utbygginger og en plan for utfasing. Avtalen har en midlertidig sperre for to områder, i tråd med rammene i forvaltningsplanene."),
 "Skatt og avgift på oljenæringen": (200, 180000, "200 i høyere CO2-avgift, mot 170 000 + 4 450 + 5 550. Av CO2-avgiften alene: 4 prosent."),
-"Enova: industri og tungtransport": (4100, 2750, "1 100 + 3 000 etter 7.12.2026, mot 2 000 + 750. Før MDG ble med: 1 850, som ga 67 prosent."),
+"Enova: industri og tungtransport": (1850, 2750, "Industri: 1 100 av 2 000. Tungtransport: 750, men avtalen gir 3 000 etter 7.12.2026, og det teller ikke mer enn MDG krevde. Før MDG ble med: 1 850, som også ga 67 prosent."),
 "Iskanten": (None, None, "MDG krevde forbud mot all olje- og gassvirksomhet der det er is minst 0,5 prosent av dagene i april. Avtalen stanser utvidelse av TFO-området og nummerert konsesjonsrunde der i denne stortingsperioden, og flytter iskantsonen til 0,5 prosent ved neste revisjon. Ikke noe forbud mot all virksomhet."),
 "Klimainvesteringsfondet": (2000, 20000, "2 av 20 mrd. kroner i samlet investering. Over budsjettet: 500 av 2 000 mill. kroner, som er 25 prosent og også gir liten grad."),
 "Utslippene skal regnes på": (None, None, "Merket «nytt tiltak» (Gaute 7.12.2026): beregningene sto ikke i MDGs alternative budsjett, og kan ikke måles mot et forslag derfra."),

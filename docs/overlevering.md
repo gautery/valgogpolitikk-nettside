@@ -1450,3 +1450,23 @@ Gaute ba om begge deler etter en samtale om spredning, «med mulighet for å skr
   med pil ned mellom ingressen og «Del»-knappen (`KommentarSide.tsx`). På `/kommentar-frp`: tekst «Trykk her for å gå til FrPs
   løfter på 90 milliarder, som de ikke prioriterer i sitt eget budsjett.» (Gautes ord), `hoppLenke: '#lofter'`.
 - Samme dag, tidligere: Vercel-utrullingen av forrige endring feilet én gang, og en tom commit utløste ny bygging som gikk bra.
+
+## 7. desember 2026, ca. kl. 21.45: budsjettavtalen (hovedsida) oppdatert med avtalen 7. desember og MDG
+
+Gaute ba om at sida «Avtalen» skulle få med de samme sakene som MDG-sida og ikke motsi seg selv. Tolket som fempartiavtalen med MDG.
+- **MDG er egen kolonne** i tavla (`REKKEFOLGE` og `KOLONNER` i `avtale-felles.tsx`, 34 px per kolonne, testet ved 320, 390 og 1280).
+  Ny utfallsverdi `nytt tiltak` (grønt pluss-merke, bare brukt for MDG) i `Utfall`, `Merke`, `Tegnforklaring`, `vinner()` og kortet.
+  MDG-merkene på de gamle sakene er hentet fra MDG-sida (`ligger i avtalen`=fikk det, `delvis`=fikk noe, `liten grad`=fikk lite,
+  `ikke i avtalen`=fikk ikke, `motsatt vei`=ville ikke prioritere).
+- **Fire nye saker:** Iskanten, CO2-pris på sokkelen, Utslippene skal regnes på, Klimainvesteringsfondet. Enova er ikke ny sak,
+  men oppdatert (4,1 mrd.: 1,1 industri + 3 tungtransport/anleggsmaskiner). Nye celler for Sp/SV/Rødt: Iskanten SV fikk lite
+  (vurdering), CO2-pris SV og Rødt fikk lite (200 mot 1 130 og 900), Klimainvesteringsfondet Sp fikk det (2 000 mot 1 600).
+- **Utfall som ble regnet om:** Enova SV 62 → 70 prosent (fikk noe), Rødt 25 → 37,5 prosent (lite → noe); Investeringer i landbruket
+  Sp fikk det (300 mot 200); Sykehusene Sp og SV fikk det (1 000 + 700 engangsbevilgning); Kommunene og Bistand oppdatert (utfall uendret).
+  Skogvern og natur, Bolig og Bostøtte: MDG regnet som egen celle (Bolig uten bostøtte, som står for seg).
+- **MDG-sida:** Enova endret fra «ligger i avtalen» til «delvis» (1 850 av 2 750 = 67 prosent), fordi avtalen ikke teller mer enn kravet
+  til hvert formål. Samme regel som resten av kildetabellen. `kilder_mdg.py` ANDEL er rettet.
+- **Tekster:** `topp.ingress` (fem partier, 18,1 mrd. med engangspenger; 10,8 uendret), `oppdatert: 2026-12-07`, `metode`, `kilder`
+  (7. desember-avtalen og MDGs budsjett, uten lenke), forsidefeltet, meta-beskrivelsen i `avtalen/page.tsx`.
+- **Kontroll:** `lag.py` (nå med MDG som parti, `avtale5.txt` som kilde): 44 saker, 129 krav, sitater 291/291. `lag_mdg.py`: 47 saker, 191/191.
+- Ikke lagt inn (ikke bedt om): engangslinjene idrett 100, til fordeling 300, ungdom og fritid 50, krisesenter 5, Caritas 5.

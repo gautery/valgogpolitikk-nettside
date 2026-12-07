@@ -20,7 +20,7 @@ import { Tilbake, Utkastlinje } from "@/components/partibudsjett/Felles";
 const META = {
   tittel: "Budsjettavtalen for 2027: hvem fikk viljen sin?",
   beskrivelse:
-    "Budsjettavtalen mellom Ap, Sp, SV og Rødt sammenlignet sak for sak med det Sp, SV og Rødt foreslo i sine egne alternative statsbudsjetter.",
+    "Budsjettavtalen mellom Ap, Sp, SV, Rødt og MDG sammenlignet sak for sak med det Sp, SV, Rødt og MDG foreslo i sine egne alternative statsbudsjetter.",
   sti: "/statsbudsjett/partiene/avtalen",
   // «Sist oppdatert» settes i Pages CMS: Budsjettavtalen → Toppen av siden.
   oppdatert: datoFelt(lesBudsjettavtalen().topp.oppdatert),

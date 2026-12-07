@@ -1,14 +1,14 @@
 topp:
   tittel: 'Budsjettavtalen: hvem fikk viljen sin?'
-  oppdatert: 2026-11-29
+  oppdatert: 2026-12-07
   ingress: |-
-    Arbeiderpartiet, Senterpartiet, SV og Rødt ble 25. november 2026 enige om statsbudsjettet for 2027. Regjeringen fikk beholde det meste av sitt eget forslag. Avtalen flytter 10,8 mrd. kroner (13,4 mrd. med engangspengene for 2026).
+    Arbeiderpartiet, Senterpartiet, SV, Rødt og MDG er enige om statsbudsjettet for 2027. Ap, Sp, SV og Rødt ble enige 25. november 2026, og MDG ble med 7. desember. Regjeringen fikk beholde det meste av sitt eget forslag. Avtalen flytter 10,8 mrd. kroner (18,1 mrd. med engangspengene for 2026).
 
-    De fire partiene bygger videre på tidligere avtaler og fortsetter arbeidet med en tannhelsereform og for å få billigere kollektivtransport, kanskje etterhvert et nasjonalt kollektivkort til en rimelig pris.
+    Ap, Sp, SV og Rødt bygger videre på tidligere avtaler og fortsetter arbeidet med en tannhelsereform og for å få billigere kollektivtransport, kanskje etterhvert et nasjonalt kollektivkort til en rimelig pris.
 
     I avtalen ligger det også inn et kutt på 34 millioner, som gjør at mange uføretrygdede i jobb ikke lenger har rett på sykepenger utover de 16 dagene som arbeidsgiver har ansvar for, og heller ikke foreldrepenger, pleiepenger med mer. Dette var Rødt og SV i mot, men Ap fikk viljen sin.
 
-    MDG sa først nei, men ble med på avtalen 7. desember etter nye forhandlinger. Det som kom inn da, står på sida om MDG.
+    MDG sa først nei, men ble med på avtalen 7. desember etter nye forhandlinger. Det som kom inn da, er merket i lista, og sida om MDG viser hva partiet fikk gjennom.
 
     Klikk direkte nedenfor på de sakene du er interessert i, eller bla gjennom alle sakene ved hjelp av piltastene.
   kommentarLenke: /kommentar-budsjettavtalen
@@ -60,6 +60,10 @@ saker:
       krav: Øke prisen bare med prisstigningen og senke taket (600 mill. kroner), og fjerne Norgespris
         for hytter.
       utfall: fikk ikke
+    - parti: MDG
+      krav: 'Bytte ut Norgespris med en strømbonus: 7 000 kroner til alle i prisområdene NO1, NO2 og NO5
+        og 3 000 kroner i NO3. MDG kutter 3,5 mrd. kroner i Norgespris og bruker 3,1 mrd. kroner på bonusen.'
+      utfall: fikk ikke
   - tittel: Tannlege
     avtalen: Alle over 75 år får 75 prosent rabatt fra 1. juli (1,9 mrd. kroner). Folketrygden sparer
       samtidig 265 mill. kroner i refusjoner. Partiene har som mål at hele befolkningen er omfattet i
@@ -89,6 +93,10 @@ saker:
     - parti: SV
       krav: Stoppe prisøkningen på 160 kroner (620 mill. kroner).
       utfall: fikk det
+    - parti: MDG
+      krav: Nasjonalt månedskort til 499 kroner for voksne og 249 kroner for barn, unge, studenter og
+        honnør fra 1. april (koster 3,4 mrd. kroner).
+      utfall: fikk noe
   - tittel: Barnehagepris
     avtalen: Prisen går ned med 200 kroner i måneden fra 1. august (242 mill. kroner).
     regjeringen: 1 200 kroner i måneden, som i 2026.
@@ -125,7 +133,8 @@ saker:
     avtalen: '2 mrd. kroner mer i frie midler: 1,7 mrd. til kommunene og 0,3 mrd. til fylkene, fordelt
       etter fylkesveier. Grunnskoletilskuddet øker til 1 mill. kroner per skole. I tillegg kommer 153
       mill. kroner til ressurskrevende tjenester, og kuttet i vertskommunetilskuddet halveres (109 mill.
-      kroner).'
+      kroner). Etter at MDG ble med, kom også en engangsbevilgning på 2026-budsjettet: 300 mill. kroner
+      mer i frie midler til fylkene og 190 mill. kroner til rassikring av fylkesveier.'
     regjeringen: '3,2 mrd. kroner i vekst i frie inntekter: 2,6 mrd. til kommunene og 0,6 mrd. til fylkene.'
     krav:
     - parti: Sp
@@ -140,16 +149,21 @@ saker:
       krav: 6,1 mrd. kroner mer til kommuner, fylker og fylkesveier, og reversere kuttene i ressurskrevende
         tjenester og vertskommunetilskuddet (372 mill. kroner).
       utfall: fikk noe
+    - parti: MDG
+      krav: 3 mrd. kroner mer til kommunene og 153 mill. kroner til ressurskrevende tjenester.
+      utfall: fikk noe
   - tittel: Sykehusene
-    avtalen: 1 mrd. kroner mer, delvis som midlertidig støtte til helseforetak med særlig vanskelig økonomi.
+    avtalen: '1,7 mrd. kroner mer: 1 mrd. kroner for 2027, delvis som midlertidig støtte til helseforetak
+      med særlig vanskelig økonomi, og 700 mill. kroner ekstra som engangsbevilgning på 2026-budsjettet
+      etter at MDG ble med.'
     regjeringen: 3,1 mrd. kroner mer enn lønns- og prisvekst.
     krav:
     - parti: Sp
       krav: 2,1 mrd. kroner til å kutte sykehusenes rentekostnader og styrke tilbudet.
-      utfall: fikk noe
+      utfall: fikk det
     - parti: SV
       krav: 1,5 mrd. kroner til sykehusøkonomi og grunnbemanning.
-      utfall: fikk noe
+      utfall: fikk det
     - parti: Rødt
       krav: 1,26 mrd. kroner til bemanning og lavere rentekostnader.
       utfall: fikk det
@@ -168,6 +182,10 @@ saker:
     - parti: Rødt
       krav: Husbanken får låne ut 10 mrd. kroner mer, og 92 mill. kroner til kommunale utleieboliger.
       utfall: fikk noe
+    - parti: MDG
+      krav: 1 mrd. kroner i tilskudd til leieboliger, 200 mill. kroner til arbeid med ikke-kommersielle
+        boliger og mer utlån fra Husbanken.
+      utfall: fikk lite
   - tittel: Skatt på formue, utbytte og oppdrett
     avtalen: Ingen endring i satsene. Regjeringen skal sende regler for grunnrenteskatten på havbruk på
       høring.
@@ -178,6 +196,10 @@ saker:
       utfall: fikk ikke
     - parti: Rødt
       krav: Om lag 16 mrd. kroner mer i formuesskatt og 8,6 mrd. kroner mer i utbytteskatt.
+      utfall: fikk ikke
+    - parti: MDG
+      krav: Redusere formuesskatten (2,4 mrd. kroner), men innføre en nasjonal skatt på næringseiendom
+        (5 mrd. kroner) og øke skatten på havbruk (2,5 mrd. kroner).
       utfall: fikk ikke
   - tittel: Skatt på lønn
     forklaring: Lønnsmottakere får mindre skattelette enn regjeringen foreslo, og den blir jevnere fordelt.
@@ -200,12 +222,20 @@ saker:
     - parti: Rødt
       krav: Fjerne trinn 1, øke personfradraget med 3 000 kroner og øke skatten over 800 000 kroner.
       utfall: fikk noe
+    - parti: MDG
+      krav: Droppe hele regjeringens kutt i trygdeavgiften (staten beholder 4,9 mrd. kroner i inntekter),
+        og senke inntektsskatten litt for dem som tjener 1 million kroner eller mindre og øke den for
+        dem som tjener mer.
+      utfall: fikk noe
   - tittel: Moms på mat
     avtalen: Ingen endring.
     regjeringen: 15 prosent, som i dag.
     krav:
     - parti: Rødt
       krav: Ned til 10 prosent fra 1. juli.
+      utfall: fikk ikke
+    - parti: MDG
+      krav: Fjerne momsen på frukt og grønt (5,5 mrd. kroner mindre i inntekter).
       utfall: fikk ikke
   - tittel: Bensin og diesel
     avtalen: Veibruksavgiften på diesel kuttes midlertidig med 1 krone per liter (1,85 mrd. kroner). Bensin
@@ -222,6 +252,10 @@ saker:
     - parti: SV
       krav: Høyere avgifter enn regjeringen foreslo.
       utfall: ville ikke prioritere
+    - parti: MDG
+      krav: Øke veibruksavgiften med 2,50 kroner per liter på bensin og diesel (henter inn 6 mrd. kroner)
+        og øke CO2-avgiften (henter inn 3,2 mrd. kroner). Pengene vil MDG dele ut igjen som klimabelønning.
+      utfall: ville ikke prioritere
   - tittel: CO2-avgift for fiskeflåten
     avtalen: Avgiften fjernes midlertidig (950 mill. kroner). Regjeringen skal vurdere den på nytt senest
       i 2030.
@@ -236,6 +270,52 @@ saker:
     - parti: Rødt
       krav: Kutte CO2-kompensasjonen til torsketrålere (120 mill. kroner).
       utfall: ville ikke prioritere
+    - parti: MDG
+      krav: Halvere kompensasjonen havfiskeflåten får for CO2-avgiften (sparer 164 mill. kroner), og gi
+        500 mill. kroner i støtte til energisparing og nullutslipp for fiskefartøy.
+      utfall: ville ikke prioritere
+  - tittel: Iskanten
+    avtalen: Området der oljeselskapene kan få nye tillatelser i modne områder (TFO), skal ikke utvides
+      til hav med is mer enn 0,5 prosent av dagene i april. Arealet skal heller ikke lyses ut i en nummerert
+      konsesjonsrunde. Begge deler gjelder denne stortingsperioden. Når forvaltningsplanene for havområdene
+      revideres, skal iskantsonen settes ved 0,5 prosent. I dag går grensa ved 15 prosent. Avtalen har
+      ikke noe forbud mot all olje- og gassvirksomhet i området.
+    regjeringen: 'Ingen endring: iskantsonen går ved 15 prosent.'
+    krav:
+    - parti: SV
+      krav: Ingen nye olje- og gassprosjekter i Arktis.
+      utfall: fikk lite
+    - parti: MDG
+      krav: Stanse oljeleting i Arktis. I forhandlingene krevde MDG ingen nye oljelisenser der det er
+        havis minst 0,5 prosent av dagene i april, og forbud mot all olje- og gassvirksomhet i dette området.
+      utfall: fikk noe
+  - tittel: CO2-pris på sokkelen
+    avtalen: Regjeringen skal legge fram et mål for opptrapping av CO2-prisen på sokkelen fram til 2035,
+      i revidert budsjett for 2027. Avgiften for 2027 er uendret fra avtalen 25. november (henter inn
+      200 mill. kroner).
+    regjeringen: Økningen var ikke med.
+    krav:
+    - parti: SV
+      krav: Øke CO2-avgiften på sokkelen til 1 900 kroner per tonn (henter inn 1,1 mrd. kroner).
+      utfall: fikk lite
+    - parti: Rødt
+      krav: Øke CO2-avgiften på sokkelen med 50 prosent (henter inn 900 mill. kroner).
+      utfall: fikk lite
+    - parti: MDG
+      krav: Høyere CO2-avgift på sokkelen allerede i 2027 (henter inn 5,55 mrd. kroner).
+      utfall: fikk lite
+  - tittel: Utslippene skal regnes på
+    avtalen: Et hurtigarbeidende ekspertutvalg skal vurdere utslippene som følger av budsjettet for 2027.
+      Regjeringen skal legge fram beregninger og forslag til oppfølging senest i revidert budsjett for
+      2027. Det opprettes også et teknisk beregningsutvalg for klimagassutslipp. Regjeringen skal i tillegg
+      forbedre beregningene i Grønn bok, blant annet av hva lavere kollektivpriser betyr, og lage en modell
+      for utslippskutt fra Bionova.
+    regjeringen: Ikke med.
+    krav:
+    - parti: MDG
+      krav: MDG mente budsjettavtalen øker utslippene, og krevde i forhandlingene tiltak som sikrer kutt
+        i 2027.
+      utfall: nytt tiltak
   - tittel: Toll på klær
     avtalen: Regjeringens kutt i tollen er ikke med (675 mill. kroner). Toll eller gebyr på lavverdivarer
       skal utredes i revidert budsjett for 2027.
@@ -250,6 +330,10 @@ saker:
     - parti: Rødt
       krav: Reversere kuttet (675 mill. kroner).
       utfall: fikk det
+    - parti: MDG
+      krav: Ikke kutte tollen på klær (staten beholder 675 mill. kroner i inntekter), og innføre kontrollgebyr
+        på småpakker (henter inn 300 mill. kroner).
+      utfall: fikk noe
   - tittel: Våpengebyr
     avtalen: Inntektene fra våpengebyrene kuttes med 166 mill. kroner, til 46 mill. kroner. Det er lavere
       enn i 2026.
@@ -275,6 +359,9 @@ saker:
     - parti: Rødt
       krav: 34 øre per kWh, som i Sverige (838 mill. kroner).
       utfall: fikk ikke
+    - parti: MDG
+      krav: Høyere elavgift for datasentre (henter inn 1,3 mrd. kroner).
+      utfall: fikk ikke
   - tittel: Posten og lørdagsavisen
     avtalen: 200 mill. kroner til et landsdekkende prøveprosjekt der eldre over 75 år får posten levert
       på døra, og 75 mill. kroner til lørdagsavis der det ikke finnes avisbud.
@@ -290,6 +377,10 @@ saker:
     - parti: Rødt
       krav: Reversere kuttet i Posten, prøveprosjekt med levering på døra og lørdagsavis (566 mill. kroner).
       utfall: fikk noe
+    - parti: MDG
+      krav: 250 mill. kroner til en prøveordning i tre år der Posten tilbyr dørterskeltjeneste i hele
+        landet.
+      utfall: fikk det
   - tittel: Jernbane
     avtalen: 400 mill. kroner mer til fornying og 52 mill. kroner til kryssingsspor på Ofotbanen. Styringen
       av jernbanesektoren skal evalueres eksternt i 2027.
@@ -305,6 +396,10 @@ saker:
     - parti: Rødt
       krav: 600 mill. kroner til fornying og 120 mill. kroner til kryssingsspor på Ofotbanen.
       utfall: fikk noe
+    - parti: MDG
+      krav: 1,8 mrd. kroner til vedlikehold, 400 mill. kroner til Hamar stasjon og 120 mill. kroner til
+        kryssingsspor på Ofotbanen.
+      utfall: fikk lite
   - tittel: Hurtigbåt
     avtalen: 125 mill. kroner til lavere billettpriser i andre halvår 2027. Målet er å halvere prisene.
     regjeringen: Tilskuddet var ikke med.
@@ -312,6 +407,9 @@ saker:
     - parti: Sp
       krav: 250 mill. kroner til lavere billettpriser, som første skritt mot halvering.
       utfall: fikk noe
+    - parti: MDG
+      krav: 2 mrd. kroner til utslippsfrie hurtigbåter.
+      utfall: fikk ikke
   - tittel: Bredbånd og nærbutikker
     avtalen: 50 mill. kroner til bredbånd i distriktene og 50 mill. kroner til Merkur-ordningen for distriktsbutikker.
     regjeringen: Merkur-ordningen kuttes fra 99 til 63 mill. kroner.
@@ -346,6 +444,9 @@ saker:
     - parti: Rødt
       krav: Prisjustere, og mer til enslige forsørgere (1,5 mrd. kroner).
       utfall: fikk ikke
+    - parti: MDG
+      krav: Prisjustere barnetrygden (koster 810 mill. kroner), og doble og skattlegge den fra 2028.
+      utfall: fikk ikke
   - tittel: Engangsstønad ved fødsel
     avtalen: Regjeringens kutt er fjernet (106 mill. kroner).
     regjeringen: Engangsstønaden kuttes fra 730 til 612 mill. kroner.
@@ -359,6 +460,9 @@ saker:
     - parti: Rødt
       krav: Reversere kuttet (106 mill. kroner).
       utfall: fikk det
+    - parti: MDG
+      krav: Øke engangsstønaden til 1 G (koster 390 mill. kroner).
+      utfall: fikk noe
   - tittel: Minstepensjon, uføre og AAP
     avtalen: Ingen økning i minstesatsene, og ingen endring for unge på AAP.
     regjeringen: Ingen økning utover vanlig regulering. Kuttet for unge på AAP står.
@@ -381,6 +485,9 @@ saker:
     - parti: Rødt
       krav: 15 000 kroner mer i året i lån og stipend fra høsten 2027.
       utfall: fikk ikke
+    - parti: MDG
+      krav: Øke basislånet for studenter til 1,4 G (koster 683 mill. kroner).
+      utfall: fikk ikke
   - tittel: Bostøtte
     avtalen: Ikke med.
     regjeringen: 4,2 mrd. kroner til bostøtte, om lag som i 2026.
@@ -390,6 +497,9 @@ saker:
       utfall: fikk ikke
     - parti: Rødt
       krav: Bostøtte til alle som mottar minsteytelser (500 mill. kroner).
+      utfall: fikk ikke
+    - parti: MDG
+      krav: 500 mill. kroner mer i bostøtte.
       utfall: fikk ikke
   - tittel: Sykepenger for uføre i jobb
     avtalen: Kuttet står (34 mill. kroner).
@@ -412,6 +522,9 @@ saker:
       utfall: fikk det
     - parti: Rødt
       krav: Gi rett til sykepenger (5 mill. kroner).
+      utfall: fikk det
+    - parti: MDG
+      krav: Ansatte i varig tilrettelagt arbeid skal unntas fra kuttet i sykepenger for uføre.
       utfall: fikk det
   - tittel: Egenandeler på helse
     avtalen: Uføre slipper egenandel på blå resept (233 mill. kroner). Egenandelene for helsetjenester
@@ -437,6 +550,10 @@ saker:
     - parti: Rødt
       krav: Reversere begge kuttene (59 mill. kroner).
       utfall: fikk det
+    - parti: MDG
+      krav: 65 mill. kroner til fri rettshjelp, 20 mill. kroner til Stortingets rettferdsvederlagsordning
+        og 100 mill. kroner til en ny førstelinjetjeneste for fri rettshjelp.
+      utfall: fikk noe
   - tittel: Erstatning til oljepionerene og Kielland-ofrene
     avtalen: Ingen høyere erstatning. Kielland-nettverket får 2 mill. kroner i tilskudd.
     regjeringen: Erstatningsordning på 8 G for oljepionerene.
@@ -448,9 +565,14 @@ saker:
       krav: 65 G til oljepionerene (908 mill. kroner) og til Kielland-ofrene (1,9 mrd. kroner), og 2 mill.
         kroner til Kielland-nettverket.
       utfall: fikk ikke
+    - parti: MDG
+      krav: Bedre kompensasjon til oljepionerene, 65 G til overlevende og etterlatte etter Kielland-ulykken,
+        og 2,8 mill. kroner til Kielland-nettverket.
+      utfall: fikk ikke
   - tittel: Bistand
-    avtalen: Ingen økning i budsjettet for 2027. Bistanden får 250 mill. kroner ekstra i nysalderingen
-      av budsjettet for 2026.
+    avtalen: Ingen økning i budsjettet for 2027. Bistanden får 600 mill. kroner ekstra i nysalderingen
+      av budsjettet for 2026. Før MDG ble med, var beløpet 250 mill. kroner. I tillegg flyttes 2 mrd.
+      kroner innen bistanden til Klimainvesteringsfondet.
     regjeringen: 57,6 mrd. kroner, om lag 1 mrd. mer enn i 2026.
     krav:
     - parti: Sp
@@ -462,6 +584,21 @@ saker:
       utfall: fikk lite
     - parti: Rødt
       krav: 3,9 mrd. kroner mer.
+      utfall: fikk lite
+    - parti: MDG
+      krav: 6,6 mrd. kroner mer til bistand og 3,5 mrd. kroner mer til klima- og naturtiltak i utlandet.
+      utfall: fikk lite
+  - tittel: Klimainvesteringsfondet
+    avtalen: 2 mrd. kroner i økt investering i fondet, hvorav 500 mill. kroner som vanlig bevilgning over
+      budsjettet. Pengene hentes ved å omprioritere bistandsmidler.
+    regjeringen: Ikke økt investering i fondet.
+    krav:
+    - parti: Sp
+      krav: 1,6 mrd. kroner mer til Klimainvesteringsfondet enn regjeringen foreslo.
+      utfall: fikk det
+    - parti: MDG
+      krav: 2 mrd. kroner i risikokapital til Klimainvesteringsfondet i Norfund, som investerer i fornybar
+        energi i utviklingsland. Det utløser 18 mrd. kroner til i kapital, altså 20 mrd. kroner i alt.
       utfall: fikk lite
   - tittel: Folkehøgskole
     avtalen: Stipendandelen for elevene beholdes på 40 prosent (98 mill. kroner).
@@ -475,6 +612,9 @@ saker:
       utfall: fikk det
     - parti: Rødt
       krav: Beholde 40 prosent (98 mill. kroner).
+      utfall: fikk det
+    - parti: MDG
+      krav: Beholde stipendandelen på 40 prosent for folkehøgskoleelever (koster 98 mill. kroner).
       utfall: fikk det
   - tittel: Leksehjelp
     avtalen: Ikke med. Kuttet står.
@@ -497,9 +637,14 @@ saker:
     - parti: Rødt
       krav: 350 mill. kroner til skogvern og 150 mill. kroner til naturrestaurering.
       utfall: fikk det
+    - parti: MDG
+      krav: 1,5 mrd. kroner til frivillig skogvern og 570 mill. kroner til naturrestaurering.
+      utfall: fikk lite
   - tittel: Enova
-    avtalen: '1,85 mrd. kroner, bevilget på 2026-budsjettet: 1,1 mrd. kroner til å kutte utslipp fra industri
-      og avfallsforbrenning, blant annet med karbonfangst, og 750 mill. kroner til tungtransporten.'
+    avtalen: '4,1 mrd. kroner, bevilget på 2026-budsjettet: 1,1 mrd. kroner til å kutte utslipp fra industri
+      og avfallsforbrenning, blant annet med karbonfangst, og 3 mrd. kroner til utslippsfri tungtransport
+      og anleggsmaskiner. Før MDG ble med, var beløpet til tungtransport 750 mill. kroner. Enova skal
+      prioritere tiltak som gir kutt allerede i 2027.'
     regjeringen: Overføringene til Enova går ned fra 7,9 til 4,1 mrd. kroner.
     krav:
     - parti: Sp
@@ -512,14 +657,19 @@ saker:
     - parti: Rødt
       krav: Flytte 1,6 mrd. kroner i Enova til strømsparing for folk med lav inntekt, industri, lastebiler
         og byggeplasser.
-      utfall: fikk lite
+      utfall: fikk noe
+    - parti: MDG
+      krav: 2 mrd. kroner til karbonfangst og lagring i industrien og 750 mill. kroner til utslippsfri
+        tungtransport.
+      utfall: fikk noe
   - tittel: Investeringer i landbruket
-    avtalen: 100 mill. kroner i investeringsmidler, bevilget på 2026-budsjettet.
+    avtalen: 300 mill. kroner i investeringsmidler, bevilget på 2026-budsjettet. Før MDG ble med, var
+      beløpet 100 mill. kroner.
     regjeringen: Økningen var ikke med.
     krav:
     - parti: Sp
       krav: 200 mill. kroner til investeringer i fjøs.
-      utfall: fikk noe
+      utfall: fikk det
   - tittel: Skolemat
     avtalen: Ikke med.
     regjeringen: Gratis skolemat var ikke med.
@@ -529,6 +679,9 @@ saker:
       utfall: fikk ikke
     - parti: Rødt
       krav: Fase inn gratis skolemat i grunnskolen (460 mill. kroner).
+      utfall: fikk ikke
+    - parti: MDG
+      krav: 220 mill. kroner til en tilskuddsordning for skolemat og 60 mill. kroner til skolefrukt.
       utfall: fikk ikke
   - tittel: Kvoteflyktninger
     avtalen: Ikke med.
@@ -540,14 +693,17 @@ saker:
     - parti: Rødt
       krav: 5 000 i året, i tråd med FNs anbefaling (1,2 mrd. kroner).
       utfall: fikk ikke
+    - parti: MDG
+      krav: Øke kvoten til 5 000 (koster 1 mrd. kroner).
+      utfall: fikk ikke
 metode:
   overskrift: Gjennomgangen er basert på de alternative statsbudsjettene
   tekst: |-
-    Gjennomgangen tar utgangspunkt i de alternative statsbudsjettene til partiene. De kan ha kommet med andre forslag til kompromiss i selve forhandlingsrundene.
+    Gjennomgangen tar utgangspunkt i de alternative statsbudsjettene til Sp, SV, Rødt og MDG. De kan ha kommet med andre forslag til kompromiss i selve forhandlingsrundene.
 
-    «Fikk det» betyr at avtalen gir 75 prosent eller mer av beløpet partiet foreslo. «Fikk noe» betyr over 25 prosent, «fikk lite» betyr over 5 prosent, og «fikk ikke» betyr 5 prosent eller mindre. Krysset betyr at avtalen bruker penger på noe partiet ville kutte i eller bruke på noe annet. Der et krav ikke kan måles i penger, er merket satt på skjønn.
+    «Fikk det» betyr at avtalen gir 75 prosent eller mer av beløpet partiet foreslo. «Fikk noe» betyr over 25 prosent, «fikk lite» betyr over 5 prosent, og «fikk ikke» betyr 5 prosent eller mindre. Krysset betyr at avtalen bruker penger på noe partiet ville kutte i eller bruke på noe annet. Der et krav ikke kan måles i penger, er merket satt på skjønn. Det grønne pluss-merket betyr et nytt tiltak som kom inn i forhandlingene 7. desember og som ikke sto i noe alternativt budsjett. Avtalen teller ikke med mer enn partiet krevde til hvert formål.
 
-    Tallene i avtalen er kontrollert mot forlikstabellen og avtaleteksten 28. november 2026. Disse dokumentene lenkes til nedenfor.
+    Tallene i avtalen er kontrollert mot forlikstabellen og avtaleteksten 28. november 2026, og endringene 7. desember mot avtaleteksten fra 7. desember. Sakene som kom inn 7. desember og det MDG krevde i forhandlingene, bygger blant annet på NRK og E24. Disse dokumentene lenkes til nedenfor.
 kilder:
 - tekst: 'Arbeiderpartiet: Enighet om budsjett (25. november 2026)'
   lenke: https://www.arbeiderpartiet.no/aktuelt/enighet-om-budsjett/
@@ -557,9 +713,14 @@ kilder:
   lenke: https://res.cloudinary.com/arbeiderpartiet/image/upload/fl_attachment:avtale-og-verbaler/v1/ievv_filestore/5008405142dd4554a48e2c798b595371f3afdf21ec294ef89ad4e32b1da0db59
 - tekst: 'Innst. 2 S (2026–2027): finansinnstillingen, avgitt 30. november 2026'
   lenke: https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-002s/
+- tekst: 'Budsjettavtale om statsbudsjettet for 2027, 7. desember 2026: avtalen mellom de fem partiene,
+    med nye verbalforslag og tall'
+  lenke: ''
 - tekst: Senterpartiets alternative statsbudsjett for 2027
   lenke: https://www.senterpartiet.no/aktuelt/sp-varsler-hard-kamp-mot-sentralisering
 - tekst: SVs alternative statsbudsjett for 2027 (PDF)
   lenke: https://www.sv.no/wp-content/uploads/2026/11/alt-statsbudsjett-2027-interaktiv.pdf
 - tekst: Rødts alternative statsbudsjett for 2027
   lenke: https://roedt.no/budsjett2027
+- tekst: MDGs alternative statsbudsjett for 2027
+  lenke: ''

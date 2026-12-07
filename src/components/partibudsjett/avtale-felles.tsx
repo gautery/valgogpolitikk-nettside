@@ -1,7 +1,7 @@
 // Felles for budsjettavtalen: typene, hvem som vant en sak, og merkene i tavla.
 // Brukes av siden (Avtale.tsx) og av hovedsaken på forsiden (Klosser.tsx).
 
-export type Utfall = "fikk det" | "fikk noe" | "fikk lite" | "fikk ikke" | "ville ikke prioritere";
+export type Utfall = "fikk det" | "fikk noe" | "fikk lite" | "fikk ikke" | "ville ikke prioritere" | "nytt tiltak";
 export type Krav = { parti: string; krav: string; utfall: Utfall };
 export type AvtaleSak = {
   tittel: string;
@@ -12,8 +12,8 @@ export type AvtaleSak = {
   krav: Krav[];
 };
 
-export const REKKEFOLGE = ["Sp", "SV", "Rødt"];
-export const KOLONNER = "grid grid-cols-[minmax(0,1fr)_repeat(3,38px)] items-center";
+export const REKKEFOLGE = ["Sp", "SV", "Rødt", "MDG"];
+export const KOLONNER = "grid grid-cols-[minmax(0,1fr)_repeat(4,34px)] items-center";
 const liste = (a: string[]) => a.join(", ").replace(/, ([^,]*)$/, " og $1");
 
 // Hvem vant saken: Ap når avtalen lar regjeringens forslag stå, ellers partiene som fikk noe.
@@ -23,7 +23,10 @@ export function vinner(s: AvtaleSak): { ap: boolean; tekst: string } {
   const fullt = med("fikk det");
   const noe = med("fikk noe");
   const lite = med("fikk lite");
-  if (fullt.length + noe.length + lite.length === 0) return { ap: true, tekst: "Ap fikk viljen sin" };
+  if (fullt.length + noe.length + lite.length === 0) {
+    if (s.krav.some((k) => k.utfall === "nytt tiltak")) return { ap: false, tekst: "Nytt tiltak etter at MDG ble med" };
+    return { ap: true, tekst: "Ap fikk viljen sin" };
+  }
   const deler = [];
   if (fullt.length) deler.push(`${liste(fullt)} fikk fullt gjennomslag`);
   if (noe.length) deler.push(`${liste(noe)} fikk noe gjennomslag`);
@@ -37,6 +40,14 @@ export function vinner(s: AvtaleSak): { ap: boolean; tekst: string } {
 // firkant med kryss = avtalen bruker penger på noe partiet ville kutte i eller bruke på noe annet, strek = ingen krav med. Grensene står i docs/kildetabell-budsjettavtalen.md.
 export function Merke({ u }: { u?: Utfall }) {
   if (!u) return <span aria-hidden="true" className="block h-px w-2.5 bg-text-muted" />;
+  if (u === "nytt tiltak") {
+    return (
+      <svg aria-hidden="true" viewBox="0 0 18 18" className="h-[18px] w-[18px]">
+        <rect x="2" y="2" width="14" height="14" rx="2" fill="#347103" stroke="#347103" strokeWidth="1.5" />
+        <path d="M9 5.5v7M5.5 9h7" stroke="#fff" strokeWidth="1.75" strokeLinecap="round" />
+      </svg>
+    );
+  }
   if (u === "ville ikke prioritere") {
     return (
       <svg aria-hidden="true" viewBox="0 0 18 18" className="h-[18px] w-[18px]">
@@ -99,6 +110,9 @@ export function Tegnforklaring({ className = "" }: { className?: string }) {
       </li>
       <li className="flex items-center gap-1.5">
         <Merke u="ville ikke prioritere" /> Ville ikke prioritere
+      </li>
+      <li className="flex items-center gap-1.5">
+        <Merke u="nytt tiltak" /> Nytt tiltak etter 7. desember
       </li>
       <li className="flex items-center gap-1.5">
         <span aria-hidden="true" className="h-[14px] w-[22px] bg-[#ffd1ee] outline outline-1 outline-border-light" /> Ap fikk viljen sin
