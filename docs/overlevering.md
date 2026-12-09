@@ -1592,3 +1592,24 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   (Fafo og Finansdepartementet), ikke lest på nytt. Anslaget på 100–150 milliarder kroner er gjengitt etter iNyheter
   og står ikke i selve representantforslaget. FrPs program for 2013 er ikke lest, så siden bygger løftet på
   Sundvolden-plattformen.
+
+## 9. desember 2026, kveld: byråkratisiden gjort om til en side om FrPs plan, og ny kloss «Liste som kan åpnes»
+
+- Gaute syntes tallene for byråkratiet under regjeringen Solberg var vanskelige å forholde seg til og usikre. Siden
+  `/frp-byrakrati` er derfor skrevet om. Den handler nå om FrPs ti forslag for en slankere stat (Dokument 8:42 S) og er
+  flyttet fra del 3 til del 2 («Standpunkter som er lite kjent») på oversikten `/frp`. Ny tittel: «Hva vil FrP gjøre med
+  byråkratiet?». Siden er fortsatt utkast.
+- Oppbygging etter Gautes bestilling: ingress, plass til intro («Introen skrives her.»), «FrPs plan for
+  avbyråkratisering er mer rapportering» med de ti forslagene, «Hvorfor FrPs plan ikke kommer til å fungere»,
+  «Oppsummering» og kilder. Tekstene under de to siste overskriftene er Claudes utkast og skal leses av Gaute.
+- Ny kloss `utdypingsliste` («Liste som kan åpnes») i `src/lib/klosser.ts`, `Klosser.tsx`, `.pages.yml` og
+  kloss-katalogen. Hvert punkt er et vanlig `<details>`-element og åpnes uten skript. Feltene per punkt: tittel,
+  merkelapp, forklaring, kommentar og uthev. Kommentaren vises under merket «I praksis» (kan endres i klossen).
+  På et utkast vises en gul plassholder der kommentaren er tom. På en publisert side vises tomme kommentarer ikke.
+- Forklaringen til hvert forslag er Claudes forkortelse av forslagsteksten. Feltet «Kommentar» er tomt i alle ti,
+  og er Gautes plass til å skrive hva forslaget betyr i praksis.
+- Den forrige versjonen, med DFØs justerte tall for departementer og direktorater og en seksjon om Fafos funn,
+  ligger på grenen `utkast/frp-byrakrati-revidert` og ble aldri lagt på master. Grafen `C5lmZ` i Datawrapper brukes
+  ikke lenger.
+- Ikke kontrollert: Difi-notat 2016:4 er ikke lest i original. At nye oppgaver var hovedårsaken til veksten 2009–2015,
+  er hentet fra Stortingets utredningsseksjon (2023). FrPs anslag på 100–150 milliarder er bare kjent via iNyheter.

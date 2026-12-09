@@ -371,6 +371,74 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
       );
     }
 
+    case "utdypingsliste": {
+      const punkter = (kloss.punkter ?? []).filter((p) => p?.tittel);
+      if (!kloss.overskrift && !kloss.tekst && punkter.length === 0) return null;
+      const kommentarmerke = kloss.kommentarmerke || "I praksis";
+      // Hvert punkt er et vanlig <details>-element. Det åpnes med mus, berøring og tastatur uten skript.
+      return (
+        <Seksjon bakgrunn={kloss.bakgrunn} fortsetter={ktx.fortsetter}>
+          <Overskrift>{kloss.overskrift}</Overskrift>
+          {kloss.tekst && <Markdown kilde={kloss.tekst} />}
+          {punkter.length > 0 && (
+            <ul className={`max-w-[720px] ${kloss.tekst ? "mt-8" : ""}`}>
+              {punkter.map((p, i) => {
+                // På et utkast vises plassen til kommentaren selv om den er tom, så den er lett å finne.
+                const tomKommentar = !p.kommentar && (ktx.utkastSide || DEMO);
+                const kanApnes = Boolean(p.tekst || p.kommentar || tomKommentar);
+                const rad = (
+                  <span className="flex items-start gap-3">
+                    <span className="flex-1">
+                      <span className="block font-display text-[19px] leading-snug text-black sm:text-[21px]">{p.tittel}</span>
+                      {p.merke && <span className="mt-1 block text-[13px] font-semibold text-text-secondary">{p.merke}</span>}
+                    </span>
+                    {kanApnes && (
+                      <span aria-hidden="true" className="mt-0.5 w-4 shrink-0 text-center text-[22px] leading-none text-black transition-transform group-open:rotate-45">
+                        +
+                      </span>
+                    )}
+                  </span>
+                );
+                return (
+                  <li key={i} className={`border-t border-black last:border-b ${p.uthev ? "bg-accent-light" : ""}`}>
+                    {kanApnes ? (
+                      <details className="group">
+                        <summary className="cursor-pointer list-none px-3 py-4 hover:bg-black/[0.04] focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-black [&::-webkit-details-marker]:hidden">
+                          {rad}
+                        </summary>
+                        <div className="px-3 pb-6 pt-1">
+                          {p.tekst && <Markdown kilde={p.tekst} />}
+                          {(p.kommentar || tomKommentar) && (
+                            <div className={`border-l-[3px] border-accent pl-4 ${p.tekst ? "mt-5" : ""}`}>
+                              <p className="mb-1 text-[14px] font-semibold text-black">{kommentarmerke}</p>
+                              {p.kommentar ? (
+                                <Markdown kilde={p.kommentar} />
+                              ) : (
+                                <p className="rounded-[4px] bg-amber-100 px-2 py-1 text-[14px] text-amber-900">
+                                  Ikke skrevet ennå. Feltet «Kommentar» på dette punktet i Pages CMS.
+                                </p>
+                              )}
+                            </div>
+                          )}
+                        </div>
+                      </details>
+                    ) : (
+                      <div className="px-3 py-4">{rad}</div>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+          {kloss.note && (
+            <div className="mt-4 max-w-[720px] text-[13.5px] leading-[1.6] text-text-muted [&_a]:font-medium [&_a]:text-text-secondary [&_a]:underline [&_a]:underline-offset-2 [&_p]:m-0 [&_p]:text-[13.5px] [&_p]:leading-[1.6]">
+              <Markdown kilde={kloss.note} />
+            </div>
+          )}
+        </Seksjon>
+      );
+    }
+
     case "sitat":
       if (!kloss.sitat) return null;
       return (
@@ -1167,14 +1235,14 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
   }
 }
 
-// En tabell uten egen overskrift hører til seksjonen over når de har samme bakgrunn.
-// Det samme gjelder tekst uten overskrift rett etter en tabell. Andre klosser står som før.
+// En tabell eller en liste som kan åpnes, uten egen overskrift, hører til seksjonen over når de har samme bakgrunn.
+// Det samme gjelder tekst uten overskrift rett etter en slik kloss. Andre klosser står som før.
 function fortsetter(forrige: Kloss | undefined, k: Kloss) {
   if (!forrige || forrige.type === "toppfelt" || !("bakgrunn" in forrige)) return false;
   const lik = ("bakgrunn" in k ? k.bakgrunn ?? "hvit" : "") === (forrige.bakgrunn ?? "hvit");
   if (!lik) return false;
-  if (k.type === "tabell") return !k.overskrift;
-  return k.type === "tekst" && !k.overskrift && forrige.type === "tabell";
+  if (k.type === "tabell" || k.type === "utdypingsliste") return !k.overskrift;
+  return k.type === "tekst" && !k.overskrift && (forrige.type === "tabell" || forrige.type === "utdypingsliste");
 }
 
 export default function Klosser({ seksjoner, ktx = {} }: { seksjoner: Kloss[]; ktx?: KlossKontekst }) {

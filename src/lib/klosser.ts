@@ -143,6 +143,30 @@ export type Saksliste = {
   bakgrunn?: Bakgrunn;
 };
 
+/** En liste der hvert punkt kan åpnes, med en forklaring og en egen kommentar under. */
+export type Utdypingsliste = {
+  type: "utdypingsliste";
+  overskrift?: string;
+  /** Valgfri tekst over lista. */
+  tekst?: string;
+  /** Merket foran kommentaren i hvert punkt. Tomt gir «I praksis». */
+  kommentarmerke?: string;
+  punkter?: {
+    tittel?: string;
+    /** Kort merkelapp til høyre, f.eks. «Ny rapportering». */
+    merke?: string;
+    /** Det som vises når punktet åpnes. */
+    tekst?: string;
+    /** Egen kommentar under forklaringen, f.eks. hva punktet betyr i praksis. */
+    kommentar?: string;
+    /** Farget bakgrunn, for punkter som skal stå fram. */
+    uthev?: boolean;
+  }[];
+  /** Kilde og forklaringer under lista. */
+  note?: string;
+  bakgrunn?: Bakgrunn;
+};
+
 export type Sitat = {
   type: "sitat";
   sitat?: string;
@@ -354,6 +378,7 @@ export type Kloss =
   | Datawrapper
   | TabellKloss
   | Saksliste
+  | Utdypingsliste
   | Sitat
   | Kildeliste
   | Knapp

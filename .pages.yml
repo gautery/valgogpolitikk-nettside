@@ -1112,6 +1112,57 @@ components:
           - name: bakgrunn
             component: bakgrunn
 
+      - name: utdypingsliste
+        label: Liste som kan åpnes
+        description: En liste der leseren kan trykke på hvert punkt og få en forklaring. Hvert punkt har også plass til en egen kommentar.
+        fields:
+          - name: overskrift
+            label: Overskrift
+            type: string
+          - name: tekst
+            label: Innledning
+            description: Valgfri tekst over lista.
+            type: rich-text
+          - name: kommentarmerke
+            label: Merke foran kommentaren
+            description: Står foran kommentaren i hvert punkt. Tomt felt gir «I praksis».
+            type: string
+          - name: punkter
+            label: Punkter
+            description: Dra for å endre rekkefølgen.
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{tittel}"
+            fields:
+              - name: tittel
+                label: Tittel
+                type: string
+              - name: merke
+                label: Merkelapp
+                description: Kort tekst til høyre for tittelen, f.eks. «Ny rapportering». Kan stå tom.
+                type: string
+              - name: tekst
+                label: Forklaring
+                description: Vises når leseren åpner punktet.
+                type: rich-text
+              - name: kommentar
+                label: Kommentar
+                description: Din egen korte kommentar, f.eks. hva punktet betyr i praksis. Vises under forklaringen. Tomt felt vises ikke på en publisert side.
+                type: rich-text
+              - name: uthev
+                label: Uthev punktet
+                description: Gir punktet farget bakgrunn.
+                type: boolean
+                default: false
+          - name: note
+            label: Tekst under lista
+            description: Kilde og forklaringer.
+            type: rich-text
+          - name: bakgrunn
+            component: bakgrunn
+
       - name: sitat
         label: Sitat
         fields:

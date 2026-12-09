@@ -85,6 +85,20 @@ function katalog(): Oppføring[] {
       },
     },
     {
+      navn: "Liste som kan åpnes",
+      bruk: "En liste der leseren trykker på et punkt og får en forklaring. Hvert punkt har plass til en egen kommentar, f.eks. hva det betyr i praksis.",
+      felt: "Overskrift, innledning, merke foran kommentaren, punkter (tittel, merkelapp, forklaring, kommentar, uthev), tekst under, bakgrunn",
+      kloss: {
+        type: "utdypingsliste",
+        overskrift: "Overskriften på lista",
+        punkter: [
+          { tittel: "1. Et punkt med forklaring og kommentar", merke: "Merkelapp", tekst: "Forklaringen vises når punktet åpnes.", kommentar: "Kommentaren står under forklaringen." },
+          { tittel: "2. Et uthevet punkt", merke: "Merkelapp", tekst: "Forklaringen til det uthevede punktet.", uthev: true },
+        ],
+        note: "Kilde og forklaringer står her.",
+      },
+    },
+    {
       navn: "Sitat",
       bruk: "Én setning som skal stå ut.",
       felt: "Sitat, hvem som sa det, bakgrunn",
