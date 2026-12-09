@@ -1731,3 +1731,19 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Vurderingene i teksten («Det burde hun vel ha skjønt selv», og hele oppsummeringen) er skrevet i Gautes stemme og
   er hans å stå for.
 - Kildelista har tre kilder. Resten er lenket i teksten.
+
+## 9. desember 2026: utkast til side om hva Erna Solberg sier om Listhaug (`/frp-solberg-om-listhaug`)
+
+- Gaute ba om en kort sak bygget på avisenes gjengivelser av det Erna Solberg sier om Listhaug i boka «Mitt liv som
+  Erna» (Kagge, 5. november 2026), med Solbergs poenger som hovedsak. Siden ligger foreløpig bare på grenen
+  `utkast/frp-solberg-om-listhaug`, med `utkast: true`, og er lagt inn i sakslista i Del 4 på `/frp`.
+- Tittel: Gaute foreslo «Erna Solberg var hennes sjef i 6 år: hva sier hun om Listhaug som politiker?». Utkastet
+  sier fem år, fordi Listhaug var statsråd 16.10.2013–20.3.2018 og 3.5.2019–24.1.2020, til sammen fem år og to
+  måneder. Tittelen er hans å bestemme.
+- Laget med `/home/claude/skript/lag_solberg.py` (ligger utenfor repoet).
+- Ikke kontrollert: Boka er ikke lest. NRK, TV 2, Nettavisen, Aftenposten, Dagbladet og BT er bare lest i utdrag fra
+  søk (sidene lot seg ikke hente). Adresseavisens versjon av Aftenposten-saken og NTB-saken (via Radio Haugaland) er
+  lest i sammendrag. Alle sitatene fra boka er altså annenhånds, og bør sjekkes mot boka før publisering.
+- Sitatene er holdt korte, ett per avis. Lengre utdrag fra boka bør ikke limes inn.
+- Vurderingene i «Hvorfor Solberg er verdt å høre på» og «Oppsummering» er skrevet i Gautes stemme og er hans å stå
+  for. Spørsmålet om hvorfor Solberg beholdt Listhaug i fem år, er lagt inn som motvekt.

@@ -94,6 +94,9 @@ seksjoner:
       - tittel: Lobbyisten som ble matminister
         lenke: /frp-first-house
         tekst: Listhaug tok betalt for å påvirke sitt eget parti, og holdt kundelisten hemmelig da hun ble statsråd.
+      - tittel: Erna Solberg var sjefen hennes i fem år. Dette sier hun om Listhaug
+        lenke: /frp-solberg-om-listhaug
+        tekst: I boka si skriver Solberg at Listhaug ikke inngår kompromisser og aldri sier unnskyld.
     bakgrunn: hvit
     type: saksliste
 ---
