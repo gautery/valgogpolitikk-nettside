@@ -1,6 +1,6 @@
 ---
 tittel: "Budsjettavtalen 2027: Er dette svaret på et rekordstort FrP?"
-beskrivelse: Kommentar om budsjettavtalen for 2027 mellom Ap, Sp, SV og Rødt.
+beskrivelse: Sp, SV og Rødt fikk flyttet 10,8 milliarder i et budsjett på nesten 2300. Er det virkelig den endringen velgerne til Rødt og SV stemte på?
 utkast: false
 seksjoner:
   - type: toppfelt

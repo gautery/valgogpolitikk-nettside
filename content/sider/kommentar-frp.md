@@ -1,6 +1,6 @@
 ---
 tittel: FrP skuffer sine egne
-beskrivelse: Kommentar om FrPs alternative statsbudsjett for 2027.
+beskrivelse: FrP har mange dyre løfter, men følger dem ikke opp i sitt alternative statsbudsjett. Se lista over løfter for 90 milliarder som mangler.
 utkast: false
 oppdatert: 2026-12-06
 mal: kommentar

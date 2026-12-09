@@ -1,6 +1,6 @@
 ---
 tittel: 'Avgifter som klimapolitikk: her er de rødgrønne uenige'
-beskrivelse: Kommentar om MDGs alternative statsbudsjett for 2027.
+beskrivelse: MDG vil øke avgiftene på fly, klær, bensin og plast. De rammer mest folk med lave og vanlige inntekter, og skiller de rødgrønne tydeligst.
 utkast: false
 oppdatert: 2026-12-04
 mal: kommentar

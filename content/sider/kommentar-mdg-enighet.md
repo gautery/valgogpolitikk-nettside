@@ -1,6 +1,6 @@
 ---
 tittel: Fornuftige grep for klima i ny budsjettavtale
-beskrivelse: Kommentar om budsjettenigheten mellom MDG og de andre partiene 7. desember.
+beskrivelse: MDG ble med på budsjettavtalen. Grepene er forsiktige, men fornuftige, og flyttingen av iskanten ser ikke ut som den store oljeseieren.
 utkast: false
 oppdatert: 2026-12-07
 mal: kommentar
