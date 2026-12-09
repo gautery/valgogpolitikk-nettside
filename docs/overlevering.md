@@ -1701,3 +1701,12 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Siden har fortsatt egne seksjoner for det Listhaug ikke gjorde, det granskingene ikke fant, og svaret hennes.
 - Ikke kontrollert: PwC-rapporten og internrevisjonens rapport (unntatt offentlighet) er ikke lest. Nettavisen-sakene
   fra 2009, 2010, 2019 og 2020 er bare lest i utdrag.
+
+## 9. desember 2026: Altea-siden lagt ut som utkast
+
+- Gaute sa ja til at `/frp-altea` legges på master som utkast (`utkast: true`), slik at han kan skrive den om i
+  Pages CMS. Grenen `utkast/frp-altea` ble lagt oppå siste master og slått sammen.
+- Konflikt i `content/sider/frp.md`: Gaute hadde skrevet sin egen innledning til Del 4 i Pages CMS. Hans tekst er
+  beholdt uendret. Det eneste som er lagt til, er saken «Listhaug la ned grunnsteinen. Sykehjemmet kom aldri» i
+  sakslista.
+- Oversiktssiden `/frp` er fortsatt utkast.
