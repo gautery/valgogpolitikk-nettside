@@ -1613,3 +1613,17 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   ikke lenger.
 - Ikke kontrollert: Difi-notat 2016:4 er ikke lest i original. At nye oppgaver var hovedårsaken til veksten 2009–2015,
   er hentet fra Stortingets utredningsseksjon (2023). FrPs anslag på 100–150 milliarder er bare kjent via iNyheter.
+
+## 9. desember 2026, kl. 19.30: kildelista på `/frp-byrakrati` ryddet etter Gautes redigering
+
+- Gaute har skrevet om siden i Pages CMS (ny tittel, ingress, intro, kommentarer til alle ti forslagene og ny
+  oppsummering). Claude har ikke endret teksten hans, bortsett fra å sette inn lenken som manglet i introen
+  («ligger i sin helhet ute hos Stortinget») og fjerne en tom tekstkloss.
+- Kuttet fra kildelista fordi teksten ikke lenger viser til dem: iNyheter (anslaget tilskrives nå DN) og
+  DFØ-notat 2021:2 (setningen om departementer og direktorater er tatt ut).
+- Lagt til fordi teksten viser til dem: DNs nyhetssak og DNs leder om forslaget, SSB tabell 14669 (drift av helse
+  og justis) og Altingets oversikt over kostnader til offentlige utvalg.
+- Ikke kontrollert: DN-sakene ligger bak betalingsmur og lot seg ikke hente. Det siden sier om DNs leder og om
+  svarene til Tom Staahle («litt byråkratisk», «gøy», offentlige utvalg) bygger på Gautes lesning. Datoen på
+  DN-lederen er ikke bekreftet. Påstanden om at konkurranseutsetting ikke gir lavere kostnader, og at virksomheter
+  «til dels» alt får beholde gevinster, har ingen kilde.

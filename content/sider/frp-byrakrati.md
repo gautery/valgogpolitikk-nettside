@@ -21,7 +21,8 @@ seksjoner:
   - tekst: >-
       November 2026 avslørte endelig FrP planen sin for hvordan de vil kutte i
       det statlige byråkratiet. Planen ble lagt frem som et representantforslag
-      i Stortinget, og ligger i sin helhet ute her: .
+      i Stortinget, og ligger i sin helhet ute [hos
+      Stortinget](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-042s/).
 
 
       Anslaget for hvor mye de kunne spare er hele 100 - 150 milliarder kroner.
@@ -198,9 +199,6 @@ seksjoner:
       (2026–2027)](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-042s/).
     bakgrunn: lys
     type: utdypingsliste
-  - tekst: ""
-    bakgrunn: lys
-    type: tekst
   - overskrift: Hvorfor FrPs plan ikke kommer til å fungere
     tekst: >-
       ## Planen sier ikke hva som skal bort
@@ -292,9 +290,12 @@ seksjoner:
           effektiv stat
         utgiver: Stortingsrepresentanter fra FrP, 12. november 2026
         lenke: https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-042s/
-      - navn: Om FrPs anslag på 100–150 milliarder kroner
-        utgiver: iNyheter, 13. november 2026
-        lenke: https://inyheter.no/13/11/2026/frp-vil-kutte-statens-utgifter-med-opptil-150-milliarder/
+      - navn: Frp vil kutte staten med over 100 mrd.
+        utgiver: Dagens Næringsliv, 13. november 2026
+        lenke: https://www.dn.no/politikk/fremskrittspartiet/arbeiderpartiet/effektivisering/frp-vil-kutte-staten-med-over-100-mrd/2-1-2072590
+      - navn: 'DN mener: Frp sier en ting og gjør noe annet'
+        utgiver: Dagens Næringsliv, leder, november 2026
+        lenke: https://www.dn.no/leder/frp/offentlig-sektor/stortinget/dn-mener-frp-sier-en-ting-og-gjor-noe-annet/2-1-2073098
       - navn: Alternativt statsbudsjett for 2027, s. 50 og 63
         utgiver: Fremskrittspartiet
         lenke: https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf
@@ -307,15 +308,16 @@ seksjoner:
         utgiver: Direktoratet for forvaltning og økonomistyring
         lenke: https://www.dfo.no/nokkeltall-og-statistikk/organisering-og-ansatte-i-staten/utviklingen-i-antall-ansatte-i-statsforvaltningen
       - navn: >-
-          Utviklingen i antall arbeidsforhold i stats- og sentralforvaltningen.
-          DFØ-notat 2021:2
-        utgiver: Direktoratet for forvaltning og økonomistyring
-        lenke: https://dfo.no/sites/default/files/fagomr%C3%A5der/Rapporter/2021/DFO-notat-2021-2-Utviklingen-i-antall-arbeidsforhold-i-stats-og-sentralforvaltningen.pdf
-      - navn: >-
           ABE-reformen i staten. Avbyråkratisering og effektivisering gjennom
           budsjettkutt
         utgiver: Sigurd Oppegaard og Åsmund Arup Seip, Fafo, 2019
         lenke: https://www.fafo.no/images/pub/2019/191119-ABE-refomen-faktaflak.pdf
+      - navn: Offentlig forvaltnings utgifter, etter sektor, art og formål. Tabell 14669
+        utgiver: Statistisk sentralbyrå, tall for 2025
+        lenke: https://www.ssb.no/statbank/table/14669
+      - navn: 'Stor oversikt: De har brukt nesten en milliard på utvalg siden 2017'
+        utgiver: Altinget
+        lenke: https://www.altinget.no/statogstyring/artikkel/stor-oversikt-de-har-brukt-nesten-en-milliard-paa-utvalg-siden-2017
     bakgrunn: hvit
     type: kildeliste
 ---
