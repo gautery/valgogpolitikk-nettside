@@ -46,9 +46,9 @@ seksjoner:
   overskrift: Men FrP kutter jo skatten?
   bakgrunn: hvit
   tekst: |-
-    Ja. FrP vil øke personfradraget for alle, og skriver at en gjennomsnittlig skattebetaler får 5 800 kroner mindre i skatt.
+    Ja. FrP vil øke personfradraget for alle. Partiets egen tabell viser 5 800 kroner mindre i inntektsskatt for dem som tjener over 705 000 kroner, og 4 400 kroner for dem som tjener mellom 432 600 og 520 200.
 
-    Men er du fagorganisert, forsvinner en tredel av den lettelsen igjen. Du får 1 969 kroner mindre enn kollegaen din som ikke er organisert.
+    Men er du fagorganisert, forsvinner mye av lettelsen igjen. Bruker du hele fradraget, taper du 1 969 kroner. Det er en tredel av lettelsen for dem som tjener mest, og nesten halvparten for den som tjener rundt 450 000. Du får uansett mindre enn kollegaen din som ikke er organisert.
 
     Samtidig kutter det samme budsjettet formuesskatten med 11,5 milliarder kroner. De 2,25 milliardene fra de fagorganiserte er med på å betale for det.
 - type: tekst

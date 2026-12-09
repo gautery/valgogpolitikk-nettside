@@ -1824,3 +1824,11 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   kontingent til arbeidsgiverforeninger også skal bort, er uklart, og står ikke på siden.
 - Vurderinger skrevet i Gautes stemme: «Da er det grunn til å tro at færre blir det», «Det står ikke på
   valgplakatene», og avsnittet om hvem som får og hvem som mister i distriktene.
+
+## 9. desember 2026: rettelse på siden om fagforeningsfradraget
+
+- Første utkast sa at «en gjennomsnittlig skattebetaler» får 5 800 kroner i skattelette, slik FrP selv skriver.
+  FrPs egen tabell (budsjettet s. 11) viser at 5 800 kroner bare gjelder dem som tjener over 705 000 kroner. Teksten
+  bruker nå tabellen: 5 800 kroner over 705 000, og 4 400 kroner mellom 432 600 og 520 200.
+- Tabellen på s. 11 gjelder bare inntektsskatten. Formuesskattekuttet er ikke med. Det er utgangspunktet for et
+  mulig saksforslag om fordelingsprofilen.
