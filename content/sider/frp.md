@@ -87,7 +87,10 @@ seksjoner:
       ganger fordi hun oppsøker trøbbel gjennom kontroversielle uttalelser; men
       andre ganger, og minst like urovekkende, er at hun flere ganger har vist
       usedvanlig dårlig dømmekraft.
-    saker: []
+    saker:
+      - tittel: Sykehjemmet i Spania som aldri ble bygget
+        lenke: /frp-altea
+        tekst: Oslo kommune brukte 24,6 millioner kroner på et prosjekt Listhaug frontet som byråd.
     bakgrunn: hvit
     type: saksliste
 ---
