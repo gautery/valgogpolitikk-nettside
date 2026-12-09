@@ -1713,8 +1713,8 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 
 ## 9. desember 2026: utkast til side om First House-saken (`/frp-first-house`)
 
-- Gaute ba om en nøye undersøkelse av First House-saken og deretter et kortere utkast. Siden ligger foreløpig bare
-  på grenen `utkast/frp-first-house`, med `utkast: true`, og er lagt inn i sakslista i Del 4 på `/frp`.
+- Gaute ba om en nøye undersøkelse av First House-saken og deretter et kortere utkast. Siden lå først bare
+  på grenen `utkast/frp-first-house`. Gaute sa ja samme kveld, og den ligger nå på master med `utkast: true` og i sakslista i Del 4 på `/frp`.
 - Tittel: Gaute foreslo «Matlobbyisten som ble matminister». Utkastet bruker «Lobbyisten som ble matminister»,
   fordi det eneste dokumenterte matoppdraget er én vurdering for Rema 1000. De kjente kundene hennes er ellers
   kommuner, Ahus, NSB, idrettsforbundet og Travel Retail Norway. Tittelen er hans å bestemme.
