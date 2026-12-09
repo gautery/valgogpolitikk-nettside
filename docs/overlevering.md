@@ -1802,7 +1802,7 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 ## 9. desember 2026: utkast til to sider i Del 2 (distriktene og fagforeningsfradraget)
 
 - Gaute ba om saken om distriktene, med mer hvis det fantes, og saken om fagforeningsfradraget. Tonen er spiss, som i
-  Del 3. Sidene ligger foreløpig bare på grenen `utkast/frp-del2-to-sider`, med `utkast: true`: `/frp-distriktene` og
+  Del 3. Sidene lå først på grenen `utkast/frp-del2-to-sider`. Gaute sa ja samme kveld, og de ligger nå på master med `utkast: true`: `/frp-distriktene` og
   `/frp-fagforeningsfradraget`. Begge er lagt inn i sakslista i Del 2 på `/frp`.
 - Laget med `/home/claude/skript/lag_del2.py` (utenfor repoet).
 - Kildene er FrPs alternative statsbudsjett for 2027 og partiprogrammet for 2025–2029, begge lest gjennom et verktøy
