@@ -196,11 +196,7 @@ seksjoner:
       (2026–2027)](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-042s/).
     bakgrunn: lys
     type: utdypingsliste
-  - tekst: >-
-      FrP begrunner kravene om rapportering med en undersøkelse fra
-      Riksrevisjonen. Ifølge forslaget omtaler under 40 prosent av de undersøkte
-      årsrapportene effektiv ressursbruk, og under 20 prosent vurderer
-      sammenhengen mellom ressursbruk og resultater.
+  - tekst: ""
     bakgrunn: lys
     type: tekst
   - overskrift: Hvorfor FrPs plan ikke kommer til å fungere
@@ -216,45 +212,75 @@ seksjoner:
       ## Rapportering krever byråkrater
 
 
-      Fire av forslagene gir alle statlige virksomheter nye krav om å måle,
+      De fleste av forslagene gir alle statlige virksomheter nye krav om å måle,
       dokumentere og rapportere. Tallene skal lages i hver etat og sendes videre
-      til departementene og Stortinget.
+      til departementene og Stortinget. Dette er jo nettopp det som skaper mer
+      byråkrati, ikke mindre.
 
 
       ## Byråkratiet vokser fordi det får flere oppgaver
 
 
       Difi undersøkte i 2016 hvorfor departementer og direktorater hadde fått
-      flere ansatte siden 2009. Hovedårsaken var nye oppgaver. I DFØs
-      kartlegging for 2025 oppgir etatene økt arbeidsmengde som den viktigste
-      årsaken til at de er blitt flere. Oppgavene bestemmes av regjeringen og
-      Stortinget.
+      flere ansatte siden 2009, og den viktigste årsaken var nye oppgaver.
+      Tilsvarende i DFØs kartlegging for 2025 oppgir etatene at økt
+      arbeidsmengde som den viktigste årsaken til at de er blitt flere.
+      Oppgavene bestemmes av regjeringen og Stortinget, og FrP er som vi ser i
+      denne gjennomgangen veldig ivrige etter å legge til oppgaver.
 
 
       ## FrP har prøvd flate kutt før
 
 
       Regjeringen FrP satt i, kuttet 0,5–0,8 prosent i statlige driftsbudsjetter
-      hvert år fra 2015. Departementene ble litt mindre, men direktoratene
-      fortsatte å vokse. Fafo fant at kuttene ble fordelt likt på alle etater,
+      hvert år fra 2015. Fafo fant at kuttene ble fordelt likt på alle etater,
       og at over 60 prosent av de spurte lederne og tillitsvalgte mente
       tjenestekvaliteten var svekket.
 
 
       I det alternative statsbudsjettet for 2027 foreslår FrP et nytt flatt
-      kutt, denne gangen på 2,5 prosent. Sykehus, operativt politi og Forsvaret
-      er unntatt.
+      kutt, denne gangen på 2,5 prosent (sykehus, operativt politi og Forsvaret
+      er unntatt) og det er ingen grunn til at flate kutt vil fungere noe bedre
+      denne gangen heller.
     bakgrunn: hvit
     type: tekst
   - overskrift: Oppsummering
     tekst: >-
-      FrP lover en slankere stat, men planen sier ikke hva staten skal slutte
-      med. Fire av de ti forslagene gir mer rapportering. Resten er mål,
-      gjennomganger, insentiver og konkurranse.
+      FrP har endelig avslørt hva som faktisk er planen deres for å kutte i
+      staten, og til tross for ambisjoner om å kutte 100 - 150 milliarder, så er
+      hovedforslagene deres noe som krever at vi ansetter flere byråkrater.
 
 
-      Da FrP satt i regjering, ble departementene litt mindre, mens
-      direktoratene vokste videre.
+      FrP sier ikke direkte hva som er tanken deres bak at mer rapportering skal
+      gi mindre stat, men fra hvordan forsalgene er innrettet så tyder det på at
+      FrP tror at det finnes veldig mange oppgaver der ute, som egentlig ikke
+      trengs å løses. Derfor vil de ansette flere byråkrater, som får som
+      oppgave å hvert år jobbe for å finne disse unødvendige oppgavene.
+
+
+      Det er både ærlig og veldig svakt. Hele FrPs plan bygger på en innrømmelse
+      av at de ikke vet hva de vil kutte, og derfor trenger de mer informasjon
+      fra byråkrater.
+
+
+      Linjen over til ønsketenking er derfor ganske tynn: hvordan kan de anta at
+      det finnes oppgaver verdt over 100 milliarder som de kan kutte, når de
+      ikke selv greier å identifisere de?
+
+
+      Da FrP ble utfordret på om ikke dette bare ville føre til mer byråkrati av
+      Dagens Næringsliv, så sa de at jo, det blir nok litt byråkratisk, men
+      mente videre at det var gøy for byråkrater å bli utfordret på hvordan de
+      kunne jobbe mer effektivt. Gøy ja, det kan være, men FrPs talsperson
+      innrømmer altså at det blir byråkratisk.
+
+
+      Da han videre ble utfordret på hva de faktisk ville kutte, så nevnet han
+      bare offentlige utvalg. Offentlige utvalg jobber for å gjennomgå relevant
+      litteratur og statistikk slik at reformer i staten er kunnskapsbasert. Jeg
+      regner med at FrP ikke vil kutte alle utvalg, men bare ha noen færre.
+      Total kostnad per år for utvalg er bare litt over 100 millioner, så det
+      kommer ikke til å monne.
     bakgrunn: lys
     type: tekst
   - overskrift: Kilder
