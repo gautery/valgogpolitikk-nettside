@@ -1568,3 +1568,27 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - **Del 4 har ingen saker ennå.** Gaute nevnte sykehjem i Spania, Facebook-innlegget og avgangen i 2018, og saken om
   Terje Søviknes. Ingenting av dette er undersøkt. Særlig påstandene i den siste saken må kontrolleres mot kilder før
   noe skrives.
+
+## 9. desember 2026, kveld: utkast til sidene om datasentre og byråkrati
+
+- **Oversiktssiden** (`/frp`) ligger på `master` som utkast etter at Gaute sa ja. Del 2 lenker nå til datasentersiden,
+  og del 3 til byråkratisiden.
+- **Nye sider, begge `utkast: true`:** `content/sider/frp-datasentre.md` («Hva mener FrP om datasentre?») og
+  `content/sider/frp-byrakrati.md` («Ble staten mindre med FrP i regjering?»). Teksten er Claudes utkast.
+- **Datawrapper:** `BnAm0` (strømforbruk i næringen informasjon og kommunikasjon 2012–2025, SSB 14489, blå søyler er
+  årene med lav elavgift for datasentre) og `C5lmZ` (årlig vekst i statlige årsverk per periode). Begge er publisert.
+  Deleknappene på `C5lmZ` peker på `https://valgogpolitikk.no/frp-byrakrati`.
+- **Datasentre, kildene som bærer siden:** finansministerens brev i vedlegget til Innst. 183 S (2025–2026) for
+  historien om elavgiften, Siv Jensens svar til Stortinget i 2018, Stortingets referater 5. mars og 21. april 2026,
+  og stemmetall fra data.stortinget.no (sak 105697 og 200022). Forliket 3. desember 2026 er gjengitt etter Teknisk
+  Ukeblad. Voteringene fra desember lå ikke i Stortingets data da siden ble laget.
+- **Datasentre, ikke kontrollert:** FrPs program er lest maskinelt i utdrag. Tallene 2,79 TWh og «halve køen hos
+  Statnett» er fra Altinget. DN-saken 7. november 2026 der Rødt kritiserer FrP, lot seg ikke åpne, så det er ukjent
+  hva FrP selv sa i høst. At forslaget 23. april (falt 20–82) gjaldt utredning av høyere elavgift, er lest ut av
+  saken og ikke av forslagsteksten.
+- **Byråkrati, kildene som bærer siden:** Stortingets utredningsseksjon (2023), tabell 1 og 2, kontrollert mot PDF-en.
+  Dokument 8:42 S (2026–2027) er lest i original. Inndelingen av de ti forslagene i typer er Claudes egen.
+- **Byråkrati, ikke kontrollert:** ABE-satsene og innsparingene er hentet fra faktadokumentet tidligere samme dag
+  (Fafo og Finansdepartementet), ikke lest på nytt. Anslaget på 100–150 milliarder kroner er gjengitt etter iNyheter
+  og står ikke i selve representantforslaget. FrPs program for 2013 er ikke lest, så siden bygger løftet på
+  Sundvolden-plattformen.

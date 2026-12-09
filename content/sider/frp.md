@@ -31,7 +31,9 @@ seksjoner:
     overskrift: Standpunkter som er lite kjent
     tekst: Saker der FrPs standpunkt er mindre kjent, eller har endret seg.
     saker:
-      - tittel: FrP og datasentrene
+      - tittel: Hva mener FrP om datasentre?
+        lenke: /frp-datasentre
+        tekst: Lav elavgift i regjering, og nei til konsesjon og høyere avgift i opposisjon.
     bakgrunn: hvit
   - type: saksliste
     merke: Del 3
@@ -48,7 +50,9 @@ seksjoner:
       - tittel: Drivstoffavgiftene
       - tittel: Helseforetakene
       - tittel: Underregulering av pensjonene
-      - tittel: Byråkratiet
+      - tittel: Ble staten mindre med FrP i regjering?
+        lenke: /frp-byrakrati
+        tekst: Staten vokste raskest de tre første årene. Nå foreslår FrP ti tiltak for en slankere stat.
     bakgrunn: lys
   - type: saksliste
     merke: Del 4
