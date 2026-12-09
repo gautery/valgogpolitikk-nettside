@@ -1,13 +1,13 @@
 ---
 tittel: FrP lovet å fjerne bompengene. Slik gikk det
-beskrivelse: FrP gikk til valg i 2013 på å fjerne bompengene. Etter drøyt seks år i regjering var antall bomstasjoner nesten doblet, og bilistene betalte 3,5 milliarder kroner mer i året.
+beskrivelse: FrP gikk til valg i 2013 på å fjerne bompengene. Etter drøyt seks år i regjering var antall bomstasjoner nesten doblet, og bilistene betalte 3,5 milliarder kroner mer i året (2,8 milliarder i 2025-kroner).
 utkast: true
 oppdatert: '2026-12-09'
 seksjoner:
 - type: toppfelt
   overlinje: 'Løfter og resultater: FrP i regjering 2013–2020'
   tittel: FrP lovet å fjerne bompengene. Slik gikk det
-  ingress: FrP gikk til valg i 2013 på å fjerne bompengene. Da partiet forlot regjeringen etter drøyt seks år, var antall bomstasjoner nesten doblet, og bilistene betalte 3,5 milliarder kroner mer i året.
+  ingress: FrP gikk til valg i 2013 på å fjerne bompengene. Da partiet forlot regjeringen etter drøyt seks år, var antall bomstasjoner nesten doblet, og bilistene betalte 3,5 milliarder kroner mer i året (2,8 milliarder i 2025-kroner).
   bokrygger: false
   konfetti: false
   farge: mork
@@ -15,7 +15,7 @@ seksjoner:
   bakgrunn: lys
   tall:
   - tall: +3,5 mrd.
-    tekst: mer i bompenger i 2019 enn i 2013. Beløpet økte fra 8,0 til 11,6 milliarder kroner i året.
+    tekst: mer i bompenger i 2019 enn i 2013 (2,8 milliarder i 2025-kroner). Beløpet økte fra 8,0 til 11,6 milliarder kroner i året.
     kilde: Autopass
     lenke: https://www.autopass.no/no/bompengebransjen/arsrapporter/
   - tall: 170 → 335

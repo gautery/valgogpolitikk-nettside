@@ -1658,3 +1658,14 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - På bompengesiden: faste kroner vises først, teksten nevner begge vekstratene, årstabellen har fått en kolonne i
   2025-kroner, og SSBs KPI-tabell er lagt til i kildelista. `content/sider/frp-bompenger.md` er endret direkte, så
   skriptet `lag_bompengeside.py` hos Claude er ikke lenger i takt med fila.
+
+## 9. desember 2026, kl. 21.10: kildelista på `/frp-byrakrati` kuttet til tre, og faste kroner i parentes på bompengesiden
+
+- Gaute ville ha kildelista på byråkratisiden ned til et minimum. Den har nå tre kilder: stortingsforslaget og DNs to
+  saker. De åtte andre kildene som teksten bygger på, er gjort om til lenker i selve teksten, på ordene der påstanden
+  står (NTB/Nettavisen, SSB tabell 14669, bevilgningsreglementet, Difi 2016, DFØ 2025, Fafo, FrPs alternative budsjett
+  og Altinget). Den danske forskningsoversikten om utlisitering er tatt helt ut, fordi Gaute har skrevet om setningen
+  om konkurranseutsetting til sin egen vurdering.
+- Bompengesiden: beskrivelsen, ingressen og det første nøkkeltallet sier nå «3,5 milliarder kroner mer i året
+  (2,8 milliarder i 2025-kroner)». Claude oppga først 2,9 milliarder i samtalen. Det var en avrundingsfeil: 14,38 − 11,53
+  gir 2,85, men de urundede tallene gir 2,849, altså 2,8.
