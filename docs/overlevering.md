@@ -1592,3 +1592,17 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   (Fafo og Finansdepartementet), ikke lest på nytt. Anslaget på 100–150 milliarder kroner er gjengitt etter iNyheter
   og står ikke i selve representantforslaget. FrPs program for 2013 er ikke lest, så siden bygger løftet på
   Sundvolden-plattformen.
+
+## 9. desember 2026, kveld: byråkratisiden revidert etter innspill fra Gaute
+
+- Gaute pekte på at tallene for vekst i statlige årsverk (2,34 og 0,33 prosent) ga et feil inntrykk. De er ujusterte,
+  og fallet etter 2016 skyldes i stor grad at Bane NOR og Den norske kirke gikk ut av staten i 2017. Grafen `C5lmZ` og
+  de to nøkkeltallene er tatt ut av siden. Grafen ligger fortsatt publisert i Datawrapper, men brukes ikke.
+- Nytt hovedtall: årlig endring i sentralforvaltningen (departementer og direktorater), justert for omorganiseringer:
+  +1,8 prosent i 2009–2013, +1,4 i 2013–2016 og +0,4 i 2017–2020. Departementene: +0,7, −0,4 og −0,3. Tallene er lest
+  av figur 1 i notatet fra Stortingets utredningsseksjon (2023) ved å koble tallenes plassering i PDF-en til søylene.
+  Kontroller dem mot figuren før publisering.
+- Ny seksjon «Hva kuttene gjorde med tjenestene», bygd på Fafos faktaflak om ABE-reformen (Oppegaard og Seip, 2019,
+  for LO Stat), lest i sin helhet. «Nesten ni av ti» er Claudes utregning: 141 982 av 164 150 arbeidsforhold i 2020
+  lå i ytre etat.
+- Ikke undersøkt: konsulentkjøp i staten og antall direktorater over tid.

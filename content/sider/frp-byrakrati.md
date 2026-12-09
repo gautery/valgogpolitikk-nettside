@@ -1,27 +1,27 @@
 ---
 tittel: Ble staten mindre med FrP i regjering?
-beskrivelse: Regjeringen FrP satt i, lovet mindre byråkrati. De tre første årene vokste staten raskere enn før. Deretter stoppet veksten nesten opp. Nå foreslår FrP ti tiltak for en slankere stat.
+beskrivelse: Regjeringen FrP satt i, lovet mindre byråkrati. Departementene ble litt mindre, men sentralforvaltningen fortsatte å vokse, og de flate kuttene traff også tjenestene.
 utkast: true
 oppdatert: '2026-12-09'
 seksjoner:
 - type: toppfelt
   overlinje: 'Løfter og resultater: FrP i regjering 2013–2020'
   tittel: Ble staten mindre med FrP i regjering?
-  ingress: Regjeringen FrP satt i, lovet mindre byråkrati. De tre første årene vokste staten raskere enn under de rødgrønne. Deretter stoppet veksten nesten opp. Nå foreslår FrP et kutt som er tre til fem ganger større enn det partiet gjennomførte selv.
+  ingress: Regjeringen FrP satt i, lovet mindre byråkrati. Departementene ble litt mindre, men sentralforvaltningen fortsatte å vokse. De flate kuttene traff også etatene som leverer tjenester. Nå foreslår FrP et kutt som er tre til fem ganger større.
   bokrygger: false
   konfetti: false
   farge: mork
 - type: nokkeltall
   bakgrunn: lys
   tall:
-  - tall: +2,34 %
-    tekst: vekst i året i statlige årsverk i 2013–2016. I de fire årene før var veksten 2,09 prosent.
+  - tall: +1,4 %
+    tekst: vekst i året i sentralforvaltningen i 2013–2016, justert for omorganiseringer. I 2009–2013 var veksten 1,8 prosent.
     kilde: Stortingets utredningsseksjon
     lenke: https://www.stortinget.no/globalassets/pdf/utredningsseksjonen/utredningsnotater/2023/utviklingen-i-antall-ansatte-i-antall-og-prosent-for-sentraladministrasjonen-departementer-og-direktorater.pdf
-  - tall: +0,33 %
-    tekst: vekst i året i statlige årsverk i 2016–2021.
-    kilde: Stortingets utredningsseksjon
-    lenke: https://www.stortinget.no/globalassets/pdf/utredningsseksjonen/utredningsnotater/2023/utviklingen-i-antall-ansatte-i-antall-og-prosent-for-sentraladministrasjonen-departementer-og-direktorater.pdf
+  - tall: Over 60 %
+    tekst: av ledere og tillitsvalgte i staten mente i 2019 at kuttene hadde svekket tjenestekvaliteten.
+    kilde: Fafo
+    lenke: https://www.fafo.no/images/pub/2019/191119-ABE-refomen-faktaflak.pdf
   - tall: 0,5–0,8 %
     tekst: var det årlige kuttet i statlige driftsbudsjetter fra 2015, kalt ABE-reformen.
     kilde: Fafo
@@ -47,25 +47,34 @@ seksjoner:
   tabell: "År | ABE-kutt (prosent) | Netto innsparing (mrd. kr)\n2015 | 0,6 | 1,66\n2016 | 0,7 | 2,12\n2017 | 0,8 | \n2018 | 0,7 | \n2019 | 0,5 | "
   note: 'Innsparing er bare oppgitt for 2015 og 2016. Kilder: [Fafo om ABE-reformen](https://www.fafo.no/images/pub/2019/191119-ABE-refomen-faktaflak.pdf) og [Finansdepartementets svar til Stortinget](https://www.stortinget.no/globalassets/pdf/dokumentserien/2015-2016/dok15-201516-1365-vedlegg.pdf).'
 - type: tekst
-  overskrift: Hva som skjedde
+  overskrift: Hva som skjedde med byråkratiet
   bakgrunn: hvit
-  graf: https://datawrapper.dwcdn.net/C5lmZ/
-  grafBeskrivelse: 'Liggende søylediagram: Årsverkene i statsforvaltningen vokste med 1,76 prosent i året i 2005–2009, 2,09 prosent i 2009–2013, 2,34 prosent i 2013–2016 og 0,33 prosent i 2016–2021.'
   tekst: |-
-    Tallene peker to veier. Fra 2013 til 2016 vokste årsverkene i statsforvaltningen med 2,34 prosent i året. Det var mer enn i noen av de to periodene under den rødgrønne regjeringen. Fra 2016 til 2021 var veksten 0,33 prosent i året.
+    De vanlige tallene for antall statsansatte sier lite om byråkratiet. De omfatter alt fra politi og Nav til universitetene, og de endrer seg når oppgaver flyttes ut av staten. Jernbaneverket ble til Bane NOR i 2017, og Den norske kirke gikk ut av staten samme år. Det alene ga flere tusen færre statsansatte på papiret.
 
-    I departementene gikk antall ansatte ned fra 4 619 i 2016 til 4 510 i 2020. I hele statsforvaltningen gikk tallet ned fra 167 188 til 164 150.
+    Et bedre mål er sentralforvaltningen, altså departementene og direktoratene, justert for slike flyttinger. Den vokste i hele perioden. Veksten var 1,8 prosent i året under den rødgrønne regjeringen i 2009–2013, 1,4 prosent i 2013–2016 og 0,4 prosent i 2017–2020.
 
-    Tallene må leses med forbehold. Statistikken skiftet kilde i 2013 og i 2016, og de er ikke justert for omorganiseringer. Nedgangen etter 2016 var størst under Samferdselsdepartementet, der årsverk ble flyttet ut av Statens vegvesen. Tenketanken Civita peker på at konsulentbruk ikke fanges opp.
+    Departementene alene ble litt mindre, med en nedgang på 0,3–0,4 prosent i året. Veksten kom altså i direktoratene. Byråkratiet vokste saktere enn før, men det ble ikke mindre.
 - type: tabell
   bakgrunn: hvit
-  beskrivelse: Antall arbeidsforhold i departementene, sentralforvaltningen og statsforvaltningen i alt i 2016 og 2020.
+  beskrivelse: Årlig endring i antall arbeidsforhold i departementene og i sentralforvaltningen i tre perioder, justert for omorganiseringer.
   tabell: |-
-    Arbeidsforhold | 2016 | 2020
-    Departementene | 4 619 | 4 510
-    Sentralforvaltningen | 22 627 | 22 168
-    * Statsforvaltningen i alt | 167 188 | 164 150
-  note: 'I 2022 var tallet for statsforvaltningen i alt 174 203. Kilde: [Stortingets utredningsseksjon, 2023](https://www.stortinget.no/globalassets/pdf/utredningsseksjonen/utredningsnotater/2023/utviklingen-i-antall-ansatte-i-antall-og-prosent-for-sentraladministrasjonen-departementer-og-direktorater.pdf), tabell 2, med tall fra DFØ.'
+    Årlig endring, justert | Departementene | Sentralforvaltningen
+    2009–2013 (Stoltenberg II) | +0,7 % | +1,8 %
+    * 2013–2016 (Solberg) | −0,4 % | +1,4 %
+    * 2017–2020 (Solberg) | −0,3 % | +0,4 %
+  note: 'Sentralforvaltningen er departementene og direktoratene. Tallene er justert for oppgaver som er flyttet inn i eller ut av staten. FrP satt i regjering fra oktober 2013 til januar 2020. Kilde: [Stortingets utredningsseksjon, 2023](https://www.stortinget.no/globalassets/pdf/utredningsseksjonen/utredningsnotater/2023/utviklingen-i-antall-ansatte-i-antall-og-prosent-for-sentraladministrasjonen-departementer-og-direktorater.pdf), figur 1, med tall fra DFØ.'
+- type: tekst
+  overskrift: Hva kuttene gjorde med tjenestene
+  bakgrunn: lys
+  tekst: |-
+    ABE-kuttet var flatt. Fafo undersøkte reformen for LO Stat i 2019 og fant at departementene i praksis ga alle etatene sine den samme kuttraten. Kuttet traff dermed ikke byråkratiet spesielt. I 2020 jobbet nesten ni av ti ansatte i statsforvaltningen utenfor sentralforvaltningen, i etatene som leverer tjenester.
+
+    Det vanligste tiltaket var å la være å erstatte ansatte som sluttet eller gikk av med pensjon. Over 70 prosent av de spurte lederne og tillitsvalgte oppga det. Tre av fire mente reformen hadde gitt større arbeidsmengde, og over 60 prosent mente den hadde svekket tjenestekvaliteten.
+
+    Ifølge Fafo var kuttene lette å håndtere i starten, da etatene kunne skjerme kjerneoppgavene. Over tid ble det vanskeligere, og noen etater måtte kutte i bemanning og tjenestetilbud. Fafo peker også på at et automatisk kutt gjør det vanskelig å holde politikere ansvarlige for følgene, fordi ingen vedtar kuttet i den enkelte etaten.
+
+    Undersøkelsen bygger på svar fra tillitsvalgte og ledere og er bestilt av fagforeningene. Den måler opplevde virkninger, ikke målt kvalitet.
 - type: tekst
   overskrift: Hva FrP lover nå
   bakgrunn: lys
@@ -97,14 +106,14 @@ seksjoner:
   overskrift: Hva FrP kan vise til
   bakgrunn: hvit
   tekst: |-
-    ABE-reformen var det første faste effektiviseringskravet til staten, og den ga innsparinger hvert år. Antall ansatte i departementene gikk ned fra 2016.
+    ABE-reformen var det første faste effektiviseringskravet til staten, og den ga innsparinger hvert år. Departementene ble mindre, og veksten i sentralforvaltningen var lavere enn under den rødgrønne regjeringen.
 
     FrP begrunner kravene om rapportering med en undersøkelse fra Riksrevisjonen. Ifølge forslaget omtaler under 40 prosent av de undersøkte årsrapportene effektiv ressursbruk, og under 20 prosent vurderer sammenhengen mellom ressursbruk og resultater.
 - type: tekst
   overskrift: Oppsummert
   bakgrunn: lys
   tekst: |-
-    Staten vokste de tre første årene FrP satt i regjering, raskere enn før. Deretter flatet veksten ut, og antall ansatte gikk litt ned fram til 2020. De årlige kuttene var på under én prosent.
+    Byråkratiet ble ikke mindre mens FrP satt i regjering. Departementene krympet litt, men sentralforvaltningen samlet vokste videre, saktere enn før. De flate kuttene på under én prosent i året traff også etatene som leverer tjenester.
 
     Nå foreslår FrP et kutt på 2,5 prosent og en plan for en slankere stat. Planen sier ikke hva som skal bort, og fire av de ti forslagene gir staten nye rapporteringskrav.
 - type: kildeliste
@@ -114,15 +123,15 @@ seksjoner:
   - navn: Utviklingen i antall ansatte i sentraladministrasjonen
     utgiver: Stortingets utredningsseksjon, 2023
     lenke: https://www.stortinget.no/globalassets/pdf/utredningsseksjonen/utredningsnotater/2023/utviklingen-i-antall-ansatte-i-antall-og-prosent-for-sentraladministrasjonen-departementer-og-direktorater.pdf
+  - navn: ABE-reformen i staten. Avbyråkratisering og effektivisering gjennom budsjettkutt
+    utgiver: Sigurd Oppegaard og Åsmund Arup Seip, Fafo, 2019
+    lenke: https://www.fafo.no/images/pub/2019/191119-ABE-refomen-faktaflak.pdf
   - navn: Politisk plattform for regjeringen Solberg (Sundvolden-plattformen)
     utgiver: Høyre og FrP, oktober 2013
     lenke: https://2.vgc.no/pdf/politisk_plattform.pdf
   - navn: En mer effektiv offentlig sektor
     utgiver: Finansdepartementet, 2014
     lenke: https://www.regjeringen.no/no/aktuelt/En-mer-effektiv-offentlig-sektor/id2005673/
-  - navn: Faktaflak om ABE-reformen
-    utgiver: Fafo, 2019
-    lenke: https://www.fafo.no/images/pub/2019/191119-ABE-refomen-faktaflak.pdf
   - navn: Svar på spørsmål om innsparinger fra ABE-reformen
     utgiver: Finansdepartementet til Stortinget, 2016
     lenke: https://www.stortinget.no/globalassets/pdf/dokumentserien/2015-2016/dok15-201516-1365-vedlegg.pdf

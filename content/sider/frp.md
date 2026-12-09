@@ -52,7 +52,7 @@ seksjoner:
       - tittel: Underregulering av pensjonene
       - tittel: Ble staten mindre med FrP i regjering?
         lenke: /frp-byrakrati
-        tekst: Staten vokste raskest de tre første årene. Nå foreslår FrP ti tiltak for en slankere stat.
+        tekst: Departementene ble litt mindre, men sentralforvaltningen vokste videre. Nå foreslår FrP ti tiltak for en slankere stat.
     bakgrunn: lys
   - type: saksliste
     merke: Del 4
