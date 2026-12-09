@@ -1627,3 +1627,18 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   svarene til Tom Staahle («litt byråkratisk», «gøy», offentlige utvalg) bygger på Gautes lesning. Datoen på
   DN-lederen er ikke bekreftet. Påstanden om at konkurranseutsetting ikke gir lavere kostnader, og at virksomheter
   «til dels» alt får beholde gevinster, har ingen kilde.
+
+## 9. desember 2026, kl. 19.45: rettelser i Gautes tekst på `/frp-byrakrati`, etter avtale med ham
+
+- Gaute ba om at endringene ble gjort, men at språket hans beholdes. Endret: tallet på forslag som gir nye oppgaver
+  er nå likt overalt (seks av ti, hvorav fire er rapportering), «anslaget» er blitt «ambisjonen» med tillegget om at
+  FrP ikke har tallfestet kuttene (NTB), «privatisering» er blitt «konkurranseutsetting» med «forskningen spriker»,
+  forslag 4 sier nå hva som alt er praksis (fem prosent av ubrukt driftsbevilgning kan overføres), og setningen om å
+  «ansette flere byråkrater» sier nå at planen i praksis krever flere.
+- De to avsnittene om DN-intervjuet og offentlige utvalg er flyttet fra oppsummeringen til et nytt punkt under
+  «Hvorfor …»: «FrP innrømmer selv at det blir byråkratisk». Innledningen til forslagslista gjentar ikke lenger introen.
+- Skrivefeil rettet. Fila er skrevet ut på nytt av skriptet, så YAML-formatet ser litt annerledes ut enn det Pages CMS
+  lager. Innholdet er det samme, og Pages CMS skriver den om igjen ved neste lagring.
+- Nye kilder: NTB i Nettavisen, den danske forskningsoversikten om utlisitering (VIVE, 2014) og
+  bevilgningsreglementet § 5. Oversikten er bare lest i sammendrag, og gjelder tekniske områder.
+- Fortsatt ikke kontrollert: det siden sier om DNs leder og om Staahles svar til DN.
