@@ -19,7 +19,7 @@ seksjoner:
     farge: mork
     type: toppfelt
   - tekst: >-
-      November 2026 la endelig FrP frem planen sin for hvordan de vil kutte i
+      November 2026 avslørte endelig FrP planen sin for hvordan de vil kutte i
       det statlige byråkratiet. Planen ble lagt frem som et representantforslag
       i Stortinget, og ligger i sin helhet ute her: .
 
@@ -36,10 +36,10 @@ seksjoner:
 
 
       De fleste av tiltakene innebærer mer byråkrati, og logikken er nok at det
-      ekstra byråkratiet skal brukes til å styre tjenestene mer effektivt. Et av
-      punktene er også bare privatisering, som jo ikke er dokumentert å redusere
-      utgifter, heller tvert i mot. Det siste punktet er ønsketenking, der de
-      bare sier at de skal kutte oppgaver.
+      ekstra byråkratiet skal brukes til å styre tjenestene mer effektivt. Ett
+      av punktene er også bare privatisering, som jo ikke er dokumentert å
+      redusere utgifter, heller tvert i mot. Det siste punktet er ønsketenking,
+      der de bare sier at de skal kutte oppgaver.
 
 
       Men hvilke oppgaver, og hvorfor de kan gjøre dette uten at det går ut over
@@ -54,7 +54,7 @@ seksjoner:
   - overskrift: FrPs plan for avbyråkratisering er mer rapportering
     tekst: >-
       I november 2026 fremmet FrP ti forslag i Stortinget for en slankere og mer
-      effektiv stat. I en sak i DAgens Næringsliv sa de at de antok at staten
+      effektiv stat. I en sak i Dagens Næringsliv sa de at de antok at staten
       kunne spare 100–150 milliarder kroner.
 
 
