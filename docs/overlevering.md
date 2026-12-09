@@ -1790,3 +1790,11 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   12 øre høyere i 2019 enn i 2013. Med 2020-satsene var bensin 49 øre lavere og diesel 3 øre lavere. Dette står
   i teksten under «Men prisveksten, da?». Overskriften gjelder løftet om én krone, som ikke ble innfridd.
   Løftet er hentet fra Innst. 2 S (2012–2013) (utdrag fra søk). E24, Aftenposten, Dagbladet og NTB er lest i utdrag.
+
+## 9. desember 2026: saksforslag til Del 2
+
+- Gaute ba om flere saker om kutt og upopulær politikk få kjenner til. FrPs alternative statsbudsjett for 2027 og
+  partiprogrammet for 2025–2029 er gjennomgått, og forslagene ligger i `docs/frp-del2-saksforslag.md`. Ingen sider
+  er laget.
+- Begge dokumentene lot seg hente fra frp.no denne gangen, men bare som oppsummering. Beløp og sidetall må
+  kontrolleres mot PDF-ene før noe publiseres. Sidetallene i programmet er usikre.
