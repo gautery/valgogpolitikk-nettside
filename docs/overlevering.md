@@ -1833,6 +1833,24 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Tabellen på s. 11 gjelder bare inntektsskatten. Formuesskattekuttet er ikke med. Det er utgangspunktet for et
   mulig saksforslag om fordelingsprofilen.
 
+## 9. desember 2026: utkast til side om fordelingsprofilen (`/frp-fordelingsprofil`)
+
+- Gaute spurte om FrP selv har en tabell over hvem som får hva. Det har de: budsjettet s. 11, men bare for
+  inntektsskatten. Siden ligger foreløpig bare på grenen `utkast/frp-fordelingsprofil`, med `utkast: true`, og er
+  lagt inn i sakslista i Del 1 på `/frp`. Laget med `/home/claude/skript/lag_fordeling.py` (utenfor repoet).
+- FrPs tabell og regneeksemplene (s. 16–21) er lest gjennom et verktøy som oppsummerer, og må kontrolleres mot
+  PDF-en. De fire øverste inntektsgruppene i FrPs tabell er slått sammen, fordi alle får 5 800 kroner.
+- Formuestabellen er egen utregning i skriptet: regjeringens forslag for 2027 (1,0 prosent over 1 990 000 kroner,
+  1,1 prosent over 21,5 millioner) mot FrPs forslag (0,9 prosent over 3 millioner), for en enslig, regnet på
+  skattepliktig formue. Satsene er bekreftet i utdrag fra regjeringens satstabell og Prop. 3 LS (2026–2027).
+- 11,5 milliarder er 10 060 + 600 + 850 millioner (formuesskatt og boligverdsetting). Andelen på over en tredel er
+  11 510 av 31 140 millioner i samlet skattelette.
+- 690 000 som betaler formuesskatt, er Finansdepartementets anslag for 2026, lest i et Civita-notat.
+- Den tredje tabellen er Finansdepartementets svar til Stortinget 27. august 2025 (Dokument 15, spørsmål 2955) om
+  å fjerne formuesskatten på aksjer og næringseiendom, sammenlignet med 2025-regler. Det er ikke FrPs forslag for
+  2027, og det står på siden. Tabellen er lest i sammendrag.
+- Vurderinger i Gautes stemme: «Det sier noe om hvem budsjettet er skrevet for», og oppsummeringen.
+
 ## 9. desember 2026: notater om FrP og de uføre
 
 - Gaute ba om en undersøkelse av hva FrP gjorde for uføre i regjering, hva partiet sier nå, hva som står i budsjettet,
