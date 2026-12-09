@@ -1495,3 +1495,32 @@ Gaute ba om at sida «Avtalen» skulle få med de samme sakene som MDG-sida og i
 ## 7. desember 2026, ca. kl. 23.00: MDG på Sykehusene
 
 - MDG lagt inn på Sykehusene: «fikk det» med `mer` (500 mill. til poliklinikk, genterapi, føde og barsel og psykisk helsevern, mot 1 700 i avtalen). Gaute valgte «fikk det med ringen». Ikke øremerket til MDGs formål, står i kildetabellen.
+
+## 9. desember 2026, kveld: utkast til siden «FrP lovet å fjerne bompengene. Slik gikk det», og ny kloss «tabell»
+
+Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om utkastet, men har ikke sett det.
+
+- **Siden:** `content/sider/frp-bompenger.md`, adresse `/frp-bompenger`, `utkast: true`. Første side i en planlagt rekke
+  med én side per tema om hva FrP lovet før 2013 og hva som skjedde i regjering. De andre temaene (eiendomsskatt,
+  drivstoffavgifter, helseforetakene, underregulering av pensjon, byråkrati) er ikke bygd.
+- **Teksten er Claudes utkast.** Gaute skriver om alt med egen stemme, særlig «Oppsummert».
+- **Ny kloss `tabell`** (`src/components/klosser/Tabell.tsx`, `lesTabell` i `src/lib/klosser.ts`, blokk i `.pages.yml`).
+  Tabellen skrives som tekst: én rad per linje, `|` mellom kolonnene, første linje er overskriftene. En linje som
+  begynner med `*` utheves. Kolonner med bare tall høyrestilles. Feltet «Rader som vises først» gir knappen
+  «Vis hele tabellen». En tabell uten overskrift, med samme bakgrunn som seksjonen over, henger sammen med den
+  (ingen strek, mindre luft). Det samme gjelder tekst uten overskrift rett etter en tabell.
+- **Datawrapper:** `qf9rL` (bompenger per år 2013–2025, kopi av `Xplnc`) og `gXWnU` (bomstasjoner etter vedtak, kopi
+  av `Oo9nN`). Begge er publisert. Deleknappene på `gXWnU` peker på `https://valgogpolitikk.no/frp-bompenger`. Endres
+  adressen, må den rettes i Datawrapper (Layout).
+- **Tallene:**
+  - Bompenger og bomstasjoner per år: Autopass' årsrapporter 2015–2025, «sum bompengeinntekter». Andre kilder (NRK,
+    Samferdselsdepartementet) regner med andre poster og gir andre tall. Ikke bland seriene.
+  - 155 + 107 av 383 bomstasjoner: Claudes egen opptelling av tabell 51 i Autopass' årsrapport for 2025, satt opp mot
+    proposisjonen bak hvert prosjekt. Alle 31 proposisjonene er kontrollert mot tittelen på stortinget.no.
+  - 8 259 mill. kr i åtte prosjekter: passeringsinntekter 2025 fra årsrapportene til Fjellinjen (5 006) og Ferde.
+    Summen for hele landet, 16 807 mill. kr, er tabell 24 hos Autopass. Vegamot, Vegfinans og Bompengeselskap Nord er
+    ikke hentet, så tallet er et minstemål.
+- **Ikke kontrollert ennå:** FrPs program for 2013–2017 er gjengitt etter NRK og Aftenposten, ikke lest i original.
+  Hoksrud-sitatet er hentet fra søketreff hos Nettavisen, artikkelen lot seg ikke åpne. Postene i FrPs alternative
+  budsjett for 2027 (1 300 + 240 + 160 mill. kr) er maskinlest fra PDF-en og bør sjekkes mot s. 31–32. Hvordan FrPs
+  stortingsgruppe stemte i hver sak, er ikke undersøkt.

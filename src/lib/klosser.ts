@@ -80,6 +80,53 @@ export function datawrapperId(lenke?: string): string | null {
   return m ? m[1] : null;
 }
 
+/** Tabell skrevet som tekst: én rad per linje, kolonnene skilt med «|». Første linje er overskriftene. */
+export type TabellKloss = {
+  type: "tabell";
+  overskrift?: string;
+  /** Valgfri innledning over tabellen. */
+  tekst?: string;
+  /** Radene. En linje som begynner med * blir uthevet, f.eks. en sumlinje. */
+  tabell?: string;
+  /** Hva tabellen viser, i én setning, til skjermlesere. */
+  beskrivelse?: string;
+  /** Så mange rader vises før knappen «Vis alle». Tomt viser alle. */
+  vis?: number;
+  /** Liten tekst under tabellen: kilde og forklaringer. */
+  note?: string;
+  bredde?: "normal" | "bred";
+  bakgrunn?: Bakgrunn;
+};
+
+export type TabellRad = { celler: string[]; uthev: boolean };
+
+const BARE_TALL = /^[+\-−–]?\s?\d[\d\s.,]*(\s?(%|prosent|kr|mill\.?|mrd\.?))*$/;
+
+/** Gjør teksten fra Pages CMS om til overskrifter og rader, og finner kolonnene som bare har tall. */
+export function lesTabell(tekst?: string): { hode: string[]; rader: TabellRad[]; tall: boolean[] } {
+  const linjer = (tekst ?? "")
+    .split("\n")
+    .map((l) => l.trim())
+    .filter((l) => l && !/^[|\s:-]+$/.test(l));
+  const del = (l: string) =>
+    l
+      .replace(/^\|/, "")
+      .replace(/\|$/, "")
+      .split("|")
+      .map((c) => c.trim());
+  const [forste, ...resten] = linjer;
+  const hode = forste ? del(forste) : [];
+  const rader = resten.map((l) => {
+    const uthev = l.startsWith("*") && !l.startsWith("**");
+    return { celler: del(uthev ? l.slice(1).trim() : l), uthev };
+  });
+  const tall = hode.map((_, k) => {
+    const celler = rader.map((r) => r.celler[k] ?? "").filter((c) => c !== "");
+    return k > 0 && celler.length > 0 && celler.every((c) => BARE_TALL.test(c));
+  });
+  return { hode, rader, tall };
+}
+
 export type Sitat = {
   type: "sitat";
   sitat?: string;
@@ -289,6 +336,7 @@ export type Kloss =
   | Nokkeltall
   | Bilde
   | Datawrapper
+  | TabellKloss
   | Sitat
   | Kildeliste
   | Knapp

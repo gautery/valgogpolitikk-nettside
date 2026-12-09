@@ -12,7 +12,8 @@ import Feiring from "@/components/Feiring";
 import FeiringMedQuiz from "@/components/FeiringMedQuiz";
 import Konfetti from "@/components/Konfetti";
 import DatawrapperGraf from "@/components/klosser/DatawrapperGraf";
-import { datawrapperId, type Bakgrunn, type Kloss } from "@/lib/klosser";
+import Tabell from "@/components/klosser/Tabell";
+import { datawrapperId, lesTabell, type Bakgrunn, type Kloss } from "@/lib/klosser";
 import { hentKildeoversikt } from "@/lib/kilder";
 import { hentAlleKaruseller, lesKarusell } from "@/lib/karuseller";
 import { AVTALE_LENKE, avsnitt, avtaleSaker, lesBudsjettavtalen } from "@/lib/budsjettavtalen";
@@ -38,6 +39,8 @@ export type KlossKontekst = {
   oppdatert?: string;
   /** Vis «Del»-knappen i toppfeltet: tittelen og hele adressen som deles. Utelates på utkast. */
   del?: { tittel: string; lenke: string };
+  /** Klossen hører til seksjonen rett over (en tabell uten egen overskrift): ingen strek og mindre luft mellom dem. */
+  fortsetter?: boolean;
 };
 
 // Karusell eller skråblikk etter filnavn, i samme form, til hovedsaken på forsiden.
@@ -74,11 +77,12 @@ function postDato(dato: string) {
   return isNaN(d.getTime()) ? "" : d.toLocaleDateString("nb-NO", { day: "numeric", month: "long", year: "numeric" });
 }
 
-function Seksjon({ bakgrunn, children }: { bakgrunn?: Bakgrunn; children: ReactNode }) {
+function Seksjon({ bakgrunn, fortsetter, children }: { bakgrunn?: Bakgrunn; fortsetter?: boolean; children: ReactNode }) {
+  // «fortsetter»: seksjonen henger sammen med den over. Den legges én piksel opp, så streken under forrige seksjon dekkes.
   return (
     <section
-      className={`px-6 py-12 md:py-14 ${
-        bakgrunn === "lys" ? "border-y border-border bg-surface" : "bg-background"
+      className={`px-6 ${fortsetter ? "relative -mt-px pb-12 md:pb-14" : "py-12 md:py-14"} ${
+        bakgrunn === "lys" ? `border-border bg-surface ${fortsetter ? "border-b" : "border-y"}` : "bg-background"
       }`}
     >
       <div className="mx-auto max-w-[1100px]">{children}</div>
@@ -215,7 +219,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
     case "tekst":
       if (!kloss.tekst && !kloss.overskrift) return null;
       return (
-        <Seksjon bakgrunn={kloss.bakgrunn}>
+        <Seksjon bakgrunn={kloss.bakgrunn} fortsetter={ktx.fortsetter}>
           <Overskrift>{kloss.overskrift}</Overskrift>
           {datawrapperId(kloss.graf) && (
             <div className="mb-8 max-w-[680px] rounded-[10px] bg-white p-3 sm:p-4">
@@ -299,6 +303,29 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
           <div className={kloss.bredde === "bred" ? "" : "max-w-[680px]"}>
             <DatawrapperGraf id={id} tittel={kloss.beskrivelse || "Graf fra Datawrapper"} />
           </div>
+        </Seksjon>
+      );
+    }
+
+    case "tabell": {
+      const { hode, rader, tall } = lesTabell(kloss.tabell);
+      if (hode.length === 0 || rader.length === 0) return null;
+      return (
+        <Seksjon bakgrunn={kloss.bakgrunn} fortsetter={ktx.fortsetter}>
+          <Overskrift>{kloss.overskrift}</Overskrift>
+          {kloss.tekst && (
+            <div className="mb-6">
+              <Markdown kilde={kloss.tekst} />
+            </div>
+          )}
+          <figure className={kloss.bredde === "bred" ? "max-w-[900px]" : "max-w-[680px]"}>
+            <Tabell hode={hode} rader={rader} tall={tall} vis={kloss.vis} beskrivelse={kloss.beskrivelse} />
+            {kloss.note && (
+              <figcaption className="mt-4">
+                <Markdown kilde={kloss.note} klasse="text-[13.5px] leading-relaxed text-text-muted" />
+              </figcaption>
+            )}
+          </figure>
         </Seksjon>
       );
     }
@@ -1099,6 +1126,16 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
   }
 }
 
+// En tabell uten egen overskrift hører til seksjonen over når de har samme bakgrunn.
+// Det samme gjelder tekst uten overskrift rett etter en tabell. Andre klosser står som før.
+function fortsetter(forrige: Kloss | undefined, k: Kloss) {
+  if (!forrige || forrige.type === "toppfelt" || !("bakgrunn" in forrige)) return false;
+  const lik = ("bakgrunn" in k ? k.bakgrunn ?? "hvit" : "") === (forrige.bakgrunn ?? "hvit");
+  if (!lik) return false;
+  if (k.type === "tabell") return !k.overskrift;
+  return k.type === "tekst" && !k.overskrift && forrige.type === "tabell";
+}
+
 export default function Klosser({ seksjoner, ktx = {} }: { seksjoner: Kloss[]; ktx?: KlossKontekst }) {
   // Det som alt er løftet fram på siden (Grunnkurs-feltet, hovedsaken), gjentas ikke i listene under.
   const fremhevet = seksjoner.flatMap((k) => {
@@ -1110,7 +1147,7 @@ export default function Klosser({ seksjoner, ktx = {} }: { seksjoner: Kloss[]; k
   return (
     <>
       {seksjoner.map((k, i) => (
-        <EnKloss key={i} kloss={k} ktx={medFremhevet} />
+        <EnKloss key={i} kloss={k} ktx={{ ...medFremhevet, fortsetter: fortsetter(seksjoner[i - 1], k) }} />
       ))}
     </>
   );

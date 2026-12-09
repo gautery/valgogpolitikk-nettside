@@ -63,6 +63,16 @@ function katalog(): Oppføring[] {
       kloss: { type: "datawrapper" },
     },
     {
+      navn: "Tabell",
+      bruk: "En tabell skrevet som tekst. Kolonner med bare tall høyrestilles. Lange tabeller kan vise de første radene og resten bak en knapp.",
+      felt: "Overskrift, innledning, tabellen, beskrivelse for skjermlesere, rader som vises først, tekst under, bredde, bakgrunn",
+      kloss: {
+        type: "tabell",
+        tabell: "År | Bompenger (mrd. kr) | Bomstasjoner\n2013 | 8,03 | 170\n2019 | 11,57 | 335\n* 2025 | 16,82 | 383",
+        note: "Kilde: Autopass.",
+      },
+    },
+    {
       navn: "Sitat",
       bruk: "Én setning som skal stå ut.",
       felt: "Sitat, hvem som sa det, bakgrunn",
