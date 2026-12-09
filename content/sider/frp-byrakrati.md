@@ -42,13 +42,13 @@ seksjoner:
       der de bare sier at de skal kutte oppgaver.
 
 
-      Men hvilke oppgaver, og hvorfor de kan gjøre dette uten at det går ut over
+      Hvilke oppgaver, og hvorfor de kan gjøre dette uten at det går ut over
       tilbudet til folk, det har FrP ingen analyse av.
 
 
-      Hvis du har stolt på FrP, og regnet med at de hadde en plan når de brukte
-      så store ord, da kommer du til å bli oppriktig skuffet når du ser disse
-      tiltakene.
+      Hvis du har stolt på FrP, og regnet med at de hadde en gjennomtenkt plan
+      når de brukte så store ord, da kommer du til å bli oppriktig skuffet når
+      du ser disse tiltakene.
     bakgrunn: hvit
     type: tekst
   - overskrift: FrPs plan for avbyråkratisering er mer rapportering
