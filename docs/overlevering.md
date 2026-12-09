@@ -1762,3 +1762,31 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Ingen sider lenker til `/listhaug` ennå. Den nås bare med adressen. Hvor den skal lenkes fra, er ikke avgjort.
 - De tre sakene har fortsatt `frp-` i adressen. Det er ikke endret.
 - Gaute vil fortsatt bli spurt før nye sider legges på master.
+
+## 9. desember 2026: utkast til tre sider i Del 3 (pensjon, eiendomsskatt, drivstoffavgifter)
+
+- Gaute ba om sakene om underregulering av pensjon, eiendomsskatten og drivstoffavgiftene. Han ba om en spissere
+  tone enn i Listhaug-sakene: Sidene skal gjøre folk litt irriterte over at FrP ikke fulgte opp, og trenger ikke
+  være balanserte. Tallene er likevel kontrollert, og der tallene er mindre entydige enn overskriften, står det i
+  teksten (se drivstoff).
+- Sidene ligger foreløpig bare på grenen `utkast/frp-del3-tre-sider`, med `utkast: true`: `/frp-pensjon`,
+  `/frp-eiendomsskatt` og `/frp-drivstoffavgifter`. De tre oppføringene i Del 3 på `/frp` har fått lenke, tittel og
+  tekst. «Helseforetakene» står fortsatt uten side.
+- Laget med `/home/claude/skript/lag_del3.py` (utenfor repoet). Rådata i `/home/claude/del3/`.
+- Pensjon: Realvekst i alderspensjon er fra Meld. St. 6 (2023–2024), tabell 7.1 (lest i utdrag fra søk).
+  Samlet nedgang 2015–2018 på 3,8 prosent er egen utregning (0,996 × 0,982 × 0,991 × 0,992). Tallene gjelder
+  pensjon over minstenivå, før skatt. Etter skatt gikk flere grupper i pluss i 2015 og 2017 (Faktisk.no), og det
+  står ikke på siden. Innst. 37 S (2017–2018) og Innst. 95 S (2018–2019) er lest i sammendrag: FrP og Høyre så i
+  2017 «ingen grunn til» å endre reglene, og FrP var ikke blant forslagsstillerne i 2018. Selve voteringen i 2018
+  er ikke kontrollert, derfor står det «støttet ikke» og ikke «stemte mot». «Underreguleringen var aldri viktig nok
+  til at partiet satte makt bak kravet» er en vurdering. Tallet 61 milliarder er FrPs eget, og perioden er ukjent.
+- Eiendomsskatt: Alle tall er fra SSB tabell 14155, hentet med API. «Kommuner med skatt på bolig» er egen sum av
+  kategoriene «hele kommunen» og «områder utbygd på byvis» (2013: 205, som NRK også oppgir, 2015: 250, som
+  Aftenposten oppgir). Realvekst er regnet med KPI 95,9 (2013) og 110,8 (2019). Lovendringene (5 promille og
+  30 prosent reduksjonsfaktor fra 2020, 4 promille fra 2021) er skrevet etter hukommelsen og bør sjekkes.
+  «21 av 50» er VGs opptelling fra 2013, lest via FriFagbevegelse.
+- Drivstoff: Satsene er fra Skatteetatens avgiftshistorie (PDF lastet ned og lest): veibruksavgift for svovelfritt
+  drivstoff pluss CO2-avgift, per 1. januar. I faste kroner var bensinavgiften 14 øre lavere og dieselavgiften
+  12 øre høyere i 2019 enn i 2013. Med 2020-satsene var bensin 49 øre lavere og diesel 3 øre lavere. Dette står
+  i teksten under «Men prisveksten, da?». Overskriften gjelder løftet om én krone, som ikke ble innfridd.
+  Løftet er hentet fra Innst. 2 S (2012–2013) (utdrag fra søk). E24, Aftenposten, Dagbladet og NTB er lest i utdrag.
