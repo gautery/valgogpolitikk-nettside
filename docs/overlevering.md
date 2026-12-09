@@ -1555,3 +1555,16 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
     forslagene ikke fikk flertall.
   - Kraftprisen i grafen er landsgjennomsnitt for husholdninger. Tall for Sør-Norge alene (Nord Pool) ville vist større
     utslag, men lot seg ikke hente herfra.
+
+## 9. desember 2026, kveld: oversiktssiden «FrP: løfter og fasit», og ny kloss «saksliste»
+
+- **Strømkabelsiden** (`/frp-stromkabler`) ligger på `master` som utkast etter at Gaute sa ja.
+- **Ny side:** `content/sider/frp.md`, adresse `/frp`, `utkast: true`. Oversikt over FrP-sidene i fire deler, bestilt
+  av Gaute: 1. FrPs alternative statsbudsjett, 2. Standpunkter som er lite kjent, 3. Hva FrP gjorde i regjering,
+  4. Listhaugs skandaler. Introen og kommentaren til hver del er korte plassholdere som Gaute skriver selv.
+- **Ny kloss `saksliste`** (type i `src/lib/klosser.ts`, tegnes i `Klosser.tsx`, blokk i `.pages.yml`): liten linje,
+  overskrift, kommentar og en liste med saker. En sak uten lenke vises som «Kommer». En sak som peker på et utkast,
+  vises bare mens oversiktssiden selv er utkast, og er da merket «Utkast».
+- **Del 4 har ingen saker ennå.** Gaute nevnte sykehjem i Spania, Facebook-innlegget og avgangen i 2018, og saken om
+  Terje Søviknes. Ingenting av dette er undersøkt. Særlig påstandene i den siste saken må kontrolleres mot kilder før
+  noe skrives.

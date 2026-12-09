@@ -330,6 +330,47 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
       );
     }
 
+    case "saksliste": {
+      // Saker som peker på et utkast, vises bare mens oversiktssiden selv er utkast. Da er de merket «Utkast».
+      const saker = (kloss.saker ?? [])
+        .map((sak) => {
+          const side = sak.lenke ? tilknyttetSide(sak.lenke) : null;
+          return { ...sak, tittel: sak.tittel || side?.tittel || "", utkast: side?.utkast === true };
+        })
+        .filter((sak) => sak.tittel && (!sak.utkast || ktx.utkastSide || DEMO));
+      if (!kloss.overskrift && !kloss.tekst && saker.length === 0) return null;
+      return (
+        <Seksjon bakgrunn={kloss.bakgrunn}>
+          {kloss.merke && <p className="mb-3 text-[15px] font-semibold text-black">{kloss.merke}</p>}
+          <Overskrift>{kloss.overskrift}</Overskrift>
+          {kloss.tekst && <Markdown kilde={kloss.tekst} />}
+          {saker.length > 0 && (
+            <ul className={`max-w-[720px] ${kloss.tekst ? "mt-8" : ""}`}>
+              {saker.map((sak, i) => (
+                <li key={i} className="border-t border-black py-5 last:border-b">
+                  <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                    {sak.lenke ? (
+                      <Lenke
+                        href={sak.lenke}
+                        className="font-display text-[20px] leading-snug text-black underline decoration-2 underline-offset-4 hover:text-accent-dark sm:text-[22px]"
+                      >
+                        {sak.tittel}
+                      </Lenke>
+                    ) : (
+                      <span className="font-display text-[20px] leading-snug text-text-muted sm:text-[22px]">{sak.tittel}</span>
+                    )}
+                    {!sak.lenke && <span className="text-[13px] font-semibold text-text-muted">Kommer</span>}
+                    {sak.utkast && <span className="rounded-[4px] bg-amber-100 px-1.5 py-0.5 text-[12px] font-semibold text-amber-900">Utkast</span>}
+                  </div>
+                  {sak.tekst && <p className="mt-2 max-w-[640px] text-[15px] leading-[1.7] text-text-secondary">{sak.tekst}</p>}
+                </li>
+              ))}
+            </ul>
+          )}
+        </Seksjon>
+      );
+    }
+
     case "sitat":
       if (!kloss.sitat) return null;
       return (

@@ -1075,6 +1075,43 @@ components:
           - name: bakgrunn
             component: bakgrunn
 
+      - name: saksliste
+        label: Saksliste (del av en oversiktsside)
+        description: En overskrift, en kommentar og lenker til sidene som hører til. Saker som peker på et utkast, vises ikke på en publisert side.
+        fields:
+          - name: merke
+            label: Liten linje over overskriften
+            description: F.eks. «Del 1». Kan stå tom.
+            type: string
+          - name: overskrift
+            label: Overskrift
+            type: string
+          - name: tekst
+            label: Kommentar
+            type: rich-text
+          - name: saker
+            label: Saker
+            description: Uten lenke vises saken som «Kommer». Dra for å endre rekkefølgen.
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{tittel} {lenke}"
+            fields:
+              - name: tittel
+                label: Tittel
+                description: Tom gir tittelen som står øverst på siden lenken peker på.
+                type: string
+              - name: lenke
+                label: Lenke
+                description: F.eks. /frp-bompenger. Tomt felt viser saken som «Kommer».
+                type: string
+              - name: tekst
+                label: Kort forklaring
+                type: text
+          - name: bakgrunn
+            component: bakgrunn
+
       - name: sitat
         label: Sitat
         fields:

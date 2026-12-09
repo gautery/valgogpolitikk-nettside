@@ -127,6 +127,22 @@ export function lesTabell(tekst?: string): { hode: string[]; rader: TabellRad[];
   return { hode, rader, tall };
 }
 
+/** En del av en oversiktsside: overskrift, en kommentar og lenker til sidene som hører til. */
+export type Saksliste = {
+  type: "saksliste";
+  /** Liten linje over overskriften, f.eks. «Del 1». */
+  merke?: string;
+  overskrift?: string;
+  /** Kommentaren til denne delen. */
+  tekst?: string;
+  /**
+   * Sidene som hører til. Uten lenke vises saken som «Kommer».
+   * Peker lenken på en side som er utkast, vises saken bare når oversiktssiden selv er utkast.
+   */
+  saker?: { tittel?: string; lenke?: string; tekst?: string }[];
+  bakgrunn?: Bakgrunn;
+};
+
 export type Sitat = {
   type: "sitat";
   sitat?: string;
@@ -337,6 +353,7 @@ export type Kloss =
   | Bilde
   | Datawrapper
   | TabellKloss
+  | Saksliste
   | Sitat
   | Kildeliste
   | Knapp

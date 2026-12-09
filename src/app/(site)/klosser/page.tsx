@@ -73,6 +73,18 @@ function katalog(): Oppføring[] {
       },
     },
     {
+      navn: "Saksliste",
+      bruk: "En del av en oversiktsside: overskrift, kommentar og lenker til sidene som hører til. Saker uten lenke vises som «Kommer».",
+      felt: "Liten linje, overskrift, kommentar, saker (tittel, lenke, kort forklaring), bakgrunn",
+      kloss: {
+        type: "saksliste",
+        merke: "Del 1",
+        overskrift: "Overskriften på delen",
+        tekst: "Kommentaren til denne delen står her.",
+        saker: [{ tittel: "En sak som er ferdig", lenke: "/om", tekst: "Kort forklaring av saken." }, { tittel: "En sak som kommer" }],
+      },
+    },
+    {
       navn: "Sitat",
       bruk: "Én setning som skal stå ut.",
       felt: "Sitat, hvem som sa det, bakgrunn",
