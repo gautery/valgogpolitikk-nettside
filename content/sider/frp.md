@@ -91,6 +91,9 @@ seksjoner:
       - tittel: Listhaug la ned grunnsteinen. Sykehjemmet kom aldri
         lenke: /frp-altea
         tekst: Oslo kommune brukte 24,6 millioner kroner på sykehjemmet i Spania som Listhaug frontet som byråd.
+      - tittel: Lobbyisten som ble matminister
+        lenke: /frp-first-house
+        tekst: Listhaug tok betalt for å påvirke sitt eget parti, og holdt kundelisten hemmelig da hun ble statsråd.
     bakgrunn: hvit
     type: saksliste
 ---

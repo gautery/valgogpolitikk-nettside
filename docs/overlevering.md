@@ -1710,3 +1710,24 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   beholdt uendret. Det eneste som er lagt til, er saken «Listhaug la ned grunnsteinen. Sykehjemmet kom aldri» i
   sakslista.
 - Oversiktssiden `/frp` er fortsatt utkast.
+
+## 9. desember 2026: utkast til side om First House-saken (`/frp-first-house`)
+
+- Gaute ba om en nøye undersøkelse av First House-saken og deretter et kortere utkast. Siden ligger foreløpig bare
+  på grenen `utkast/frp-first-house`, med `utkast: true`, og er lagt inn i sakslista i Del 4 på `/frp`.
+- Tittel: Gaute foreslo «Matlobbyisten som ble matminister». Utkastet bruker «Lobbyisten som ble matminister»,
+  fordi det eneste dokumenterte matoppdraget er én vurdering for Rema 1000. De kjente kundene hennes er ellers
+  kommuner, Ahus, NSB, idrettsforbundet og Travel Retail Norway. Tittelen er hans å bestemme.
+- Laget med `/home/claude/skript/lag_firsthouse.py` (ligger utenfor repoet). Arbeidsnotater med tidslinje i
+  `/home/claude/firsthouse/notater.md`.
+- Lest i original: Sivilombudets uttalelse 2013/2751, NRK 25.10.2013 (Rema 1000), NRK desember 2017 (Jensen),
+  skriftlig spørsmål fra Kaski med Sanners svar (9.1.2018), Stortingets votering om lobbyregister (april 2026) og
+  debatten 14.4.2026.
+- Ikke kontrollert: Dagbladets faktura-sak og kommentarer, DN-sakene (First Saus, Second House, kundene, taxfree),
+  Aftenpostens leder, VG, Altinget, TV 2 og Minerva er bare lest i utdrag fra søk. Det gjelder blant annet tallet
+  28,5 timer, «nærmere fem millioner», sitatet fra mai 2013 og taxfree-saken i 2019. Partilovnemndas
+  tolkningsuttalelse (27.8.2025) er ikke lest. Det er ikke kontrollert når Listhaug gikk ut av sentralstyret, og
+  heller ikke når pressesjefen gikk til First House.
+- Vurderingene i teksten («Det burde hun vel ha skjønt selv», og hele oppsummeringen) er skrevet i Gautes stemme og
+  er hans å stå for.
+- Kildelista har tre kilder. Resten er lenket i teksten.
