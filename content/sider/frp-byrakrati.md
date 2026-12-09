@@ -142,7 +142,9 @@ seksjoner:
           Større prosjekter for digitalisering, omstilling og effektivisering
           skal ha gevinster som er konkrete, målbare og tidfestede. Den faktiske
           gevinsten skal rapporteres til departementet og til Stortinget.
-        kommentar: ""
+        kommentar: >-
+          Mer rapportering, og veldig uklart for meg hvorfor denne ekstra
+          rapporteringen skal hjelpe, og ikke bare bli nok en ekstra oppgave.
         uthev: true
       - tittel: 7. Strengere krav til årsrapportene
         merke: Ny rapportering
