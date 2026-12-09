@@ -43,7 +43,7 @@ seksjoner:
 
 
       Men hvilke oppgaver, og hvorfor de kan gjøre dette uten at det går ut over
-      tilbudet til folk, det har FrP innen analyse av.
+      tilbudet til folk, det har FrP ingen analyse av.
 
 
       Hvis du har stolt på FrP, og regnet med at de hadde en plan når de brukte
