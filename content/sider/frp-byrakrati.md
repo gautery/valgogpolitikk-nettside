@@ -1,23 +1,23 @@
 ---
 tittel: Ble staten mindre med FrP i regjering?
-beskrivelse: Regjeringen FrP satt i, lovet mindre byråkrati. Departementene ble litt mindre, men sentralforvaltningen fortsatte å vokse, og de flate kuttene traff også tjenestene.
+beskrivelse: Regjeringen FrP satt i, lovet mindre byråkrati. Departementene ble litt mindre, men direktoratene fortsatte å vokse, og de flate kuttene traff også tjenestene.
 utkast: true
 oppdatert: '2026-12-09'
 seksjoner:
 - type: toppfelt
   overlinje: 'Løfter og resultater: FrP i regjering 2013–2020'
   tittel: Ble staten mindre med FrP i regjering?
-  ingress: Regjeringen FrP satt i, lovet mindre byråkrati. Departementene ble litt mindre, men sentralforvaltningen fortsatte å vokse. De flate kuttene traff også etatene som leverer tjenester. Nå foreslår FrP et kutt som er tre til fem ganger større.
+  ingress: Regjeringen FrP satt i, lovet mindre byråkrati. Departementene ble litt mindre, men direktoratene fortsatte å vokse. De flate kuttene traff også etatene som leverer tjenester. Nå foreslår FrP et kutt som er tre til fem ganger større.
   bokrygger: false
   konfetti: false
   farge: mork
 - type: nokkeltall
   bakgrunn: lys
   tall:
-  - tall: +1,4 %
-    tekst: vekst i året i sentralforvaltningen i 2013–2016, justert for omorganiseringer. I 2009–2013 var veksten 1,8 prosent.
-    kilde: Stortingets utredningsseksjon
-    lenke: https://www.stortinget.no/globalassets/pdf/utredningsseksjonen/utredningsnotater/2023/utviklingen-i-antall-ansatte-i-antall-og-prosent-for-sentraladministrasjonen-departementer-og-direktorater.pdf
+  - tall: +1,9 %
+    tekst: vekst i året i direktoratene i 2013–2016, justert for omorganiseringer. I 2009–2013 var veksten 2,1 prosent.
+    kilde: DFØ
+    lenke: https://dfo.no/sites/default/files/fagomr%C3%A5der/Rapporter/2021/DFO-notat-2021-2-Utviklingen-i-antall-arbeidsforhold-i-stats-og-sentralforvaltningen.pdf
   - tall: Over 60 %
     tekst: av ledere og tillitsvalgte i staten mente i 2019 at kuttene hadde svekket tjenestekvaliteten.
     kilde: Fafo
@@ -52,18 +52,18 @@ seksjoner:
   tekst: |-
     De vanlige tallene for antall statsansatte sier lite om byråkratiet. De omfatter alt fra politi og Nav til universitetene, og de endrer seg når oppgaver flyttes ut av staten. Jernbaneverket ble til Bane NOR i 2017, og Den norske kirke gikk ut av staten samme år. Det alene ga flere tusen færre statsansatte på papiret.
 
-    Et bedre mål er sentralforvaltningen, altså departementene og direktoratene, justert for slike flyttinger. Den vokste i hele perioden. Veksten var 1,8 prosent i året under den rødgrønne regjeringen i 2009–2013, 1,4 prosent i 2013–2016 og 0,4 prosent i 2017–2020.
+    Et bedre mål er sentralforvaltningen, altså departementene og direktoratene, justert for slike flyttinger. DFØ har regnet ut de tallene. Sentralforvaltningen vokste i hele perioden, men saktere for hver periode.
 
-    Departementene alene ble litt mindre, med en nedgang på 0,3–0,4 prosent i året. Veksten kom altså i direktoratene. Byråkratiet vokste saktere enn før, men det ble ikke mindre.
+    Departementene ble litt mindre etter 2013. Direktoratene vokste nesten like raskt de tre første årene med FrP i regjering som under den rødgrønne regjeringen, med 1,9 mot 2,1 prosent i året. Først etter 2017 bremset veksten. Byråkratiet vokste altså saktere enn før, men det ble ikke mindre.
 - type: tabell
   bakgrunn: hvit
-  beskrivelse: Årlig endring i antall arbeidsforhold i departementene og i sentralforvaltningen i tre perioder, justert for omorganiseringer.
+  beskrivelse: Gjennomsnittlig årlig endring i antall arbeidsforhold i departementene, direktoratene og sentralforvaltningen samlet i tre perioder, justert for omorganiseringer.
   tabell: |-
-    Årlig endring, justert | Departementene | Sentralforvaltningen
-    2009–2013 (Stoltenberg II) | +0,7 % | +1,8 %
-    * 2013–2016 (Solberg) | −0,4 % | +1,4 %
-    * 2017–2020 (Solberg) | −0,3 % | +0,4 %
-  note: 'Sentralforvaltningen er departementene og direktoratene. Tallene er justert for oppgaver som er flyttet inn i eller ut av staten. FrP satt i regjering fra oktober 2013 til januar 2020. Kilde: [Stortingets utredningsseksjon, 2023](https://www.stortinget.no/globalassets/pdf/utredningsseksjonen/utredningsnotater/2023/utviklingen-i-antall-ansatte-i-antall-og-prosent-for-sentraladministrasjonen-departementer-og-direktorater.pdf), figur 1, med tall fra DFØ.'
+    Periode | Departement | Direktorat | Samlet
+    2009–2013 | +0,7 % | +2,1 % | +1,8 %
+    * 2013–2016 | −0,4 % | +1,9 % | +1,4 %
+    * 2017–2020 | −0,3 % | +0,6 % | +0,4 %
+  note: 'Gjennomsnittlig endring i året i antall arbeidsforhold, justert for omorganiseringer. Direktoratene er uten ytre apparat. De to uthevede periodene er under regjeringen Solberg, der FrP satt fra oktober 2013 til januar 2020. Året 2016–2017 er ikke med, fordi statistikken ble lagt om. Det året gikk sentralforvaltningen ned 1,1 prosent. Kilde: [DFØ-notat 2021:2](https://dfo.no/sites/default/files/fagomr%C3%A5der/Rapporter/2021/DFO-notat-2021-2-Utviklingen-i-antall-arbeidsforhold-i-stats-og-sentralforvaltningen.pdf).'
 - type: tekst
   overskrift: Hva kuttene gjorde med tjenestene
   bakgrunn: lys
@@ -74,7 +74,7 @@ seksjoner:
 
     Ifølge Fafo var kuttene lette å håndtere i starten, da etatene kunne skjerme kjerneoppgavene. Over tid ble det vanskeligere, og noen etater måtte kutte i bemanning og tjenestetilbud. Fafo peker også på at et automatisk kutt gjør det vanskelig å holde politikere ansvarlige for følgene, fordi ingen vedtar kuttet i den enkelte etaten.
 
-    Undersøkelsen bygger på svar fra tillitsvalgte og ledere og er bestilt av fagforeningene. Den måler opplevde virkninger, ikke målt kvalitet.
+    Undersøkelsen er bestilt av LO Stat. Den bygger på svar fra 408 tillitsvalgte og ledere, som er 30 prosent av dem som ble spurt, og på 18 intervjuer. Den viser hvordan de opplevde kuttene, ikke målt kvalitet.
 - type: tekst
   overskrift: Hva FrP lover nå
   bakgrunn: lys
@@ -106,20 +106,23 @@ seksjoner:
   overskrift: Hva FrP kan vise til
   bakgrunn: hvit
   tekst: |-
-    ABE-reformen var det første faste effektiviseringskravet til staten, og den ga innsparinger hvert år. Departementene ble mindre, og veksten i sentralforvaltningen var lavere enn under den rødgrønne regjeringen.
+    ABE-reformen var det første faste effektiviseringskravet til staten, og den ga innsparinger hvert år. Departementene ble mindre, og veksten i sentralforvaltningen var lavere enn under den rødgrønne regjeringen, særlig etter 2017.
 
     FrP begrunner kravene om rapportering med en undersøkelse fra Riksrevisjonen. Ifølge forslaget omtaler under 40 prosent av de undersøkte årsrapportene effektiv ressursbruk, og under 20 prosent vurderer sammenhengen mellom ressursbruk og resultater.
 - type: tekst
   overskrift: Oppsummert
   bakgrunn: lys
   tekst: |-
-    Byråkratiet ble ikke mindre mens FrP satt i regjering. Departementene krympet litt, men sentralforvaltningen samlet vokste videre, saktere enn før. De flate kuttene på under én prosent i året traff også etatene som leverer tjenester.
+    Byråkratiet ble ikke mindre mens FrP satt i regjering. Departementene krympet litt, men direktoratene vokste videre, og sentralforvaltningen samlet ble større. De flate kuttene på under én prosent i året traff også etatene som leverer tjenester.
 
     Nå foreslår FrP et kutt på 2,5 prosent og en plan for en slankere stat. Planen sier ikke hva som skal bort, og fire av de ti forslagene gir staten nye rapporteringskrav.
 - type: kildeliste
   overskrift: Kilder
   bakgrunn: hvit
   kilder:
+  - navn: Utviklingen i antall arbeidsforhold i stats- og sentralforvaltningen. DFØ-notat 2021:2
+    utgiver: Direktoratet for forvaltning og økonomistyring
+    lenke: https://dfo.no/sites/default/files/fagomr%C3%A5der/Rapporter/2021/DFO-notat-2021-2-Utviklingen-i-antall-arbeidsforhold-i-stats-og-sentralforvaltningen.pdf
   - navn: Utviklingen i antall ansatte i sentraladministrasjonen
     utgiver: Stortingets utredningsseksjon, 2023
     lenke: https://www.stortinget.no/globalassets/pdf/utredningsseksjonen/utredningsnotater/2023/utviklingen-i-antall-ansatte-i-antall-og-prosent-for-sentraladministrasjonen-departementer-og-direktorater.pdf

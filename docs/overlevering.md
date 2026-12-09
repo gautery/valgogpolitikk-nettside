@@ -1599,9 +1599,11 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   og fallet etter 2016 skyldes i stor grad at Bane NOR og Den norske kirke gikk ut av staten i 2017. Grafen `C5lmZ` og
   de to nøkkeltallene er tatt ut av siden. Grafen ligger fortsatt publisert i Datawrapper, men brukes ikke.
 - Nytt hovedtall: årlig endring i sentralforvaltningen (departementer og direktorater), justert for omorganiseringer:
-  +1,8 prosent i 2009–2013, +1,4 i 2013–2016 og +0,4 i 2017–2020. Departementene: +0,7, −0,4 og −0,3. Tallene er lest
-  av figur 1 i notatet fra Stortingets utredningsseksjon (2023) ved å koble tallenes plassering i PDF-en til søylene.
-  Kontroller dem mot figuren før publisering.
+  +1,8 prosent i 2009–2013, +1,4 i 2013–2016 og +0,4 i 2017–2020. Departementene: +0,7, −0,4 og −0,3. Direktoratene
+  (uten ytre apparat): +2,1, +1,9 og +0,6. Kilden er DFØ-notat 2021:2 (figur 4–7 og teksten til tabell 12, 15 og 18).
+  Tallene for departementene og sentralforvaltningen samlet er lest av figur 1 i notatet fra Stortingets
+  utredningsseksjon (2023), som gjengir DFØs figurer, ved å koble tallenes plassering i PDF-en til søylene.
+  Direktoratstallene står i klartekst hos DFØ. Året 2016–2017 faller mellom periodene (brudd i statistikken).
 - Ny seksjon «Hva kuttene gjorde med tjenestene», bygd på Fafos faktaflak om ABE-reformen (Oppegaard og Seip, 2019,
   for LO Stat), lest i sin helhet. «Nesten ni av ti» er Claudes utregning: 141 982 av 164 150 arbeidsforhold i 2020
   lå i ytre etat.
