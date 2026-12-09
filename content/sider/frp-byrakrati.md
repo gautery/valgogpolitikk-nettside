@@ -41,9 +41,9 @@ seksjoner:
 
       Seks av de ti tiltakene innebærer mer byråkrati, og logikken er nok at det
       ekstra byråkratiet skal brukes til å styre tjenestene mer effektivt. Ett
-      av punktene er også bare konkurranseutsetting, og der spriker forskningen.
-      Det finnes eksempler på både store besparelser og store fordyrelser. Det
-      siste punktet er ønsketenking, der de bare sier at de skal kutte oppgaver.
+      av punktene er også bare konkurranseutsetting, og det har vel sjeldent
+      gitt besparelser å snakke om, snarere tvert imot. Det siste punktet er
+      ønsketenking, der de bare sier at de skal kutte oppgaver.
 
 
       Hvilke oppgaver, og hvorfor de kan gjøre dette uten at det går ut over
@@ -177,9 +177,9 @@ seksjoner:
         kommentar: >-
           Konkurranseutsetting krever kløktige jurister og oppfølging av
           tjenesteytere for at det skal fungere bra. Dette er også byråkrati, og
-          forskningen gir ikke noe klart svar på om det blir billigere med
-          private. Dette er bare FrPs løsninger for velferdsstaten pakket inn
-          som effektivisering.
+          det er blant grunnene til at det sjelden gir noe effektivisering.
+          Dette er bare FrPs løsninger for velferdsstaten pakket inn som
+          effektivisering.
         uthev: false
       - tittel: 10. Reduksjon i statlige oppgaver
         merke: Færre oppgaver
@@ -193,8 +193,7 @@ seksjoner:
           foreslå en eneste konkret oppgave er spesielt.
         uthev: false
     note: >-
-      Forslagene er forkortet. Merkelappene er satt av valgogpolitikk.no. Kilde:
-      [Dokument 8:42 S
+      Kilde: [Dokument 8:42 S
       (2026–2027)](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-042s/).
     bakgrunn: lys
     type: utdypingsliste
@@ -272,7 +271,7 @@ seksjoner:
       gi mindre stat, men fra hvordan forslagene er innrettet så tyder det på at
       FrP tror at det finnes veldig mange oppgaver der ute, som egentlig ikke
       trenger å løses. Derfor vil de gi byråkrater som oppgave å hvert år jobbe
-      for å finne disse unødvendige oppgavene, og det krever i praksis flere
+      for å finne disse unødvendige oppgavene, og det krever altså flere
       byråkrater.
 
 
