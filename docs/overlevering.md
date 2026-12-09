@@ -1769,7 +1769,7 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   tone enn i Listhaug-sakene: Sidene skal gjøre folk litt irriterte over at FrP ikke fulgte opp, og trenger ikke
   være balanserte. Tallene er likevel kontrollert, og der tallene er mindre entydige enn overskriften, står det i
   teksten (se drivstoff).
-- Sidene ligger foreløpig bare på grenen `utkast/frp-del3-tre-sider`, med `utkast: true`: `/frp-pensjon`,
+- Sidene lå først på grenen `utkast/frp-del3-tre-sider`. Gaute sa ja samme kveld, og de ligger nå på master med `utkast: true`: `/frp-pensjon`,
   `/frp-eiendomsskatt` og `/frp-drivstoffavgifter`. De tre oppføringene i Del 3 på `/frp` har fått lenke, tittel og
   tekst. «Helseforetakene» står fortsatt uten side.
 - Laget med `/home/claude/skript/lag_del3.py` (utenfor repoet). Rådata i `/home/claude/del3/`.
