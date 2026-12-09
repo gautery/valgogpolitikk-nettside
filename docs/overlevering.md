@@ -1524,3 +1524,34 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   Hoksrud-sitatet er hentet fra søketreff hos Nettavisen, artikkelen lot seg ikke åpne. Postene i FrPs alternative
   budsjett for 2027 (1 300 + 240 + 160 mill. kr) er maskinlest fra PDF-en og bør sjekkes mot s. 31–32. Hvordan FrPs
   stortingsgruppe stemte i hver sak, er ikke undersøkt.
+
+## 9. desember 2026, kveld: bompengesiden lagt på `master`, og utkast til siden om strømkablene
+
+- **Bompengesiden** (`/frp-bompenger`) ligger på `master` som utkast etter at Gaute sa ja. Den er skjult for søkemotorer,
+  nettstedskartet og forsiden.
+- **Ny side:** `content/sider/frp-stromkabler.md`, adresse `/frp-stromkabler`, `utkast: true`. Ligger på greina
+  `utkast/frp-stromkabler` til Gaute sier at den skal på `master`. Samme oppsett som bompengesiden. Teksten er
+  Claudes utkast, Gaute skriver om med egen stemme.
+- **Datawrapper:** `lr0Xv` (eksport av strøm per år 2013–2025, SSB 08307) og `TxQBu` (kraftpris for husholdninger
+  2013–2025, SSB 09007). Begge er publisert. Rosa søyler er årene med de nye kablene (2021–2025).
+- **Kildene som bærer siden:**
+  - FrP i opposisjon: Innst. 390 L (2012–2013), avgitt 30. mai 2013, FrPs merknad om utenlandskabler. Lest i original.
+  - Konsesjonene 13. oktober 2014: OEDs pressemelding (lest som søketreff, regjeringen.no lar seg ikke åpne herfra) og
+    Teknisk Ukeblad samme dag.
+  - Stemmetall er hentet fra Stortingets åpne data (data.stortinget.no). I voteringsresultatene betyr 1 ikke til
+    stede, 2 for og 3 mot. Energiloven 18. oktober 2016: 56 mot 43, for stemte H, FrP, KrF og V. Tredje
+    energimarkedspakke 22. mars 2018: 73 mot 23. NorthConnect 23. april 2020 og krafteksport 9. juni 2026: FrPs
+    forslag falt.
+  - Prisvirkning: Statnett, «Prisvirkning av NordLink og NSL», mars 2022 (ca. 10 prosent av prisen i Sør-Norge i 2021,
+    3–4 øre i 2030 og 2040, og 5 euro per MWh i analysen fra 2013). Kapasitet: RME-rapport 3/2022.
+- **Ikke kontrollert ennå:**
+  - «Rundt 4 øre per kilowattime» er Claudes omregning av 5 euro per MWh med eurokursen i 2013.
+  - FrPs program for 2013–2017 er ikke lest. Et tidligere notat sier at programmet støttet utenlandskabler. Merknaden
+    fra mai 2013 er likevel FrPs egen tekst.
+  - At FrP «signaliserte» nei til NorthConnect i desember 2019, bygger på Vedums spørsmål til statsråden og en
+    kommentar i Teknisk Ukeblad, ikke på FrPs egne ord.
+  - NHH-studien (to prosent) er gjengitt etter Teknisk Ukeblad. Studien selv er ikke lest.
+  - Datoen for voteringen over FrPs forslag i 2025 (Dokument 8:63 S) er uklar i Stortingets data. Siden sier bare at
+    forslagene ikke fikk flertall.
+  - Kraftprisen i grafen er landsgjennomsnitt for husholdninger. Tall for Sør-Norge alene (Nord Pool) ville vist større
+    utslag, men lot seg ikke hente herfra.
