@@ -54,8 +54,8 @@ seksjoner:
   - overskrift: FrPs plan for avbyråkratisering er mer rapportering
     tekst: >-
       I november 2026 fremmet FrP ti forslag i Stortinget for en slankere og mer
-      effektiv stat. Partiet har ifølge iNyheter anslått at staten kan spare
-      100–150 milliarder kroner.
+      effektiv stat. I en sak i DAgens Næringsliv sa de at de antok at staten
+      kunne spare 100–150 milliarder kroner.
 
 
       Fire av de ti forslagene innfører nye krav om måling, dokumentasjon og
@@ -75,7 +75,17 @@ seksjoner:
           funksjoner og andre statlige virksomheter. For hver oppgave skal den
           vurdere om oppgaven fortsatt er nødvendig, eller om den kan avvikles,
           slås sammen, forenkles eller løses mer effektivt.
-        kommentar: ""
+        kommentar: >-
+          Dette kan høres ut som en god ide, men slik det er formulert fremstår
+          det som en stor ekstra byråkratisk øvelse. Det er en ekstraoppgave som
+          kommer på toppen av for eksempel årsrapportering, som gjør mye av det
+          samme som FrP foreslår.
+
+
+          Spørsmålet FrP bør stille seg er i hvilken grad dette bare blir
+          dobbeltarbeid, og altså mer byråkrati uten noen nytte, og om kanskje
+          en tydeligere instruks om at årsmeldingene skal være mer analytiske
+          kan være tilstrekkelig for å utføre denne oppgaven.
         uthev: false
       - tittel: 2. Forpliktende mål for lavere administrative kostnader
         merke: Mål
@@ -84,7 +94,10 @@ seksjoner:
           administrative kostnader. Pengene skal flyttes til statens
           kjerneoppgaver og prioriterte tjenester. Forslaget sier ikke hvor høyt
           målet skal være.
-        kommentar: ""
+        kommentar: >-
+          Det er fint med mål, men hvis byråkratene ikke får færre oppgaver, så
+          er det vanskelig å skjønne hvordan kutt fører til noe annet enn
+          dårligere kvalitet på de oppgavene.
         uthev: false
       - tittel: 3. Alle departementer skal hvert år fremme innsparingsforslag
         merke: Nytt årlig krav
@@ -92,7 +105,13 @@ seksjoner:
           Alle departementer skal hvert år legge fram konkrete forslag til
           innsparing og effektivisering i arbeidet med statsbudsjettet, på lik
           linje med forslag til satsinger.
-        kommentar: ""
+        kommentar: >-
+          Dette er helt greit, og vel verdt å prøve. De som jobber med oppgavene
+          kjenner godt til sine egne oppgaver, og hva de oppfatter som
+          unødvendig, så de er i en god posisjon til å identifisere eventuelle
+          kutt. Legg derimot merke til at dette også er et nytt krav om å
+          gjennomføre utredning av deler av virksomheter. Isolert sett krever
+          dette flere byråkrater.
         uthev: false
       - tittel: 4. Virksomheter får beholde en andel av gevinstene
         merke: Insentiv
@@ -100,7 +119,9 @@ seksjoner:
           Statlige virksomheter skal få beholde en andel av
           effektiviseringsgevinster de kan dokumentere. Det skal gi dem et
           økonomisk insentiv til å jobbe billigere.
-        kommentar: ""
+        kommentar: >-
+          Dette er allerede til dels praksis, og ser ut som skrivebordsteori fra
+          FrP.
         uthev: false
       - tittel: 5. Obligatorisk system med nøkkeltall for alle virksomheter
         merke: Ny rapportering
@@ -110,7 +131,10 @@ seksjoner:
           annet administrative kostnader, bemanning, ressursbruk, produksjon og
           resultater. Systemet skal peke ut virksomheter som avviker vesentlig
           fra beste praksis.
-        kommentar: ""
+        kommentar: >-
+          Mer byråkrati igjen. Det kan være fornuftig, men legg altså merke til
+          at også denne løsningen til FrP innebærer opprettelse av et helt nytt
+          system som byråkrater skal utvikle og drifte.
         uthev: true
       - tittel: 6. Krav om dokumentert gevinst i større prosjekter
         merke: Ny rapportering
@@ -127,7 +151,10 @@ seksjoner:
           ressursbruk, bemanning, kostnader, oppgaver og resultater. Rapporten
           skal også ha forslag til effektivisering, forenkling eller avvikling
           av oppgaver.
-        kommentar: ""
+        kommentar: >-
+          Dette overlapper jo betraktelig med forslag nummer 1, som også
+          innebærer mer byråkratisk arbeid for å rapportere om eventuelle
+          innsparinger.
         uthev: true
       - tittel: 8. Rapportering om gevinster i statsbudsjettet
         merke: Ny rapportering
@@ -138,21 +165,30 @@ seksjoner:
           hvilke digitaliseringsprosjekter som har gitt økonomisk gevinst,
           hvilke virksomheter som ligger best og dårligst an, og hvilke
           innsparinger som kommer året etter.
-        kommentar: ""
+        kommentar: >-
+          Uklart hvordan dette skiller seg fra punkt 7 og 1, men er enda altså
+          mer rapportering.
         uthev: true
       - tittel: 9. Konkurranseutsetting av offentlige tjenester
         merke: Konkurranse
-        tekst: >-
-          Private skal kunne utfordre offentlige tjenester. Der private kan
-          levere billigere med minst like god kvalitet, skal det åpnes for det.
-        kommentar: ""
+        tekst: Private skal brukes i større grad.
+        kommentar: >-
+          Konkurranseutsetting krever kløktige jurister og oppfølging av
+          tjenesteytere for at det skal fungere bra. Dette er også byråkrati, og
+          det er ikke noe som tyder på lavere kostnader ved bruk av private.
+          Dette er bare FrPs løsninger for velferdsstaten pakket inn som
+          effektivisering.
         uthev: false
       - tittel: 10. Reduksjon i statlige oppgaver
         merke: Færre oppgaver
         tekst: >-
           Regjeringen skal sette i gang en reduksjon i statlige oppgaver for å
-          få ned den offentlige pengebruken. Forslaget nevner ingen oppgaver.
-        kommentar: ""
+          få ned den offentlige pengebruken. Forslaget nevner ingen spesifikke
+          oppgaver.
+        kommentar: >-
+          Dette er bare et ønske, og gjør det veldig tydelig at FrP ikke har
+          tenkt igjennom forslagene sine. At det er mulig å foreslå dette uten å
+          foreslå en eneste konkret oppgave er spesielt.
         uthev: false
     note: >-
       Forslagene er forkortet. Merkelappene er satt av valgogpolitikk.no. Kilde:
