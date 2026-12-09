@@ -1832,3 +1832,8 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   bruker nå tabellen: 5 800 kroner over 705 000, og 4 400 kroner mellom 432 600 og 520 200.
 - Tabellen på s. 11 gjelder bare inntektsskatten. Formuesskattekuttet er ikke med. Det er utgangspunktet for et
   mulig saksforslag om fordelingsprofilen.
+
+## 9. desember 2026: notater om FrP og de uføre
+
+- Gaute ba om en undersøkelse av hva FrP gjorde for uføre i regjering, hva partiet sier nå, hva som står i budsjettet,
+  og hva partiet kan tas på. Notatene ligger i `docs/frp-ufore-notater.md`. Ingen side er laget.
