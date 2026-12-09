@@ -1747,3 +1747,18 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Sitatene er holdt korte, ett per avis. Lengre utdrag fra boka bør ikke limes inn.
 - Vurderingene i «Hvorfor Solberg er verdt å høre på» og «Oppsummering» er skrevet i Gautes stemme og er hans å stå
   for. Spørsmålet om hvorfor Solberg beholdt Listhaug i fem år, er lagt inn som motvekt.
+
+## 9. desember 2026: Listhaug-sakene flyttet ut av FrP-oversikten til egen side (`/listhaug`)
+
+- Gaute sa ja til å legge Solberg-siden ut som utkast, og ombestemte seg om Del 4: Listhaug-sakene skal ikke stå på
+  oversiktssiden `/frp`, fordi de er en type personangrep (relevant, men ikke rent politisk som de andre sakene).
+  Han vil ha dem som en egen sak på en mindre viktig side.
+- Del 4 er fjernet fra `content/sider/frp.md`. Setningen i introen er endret fra «delt i fire» til «delt i tre».
+  Ingenting annet i fila er rørt.
+- Ny side `content/sider/listhaug.md` (`utkast: true`): toppfelt med tittelen «Listhaugs skandaler» (Gautes overskrift
+  fra Del 4), innledningen hans fra Del 4 flyttet ordrett til en tekstkloss, og en saksliste med de tre sakene:
+  `/frp-altea`, `/frp-first-house` og `/frp-solberg-om-listhaug`. Beskrivelsen (metateksten) er ny og bygger på
+  innledningen hans.
+- Ingen sider lenker til `/listhaug` ennå. Den nås bare med adressen. Hvor den skal lenkes fra, er ikke avgjort.
+- De tre sakene har fortsatt `frp-` i adressen. Det er ikke endret.
+- Gaute vil fortsatt bli spurt før nye sider legges på master.
