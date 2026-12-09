@@ -24,6 +24,12 @@ export type Tekst = {
   /** Valgfri graf fra Datawrapper mellom overskriften og teksten. */
   graf?: string;
   grafBeskrivelse?: string;
+  /** Teksten på knappen for denne grafen. Brukes bare når det også er en graf nummer to. */
+  grafMerke?: string;
+  /** Valgfri graf nummer to. Leseren bytter mellom de to med knapper over grafen. */
+  graf2?: string;
+  grafBeskrivelse2?: string;
+  grafMerke2?: string;
   /** Valgfri knapp under teksten. */
   knapp?: string;
   knappLenke?: string;
@@ -66,6 +72,12 @@ export type Datawrapper = {
   type: "datawrapper";
   lenke?: string;
   beskrivelse?: string;
+  /** Teksten på knappen for denne grafen. Brukes bare når det også er en graf nummer to. */
+  merke?: string;
+  /** Valgfri graf nummer to. Leseren bytter mellom de to med knapper over grafen. */
+  lenke2?: string;
+  beskrivelse2?: string;
+  merke2?: string;
   bredde?: "normal" | "bred";
   bakgrunn?: Bakgrunn;
 };
@@ -78,6 +90,16 @@ export function datawrapperId(lenke?: string): string | null {
     lenke.match(/datawrapper\.dwcdn\.net\/([A-Za-z0-9]{5})(?:[/?#]|$)/) ??
     lenke.match(/datawrapper\.de\/(?:_|chart|map|table)\/([A-Za-z0-9]{5})(?:[/?#]|$)/);
   return m ? m[1] : null;
+}
+
+/** Gjør én eller to Datawrapper-lenker om til grafene som skal vises. Grafer uten gyldig lenke faller bort. */
+export function grafvalg(
+  grafer: { lenke?: string; beskrivelse?: string; merke?: string }[],
+): { id: string; tittel: string; merke: string }[] {
+  return grafer.flatMap((g, i) => {
+    const id = datawrapperId(g.lenke);
+    return id ? [{ id, tittel: g.beskrivelse || "Graf fra Datawrapper", merke: g.merke || `Graf ${i + 1}` }] : [];
+  });
 }
 
 /** Tabell skrevet som tekst: én rad per linje, kolonnene skilt med «|». Første linje er overskriftene. */

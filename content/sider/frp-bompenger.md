@@ -68,33 +68,37 @@ seksjoner:
 - type: tekst
   overskrift: Hva som skjedde
   bakgrunn: hvit
-  graf: https://datawrapper.dwcdn.net/qf9rL/
-  grafBeskrivelse: 'Søylediagram: Innkrevde bompenger økte fra 8,0 milliarder kroner i 2013 til 11,6 milliarder i 2019 og 16,8 milliarder i 2025.'
+  graf: https://datawrapper.dwcdn.net/QYwri/
+  grafBeskrivelse: 'Søylediagram i faste 2025-kroner: Innkrevde bompenger økte fra 11,5 milliarder kroner i 2013 til 14,4 milliarder i 2019 og 16,8 milliarder i 2025.'
+  grafMerke: Faste 2025-kroner
+  graf2: https://datawrapper.dwcdn.net/qf9rL/
+  grafMerke2: Løpende kroner
+  grafBeskrivelse2: 'Søylediagram i løpende kroner: Innkrevde bompenger økte fra 8,0 milliarder kroner i 2013 til 11,6 milliarder i 2019 og 16,8 milliarder i 2025.'
   tekst: |-
-    I 2013 betalte bilistene 8,03 milliarder kroner i bompenger. I 2019, FrPs siste hele år i regjering, var beløpet 11,57 milliarder. Det er en økning på 44 prosent, målt i løpende kroner. Til sammen ble det krevd inn 60,4 milliarder kroner i årene 2014–2019.
+    I 2013 betalte bilistene 8,03 milliarder kroner i bompenger. I 2019, FrPs siste hele år i regjering, var beløpet 11,57 milliarder. Det er en økning på 44 prosent i løpende kroner, og 25 prosent når prisveksten er trukket fra. Til sammen ble det krevd inn 60,4 milliarder kroner i årene 2014–2019.
 
     Antall bomstasjoner gikk fra 170 til 335. Antall bompengeprosjekter med innkreving gikk fra 58 til 64.
 
     FrP peker på at staten tok en større del av regningen for hver nye vei, og at samferdselsbudsjettet økte med nær 75 prosent. Begge deler stemmer. Men fordi det ble bygget mye mer vei, økte summen bilistene betalte likevel.
 - type: tabell
   bakgrunn: hvit
-  beskrivelse: Innkrevde bompenger i milliarder kroner og antall bomstasjoner for hvert år fra 2013 til 2025.
+  beskrivelse: Innkrevde bompenger i milliarder kroner, i løpende kroner og i 2025-kroner, og antall bomstasjoner for hvert år fra 2013 til 2025.
   tabell: |-
-    År | Bompenger (mrd. kr) | Bomstasjoner
-    * 2013 | 8,03 | 170
-    2014 | 8,47 | 197
-    2015 | 9,33 | 208
-    2016 | 9,82 | 240
-    2017 | 10,42 | 237
-    2018 | 10,79 | 251
-    * 2019 | 11,57 | 335
-    2020 | 11,46 | 342
-    2021 | 11,78 | 338
-    2022 | 12,72 | 342
-    2023 | 14,67 | 357
-    2024 | 15,48 | 368
-    2025 | 16,82 | 383
-  note: 'Løpende kroner. Beløpene er bompengeselskapenes inntekter fra passeringer, tilleggsavgifter og gebyrer. FrP satt i regjering fra oktober 2013 til januar 2020. De uthevede radene er året før FrP gikk inn i regjeringen, og partiets siste hele år der. Kilde: [Autopass'' årsrapporter for 2015–2025](https://www.autopass.no/no/bompengebransjen/arsrapporter/).'
+    År | Mrd. kr | I 2025-kroner | Bomstasjoner
+    * 2013 | 8,03 | 11,53 | 170
+    2014 | 8,47 | 11,91 | 197
+    2015 | 9,33 | 12,85 | 208
+    2016 | 9,82 | 13,05 | 240
+    2017 | 10,42 | 13,60 | 237
+    2018 | 10,79 | 13,71 | 251
+    * 2019 | 11,57 | 14,38 | 335
+    2020 | 11,46 | 14,06 | 342
+    2021 | 11,78 | 13,97 | 338
+    2022 | 12,72 | 14,26 | 342
+    2023 | 14,67 | 15,59 | 357
+    2024 | 15,48 | 15,96 | 368
+    2025 | 16,82 | 16,82 | 383
+  note: 'Første tallkolonne er løpende kroner. Den andre er de samme beløpene regnet om til 2025-kroner med konsumprisindeksen fra SSB. Beløpene er bompengeselskapenes inntekter fra passeringer, tilleggsavgifter og gebyrer. FrP satt i regjering fra oktober 2013 til januar 2020. De uthevede radene er året før FrP gikk inn i regjeringen, og partiets siste hele år der. Kilder: [Autopass'' årsrapporter for 2015–2025](https://www.autopass.no/no/bompengebransjen/arsrapporter/) og [SSB, konsumprisindeksen](https://www.ssb.no/statbank/table/03014).'
 - type: tekst
   overskrift: Bommene fra FrPs regjeringstid står fortsatt
   bakgrunn: lys
@@ -206,6 +210,9 @@ seksjoner:
   - navn: Årsrapporter for bompengeinnkreving 2015–2025
     utgiver: Statens vegvesen, Autopass
     lenke: https://www.autopass.no/no/bompengebransjen/arsrapporter/
+  - navn: Konsumprisindeksen, årsgjennomsnitt. Tabell 03014
+    utgiver: Statistisk sentralbyrå
+    lenke: https://www.ssb.no/statbank/table/03014
   - navn: Årsrapport 2025
     utgiver: Fjellinjen
     lenke: https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/20/668964_Fjellinjen%20%C3%85rsrapport%202025.pdf

@@ -11,9 +11,9 @@ import { KildeBand, TEMAFARGER } from "@/components/SisteFraKildene";
 import Feiring from "@/components/Feiring";
 import FeiringMedQuiz from "@/components/FeiringMedQuiz";
 import Konfetti from "@/components/Konfetti";
-import DatawrapperGraf from "@/components/klosser/DatawrapperGraf";
 import Tabell from "@/components/klosser/Tabell";
-import { datawrapperId, lesTabell, type Bakgrunn, type Kloss } from "@/lib/klosser";
+import GrafMedValg from "@/components/klosser/GrafMedValg";
+import { grafvalg, lesTabell, type Bakgrunn, type Kloss } from "@/lib/klosser";
 import { hentKildeoversikt } from "@/lib/kilder";
 import { hentAlleKaruseller, lesKarusell } from "@/lib/karuseller";
 import { AVTALE_LENKE, avsnitt, avtaleSaker, lesBudsjettavtalen } from "@/lib/budsjettavtalen";
@@ -216,14 +216,18 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
       );
     }
 
-    case "tekst":
+    case "tekst": {
       if (!kloss.tekst && !kloss.overskrift) return null;
+      const grafer = grafvalg([
+        { lenke: kloss.graf, beskrivelse: kloss.grafBeskrivelse, merke: kloss.grafMerke },
+        { lenke: kloss.graf2, beskrivelse: kloss.grafBeskrivelse2, merke: kloss.grafMerke2 },
+      ]);
       return (
         <Seksjon bakgrunn={kloss.bakgrunn} fortsetter={ktx.fortsetter}>
           <Overskrift>{kloss.overskrift}</Overskrift>
-          {datawrapperId(kloss.graf) && (
+          {grafer.length > 0 && (
             <div className="mb-8 max-w-[680px] rounded-[10px] bg-white p-3 sm:p-4">
-              <DatawrapperGraf id={datawrapperId(kloss.graf)!} tittel={kloss.grafBeskrivelse || "Graf fra Datawrapper"} />
+              <GrafMedValg grafer={grafer} />
             </div>
           )}
           {kloss.tekst && <Markdown kilde={kloss.tekst} />}
@@ -239,6 +243,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
           )}
         </Seksjon>
       );
+    }
 
     case "nokkeltall": {
       const tall = (kloss.tall ?? []).filter((t) => t?.tall);
@@ -296,12 +301,15 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
       );
 
     case "datawrapper": {
-      const id = datawrapperId(kloss.lenke);
-      if (!id) return null;
+      const grafer = grafvalg([
+        { lenke: kloss.lenke, beskrivelse: kloss.beskrivelse, merke: kloss.merke },
+        { lenke: kloss.lenke2, beskrivelse: kloss.beskrivelse2, merke: kloss.merke2 },
+      ]);
+      if (grafer.length === 0) return null;
       return (
         <Seksjon bakgrunn={kloss.bakgrunn}>
           <div className={kloss.bredde === "bred" ? "" : "max-w-[680px]"}>
-            <DatawrapperGraf id={id} tittel={kloss.beskrivelse || "Graf fra Datawrapper"} />
+            <GrafMedValg grafer={grafer} />
           </div>
         </Seksjon>
       );

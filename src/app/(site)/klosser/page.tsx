@@ -58,7 +58,7 @@ function katalog(): Oppføring[] {
     },
     {
       navn: "Graf fra Datawrapper",
-      bruk: "En interaktiv graf, kart eller tabell laget i Datawrapper. Vises ikke før lenken er fylt inn.",
+      bruk: "En interaktiv graf, kart eller tabell laget i Datawrapper. Vises ikke før lenken er fylt inn. Med to lenker får leseren knapper for å bytte mellom grafene, f.eks. faste og løpende kroner.",
       felt: "Lenke til grafen, beskrivelse for skjermlesere, bredde, bakgrunn",
       kloss: { type: "datawrapper" },
     },

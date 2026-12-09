@@ -1642,3 +1642,19 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Nye kilder: NTB i Nettavisen, den danske forskningsoversikten om utlisitering (VIVE, 2014) og
   bevilgningsreglementet § 5. Oversikten er bare lest i sammendrag, og gjelder tekniske områder.
 - Fortsatt ikke kontrollert: det siden sier om DNs leder og om Staahles svar til DN.
+
+## 9. desember 2026, kl. 20.30: bompengegrafen i faste kroner, med knapp for løpende kroner
+
+- Gaute ønsket grafen over innkrevde bompenger i faste kroner, med en knapp for å bytte til løpende kroner.
+- Ny graf i Datawrapper: `QYwri` (kopi av `qf9rL`, samme farger og tittel, tallene i faste 2025-kroner). Publisert,
+  men bare synlig for dem som har lenken. `qf9rL` er uendret og viser løpende kroner.
+- Omregningen: beløp × KPI 2025 / KPI i året. KPI er årsgjennomsnitt fra SSB tabell 03014 (2015=100):
+  2013 95,9 · 2014 97,9 · 2015 100 · 2016 103,6 · 2017 105,5 · 2018 108,4 · 2019 110,8 · 2020 112,2 · 2021 116,1 ·
+  2022 122,8 · 2023 129,6 · 2024 133,6 · 2025 137,7. I 2025-kroner blir 2013 11,53 mrd. og 2019 14,38 mrd.
+  Realveksten 2013–2019 er 24,7 prosent, mot 44 prosent i løpende kroner.
+- Ny mulighet i klossene «Tekst» og «Graf fra Datawrapper»: en graf nummer to med egen knappetekst. Da vises to
+  knapper over grafen (`GrafMedValg.tsx`). Den første grafen vises først. Feltene heter `grafMerke`, `graf2`,
+  `grafMerke2` og `grafBeskrivelse2` i tekstklossen, og `merke`, `lenke2`, `merke2` og `beskrivelse2` i grafklossen.
+- På bompengesiden: faste kroner vises først, teksten nevner begge vekstratene, årstabellen har fått en kolonne i
+  2025-kroner, og SSBs KPI-tabell er lagt til i kildelista. `content/sider/frp-bompenger.md` er endret direkte, så
+  skriptet `lag_bompengeside.py` hos Claude er ikke lenger i takt med fila.
