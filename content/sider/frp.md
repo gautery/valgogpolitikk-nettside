@@ -58,5 +58,9 @@ seksjoner:
     merke: Del 4
     overskrift: Listhaugs skandaler
     tekst: Saker der partileder Sylvi Listhaug har fått kritikk for egne uttalelser og avgjørelser.
+    saker:
+      - tittel: Sykehjemmet i Spania som aldri ble bygget
+        lenke: /frp-altea
+        tekst: Oslo kommune brukte 24,6 millioner kroner på et prosjekt Listhaug frontet som byråd.
     bakgrunn: hvit
 ---

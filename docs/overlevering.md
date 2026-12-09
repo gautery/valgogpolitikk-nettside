@@ -1669,3 +1669,20 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Bompengesiden: beskrivelsen, ingressen og det første nøkkeltallet sier nå «3,5 milliarder kroner mer i året
   (2,8 milliarder i 2025-kroner)». Claude oppga først 2,9 milliarder i samtalen. Det var en avrundingsfeil: 14,38 − 11,53
   gir 2,85, men de urundede tallene gir 2,849, altså 2,8.
+
+## 9. desember 2026, kl. 21.40: utkast til side om Altea-saken (`/frp-altea`), på egen gren
+
+- Gaute ba om et utkast til en side om sykehjemsprosjektet i Altea under «Listhaugs skandaler» (del 4 på `/frp`).
+  Siden ligger på grenen `utkast/frp-altea` og er ikke lagt på master. Gaute skal se den først, fordi den handler om
+  en navngitt person.
+- Hovedkilden er Kommunerevisjonens rapport 17/2010, lest i sammendrag, kronologi og kapittel 5–6. Faktisk.no er lest
+  i sin helhet. NRK, Nettavisen og Aftenposten er bare lest i utdrag fra søketreff.
+- Viktige forbehold som står på siden: Listhaug kjøpte ikke tomten (Faktisk.no kaller den påstanden misvisende),
+  Kommunerevisjonen fant ikke bevis for «svarte penger» og avdekket ikke misligheter, og mistillitsforslaget falt.
+  Siden har et eget avsnitt med Listhaugs svar.
+- Ikke kontrollert: PwC-rapporten er bare kjent gjennom Kommunerevisjonens gjengivelse. Om tomten er solgt etter 2019,
+  er ikke undersøkt. Utfallet av den spanske straffesaken er ikke kjent. Stemmetallene for mistillitsforslaget
+  er ikke funnet. Listhaug-sitatene fra Nettavisen er hentet fra søketreff.
+- Andre saker fra byrådstiden som er funnet, men ikke skrevet om: Adecco-saken (2011), bydelsopprøret om
+  sykehjemsplasser (2009), konflikten med politiet om Plata og St. Halvardshjemmet (2018). Påstanden om at Listhaug
+  la ned sykehjemskjøkkenene, er avvist av Faktisk.no og skal ikke brukes.
