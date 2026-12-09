@@ -80,7 +80,7 @@ seksjoner:
 
     ## Det gikk et år fra bestikkelsene til prosjektet ble stanset
 
-    27. november 2008 kom tilbudet om bestikkelser. Omsorgsbygg anmeldte saken og sa opp entreprenøren. I mars 2009 krevde Husbanken tilskuddet tilbake. Likevel ble ikke prosjektet avsluttet før 7. desember 2009. I [høringen](https://www.nrk.no/ostlandssendingen/overtalt-til-sykehjem-i-spania-1.7042300) året etter var det mange som ville vite hvorfor Listhaug ikke stanset det tidligere.
+    Tilbudet om bestikkelser kom 27. november 2008. Omsorgsbygg anmeldte saken og sa opp entreprenøren. I mars 2009 krevde Husbanken tilskuddet tilbake. Likevel ble ikke prosjektet avsluttet før 7. desember 2009. I [høringen](https://www.nrk.no/ostlandssendingen/overtalt-til-sykehjem-i-spania-1.7042300) året etter var det mange som ville vite hvorfor Listhaug ikke stanset det tidligere.
 - type: sitat
   bakgrunn: lys
   sitat: Jeg mener det vil være feil å legge til side dette prosjektet nå.
