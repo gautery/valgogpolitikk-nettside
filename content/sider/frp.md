@@ -50,6 +50,12 @@ seksjoner:
         tekst: >-
           Ti forslag for en slankere stat. Fire av dem gir mer rapportering, og
           ingen sier hva som skal bort.
+      - tittel: FrP vil kutte milliarder i distriktene. Her er lista
+        lenke: /frp-distriktene
+        tekst: 3,2 milliarder mindre til bøndene, slutt på sletting av studielån og kutt til fylkeskommunene.
+      - tittel: FrP vil gjøre det 1 969 kroner dyrere å være fagorganisert
+        lenke: /frp-fagforeningsfradraget
+        tekst: Hele fagforeningsfradraget skal bort. Det står på én linje i partiets budsjett.
     bakgrunn: hvit
     type: saksliste
   - merke: Del 3

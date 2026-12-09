@@ -1798,3 +1798,29 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   er laget.
 - Begge dokumentene lot seg hente fra frp.no denne gangen, men bare som oppsummering. Beløp og sidetall må
   kontrolleres mot PDF-ene før noe publiseres. Sidetallene i programmet er usikre.
+
+## 9. desember 2026: utkast til to sider i Del 2 (distriktene og fagforeningsfradraget)
+
+- Gaute ba om saken om distriktene, med mer hvis det fantes, og saken om fagforeningsfradraget. Tonen er spiss, som i
+  Del 3. Sidene ligger foreløpig bare på grenen `utkast/frp-del2-to-sider`, med `utkast: true`: `/frp-distriktene` og
+  `/frp-fagforeningsfradraget`. Begge er lagt inn i sakslista i Del 2 på `/frp`.
+- Laget med `/home/claude/skript/lag_del2.py` (utenfor repoet).
+- Kildene er FrPs alternative statsbudsjett for 2027 og partiprogrammet for 2025–2029, begge lest gjennom et verktøy
+  som oppsummerer. Alle beløp, sidetall og ordrette linjer må kontrolleres mot PDF-ene før publisering.
+  Sidetallene i programmet er ikke brukt på sidene, fordi de er usikre.
+- Distriktene: Nytt siden saksforslagene er pliktsystemet og leveringsplikten i fiskeriene, Finnmarkseiendommen,
+  halvering av tilskudd til etablerere og bedrifter (−574), reiseliv (−90), klimaordningene i Landbrukets
+  utviklingsfond (−469), mediestøtten (−320) og landsdelsmusikerne (−28). Raden «Fjerne ordningen med gjeldsslette»
+  (−1 162) står under kutt i utdanning, uten forklaring. At det gjelder Lånekassens sletting av studielån, er en
+  slutning. En annen post om gjeldsslette (−492, s. 65) gjelder internasjonal gjeldsslette under UD og er ikke brukt.
+  Summen 7 308 millioner for de sju øverste postene er egen utregning. Seksjonen «Hva FrP gir i stedet» nevner
+  fylkesveier (+1 500), fiskerihavner, Kystverket, drivstoffavgifter, CO2-avgiften for fiskeflåten og
+  grunnrenteskatten på havbruk.
+- Fagforeningsfradraget: 1 969 kroner er 22 prosent av 8 950 kroner, som er regjeringens forslag til maksfradrag i
+  2027 (lest hos Sticos, ikke i proposisjonen). 3 850 kroner i 2013–2021 er fra Innst. 4 L (2022–2023). 5 800 kroner
+  i skattelette for en gjennomsnittlig skattebetaler er FrPs eget tall (budsjettet s. 10). 11,5 milliarder i
+  formuesskattekutt er samme tall som på `/kommentar-frp`. «Rundt to millioner» fagorganiserte og FrPs begrunnelse
+  er fra et utdrag av en Dagbladet-sak fra 2024. Antall som faktisk får fradraget, er ikke funnet. Om fradraget for
+  kontingent til arbeidsgiverforeninger også skal bort, er uklart, og står ikke på siden.
+- Vurderinger skrevet i Gautes stemme: «Da er det grunn til å tro at færre blir det», «Det står ikke på
+  valgplakatene», og avsnittet om hvem som får og hvem som mister i distriktene.

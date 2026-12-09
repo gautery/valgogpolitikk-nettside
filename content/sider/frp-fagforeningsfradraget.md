@@ -1,0 +1,81 @@
+---
+tittel: FrP vil gjøre det 1 969 kroner dyrere å være fagorganisert
+beskrivelse: FrP vil fjerne hele fagforeningsfradraget. Det står i partiets alternative statsbudsjett for 2027, uten begrunnelse. For et vanlig medlem betyr det inntil 1 969 kroner mer i skatt i året.
+utkast: true
+oppdatert: '2026-12-09'
+seksjoner:
+- type: toppfelt
+  overlinje: 'FrP: standpunkter som er lite kjent'
+  tittel: FrP vil gjøre det 1 969 kroner dyrere å være fagorganisert
+  ingress: FrP vil fjerne hele fagforeningsfradraget. Det står på én linje i partiets alternative statsbudsjett for 2027, uten begrunnelse. For et vanlig medlem betyr det inntil 1 969 kroner mer i skatt i året.
+  bokrygger: false
+  konfetti: false
+  farge: mork
+- type: nokkeltall
+  bakgrunn: lys
+  tall:
+  - tall: 2 250 mill.
+    tekst: kroner mer i skatt for de fagorganiserte i 2027, hvis FrP får det som partiet vil.
+    kilde: FrPs alternative statsbudsjett 2027, s. 62
+    lenke: https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf
+  - tall: 1 969 kr
+    tekst: taper et medlem som bruker hele fradraget. Det er 22 prosent av 8 950 kroner.
+    kilde: Regjeringens forslag for 2027 og egen utregning
+    lenke: https://www.sticos.no/fagstoff/statsbudsjettet-2027
+  - tall: 8 år
+    tekst: sto fradraget stille på 3 850 kroner, fra 2013 til 2021. FrP satt i regjering i seks av dem.
+    kilde: Stortinget
+    lenke: https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2022-2023/inns-202223-004l/?m=2
+- type: tekst
+  overskrift: Én linje i budsjettet
+  bakgrunn: hvit
+  tekst: |-
+    Er du medlem i en fagforening, får du trekke kontingenten fra på skatten. I 2027 foreslår regjeringen at fradraget skal være på [inntil 8 950 kroner](https://www.sticos.no/fagstoff/statsbudsjettet-2027). Det gir inntil 1 969 kroner lavere skatt.
+
+    I [FrPs alternative statsbudsjett for 2027](https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf) står det på side 62: «Fjerne fagforeningsfradrag». Beløpet er 2 250 millioner kroner. Det er penger som i dag blir igjen hos de fagorganiserte, og som FrP vil ta inn i statskassa.
+
+    Budsjettet gir ingen begrunnelse. Lenger bak står det også at FrP vil kutte ordningen med automatisk trekk av fagforeningskontingent.
+- type: tekst
+  overskrift: Dette er ikke nytt for FrP
+  bakgrunn: lys
+  tekst: |-
+    Fra 2013 til 2021 styrte Høyre og FrP. I hele den perioden [sto fradraget stille på 3 850 kroner](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2022-2023/inns-202223-004l/?m=2). Prisene steg med over 20 prosent, så fradraget ble mindre verdt for hvert år.
+
+    Etter regjeringsskiftet ble det mer enn doblet. Nå vil FrP fjerne det helt. I partiprogrammet står det at fradraget [bør erstattes](https://www.frp.no/files/Program/2025/FrP-Partiprogram-2025-2029.pdf) av et fradrag for alle som jobber. FrP har sagt til [Dagbladet](https://borsen.dagbladet.no/nyheter/freser-mot-forslag-alle-taper/81979761) at partiet vil ha full organisasjonsfrihet, og at staten ikke skal forskjellsbehandle folk økonomisk.
+- type: tekst
+  overskrift: Men FrP kutter jo skatten?
+  bakgrunn: hvit
+  tekst: |-
+    Ja. FrP vil øke personfradraget for alle, og skriver at en gjennomsnittlig skattebetaler får 5 800 kroner mindre i skatt.
+
+    Men er du fagorganisert, forsvinner en tredel av den lettelsen igjen. Du får 1 969 kroner mindre enn kollegaen din som ikke er organisert.
+
+    Samtidig kutter det samme budsjettet formuesskatten med 11,5 milliarder kroner. De 2,25 milliardene fra de fagorganiserte er med på å betale for det.
+- type: tekst
+  overskrift: Hvorfor det betyr noe
+  bakgrunn: lys
+  tekst: |-
+    [Rundt to millioner nordmenn](https://borsen.dagbladet.no/nyheter/freser-mot-forslag-alle-taper/81979761) er medlem i en fagforening. Fagforeningene forhandler fram lønna i store deler av arbeidslivet, også for dem som ikke er medlemmer. Fradraget er der for at flere skal ha råd til å være med.
+
+    Fjerner du fradraget, blir det dyrere å være organisert. Da er det grunn til å tro at færre blir det.
+- type: tekst
+  overskrift: Oppsummert
+  bakgrunn: hvit
+  tekst: |-
+    FrP snakker gjerne om vanlige arbeidsfolk. I budsjettet vil partiet ta 2,25 milliarder kroner fra de av dem som er fagorganiserte, uten å skrive et ord om hvorfor.
+
+    Det står ikke på valgplakatene.
+- type: kildeliste
+  overskrift: Kilder
+  bakgrunn: lys
+  kilder:
+  - navn: Alternativt statsbudsjett 2027
+    utgiver: Fremskrittspartiet, november 2026
+    lenke: https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf
+  - navn: Partiprogram 2025–2029
+    utgiver: Fremskrittspartiet
+    lenke: https://www.frp.no/files/Program/2025/FrP-Partiprogram-2025-2029.pdf
+  - navn: Innst. 4 L (2022–2023), om fradrag for fagforeningskontingent
+    utgiver: Stortingets finanskomité
+    lenke: https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2022-2023/inns-202223-004l/?m=2
+---
