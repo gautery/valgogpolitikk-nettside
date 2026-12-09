@@ -2,7 +2,7 @@
 tittel: FrPs egen tabell stopper på 5 800 kroner. Milliardæren får 2 millioner
 beskrivelse: FrP har en tabell over hvem som får skattelette i budsjettet for 2027. Den stopper på 5 800 kroner. Formuesskattekuttet på 11,5 milliarder kroner er ikke med.
 utkast: true
-oppdatert: '2026-12-09'
+oppdatert: '2026-12-10'
 seksjoner:
 - type: toppfelt
   overlinje: FrPs alternative statsbudsjett for 2027
@@ -22,10 +22,10 @@ seksjoner:
     tekst: kroner i lavere formuesskatt er ikke med i tabellen. Det er over en tredel av skattekuttene.
     kilde: FrPs alternative statsbudsjett 2027, s. 62
     lenke: https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf
-  - tall: 2 mill. kr
-    tekst: lavere skatt i året får en person med én milliard kroner i skattepliktig formue.
-    kilde: Egen utregning
-    lenke: https://www.regjeringen.no/no/tema/okonomi-og-budsjett/skatter-og-avgifter/skatte-og-avgiftssatser/skattesatser-2027/id3173438/
+  - tall: 71 mill. kr
+    tekst: lavere skatt i året får Gustav Magnar Witzøe, som har den høyeste formuen i skattelistene.
+    kilde: Egen utregning fra skattelistene for 2025
+    lenke: https://www.nrk.no/artikkel/skattelistene-for-2025-gustav-magnar-witzoe-fortsatt-pa-formuestoppen-1534516
 - type: tekst
   overskrift: Tabellen FrP viser fram
   bakgrunn: hvit
@@ -74,14 +74,41 @@ seksjoner:
   bakgrunn: lys
   tekst: En person med én milliard i skattepliktig formue får altså rundt 2 millioner kroner i lavere skatt. Hvert år. Det er over 340 ganger så mye som det høyeste beløpet i FrPs tabell.
 - type: tekst
-  overskrift: Og dette er bare første trinn
+  overskrift: Hva de rikeste i landet får
   bakgrunn: hvit
   tekst: |-
-    I [partiprogrammet](https://www.frp.no/files/Program/2025/FrP-Partiprogram-2025-2029.pdf) står det at FrP vil avvikle hele formuesskatten.
+    Milliardæren i tabellen over er et regneeksempel. Men 2. desember kom [skattelistene for 2025](https://www.nrk.no/artikkel/skattelistene-for-2025-gustav-magnar-witzoe-fortsatt-pa-formuestoppen-1534516), og der står de virkelige formuene. Jeg har regnet ut hva FrPs forslag gir de seks som står øverst.
+
+    Laksearvingen Gustav Magnar Witzøe står med 35,5 milliarder kroner i formue. Han får 70,9 millioner kroner i lavere skatt. Hvert år. Det er like mye som 12 200 personer får til sammen, hvis alle får det høyeste beløpet i FrPs tabell.
+
+    Ferd-arvingene Alexandra Andresen-Thompson og Katharina Kvasnes Andresen får 17,5 og 16,8 millioner kroner. Oljefondssjef Nicolai Tangen får 15,9 millioner. Rema 1000-eierne Odd og Ole Robert Reitan får 15,4 og 13,3 millioner.
+- type: tabell
+  bakgrunn: hvit
+  beskrivelse: De seks personene med høyest formue i skattelistene for 2025, og hvor mye lavere formuesskatt hver av dem får i året med FrPs forslag.
+  tabell: |-
+    Navn | Formue | Lettelse med FrP
+    * Gustav Magnar Witzøe | 35,5 mrd. kr | 70,9 mill. kr
+    Alexandra Andresen-Thompson | 8,8 mrd. kr | 17,5 mill. kr
+    Katharina Kvasnes Andresen | 8,4 mrd. kr | 16,8 mill. kr
+    Nicolai Tangen | 8,0 mrd. kr | 15,9 mill. kr
+    Odd Reitan | 7,7 mrd. kr | 15,4 mill. kr
+    Ole Robert Reitan | 6,6 mrd. kr | 13,3 mill. kr
+  note: Egen utregning. Formue er skattemessig nettoformue i [skattelistene for 2025](https://www.nrk.no/artikkel/skattelistene-for-2025-gustav-magnar-witzoe-fortsatt-pa-formuestoppen-1534516). Lettelsen er forskjellen mellom [regjeringens forslag for 2027](https://www.regjeringen.no/no/tema/okonomi-og-budsjett/skatter-og-avgifter/skatte-og-avgiftssatser/skattesatser-2027/id3173438/) og FrPs forslag, regnet på formuen fra 2025 og for en enslig. Formuene endrer seg fra år til år, så tallene viser størrelsesordenen. FrPs kutt i verdsettingen av boliger er ikke med.
+- type: tekst
+  bakgrunn: hvit
+  tekst: |-
+    Til sammen får de seks rundt 150 millioner kroner i året.
+
+    Og dette er de skattemessige formuene, altså etter rabattene i skattereglene. De virkelige verdiene er høyere. Lista viser også bare dem som skatter av formuen til Norge. Kjell Inge Røkke, som flyttet til Sveits, står med null i formue.
+- type: tekst
+  overskrift: Og dette er bare første trinn
+  bakgrunn: lys
+  tekst: |-
+    I [partiprogrammet](https://www.frp.no/files/Program/2025/FrP-Partiprogram-2025-2029.pdf) står det at FrP vil avvikle hele formuesskatten. Da slipper Witzøe rundt 390 millioner kroner i året, regnet på formuen i skattelistene.
 
     [Finansdepartementet har regnet](https://www.stortinget.no/globalassets/pdf/dokumentserien/2024-2025/dok15-202425-2955-vedlegg.pdf) på hva som skjer hvis formuesskatten på aksjer og næringseiendom fjernes. Det er mindre enn det FrP vil, men det viser retningen. De 33 600 personene som tjener over 3 millioner kroner, får i snitt 275 800 kroner hver. De som tjener mellom 400 000 og 450 000, får 600 kroner.
 - type: tabell
-  bakgrunn: hvit
+  bakgrunn: lys
   beskrivelse: Finansdepartementets anslag over gjennomsnittlig skattelette etter bruttoinntekt dersom formuesskatten på aksjer og næringseiendom fjernes.
   tabell: |-
     Bruttoinntekt | Antall personer | Lettelse i snitt
@@ -94,7 +121,7 @@ seksjoner:
   note: 'Utvalgte rader. Gjelder fjerning av formuesskatten på aksjer og næringseiendom, sammenlignet med reglene for 2025. Kilde: [Finansdepartementets svar til Stortinget 27. august 2025](https://www.stortinget.no/globalassets/pdf/dokumentserien/2024-2025/dok15-202425-2955-vedlegg.pdf), tabell 3, beregnet med SSBs skattemodell LOTTE-Skatt.'
 - type: tekst
   overskrift: Hvem FrP regner på
-  bakgrunn: lys
+  bakgrunn: hvit
   tekst: |-
     FrPs budsjett har også sju regneeksempler som skal vise hva vanlige folk får.
 
@@ -103,7 +130,7 @@ seksjoner:
     Det sier noe om hvem budsjettet er skrevet for.
 - type: tekst
   overskrift: Men matmomsen, da?
-  bakgrunn: hvit
+  bakgrunn: lys
   tekst: |-
     FrP vil svare at budsjettet også halverer matmomsen og kutter drivstoffavgiftene, og at [det betyr mest for dem med lav inntekt](https://sol.no/nyheter/frp-vil-kutte-63-milliarder/85468175). Det er riktig at mat og drivstoff tar en større del av en lav inntekt.
 
@@ -112,14 +139,14 @@ seksjoner:
     Samtidig henter budsjettet penger fra dem som har minst fra før. Aleneforeldre mister overgangsstønaden, uføre med barn får lavere barnetillegg, og [de fagorganiserte mister fradraget sitt](/frp-fagforeningsfradraget).
 - type: tekst
   overskrift: Oppsummert
-  bakgrunn: lys
+  bakgrunn: hvit
   tekst: |-
     FrP viser fram en tabell der ingen får mer enn 5 800 kroner. Den tabellen mangler en tredel av skattekuttene.
 
-    Tar du med formuesskatten, får en milliardær rundt 2 millioner kroner i året. Sykepleieren får fortsatt rundt 5 000. Det er fordelingsprofilen i FrPs budsjett, og det er den FrP har valgt å ikke lage tabell over.
+    Tar du med formuesskatten, får en milliardær rundt 2 millioner kroner i året. Landets rikeste får 71 millioner. Sykepleieren får fortsatt rundt 5 000. Det er fordelingsprofilen i FrPs budsjett, og det er den FrP har valgt å ikke lage tabell over.
 - type: kildeliste
   overskrift: Kilder
-  bakgrunn: hvit
+  bakgrunn: lys
   kilder:
   - navn: Alternativt statsbudsjett 2027
     utgiver: Fremskrittspartiet, november 2026

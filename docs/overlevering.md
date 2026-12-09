@@ -1855,3 +1855,20 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 
 - Gaute ba om en undersøkelse av hva FrP gjorde for uføre i regjering, hva partiet sier nå, hva som står i budsjettet,
   og hva partiet kan tas på. Notatene ligger i `docs/frp-ufore-notater.md`. Ingen side er laget.
+
+## 10. desember 2026: de rikeste i skattelistene lagt inn på `/frp-fordelingsprofil` (fortsatt bare på grenen)
+
+- Gaute ba om at siden også regner ut hva de rikeste i landet får, med tall fra de nye skattelistene. Ny seksjon
+  «Hva de rikeste i landet får» med tabell over de seks høyeste formuene i skattelistene for 2025 (offentliggjort
+  2. desember 2026). Det tredje nøkkeltallet er byttet fra «2 mill. kr» til «71 mill. kr» (Witzøe). Tittelen er
+  ikke endret. Siden ligger fortsatt bare på grenen `utkast/frp-fordelingsprofil`, som nå er rebasert på master.
+- Formuene er hentet fra NRKs tabell «Formuestoppen», lest i utdrag fra søk. NRK-siden, Finansavisen og sol.no lot
+  seg ikke hente. Witzøe, Andresen-søstrene og Tangen er bekreftet i utdrag fra Dagbladet Børsen. Odd og Ole Robert
+  Reitan står bare i NRK-utdraget. Tallene må kontrolleres mot skattelistene før publisering.
+- Lettelsen er egen utregning i `lag_fordeling.py`: regjeringens satser for 2027 mot FrPs forslag, brukt på formuen
+  fra 2025, for en enslig. For store formuer er lettelsen 0,2 prosent av formuen minus 14 400 kroner. FrPs kutt i
+  verdsettingen av boliger er ikke med. Summen for de seks er 149,9 millioner kroner.
+- «Like mye som 12 200 personer» er 70,9 millioner delt på 5 800 kroner. «Rundt 390 millioner» er Witzøes
+  formuesskatt med regjeringens satser for 2027, regnet på formuen fra 2025. Det er ikke det han faktisk betalte.
+- At Røkke står med null i formue, er lest i VGs toppliste i utdrag. At han flyttet til Sveits, er skrevet etter
+  hukommelsen (2022).
