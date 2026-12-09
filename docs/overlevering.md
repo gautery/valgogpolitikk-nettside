@@ -1686,3 +1686,18 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Andre saker fra byrådstiden som er funnet, men ikke skrevet om: Adecco-saken (2011), bydelsopprøret om
   sykehjemsplasser (2009), konflikten med politiet om Plata og St. Halvardshjemmet (2018). Påstanden om at Listhaug
   la ned sykehjemskjøkkenene, er avvist av Faktisk.no og skal ikke brukes.
+
+## 9. desember 2026, kl. 22.00: Altea-siden skrevet om, fortsatt på grenen `utkast/frp-altea`
+
+- Gaute ba om at rapporten ble lest nøyere, at artikkelen la vekt på Listhaugs feil, og at teksten ble skrevet mer i
+  hans egen stil (direkte, med egne vurderinger). Ny tittel: «Listhaug la ned grunnsteinen. Sykehjemmet kom aldri».
+- Lest i Kommunerevisjonens rapport 17/2010 denne gangen: hovedbudskap og hele sammendraget, kapittel 2 om ansvar og
+  prosjektleder, kapittel 3 om informasjonen til bystyret (med utdrag fra spørretimen 23.04.2008 og høringen
+  17.03.2010), kapittel 5–7 og kommentarene fra byrådsavdelingene. Vedleggene er ikke lest.
+- Alle faktapåstandene i seksjonen «Feilene Listhaug må svare for» er hentet fra rapporten, bortsett fra årstallet for
+  grunnsteinen (2006, fra Nina Baches innlegg i bystyret slik rapporten gjengir det) og spørsmålet i høringen om
+  hvorfor prosjektet ikke ble stanset før (NRK). Vurderingene («dårlig dømmekraft», «en ganske spesiell måte å lese
+  de ordene på») er skrevet i Gautes stemme og er hans å stå for.
+- Siden har fortsatt egne seksjoner for det Listhaug ikke gjorde, det granskingene ikke fant, og svaret hennes.
+- Ikke kontrollert: PwC-rapporten og internrevisjonens rapport (unntatt offentlighet) er ikke lest. Nettavisen-sakene
+  fra 2009, 2010, 2019 og 2020 er bare lest i utdrag.
