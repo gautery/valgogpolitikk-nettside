@@ -66,10 +66,16 @@ seksjoner:
         tekst: >-
           FrP advarte mot nye utenlandskabler i 2013 og ga konsesjon til dem i
           2014.
-      - tittel: Eiendomsskatten
-      - tittel: Drivstoffavgiftene
+      - tittel: FrP lovet å fjerne eiendomsskatten. På boliger ble den doblet
+        lenke: /frp-eiendomsskatt
+        tekst: Mens FrP satt i regjering, fikk 83 flere kommuner eiendomsskatt på bolig.
+      - tittel: FrP lovet en krone lavere drivstoffavgift. Kuttet kom aldri
+        lenke: /frp-drivstoffavgifter
+        tekst: Etter seks år med FrPs finansminister var avgiftene høyere, ikke lavere.
       - tittel: Helseforetakene
-      - tittel: Underregulering av pensjonene
+      - tittel: FrP kaller det et pensjonsran. I regjering lot de det fortsette
+        lenke: /frp-pensjon
+        tekst: Seks trygdeoppgjør med FrP i regjering, alle med underregulering.
     bakgrunn: lys
     type: saksliste
 ---
