@@ -2067,3 +2067,38 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - **`/myter`:** ingressen slutter nå med «Flere kommer etter hvert.»
 - «Myter» ligger også i menyen øverst, mellom «Grunnkurs» og «Om» (`content/innstillinger.yml`). Gaute ba om det
   like etterpå. Lenkene i bunnteksten er ikke endret.
+
+## 10. desember 2026: uføre-utkastet gjort om til myteside (bare på grenen `utkast/ufore-myte`)
+
+- Gaute ville ha uføre-siden inn under «Myter om norsk politikk», med søkeordene folk bruker. Googles
+  autofullføring viser at folk skriver «hvor mange uføre er det i norge», «andel uføre i norge», «hvorfor er det så
+  mange uføre i norge», «unge uføre i norge» og «uføre i norge vs sverige». Ingen skriver «øker antall uføre».
+- Siden har fått ny adresse: `/hvor-mange-ufore-er-det-i-norge` (før `/oker-andelen-ufore`, som er slettet). Tittel:
+  «Hvor mange uføre er det i Norge, og blir det stadig flere?». Fortsatt `utkast: true`. Laget med
+  `/home/claude/skript/lag_uforemyte.py`, som bruker de samme tallene og kontrollene som `lag_uforeandel.py`.
+- Nytt: «Kort fortalt»-boks med myten («Det blir flere og flere uføre»), mellomtitler etter søkene, en bolk om hvem
+  som sier det (Altinget-overskriften «Stadig flere uføre» og Henrik Asheim i Altinget), og knapp til `/myter`.
+  Nøkkeltallene og «Oppsummert» er tatt ut. Tallene og tabellene er ellers uendret.
+- **Ny bolk «Hvorfor er det så mange uføre i Norge?»**, todelt slik Gaute ba om:
+  1. Bygger på Barth, Moene og Pedersen (2023), «Myten om det norske utenforskapet», Søkelys på arbeidslivet 3/2023,
+     som Gaute lastet opp. Brukt derfra: Norge øverst på uføretrygd, men midt på treet på trygd i alt (figur 1,
+     EU-SILC 2007 og 2012), sysselsetting 55–64 år bare slått av Sverige (figur 4), nest lavest andel unge utenfor
+     jobb og utdanning i OECD (figur 5, 2022), og at folk i land med dårligere ordninger forsørges av familien.
+  2. Sverige: innstrammingen i 2008 og tre historier fra Gautes karusell 10. august 2026 (Instagram `Db3Q_wgjNi8`),
+     som bygger på Ali Esbatis kapittel i «For rikt for hvem?» (Res Publica).
+- **Kontrollert og ikke kontrollert i Sverige-delen:**
+  - Kreftsyk kvinne: bekreftet i SVT 3. juli 2008 (Anna Olsson, brev fra Försäkringskassan om «påtagligt hot mot
+    livet inom de närmaste månaderna», bekreftet muntlig av saksbehandler). Lenket på siden.
+  - Soldat i Afghanistan: The Local og Sveriges Radio (2010) omtaler fire svenske soldater skadet av veibombe som
+    var i strid med Försäkringskassan. Metallskiven, skruene og «tre måneder» er ikke funnet i åpne kilder.
+  - Lastebilsjåfør i dialyse: ikke funnet i åpne kilder. Står bare i boka.
+  - «Etterpå har langt færre svensker fått uføretrygd»: bygger på omtale av svensk utvikling (bl.a. Grasdal i DN og
+    Asheims tall), ikke på svensk statistikk hentet direkte. Bør kontrolleres mot Försäkringskassan før publisering.
+  - Siden sier ikke at Sverige ikke har flere i jobb enn Norge (karusellen: 69,5 mot 69,4 prosent for 15–74 år).
+    Tallet er ikke kontrollert på nytt, og NOU 2019:7 har Sverige høyere for 25–54 år.
+- Ikke tatt med: forklaringen om at norske ordninger er rausere (Sysselsettingsutvalget, NOU 2021:2 kap. 9), og
+  Riksrevisionens funn (RiR 2018:9) om at avslag på sykepenger ikke i snitt ga dårligere helse.
+- **Må gjøres før publisering:** deleknappene i Datawrapper-grafen `oDO69` peker på den gamle adressen. Siden må
+  legges inn i listene på `/myter` og på forsiden.
+- Den andre chatten («Populære søk i Norge») hadde alt testet uføre-søkene og fant det samme, pluss hvem som ligger
+  øverst på Google: Nav og SSB på «hvor mange», blandet på «hvorfor er det så mange», svakt på «norge vs sverige».
