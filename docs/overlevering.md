@@ -2132,3 +2132,13 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   uten navn, fordi det ikke er kontrollert hvem av talerne som sa det.
 - Ikke med: at Sysselsettingsutvalget (NOU 2019:7) mente sysselsettingen for 25–54 år var klart lavere enn i
   Sverige, og at Nav og regjeringen selv kaller 700 000 «altfor mange».
+
+## 10. desember 2026: 700 000-siden lagt inn på master som utkast
+
+- Gaute sa ja til at `/700-000-utenfor-arbeidslivet` legges inn som utkast, og ba om at sitatet fra arbeidsministeren
+  tas med. Poenget hans: påstanden blir sagt «fra det mange mener er et venstreparti og ut til høyre».
+- Lagt til i bolken «Påstanden»: Kjersti Stenseng (Ap) om at det er «altfor mange som står utenfor arbeid og
+  utdanning i Norge», og at det er en av de største utfordringene vi har. Kilde: pressemeldingen fra Arbeids- og
+  inkluderingsdepartementet om Navs tall for 2025 (regjeringen.no). Sitatet er hentet fra søketreff, fordi
+  regjeringen.no ikke kan åpnes herfra. Ordlyden bør sees over mot pressemeldingen.
+- Siden har `utkast: true`, er ikke lenket fra noe sted og står ikke i listene på `/myter` og forsiden.

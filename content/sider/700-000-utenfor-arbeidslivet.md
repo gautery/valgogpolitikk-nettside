@@ -26,6 +26,8 @@ seksjoner:
 
     Investoren Øystein Stray Spetalen har sagt det slik: «Husk at det i dag er nesten 700 000 som ikke gjør noe. Som er på tiltak eller på Nav.»
 
+    Det blir sagt fra det mange mener er et venstreparti, og ut til høyre. Arbeidsminister Kjersti Stenseng fra Ap sier det er [«altfor mange som står utenfor arbeid og utdanning i Norge»](https://www.regjeringen.no/no/aktuelt/farre-unge-er-utenfor-arbeid-og-utdanning/id3169875/), og kaller det en av de største utfordringene vi har.
+
     I Stortinget blir de 700 000 kalt [«en enorm arbeidskraftreserve»](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2025-2026/refs-202526-12-09/sak4).
 
     Her ligger det jo masse mistillit mellom linjene. De færreste vil argumentere med at syke bør tvinges til å jobbe. Istedenfor mener en at en del av de som får stønader, ikke faktisk er syke. Tross åresvis med utredninger.
