@@ -1,6 +1,8 @@
 meny:
   - tekst: Grunnkurs
     lenke: /grunnkurs-i-ulikhet
+  - tekst: Myter
+    lenke: /myter
   - tekst: Om
     lenke: /om
   - tekst: Instagram

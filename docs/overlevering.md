@@ -2065,4 +2065,5 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   Finland-saken og lenke til `/myter`. Nye myter må legges inn i denne lista og i lista på `/myter`. Gaute skrev
   «Myter i norsk politikk» i meldingen. Siden heter «Myter om norsk politikk», og det navnet er brukt.
 - **`/myter`:** ingressen slutter nå med «Flere kommer etter hvert.»
-- «Myter» ligger ikke i menyen. Gaute valgte forsiden.
+- «Myter» ligger også i menyen øverst, mellom «Grunnkurs» og «Om» (`content/innstillinger.yml`). Gaute ba om det
+  like etterpå. Lenkene i bunnteksten er ikke endret.
