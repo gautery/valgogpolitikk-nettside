@@ -2187,3 +2187,6 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Den første utrullingen til produksjon (f587642) feilet hos Vercel med en gang, uten at bygget var endret;
   forhåndsvisningen av samme commit gikk fint. En tom commit (369cfbe) startet en ny utrulling, og den gikk gjennom.
   Årsaken er ikke funnet; loggen hos Vercel er ikke lest.
+- Kontrollert på den publiserte siden etter utrulling: alle fire sidene svarer 200 uten utkast-merke og noindex, har
+  «Del denne sida», og står i sitemap. Grafene dFq7w og Oo9nN er sett i nettleseren og vises som de skal. Grafen
+  2obCo på Norge mot Sverige og USA er ikke sett, bare at den er lagt inn.
