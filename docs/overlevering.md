@@ -2142,3 +2142,34 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   inkluderingsdepartementet om Navs tall for 2025 (regjeringen.no). Sitatet er hentet fra søketreff, fordi
   regjeringen.no ikke kan åpnes herfra. Ordlyden bør sees over mot pressemeldingen.
 - Siden har `utkast: true`, er ikke lenket fra noe sted og står ikke i listene på `/myter` og forsiden.
+
+## 10. desember 2026: fire nye utkast til mytesider (grenen `utkast/myter-2`)
+
+- Gaute ba om en side om «skattekutt for de rike gir vekst», og deretter, på egen hånd, «De rike betaler mer skatt
+  i Norge enn i andre land» og korte myter fra quizen i Grunnkurset. Alle fire er laget av
+  `/home/claude/skript/lag_myter2.py`, har `utkast: true` og overlinjen «Myter om norsk politikk», og er ikke lenket
+  fra noe sted. De ligger bare på grenen, ikke på master.
+- `/trickle-down-gir-skattekutt-for-de-rike-vekst`: bygget på karusellen 11. mai 2026 (Instagram DYNSBUKjDoV) og
+  bildeteksten. Søkeord i tittel og mellomtitler: «trickle down economics», «hva er trickle down economics».
+  Ingen søker på «gir skattekutt vekst», men det er spørsmålet siden svarer på.
+  - Avvik fra karusellen: «økte i snitt 0,7 % hvert år» er blitt «over 0,7 prosentpoeng fem år etter» (slik Hope og
+    Limberg skriver). «≈ 30 mrd kr» er blitt «over 30 milliarder kroner»: 0,7 prosent av BNP for Fastlands-Norge i
+    2025 (4 440 mrd. kr, SSB tabell 09189) er 31 mrd. Nasjonalinntekten er ikke hentet. Lagt til: at studien dekker
+    18 land, én setning om at det i Norge ofte kalles dynamisk skattepolitikk, og én setning om Gechert og
+    Heimberger (42 studier av selskapsskatt). Tatt ut: avsnittet om at satsene må opp.
+  - **Ikke kontrollert:** om MDG var med på skatteforliket (siden bruker Gautes liste), og at Ap «underskrev» (Ap
+    var med i flertallet i Innst. 273 S). Hurdalsplattformen og de to SSB-kildene fra karusellen er ikke lest.
+- `/betaler-de-rike-mer-skatt-i-norge-enn-i-sverige-og-usa`: bygget på karusellen 15. september 2026 (DdUnhVtjIkL,
+  de sju første bildene er lest) og leksjon 7. Tabellen har bare de tre tallene som står i leksjonen (USA 24,
+  Norge 22, Sverige 14). Karusellen har Frankrike 27 og Nederland 17; de er ikke kontrollert og står ikke i
+  tabellen. Teksten sier likevel «lavere enn Frankrike», som i karusellen. Søkeord: «skatt norge vs sverige»,
+  «skatt norge vs usa», «hvor mye skatt betaler de rikeste i norge».
+- `/progressiv-skatt-norge`: bygget på leksjon 6 og quizen. Søkeord: «progressiv skatt norge», «hvem betaler mest
+  skatt i norge». Bolken «Hva er progressiv skatt?» er ny tekst (to setninger).
+- `/hva-mener-hoyres-og-frps-velgere-om-skatt-pa-de-rike`: bygget på leksjon 5 og quizen. Bolken «Myten» er Gautes
+  egen formulering fra chatten. «Nesten dobbelt så mye» er 42,6 mot 22 prosent. Folk søker «hva mener høyre om
+  skatt»; ingen søker på velgerne.
+- Tallene i de tre siste er de samme som i Grunnkurset og er ikke kontrollert på nytt mot artiklene.
+- Grafene fra Datawrapper (2obCo, dFq7w, Oo9nN) er gjenbrukt fra leksjonene. De lastes ikke i skjermbildene herfra,
+  så det er ikke sett hvordan de står på sidene.
+- Når sidene publiseres, må de inn i listene på `/myter` og forsiden.
