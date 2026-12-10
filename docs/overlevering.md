@@ -1926,3 +1926,19 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   2013 til oktober 2021. At firårsgrensen i AAP er fra 2010 (Stoltenberg-regjeringen) og innstrammingen fra 2018,
   står i teksten.
 - Ikke gjort: graf i Datawrapper. Samlesiden for spørsmål og svar er ikke laget.
+
+## 10. desember 2026: avsnittet om Navs artikkel om unge uføre rettet (`/oker-andelen-ufore`, grenen)
+
+- Gaute spurte om Sigrid Landes artikkel (Arbeid og velferd 1/2023) var gjengitt godt nok. Artikkelen ble lest på
+  nytt, med sidetall. Rettet i seksjonen «Hvorfor ble de flyttet?»:
+  - 66 prosent gjelder økningen i gjennomsnittlig antall nye uføre under 30 år per år, 2015–2019 mot 2011–2013
+    (fra 1 829 til 3 647, tabell 1 s. 151). Siden sa bare «fra 2015 til 2019».
+  - Lagt til: 21 prosent var unge uten AAP (de fleste under 20 år), og årsaken der er usikker. 13 prosent var
+    tidligere AAP-mottakere som ikke hadde nådd makstid. Det siste står ikke på siden.
+  - Lagt til: veiledernes skifte fra arbeid til uføretrygd mot slutten av AAP-perioden (Ekelund 2022, s. 145), og
+    forfatterens egen motforestilling om at veksten kan være en framskynding (s. 144).
+  - «Færre jobber for dem uten utdanning» er byttet til «høyere krav til kompetanse i arbeidslivet», som er det
+    artikkelen sier (s. 142). «På grunn av» er byttet til «Mest på grunn av», fordi diskusjonen (s. 156–157) er
+    mer forsiktig enn sammendraget.
+- Skjermbildene er ikke tatt på nytt etter denne rettelsen. Artikkelen er fortsatt lest gjennom et verktøy som
+  oppsummerer, så sidetall og tall bør kontrolleres mot PDF-en.

@@ -61,13 +61,17 @@ seksjoner:
   overskrift: Hvorfor ble de flyttet?
   bakgrunn: hvit
   tekst: |-
-    På grunn av reglene for AAP.
+    Mest på grunn av reglene for AAP.
 
     AAP kom i 2010 og kunne som hovedregel vare i fire år. De første nådde grensen i 2014. I 2018 kuttet regjeringen grensen til tre år og gjorde det vanskeligere å få forlengelse. Da gikk flere over til uføretrygd.
 
-    [Nav har regnet på de unge](https://www.nav.no/_/attachment/download/36836ec9-8d43-41bf-a2cb-f0f747bf7fd3:6fa0c365f43260a73973392816bf48c2ae3d9461/10_0123_Arbeid_og_velferd-Hvorfor%20s%C3%A5%20sterk%20uf%C3%B8revekst%20blant%20unge%20i%20%C3%A5rene%202014-2019.pdf). Av økningen i nye uføre under 30 år fra 2015 til 2019 sto de som hadde nådd tidsgrensen i AAP, for to tredeler.
+    [Nav har regnet på de unge](https://www.nav.no/_/attachment/download/36836ec9-8d43-41bf-a2cb-f0f747bf7fd3:6fa0c365f43260a73973392816bf48c2ae3d9461/10_0123_Arbeid_og_velferd-Hvorfor%20s%C3%A5%20sterk%20uf%C3%B8revekst%20blant%20unge%20i%20%C3%A5rene%202014-2019.pdf). I årene 2015–2019 ble det dobbelt så mange nye uføre under 30 år som i 2011–2013. To tredeler av økningen var folk som hadde brukt opp tiden sin på AAP.
 
-    Nav nevner også langsommere endringer, uten å ha målt dem: mer åpenhet om psykiske lidelser og flere diagnoser, flere barn som overlever alvorlige tilstander, og færre jobber for dem uten utdanning.
+    Det handlet også om hvordan Nav jobbet. Når AAP-perioden nærmet seg slutten, gikk oppfølgingen over fra å handle om arbeid til å handle om uføretrygd. Ifølge en studie Nav viser til, kan noen ha blitt avklart til uføretrygd «litt for raskt».
+
+    Resten av økningen er mer usikker. En femdel var unge som ikke hadde hatt AAP, de fleste under 20 år. Nav nevner mulige forklaringer uten å ha målt dem: mer åpenhet om psykiske lidelser og flere diagnoser, flere barn som overlever alvorlige tilstander, og høyere krav til kompetanse i arbeidslivet.
+
+    Nav peker også på en annen lesning: Mange av dem ville blitt uføre uansett, bare senere.
 - type: tekst
   overskrift: Hva skjer nå?
   bakgrunn: lys
