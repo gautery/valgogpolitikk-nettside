@@ -2229,7 +2229,7 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Adressen til delingsbildet (`/myter/opengraph-image-19c1t8?2d576eeae3725e5f`) er den samme før og etter endringen.
   Facebook lagrer bilder etter adresse, så det gamle bildet kan bli hengende selv etter «Scrape Again».
 
-## 10. desember 2026: forslag til delingsbilde for `/myter` som viser påstandene (grenen `utkast/myter-delingsbilde`, ikke på master)
+## 10. desember 2026: forslag til delingsbilde for `/myter` som viser påstandene (lagt ut)
 
 - Gaute spurte om delingsbildet kunne være «av myte-nettsida, med flere av påstandene synlig».
 - `lagDelingsbilde` har fått valget `punkter`. Med to eller flere punkter tegnes bildet som oversiktssiden på PC:
@@ -2241,6 +2241,7 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   `/progressiv-skatt-norge` og `/grunnkurs-i-ulikhet`).
 - Adressen til alle delingsbilder får ny endelse (`?c61e376c…`) fordi koden er endret. Facebook henter dem derfor
   på nytt neste gang en side deles eller kjøres gjennom Sharing Debugger.
-- Ikke lagt ut: venter på ja fra Gaute.
+- Lagt ut på master (3166cd4) etter ja fra Gaute. Kontrollert på den publiserte siden: `/myter` leverer det hvite bildet
+  med fem påstander på ny adresse, og `/progressiv-skatt-norge` har fortsatt det mørke.
 - **Ikke gjort:** beskrivelsene på de fire nye mytesidene er lengre enn 140 tegn og kuttes i det mørke bildet
   (f.eks. «… den rikeste pr…» på `/progressiv-skatt-norge`). Ikke sett: hvordan Facebook beskjærer bildet.
