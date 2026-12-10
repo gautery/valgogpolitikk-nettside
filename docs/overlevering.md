@@ -2093,3 +2093,12 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Ikke med: den andre siden utover at utflytterne selv peker på formuesskatten. Civita (notat 20/2025) viser at
   utflyttingen av personer med over 100 mill. i formue var høy også i 2023.
 - Siden er ikke lagt inn i listene på `/myter` og forsiden.
+
+## 10. desember 2026: Sveits-utkastet lagt inn på master som utkast
+
+- Gaute sa ja til at `/flyttet-milliardaerene-til-sveits-pa-grunn-av-formuesskatten` legges inn som utkast, så han kan
+  redigere den i Pages CMS. Han vil endre noen småting selv. Siden har `utkast: true`, er ikke lenket fra noe sted og
+  står ikke i listene på `/myter` og forsiden.
+- Uføre-mytesiden ligger fortsatt bare på grenen `utkast/ufore-myte`. På master ligger den gamle versjonen
+  (`/oker-andelen-ufore`). Gaute har sagt at han vil skrive den om selv, men har ikke svart på om den nye versjonen
+  skal inn på master.
