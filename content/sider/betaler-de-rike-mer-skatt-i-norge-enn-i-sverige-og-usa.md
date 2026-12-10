@@ -1,7 +1,7 @@
 ---
 tittel: Betaler de rike mer skatt i Norge enn i Sverige og USA?
 beskrivelse: Norge er et høyskatteland for vanlige folk. Men de aller rikeste betaler 22 prosent i Norge, 24 prosent i USA og 14 prosent i Sverige. Formuesskatten gjør liten forskjell.
-utkast: true
+utkast: false
 oppdatert: '2026-12-10'
 seksjoner:
 - type: toppfelt
@@ -29,7 +29,9 @@ seksjoner:
   overskrift: Hvor mye skatt betaler de rikeste i Norge?
   bakgrunn: lys
   tekst: |-
-    Når alle skatter er regnet med, betaler folk flest i Norge rundt 45 til 55 prosent av inntekten sin. Det gjelder helt opp til de 5 prosent rikeste.
+    Forskerne har regnet ut hva alle grupper betaler i skatter og avgifter, inkludert blant annet moms.
+
+    Når alt er regnet med, betaler folk flest i Norge rundt 45 til 55 prosent av inntekten sin. Det gjelder helt opp til de 5 prosent rikeste.
 
     Så stuper andelen. De aller rikeste, omtrent Norges milliardærer, [betaler i overkant av 20 prosent](/skatt-etter-inntekt-i-norge).
 - type: tekst

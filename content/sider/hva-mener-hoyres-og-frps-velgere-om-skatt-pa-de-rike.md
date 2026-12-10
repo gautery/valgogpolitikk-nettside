@@ -1,7 +1,7 @@
 ---
 tittel: Hva mener Høyres og FrPs velgere om skatt på de rike?
 beskrivelse: Velgerne til alle ni partiene vil at de rikeste skal betale mest. Høyre-velgerne vil ha 43 prosent skatt på toppen, og FrP-velgerne 45. I dag betaler de aller rikeste 22 prosent.
-utkast: true
+utkast: false
 oppdatert: '2026-12-10'
 seksjoner:
 - type: toppfelt
@@ -42,7 +42,7 @@ seksjoner:
   overskrift: Og hva betaler de rikeste i dag?
   bakgrunn: lys
   tekst: |-
-    [22 prosent](/skatt-etter-inntekt-i-norge), når all inntekt og all skatt regnes med.
+    [22 prosent](/skatt-etter-inntekt-i-norge) av inntekten. Da er alle skatter og avgifter regnet med, inkludert blant annet moms.
 
     Høyres og FrPs velgere vil altså at de aller rikeste skal betale nesten dobbelt så mye som de gjør i dag.
 - type: tabell

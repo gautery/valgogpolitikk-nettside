@@ -89,7 +89,7 @@ seksjoner:
   tekst: |-
     Dette er fortsatt viktig å vite, fordi utflyttingene blir fortsatt brukt som «bevis» for at de rike blir skattet for hardt i Norge. Men det er ikke tilfelle, faktisk blir de beskattet usedvanlig lavt.
 
-    De som ligger midt i inntektsfordelingen, betaler 47 prosent i skatt. [De aller rikeste betaler 22 prosent](/skatt-etter-inntekt-i-norge).
+    Når alle skatter og avgifter regnes med, inkludert blant annet moms, betaler de som ligger midt i inntektsfordelingen 47 prosent. [De aller rikeste betaler 22 prosent](/skatt-etter-inntekt-i-norge).
 
     Den norske debatten om hvordan folk med høy formue må flykte landet er derfor helt urimelig, og bør erstattes med en diskusjon om hvordan vi kan sørge for en mer rettferdig (altså betydelig høyere) beskatning av de rike.
 

@@ -34,6 +34,10 @@ seksjoner:
   overskrift: Myter om norsk politikk
   tekst: Påstander som blir gjentatt i norsk politikk, sjekket mot kildene. Flere kommer etter hvert. [Se oversikten](/myter)
   saker:
+  - lenke: /trickle-down-gir-skattekutt-for-de-rike-vekst
+    tekst: Forskere har sjekket 30 store skattekutt for de rike. Effekten på vekst, arbeidsledighet og investeringer var null.
+  - lenke: /betaler-de-rike-mer-skatt-i-norge-enn-i-sverige-og-usa
+    tekst: Norge er et høyskatteland for vanlige folk. Men milliardærene betaler like lite som i USA.
   - lenke: /er-finlands-statsbudsjett-halvparten-av-norges
     tekst: Ja, tallet stemmer. Men det blir brukt til å si at den norske staten er uvanlig stor. Det stemmer ikke.
   bakgrunn: hvit

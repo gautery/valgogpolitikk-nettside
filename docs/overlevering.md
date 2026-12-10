@@ -2173,3 +2173,14 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Grafene fra Datawrapper (2obCo, dFq7w, Oo9nN) er gjenbrukt fra leksjonene. De lastes ikke i skjermbildene herfra,
   så det er ikke sett hvordan de står på sidene.
 - Når sidene publiseres, må de inn i listene på `/myter` og forsiden.
+
+## 10. desember 2026: de fire mytesidene publisert
+
+- Gaute sa at de fire sidene «kan publiseres direkte på siden». De har nå `utkast: false`.
+- Etter ønske fra Gaute står det nå på alle mytesider som bruker tallene fra Ring, Seim og Zucman, at forskerne har
+  regnet ut hva alle grupper betaler i skatter og avgifter, inkludert blant annet moms: `/progressiv-skatt-norge`,
+  `/betaler-de-rike-mer-skatt-i-norge-enn-i-sverige-og-usa`, `/hva-mener-hoyres-og-frps-velgere-om-skatt-pa-de-rike`
+  og Sveits-siden (som fortsatt er utkast). Trickle-down-siden har ingen av tallene.
+- `/myter` lister nå fem saker, de fire nye først. Beskrivelsen av siden er skrevet om, siden «Først ut» ikke passer
+  lenger. Forsiden viser tre: trickle-down, Norge mot Sverige og USA, og Finland. Resten ligger bak «Se oversikten».
+- Sveits-siden og 700 000-siden er fortsatt utkast.

@@ -1,7 +1,7 @@
 ---
 tittel: 'Trickle-down: Gir skattekutt for de rike mer vekst?'
 beskrivelse: Forskere har studert 30 store skattekutt for de rike i 18 land over 50 år. Effekten på vekst, arbeidsledighet og investeringer var null. Det eneste som økte, var ulikheten.
-utkast: true
+utkast: false
 oppdatert: '2026-12-10'
 seksjoner:
 - type: toppfelt

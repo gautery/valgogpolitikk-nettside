@@ -1,7 +1,7 @@
 ---
 tittel: 'Progressiv skatt i Norge: Hvem betaler mest skatt?'
 beskrivelse: Inntektsskatten i Norge er progressiv, men hele skattesystemet er det ikke. Skatten stiger til 56 prosent for dem rett under den rikeste prosenten. Så faller den til 22 prosent helt på toppen.
-utkast: true
+utkast: false
 oppdatert: '2026-12-10'
 seksjoner:
 - type: toppfelt
@@ -31,6 +31,8 @@ seksjoner:
   graf: https://datawrapper.dwcdn.net/dFq7w/
   grafBeskrivelse: Diagram over hvor stor andel av inntekten ulike inntektsgrupper i Norge betaler i skatt. Andelen stiger til 56 prosent rett under den rikeste prosenten og faller til 22 prosent helt på toppen.
   tekst: |-
+    Økonomene Marius Ring, David Seim og Gabriel Zucman har regnet ut hva alle grupper betaler i skatter og avgifter, inkludert blant annet moms.
+
     For de aller fleste virker skattesystemet progressivt. Jo høyere inntekt, jo større andel går til skatt.
 
     De med lavest inntekt betaler mellom 34 og 46 prosent, de midt i fordelingen 47 prosent, og gruppen rett under den rikeste prosenten betaler mest av alle: 56 prosent.
@@ -58,7 +60,7 @@ seksjoner:
   tekst: |-
     Det er satsen på overskudd som tas ut som utbytte. Men det meste av overskuddet blir stående i selskapene.
 
-    Når all inntekt og all skatt regnes med, betaler de aller rikeste 22 prosent.
+    Når all inntekt og alle skatter og avgifter regnes med, betaler de aller rikeste 22 prosent.
 
     Mer om tallene finner du i [Grunnkurs i økonomisk ulikhet](/skatt-etter-inntekt-i-norge).
 - type: kildeliste
