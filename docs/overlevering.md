@@ -1872,3 +1872,10 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   formuesskatt med regjeringens satser for 2027, regnet på formuen fra 2025. Det er ikke det han faktisk betalte.
 - At Røkke står med null i formue, er lest i VGs toppliste i utdrag. At han flyttet til Sveits, er skrevet etter
   hukommelsen (2022).
+
+## 10. desember 2026: `/frp-fordelingsprofil` lagt ut som utkast
+
+- Gaute sa ja. Siden ligger nå på master med `utkast: true`, og er lenket fra Del 1 på `/frp`.
+- Tittelen er byttet til «FrPs egen tabell stopper på 5 800 kroner. Witzøe får 71 millioner», både på siden og i
+  sakslista på `/frp`. Jeg spurte om publisering og tittelbytte i samme spørsmål, og Gaute svarte «Ja, legg den ut».
+  Den gamle tittelen var «… Milliardæren får 2 millioner».

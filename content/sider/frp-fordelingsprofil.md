@@ -1,12 +1,12 @@
 ---
-tittel: FrPs egen tabell stopper på 5 800 kroner. Milliardæren får 2 millioner
+tittel: FrPs egen tabell stopper på 5 800 kroner. Witzøe får 71 millioner
 beskrivelse: FrP har en tabell over hvem som får skattelette i budsjettet for 2027. Den stopper på 5 800 kroner. Formuesskattekuttet på 11,5 milliarder kroner er ikke med.
 utkast: true
 oppdatert: '2026-12-10'
 seksjoner:
 - type: toppfelt
   overlinje: FrPs alternative statsbudsjett for 2027
-  tittel: FrPs egen tabell stopper på 5 800 kroner. Milliardæren får 2 millioner
+  tittel: FrPs egen tabell stopper på 5 800 kroner. Witzøe får 71 millioner
   ingress: 'FrP har en tabell som viser hvem som får skattelette i partiets budsjett for 2027. Den stopper på 5 800 kroner. Det er fordi den største lettelsen ikke er med: 11,5 milliarder kroner i lavere formuesskatt.'
   bokrygger: false
   konfetti: false

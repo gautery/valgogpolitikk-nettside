@@ -34,7 +34,7 @@ seksjoner:
         tekst: >-
           Løfter for rundt 90 milliarder kroner i året er ikke med i FrPs eget
           budsjett for 2027.
-      - tittel: FrPs egen tabell stopper på 5 800 kroner. Milliardæren får 2 millioner
+      - tittel: FrPs egen tabell stopper på 5 800 kroner. Witzøe får 71 millioner
         lenke: /frp-fordelingsprofil
         tekst: Formuesskattekuttet på 11,5 milliarder kroner er ikke med i FrPs tabell over hvem som får skattelette.
     bakgrunn: lys
