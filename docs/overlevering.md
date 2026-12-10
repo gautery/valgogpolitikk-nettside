@@ -2048,3 +2048,21 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Samlesiden er ikke lagt i menyen eller på forsiden. Eneste vei dit er knappen nederst på Finland-siden.
 - De to eldre spørsmålssidene (`/oker-andelen-ufore`, `/hva-bruker-staten-penger-pa`) er fortsatt utkast med
   overlinja «Spørsmål og svar». Det er ikke avklart om de skal inn under «Myter om norsk politikk».
+
+## 10. desember 2026: påmelding til nyhetsbrevet nederst på alle artikkelsider, «Myter om norsk politikk» på forsiden
+
+- Gaute ba om påmelding til nyhetsbrevet nederst på alle artikkelsidene, om «Myter om norsk politikk» på forsiden,
+  og om at samlesiden sier at det kommer flere etter hvert.
+- **Nyhetsbrev:** `src/app/(site)/[side]/page.tsx` legger nå nyhetsbrev-klossen fra forsiden nederst på alle sider som
+  begynner med et toppfelt med overlinje, og som ikke har `saksliste`, `samarbeid`, `nyhetsbrev`, `feiring` eller
+  `fremhevet` (se `nyhetsbrevNederst`). Teksten endres ett sted: i nyhetsbrev-klossen på forsiden. Kommentarsidene
+  hadde dette fra før gjennom `KommentarSide`. Nytt er de åtte leksjonene i Grunnkurset, Finland-siden og alle
+  utkastene (FrP-sidene, spørsmålssidene, påbyggingen), som får den når de publiseres. Oversiktssidene, Om,
+  `/myter` og feiringen har den ikke. En artikkelside uten overlinje får ikke påmeldingen.
+- Den egne nyhetsbrev-klossen på Finland-siden er tatt ut, så den ikke står to ganger. Knappen nederst heter nå
+  «Til Myter om norsk politikk».
+- **Forsiden:** ny `saksliste` mellom budsjettavtalen og Grunnkurset, med overskriften «Myter om norsk politikk»,
+  Finland-saken og lenke til `/myter`. Nye myter må legges inn i denne lista og i lista på `/myter`. Gaute skrev
+  «Myter i norsk politikk» i meldingen. Siden heter «Myter om norsk politikk», og det navnet er brukt.
+- **`/myter`:** ingressen slutter nå med «Flere kommer etter hvert.»
+- «Myter» ligger ikke i menyen. Gaute valgte forsiden.

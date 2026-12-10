@@ -30,6 +30,13 @@ seksjoner:
   tekst: Ap, Sp, SV, Rødt og MDG er enige. Se hva hvert parti fikk gjennom, sak for sak.
   tilknyttetMerke: Kommentar
   tilknyttetLenke: /kommentar-budsjettavtalen
+- type: saksliste
+  overskrift: Myter om norsk politikk
+  tekst: Påstander som blir gjentatt i norsk politikk, sjekket mot kildene. Flere kommer etter hvert. [Se oversikten](/myter)
+  saker:
+  - lenke: /er-finlands-statsbudsjett-halvparten-av-norges
+    tekst: Ja, tallet stemmer. Men det blir brukt til å si at den norske staten er uvanlig stor. Det stemmer ikke.
+  bakgrunn: hvit
 - type: fremhevet
   overskrift: Grunnkurs i økonomisk ulikhet
   tekst: Åtte korte sider om ulikhet i Norge, basert på noen av de viktigste rapportene som har kommet

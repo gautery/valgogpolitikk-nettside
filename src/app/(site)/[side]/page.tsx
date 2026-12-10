@@ -7,7 +7,7 @@ import Klosser from "@/components/klosser/Klosser";
 import StrukturerteData from "@/components/StrukturerteData";
 import { hentAlleKaruseller, lesKarusell } from "@/lib/karuseller";
 import { artikkelData, brodsmuleData, NETTSTED, norskDato, sideMeta } from "@/lib/seo";
-import { forelderSide, hentAlleSider, lesSide, overlinje, type Side as SideType } from "@/lib/sider";
+import { forelderSide, hentAlleSider, lesForside, lesSide, overlinje, type Side as SideType } from "@/lib/sider";
 
 // Sider på toppnivå: valgogpolitikk.no/<adresse>.
 // Adressen er enten en karusellside (content/karuseller) eller en side bygd av
@@ -31,6 +31,20 @@ export function generateStaticParams() {
 // og begynner med et vanlig toppfelt. Oversiktssider, Om og feiringen er ikke artikler.
 function erArtikkel(s: SideType) {
   return s.mal === "kommentar" || (s.seksjoner[0]?.type === "toppfelt" && forelderSide(s) !== null);
+}
+
+// Påmelding til nyhetsbrevet står nederst på alle artikkelsider: sider som begynner med et toppfelt med en linje over
+// tittelen («Myter om norsk politikk», «Grunnkurs …, leksjon 1 av 8», «Spørsmål og svar»). Oversiktssider har ingen
+// slik linje eller har en saksliste, og får den ikke. Har siden alt en egen påmelding eller en oppfordring om å ta
+// kontakt, legges det ikke til en til. Teksten er den som står i nyhetsbrev-klossen på forsiden, så den endres ett sted.
+// Kommentarsider har samme påmelding fra KommentarSide.
+const UTEN_NYHETSBREV = new Set(["saksliste", "samarbeid", "nyhetsbrev", "feiring", "fremhevet"]);
+function nyhetsbrevNederst(s: SideType) {
+  const artikkel = s.seksjoner[0]?.type === "toppfelt" && overlinje(s) !== "" && !s.seksjoner.some((k) => UTEN_NYHETSBREV.has(k.type));
+  if (!artikkel) return [];
+  return lesForside()
+    .seksjoner.filter((k) => k.type === "nyhetsbrev")
+    .slice(0, 1);
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ side: string }> }): Promise<Metadata> {
@@ -77,6 +91,8 @@ export default async function Side({ params }: { params: Promise<{ side: string 
   if (!s) notFound();
   // Utkast får ingen «Del»-knapp.
   const del = s.utkast ? undefined : { tittel: s.tittel, lenke: `${NETTSTED}/${s.slug}` };
+  const kommentar = passerSomKommentar(s);
+  const nyhetsbrev = kommentar ? [] : nyhetsbrevNederst(s);
   return (
     <>
       {!s.utkast && <StrukturerteData data={strukturert(s)} />}
@@ -87,8 +103,9 @@ export default async function Side({ params }: { params: Promise<{ side: string 
           </p>
         </div>
       )}
-      {passerSomKommentar(s) ? <KommentarSide s={s} del={del} /> : <Klosser seksjoner={s.seksjoner} ktx={{ utkastSide: s.utkast, oppdatert: s.oppdatert, del }} />}
-      {del && erArtikkel(s) && !passerSomKommentar(s) && (
+      {kommentar ? <KommentarSide s={s} del={del} /> : <Klosser seksjoner={s.seksjoner} ktx={{ utkastSide: s.utkast, oppdatert: s.oppdatert, del }} />}
+      {nyhetsbrev.length > 0 && <Klosser seksjoner={nyhetsbrev} />}
+      {del && erArtikkel(s) && !kommentar && (
         <div className="border-t border-black bg-white px-6 py-10 md:py-12">
           <div className="mx-auto max-w-[1100px]">
             <h2 className="mb-4 font-display text-[24px] leading-[1.1] text-black">Del denne sida</h2>

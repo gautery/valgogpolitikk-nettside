@@ -6,7 +6,7 @@ oppdatert: '2026-12-10'
 seksjoner:
 - type: toppfelt
   tittel: Myter om norsk politikk
-  ingress: Påstander som blir gjentatt i norsk politikk, sjekket mot kildene.
+  ingress: Påstander som blir gjentatt i norsk politikk, sjekket mot kildene. Flere kommer etter hvert.
   bokrygger: false
   konfetti: false
   farge: mork

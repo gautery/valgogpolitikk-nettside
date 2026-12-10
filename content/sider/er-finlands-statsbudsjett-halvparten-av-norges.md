@@ -99,12 +99,8 @@ seksjoner:
   - navn: Total Expenditure on Pensions
     utgiver: Pensionsskyddscentralen (ETK), tall for 2025
     lenke: https://www.etk.fi/en/statistics-2/statistics/total-expenditure-on-pensions/
-- type: nyhetsbrev
-  overskrift: Jeg leser rapportene slik at du slipper
-  bakgrunn: hvit
-  tekst: Meld deg på nyhetsbrevet for å få jevnlige oppdateringer om norsk politikk fra et venstresideperspektiv.
 - type: knapp
-  tekst: Flere myter om norsk politikk
+  tekst: Til Myter om norsk politikk
   lenke: /myter
-  bakgrunn: lys
+  bakgrunn: hvit
 ---
