@@ -1,11 +1,11 @@
 ---
 tittel: Er Finlands statsbudsjett halvparten så stort som Norges?
 beskrivelse: 'Ja, tallet stemmer: 1 991 mot 1 039 milliarder kroner i 2025. Men i Finland ligger det meste av pensjonene utenfor statsbudsjettet, og målt mot økonomien er offentlig sektor omtrent like stor i de to landene.'
-utkast: true
+utkast: false
 oppdatert: '2026-12-10'
 seksjoner:
 - type: toppfelt
-  overlinje: Spørsmål og svar
+  overlinje: Myter om norsk politikk
   tittel: Er Finlands statsbudsjett halvparten så stort som Norges?
   ingress: Ja, tallet stemmer. Men det blir brukt til å si at den norske staten er uvanlig stor. Det stemmer ikke.
   bokrygger: false
@@ -99,4 +99,12 @@ seksjoner:
   - navn: Total Expenditure on Pensions
     utgiver: Pensionsskyddscentralen (ETK), tall for 2025
     lenke: https://www.etk.fi/en/statistics-2/statistics/total-expenditure-on-pensions/
+- type: nyhetsbrev
+  overskrift: Jeg leser rapportene slik at du slipper
+  bakgrunn: hvit
+  tekst: Meld deg på nyhetsbrevet for å få jevnlige oppdateringer om norsk politikk fra et venstresideperspektiv.
+- type: knapp
+  tekst: Flere myter om norsk politikk
+  lenke: /myter
+  bakgrunn: lys
 ---

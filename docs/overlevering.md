@@ -2027,3 +2027,24 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Tallene er fra 2025 og 2024. De er ikke oppdatert, fordi svaret fra Finansdepartementet er den nyeste
   sammenligningen som er gjort på samme måte for begge land.
 - Siden lenker ikke til `/hva-bruker-staten-penger-pa`, som også er utkast.
+
+## 10. desember 2026: Finland-siden publisert, og samlesiden «Myter om norsk politikk» (`/myter`)
+
+- Gaute sa at Finland-siden kan legges ut live, og ba om en samleside som heter «Myter om norsk politikk» med
+  oppfordringen «Har du en myte om norsk politikk du vil at jeg skal gå igjennom, send meg e-post her» og e-posten.
+- `/er-finlands-statsbudsjett-halvparten-av-norges` har nå `utkast: false`. Overlinja er endret fra «Spørsmål og
+  svar» til «Myter om norsk politikk». Den må være lik tittelen på samlesiden: da regner koden siden som en
+  artikkel under samlesiden (`forelderSide` i `src/lib/sider.ts`), og den får brødsmulesti til søkemotorene og
+  «Del denne sida» nederst. Nye mytesider må ha samme overlinje.
+- `/myter` (`content/sider/myter.md`) er publisert: toppfelt, en saksliste med Finland-siden, og en
+  `samarbeid`-kloss med oppfordringen og `valgogpolitikk@proton.me`. Ingressen («Påstander som blir gjentatt i norsk
+  politikk, sjekket mot kildene.») er skrevet av Claude. Gaute kan endre den i Pages CMS.
+- Begge sidene lages av `/home/claude/skript/lag_finland.py`.
+- **Deling:** alle publiserte sider bygd av klosser har «Del»-knapp under ingressen. Utkast har den ikke, og det var
+  derfor Finland-utkastet manglet den. Ingen kode er endret for dette.
+- **Nyhetsbrev:** Finland-siden har fått `nyhetsbrev`-klossen nederst, med samme tekst som på forsiden. Samlesiden
+  har den ikke, fordi den alt har e-postoppfordringen. Gaute spurte hvor mange sider som bør ha påmelding. Rådet var
+  én påmelding nederst på hver artikkelside. Det er ikke rullet ut på de andre sidene.
+- Samlesiden er ikke lagt i menyen eller på forsiden. Eneste vei dit er knappen nederst på Finland-siden.
+- De to eldre spørsmålssidene (`/oker-andelen-ufore`, `/hva-bruker-staten-penger-pa`) er fortsatt utkast med
+  overlinja «Spørsmål og svar». Det er ikke avklart om de skal inn under «Myter om norsk politikk».
