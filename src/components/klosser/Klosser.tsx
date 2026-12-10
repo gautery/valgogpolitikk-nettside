@@ -447,6 +447,26 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
       );
     }
 
+    case "kortfortalt": {
+      if (!kloss.tekst) return null;
+      // Samme lyse rosa felt som overskriftene i karusellene. Punktene er større enn brødteksten, så boksen kan leses alene.
+      return (
+        <section className="bg-background px-6 pb-2 pt-10 md:pt-12">
+          <div className="mx-auto max-w-[1100px]">
+            <div className="max-w-[680px] rounded-[10px] bg-accent-light px-6 py-6 sm:px-8 sm:py-7">
+              <h2 className="mb-4 font-display text-[22px] leading-tight text-black sm:text-[24px]">
+                {kloss.overskrift || "Kort fortalt"}
+              </h2>
+              <Markdown
+                kilde={kloss.tekst}
+                klasse="text-[17px] leading-[1.55] text-black [&_li]:pl-1 [&_ol]:space-y-3 [&_ul]:space-y-3 [&_ul]:marker:text-accent"
+              />
+            </div>
+          </div>
+        </section>
+      );
+    }
+
     case "sitat":
       if (!kloss.sitat) return null;
       return (

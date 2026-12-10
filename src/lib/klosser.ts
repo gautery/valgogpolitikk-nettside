@@ -189,6 +189,15 @@ export type Utdypingsliste = {
   bakgrunn?: Bakgrunn;
 };
 
+/** Boks rett under toppfeltet med det viktigste i to–fire korte punkter. Utdypingen kommer i klossene under. */
+export type KortFortalt = {
+  type: "kortfortalt";
+  /** Står øverst i boksen. Tom gir «Kort fortalt». */
+  overskrift?: string;
+  /** Markdown. Helst en punktliste med to til fire korte punkter. */
+  tekst?: string;
+};
+
 export type Sitat = {
   type: "sitat";
   sitat?: string;
@@ -396,6 +405,7 @@ export type Kloss =
   | Motstilling
   | Loftetabell
   | Nokkeltall
+  | KortFortalt
   | Bilde
   | Datawrapper
   | TabellKloss

@@ -1994,3 +1994,36 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Gaute sa ja. Siden ligger nå på master med `utkast: true`. Den er ikke lenket fra noe sted, og samlesiden for
   spørsmål og svar er ikke laget.
 - Kommentarfeltene i lista «Hva ligger i hvert kakestykke?» er tomme. Gaute kan fylle dem i Pages CMS.
+
+## 10. desember 2026: ny kloss «Kort fortalt» og utkast til spørsmålsside om Finlands statsbudsjett (bare på grenen `utkast/finland`)
+
+- Gaute ba om at de tidligere karusellene gjøres om til spørsmålssider, og at Finland-karusellen (29. juni 2026,
+  85 000 visninger) kommer først. Han ba om at teksten skrives i hans språk, kort, med kildene han selv brukte.
+- **Ny kloss `kortfortalt`** (Gautes idé): rosa boks rett under toppfeltet med det viktigste i to til fire punkter.
+  Feltene er `overskrift` (tom gir «Kort fortalt») og `tekst` (punktliste). Lagt inn i `src/lib/klosser.ts`,
+  `src/components/klosser/Klosser.tsx`, `.pages.yml` og katalogen på `/klosser`. Tanken er at spørsmålssidene bruker
+  boksen i stedet for nøkkeltall. De to eldre spørsmålssidene har ikke fått den.
+- **Siden** er `content/sider/er-finlands-statsbudsjett-halvparten-av-norges.md`, `utkast: true`, laget med
+  `/home/claude/skript/lag_finland.py`. Teksten er i hovedsak Gautes egne setninger fra lysbildene og bildeteksten.
+  Avslutningen («Hadde det bare vært så enkelt!») er hans, ordrett.
+- Kilder, kontrollert 10. desember:
+  - Finansdepartementets svar 29.9.2025 på Dokument nr. 15:3169 (2024–2025), spørsmål fra Sivert Bjørnstad (FrP):
+    statsbudsjettet 2025 er 1 991,2 mrd. kr i Norge og 1 038,6 mrd. kr i Finland. Offentlige utgifter i 2024 er
+    53,8 prosent av justert BNI i Norge og 57,2 i Finland, og 62,0 prosent av BNP for Fastlands-Norge mot 57,6 i
+    Finland. Tallene i karusellen stemmer med svaret.
+  - SSB Rapporter 2025/8, tabell 4.1: snitt 2019–2023 er 58,2 prosent for Norge (petroleumskorrigert BNI) og 54,5 for
+    Finland. Norge ligger altså over Finland hos SSB og under hos Finansdepartementet. Siden viser alle tre målene.
+  - ETK: arbeidspensjoner utbetalt i 2025 er 37,2 mrd. euro, rundt 435 mrd. kr med kursen Finansdepartementet brukte
+    (88,8 mrd. euro = 1 038,6 mrd. kr). Kostnadene i privat sektor er 24,1 av 37,7 mrd. euro.
+- **Avvik fra karusellen:** karusellen sier at delen av trygdesystemet utenfor statsbudsjettet er «over 500
+  milliarder», og at «over halvparten» av forskjellen forsvinner. Det står ikke i Finansdepartementets svar, og
+  Claude fant ikke kilden. Siden sier derfor 435 milliarder i arbeidspensjoner, at «det meste» går utenom
+  statsbudsjettet, og at «en stor del» av forskjellen forsvinner. Statens egne tjenestepensjoner går trolig over
+  det finske statsbudsjettet. Det er ikke kontrollert, og er grunnen til at siden ikke sier at alt ligger utenfor.
+- Lagt til av Claude, ikke fra karusellen: setningen om at en lærer eller sykepleier koster mer i Norge, de to
+  ekstra målene i tabellen, og hvem som stilte spørsmålet til Finansdepartementet.
+- Ikke tatt med fra bildeteksten: at Finland må ha høyere skattenivå enn Norge (ikke kontrollert, og Finland har
+  underskudd), og avsnittene om jernbanen og foretaksmodellen.
+- Tallene er fra 2025 og 2024. De er ikke oppdatert, fordi svaret fra Finansdepartementet er den nyeste
+  sammenligningen som er gjort på samme måte for begge land.
+- Siden lenker ikke til `/hva-bruker-staten-penger-pa`, som også er utkast.

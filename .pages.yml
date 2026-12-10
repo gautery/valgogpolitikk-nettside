@@ -1193,6 +1193,18 @@ components:
           - name: bakgrunn
             component: bakgrunn
 
+      - name: kortfortalt
+        label: Kort fortalt
+        fields:
+          - name: overskrift
+            label: Overskrift
+            description: Står øverst i boksen. Tomt felt gir «Kort fortalt».
+            type: string
+          - name: tekst
+            label: Punktene
+            description: Det viktigste på siden i to til fire korte punkter. Bruk punktliste. Boksen står best rett under toppfeltet, og utdypingen kommer i klossene under.
+            type: rich-text
+
       - name: sitat
         label: Sitat
         fields:

@@ -40,6 +40,16 @@ function katalog(): Oppføring[] {
       kloss: { type: "tekst", overskrift: skatt?.tittel, tekst: skatt?.avsnitt.join("\n\n") },
     },
     {
+      navn: "Kort fortalt",
+      bruk: "Rosa boks rett under toppfeltet med det viktigste i to til fire punkter. Utdypingen kommer i klossene under.",
+      felt: "Overskrift, punktene",
+      kloss: {
+        type: "kortfortalt",
+        tekst:
+          "- Det viktigste svaret, i én setning.\n- Det leseren må vite for å forstå svaret.\n- Det som overrasker, eller det som ofte blir utelatt.",
+      },
+    },
+    {
       navn: "Nøkkeltall",
       bruk: "Fire tall eller færre, med kilde. Gir best effekt rett etter toppfeltet.",
       felt: "Overskrift, tall (tall, forklaring, kilde, lenke), bakgrunn",
