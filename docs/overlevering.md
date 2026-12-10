@@ -2190,3 +2190,16 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Kontrollert på den publiserte siden etter utrulling: alle fire sidene svarer 200 uten utkast-merke og noindex, har
   «Del denne sida», og står i sitemap. Grafene dFq7w og Oo9nN er sett i nettleseren og vises som de skal. Grafen
   2obCo på Norge mot Sverige og USA er ikke sett, bare at den er lagt inn.
+
+## 10. desember 2026: forslag til ny topp på `/myter` (grenen `utkast/myter-topp`, ikke på master)
+
+- Gaute syntes første skjermbilde på `/myter` var for luftig på PC: bare tittel, ingress, dato og Del-knapp, og
+  lista begynte under kanten av skjermen.
+- Forslag: når et vanlig toppfelt (ikke rosa, uten bilde og bokrygger) følges rett av en saksliste uten overskrift,
+  tekst og merke, vises de to som én «oversiktstopp» (`Oversiktstopp` i `Klosser.tsx`). På brede skjermer står
+  lista ved siden av tittelen. På telefon står den rett under Del-knappen, uten strek og seksjonsluft imellom:
+  første sak begynner ca. 90 punkter høyere enn før. Innholdet i `content/sider/myter.md` er ikke endret.
+- Regelen treffer i dag bare `/myter`. En saksliste med overskrift eller tekst vises som før.
+- Radene i sakslista er flyttet ut i `synligeSaker` og `Saksrader`, uten endring i utseendet.
+- Kontrollert lokalt: bygget går, én h1, fem saker, ingen sidelengs rulling på 390 og 1440 punkter.
+  **Ikke kontrollert:** nettbrett (768–1023 punkter, der lista står under tittelen), og tastaturrekkefølge.

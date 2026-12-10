@@ -339,42 +339,14 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
     }
 
     case "saksliste": {
-      // Saker som peker på et utkast, vises bare mens oversiktssiden selv er utkast. Da er de merket «Utkast».
-      const saker = (kloss.saker ?? [])
-        .map((sak) => {
-          const side = sak.lenke ? tilknyttetSide(sak.lenke) : null;
-          return { ...sak, tittel: sak.tittel || side?.tittel || "", utkast: side?.utkast === true };
-        })
-        .filter((sak) => sak.tittel && (!sak.utkast || ktx.utkastSide || DEMO));
+      const saker = synligeSaker(kloss, ktx);
       if (!kloss.overskrift && !kloss.tekst && saker.length === 0) return null;
       return (
         <Seksjon bakgrunn={kloss.bakgrunn}>
           {kloss.merke && <p className="mb-3 text-[15px] font-semibold text-black">{kloss.merke}</p>}
           <Overskrift>{kloss.overskrift}</Overskrift>
           {kloss.tekst && <Markdown kilde={kloss.tekst} />}
-          {saker.length > 0 && (
-            <ul className={`max-w-[720px] ${kloss.tekst ? "mt-8" : ""}`}>
-              {saker.map((sak, i) => (
-                <li key={i} className="border-t border-black py-5 last:border-b">
-                  <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                    {sak.lenke ? (
-                      <Lenke
-                        href={sak.lenke}
-                        className="font-display text-[20px] leading-snug text-black underline decoration-2 underline-offset-4 hover:text-accent-dark sm:text-[22px]"
-                      >
-                        {sak.tittel}
-                      </Lenke>
-                    ) : (
-                      <span className="font-display text-[20px] leading-snug text-text-muted sm:text-[22px]">{sak.tittel}</span>
-                    )}
-                    {!sak.lenke && <span className="text-[13px] font-semibold text-text-muted">Kommer</span>}
-                    {sak.utkast && <span className="rounded-[4px] bg-amber-100 px-1.5 py-0.5 text-[12px] font-semibold text-amber-900">Utkast</span>}
-                  </div>
-                  {sak.tekst && <p className="mt-2 max-w-[640px] text-[15px] leading-[1.7] text-text-secondary">{sak.tekst}</p>}
-                </li>
-              ))}
-            </ul>
-          )}
+          {saker.length > 0 && <Saksrader saker={saker} klasse={`max-w-[720px] ${kloss.tekst ? "mt-8" : ""}`} />}
         </Seksjon>
       );
     }
@@ -1265,6 +1237,73 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
 
 // En tabell eller en liste som kan åpnes, uten egen overskrift, hører til seksjonen over når de har samme bakgrunn.
 // Det samme gjelder tekst uten overskrift rett etter en slik kloss. Andre klosser står som før.
+type Sak = { tittel: string; lenke?: string; tekst?: string; utkast: boolean };
+
+/** Saker som peker på et utkast, vises bare mens oversiktssiden selv er utkast. Da er de merket «Utkast». */
+function synligeSaker(kloss: Extract<Kloss, { type: "saksliste" }>, ktx: KlossKontekst): Sak[] {
+  return (kloss.saker ?? [])
+    .map((sak) => {
+      const side = sak.lenke ? tilknyttetSide(sak.lenke) : null;
+      return { ...sak, tittel: sak.tittel || side?.tittel || "", utkast: side?.utkast === true };
+    })
+    .filter((sak) => sak.tittel && (!sak.utkast || ktx.utkastSide || DEMO));
+}
+
+function Saksrader({ saker, klasse = "" }: { saker: Sak[]; klasse?: string }) {
+  return (
+    <ul className={klasse}>
+      {saker.map((sak, i) => (
+        <li key={i} className="border-t border-black py-5 last:border-b">
+          <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            {sak.lenke ? (
+              <Lenke
+                href={sak.lenke}
+                className="font-display text-[20px] leading-snug text-black underline decoration-2 underline-offset-4 hover:text-accent-dark sm:text-[22px]"
+              >
+                {sak.tittel}
+              </Lenke>
+            ) : (
+              <span className="font-display text-[20px] leading-snug text-text-muted sm:text-[22px]">{sak.tittel}</span>
+            )}
+            {!sak.lenke && <span className="text-[13px] font-semibold text-text-muted">Kommer</span>}
+            {sak.utkast && <span className="rounded-[4px] bg-amber-100 px-1.5 py-0.5 text-[12px] font-semibold text-amber-900">Utkast</span>}
+          </div>
+          {sak.tekst && <p className="mt-2 max-w-[640px] text-[15px] leading-[1.7] text-text-secondary">{sak.tekst}</p>}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/**
+ * Oversiktsside: et vanlig toppfelt som følges rett av en saksliste uten egen overskrift.
+ * Da er lista selve innholdet. På brede skjermer står den ved siden av tittelen, så leseren ser sakene med en gang.
+ * På telefon står den rett under ingressen, uten strek og ekstra luft imellom.
+ */
+function erOversiktstopp(topp: Kloss | undefined, liste: Kloss | undefined) {
+  return (
+    topp?.type === "toppfelt" && topp.farge !== "rosa" && !topp.bilde && !topp.bokrygger &&
+    liste?.type === "saksliste" && !liste.overskrift && !liste.tekst && !liste.merke && (liste.saker ?? []).length > 0
+  );
+}
+
+function Oversiktstopp({ topp, liste, ktx }: { topp: Extract<Kloss, { type: "toppfelt" }>; liste: Extract<Kloss, { type: "saksliste" }>; ktx: KlossKontekst }) {
+  return (
+    <div className="border-b border-black bg-white px-6 py-10 md:py-14">
+      <div className="mx-auto grid max-w-[1100px] gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-16">
+        <div>
+          {topp.overlinje && <p className="mb-5 text-[15px] font-semibold text-black">{topp.overlinje}</p>}
+          {topp.tittel && <h1 className="font-display text-[42px] leading-[1.02] text-black sm:text-[56px] lg:text-[60px]">{topp.tittel}</h1>}
+          {topp.ingress && <p className="mt-6 max-w-[520px] text-[18px] leading-[1.55] text-text-secondary">{topp.ingress}</p>}
+          <SistOppdatert dato={ktx.oppdatert} klasse="mt-6 text-[15px] text-text-secondary" />
+          {ktx.del && <Del tittel={ktx.del.tittel} lenke={ktx.del.lenke} sted="topp" klasse="mt-6" />}
+        </div>
+        <Saksrader saker={synligeSaker(liste, ktx)} klasse="lg:mt-2" />
+      </div>
+    </div>
+  );
+}
+
 function fortsetter(forrige: Kloss | undefined, k: Kloss) {
   if (!forrige || forrige.type === "toppfelt" || !("bakgrunn" in forrige)) return false;
   const lik = ("bakgrunn" in k ? k.bakgrunn ?? "hvit" : "") === (forrige.bakgrunn ?? "hvit");
@@ -1283,9 +1322,15 @@ export default function Klosser({ seksjoner, ktx = {} }: { seksjoner: Kloss[]; k
   const medFremhevet = { ...ktx, fremhevet };
   return (
     <>
-      {seksjoner.map((k, i) => (
-        <EnKloss key={i} kloss={k} ktx={{ ...medFremhevet, fortsetter: fortsetter(seksjoner[i - 1], k) }} />
-      ))}
+      {seksjoner.map((k, i) => {
+        const neste = seksjoner[i + 1];
+        if (k.type === "toppfelt" && neste?.type === "saksliste" && erOversiktstopp(k, neste)) {
+          return <Oversiktstopp key={i} topp={k} liste={neste} ktx={medFremhevet} />;
+        }
+        // Lista er alt vist ved siden av tittelen.
+        if (k.type === "saksliste" && erOversiktstopp(seksjoner[i - 1], k)) return null;
+        return <EnKloss key={i} kloss={k} ktx={{ ...medFremhevet, fortsetter: fortsetter(seksjoner[i - 1], k) }} />;
+      })}
     </>
   );
 }
