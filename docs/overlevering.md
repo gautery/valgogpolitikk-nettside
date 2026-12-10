@@ -2215,3 +2215,11 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   chatten og quizen. Finland-påstanden («Finlands statsbudsjett er halvparten så stort som Norges.») er ny.
   Gaute har ikke sett formuleringene før de ble lagt ut. De endres i Pages CMS under saken, feltet «Tittel».
 - Forsiden viser de tre første i samme rekkefølge.
+
+## 10. desember 2026: ny beskrivelse på `/myter`
+
+- Gaute delte `/myter` på Facebook og så at beskrivelsen ble kuttet i delingsbildet («… og Finlands s…»). Bildet
+  lages av tittelen og `beskrivelse`, og beskrivelsen kuttes ved 140 tegn (`lagDelingsbilde`).
+- Etter ja fra Gaute er `beskrivelse` byttet til ingressen hans: «Har du hørt disse påstandene? Her blir de sjekket
+  mot fakta.» Samme tekst brukes som beskrivelse i søk.
+- Facebook lagrer forhåndsvisninger. Gaute må selv trykke «Scrape Again» i Sharing Debugger for å få det nye bildet.

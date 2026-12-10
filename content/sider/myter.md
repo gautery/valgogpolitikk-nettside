@@ -1,6 +1,6 @@
 ---
 tittel: Myter om norsk politikk
-beskrivelse: 'Påstander som blir gjentatt i norsk politikk, sjekket mot kildene: skattekutt og vekst, skatt på de rikeste, progressiv skatt og Finlands statsbudsjett.'
+beskrivelse: Har du hørt disse påstandene? Her blir de sjekket mot fakta.
 utkast: false
 oppdatert: '2026-12-10'
 seksjoner:
