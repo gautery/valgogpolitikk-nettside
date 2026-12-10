@@ -1,5 +1,5 @@
 ---
-tittel: "FrP: løfter og fasit"
+tittel: Hva mener egentlig FrP?
 beskrivelse: >-
   Oversikt over sidene om Fremskrittspartiet. Hva partiet lover, hva det mener,
   og hva det gjorde da det satt i regjering.
@@ -7,10 +7,13 @@ utkast: true
 oppdatert: 2026-12-09
 seksjoner:
   - overlinje: Oversikt
-    tittel: "FrP: løfter og fasit"
+    tittel: Hva mener egentlig FrP?
     ingress: >-
-      Her samler vi sidene om Fremskrittspartiet. Hva partiet lover, hva det
-      mener, og hva det gjorde da det satt i regjering.
+      FrP er et parti med veldig mange løfter, og da blir det desto viktigere å
+      se på hva de faktisk prioriterer. Her samler vi sider som går igjennom hva
+      FrP prioriterer i sitt alternative statsbudsjett, hva de mener om saker de
+      ofte unngår å snakke om, og hva de faktisk gjorde da de satt i regjering.
+      Tror de fleste vil finne noe de blir overrasket over på disse sidene.
     bokrygger: false
     konfetti: false
     farge: mork
@@ -34,9 +37,6 @@ seksjoner:
         tekst: >-
           Løfter for rundt 90 milliarder kroner i året er ikke med i FrPs eget
           budsjett for 2027.
-      - tittel: FrPs egen tabell stopper på 5 800 kroner. Witzøe får 71 millioner
-        lenke: /frp-fordelingsprofil
-        tekst: Formuesskattekuttet på 11,5 milliarder kroner er ikke med i FrPs tabell over hvem som får skattelette.
     bakgrunn: lys
     type: saksliste
   - merke: Del 2
@@ -55,10 +55,14 @@ seksjoner:
           ingen sier hva som skal bort.
       - tittel: FrP vil kutte milliarder i distriktene. Her er lista
         lenke: /frp-distriktene
-        tekst: 3,2 milliarder mindre til bøndene, slutt på sletting av studielån og kutt til fylkeskommunene.
+        tekst: >-
+          3,2 milliarder mindre til bøndene, slutt på sletting av studielån og
+          kutt til fylkeskommunene.
       - tittel: FrP vil gjøre det 1 969 kroner dyrere å være fagorganisert
         lenke: /frp-fagforeningsfradraget
-        tekst: Hele fagforeningsfradraget skal bort. Det står på én linje i partiets budsjett.
+        tekst: >-
+          Hele fagforeningsfradraget skal bort. Det står på én linje i partiets
+          budsjett.
     bakgrunn: hvit
     type: saksliste
   - merke: Del 3
@@ -77,10 +81,14 @@ seksjoner:
           2014.
       - tittel: FrP lovet å fjerne eiendomsskatten. På boliger ble den doblet
         lenke: /frp-eiendomsskatt
-        tekst: Mens FrP satt i regjering, fikk 83 flere kommuner eiendomsskatt på bolig.
+        tekst: >-
+          Mens FrP satt i regjering, fikk 83 flere kommuner eiendomsskatt på
+          bolig.
       - tittel: FrP lovet en krone lavere drivstoffavgift. Kuttet kom aldri
         lenke: /frp-drivstoffavgifter
-        tekst: Etter seks år med FrPs finansminister var avgiftene høyere, ikke lavere.
+        tekst: >-
+          Etter seks år med FrPs finansminister var avgiftene høyere, ikke
+          lavere.
       - tittel: Helseforetakene
       - tittel: FrP kaller det et pensjonsran. I regjering lot de det fortsette
         lenke: /frp-pensjon
