@@ -2203,3 +2203,15 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Radene i sakslista er flyttet ut i `synligeSaker` og `Saksrader`, uten endring i utseendet.
 - Kontrollert lokalt: bygget går, én h1, fem saker, ingen sidelengs rulling på 390 og 1440 punkter.
   **Ikke kontrollert:** nettbrett (768–1023 punkter, der lista står under tittelen), og tastaturrekkefølge.
+
+## 10. desember 2026: ny topp på `/myter` lagt ut, ny rekkefølge og påstander i lista
+
+- Gaute syntes forslaget var «veldig godt» og ba om: Finland øverst, så Norge mot Sverige og USA, og resten i
+  rekkefølgen de sto. Ny ingress, ordrett fra ham: «Har du hørt disse påstandene? Her blir de sjekket mot fakta».
+  «Flere kommer etter hvert» står derfor ikke lenger på `/myter` (det står fortsatt på forsiden).
+- Han spurte om titlene da burde stå som påstander, og om spørsmålene er viktige for søketreff. Løsning: sidene
+  beholder spørsmålene som tittel, h1 og adresse (det er dem folk søker på). I lista på `/myter` og forsiden har
+  hver sak fått feltet `tittel` med påstanden i hermetegn. Fire av påstandene er Gautes egne formuleringer fra
+  chatten og quizen. Finland-påstanden («Finlands statsbudsjett er halvparten så stort som Norges.») er ny.
+  Gaute har ikke sett formuleringene før de ble lagt ut. De endres i Pages CMS under saken, feltet «Tittel».
+- Forsiden viser de tre første i samme rekkefølge.
