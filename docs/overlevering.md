@@ -2223,3 +2223,8 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Etter ja fra Gaute er `beskrivelse` byttet til ingressen hans: «Har du hørt disse påstandene? Her blir de sjekket
   mot fakta.» Samme tekst brukes som beskrivelse i søk.
 - Facebook lagrer forhåndsvisninger. Gaute må selv trykke «Scrape Again» i Sharing Debugger for å få det nye bildet.
+- Vercel startet ingen utrulling for commit e043f54 (ingen status etter seks minutter, 43 utrullinger siste døgn,
+  altså under grensen). En tom commit (159fc33) startet den. Det er andre gang i kveld at en utrulling må startes
+  på nytt; årsaken er ikke funnet.
+- Adressen til delingsbildet (`/myter/opengraph-image-19c1t8?2d576eeae3725e5f`) er den samme før og etter endringen.
+  Facebook lagrer bilder etter adresse, så det gamle bildet kan bli hengende selv etter «Scrape Again».
