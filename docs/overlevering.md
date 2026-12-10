@@ -2102,3 +2102,33 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Uføre-mytesiden ligger fortsatt bare på grenen `utkast/ufore-myte`. På master ligger den gamle versjonen
   (`/oker-andelen-ufore`). Gaute har sagt at han vil skrive den om selv, men har ikke svart på om den nye versjonen
   skal inn på master.
+
+## 10. desember 2026: utkast til myteside om de 700 000 utenfor arbeidslivet (bare på grenen `utkast/700-000`)
+
+- Gaute ba om samme øvelse som for Sveits-siden: bygg på tekstene hans, og tenk nøye gjennom hva som treffer i søk.
+- **Søk (Googles autofullføring):** «hvor mange står utenfor arbeidslivet i norge» (også «i sverige», «unge», «i
+  arbeidsfør alder»), «700 000 står utenfor arbeidslivet i norge», «hvor mange prosent jobber i norge», «hvor mange
+  er på nav i norge», «sysselsetting norge vs sverige». Øverst på Google ligger Nav, Aftenposten, VG og SSB. Ingen
+  av dem setter tallet opp mot andre land. Tittelen er derfor «700 000 står utenfor arbeidslivet i Norge. Er det
+  mange?», og mellomtitlene er søkene.
+- Siden er `content/sider/700-000-utenfor-arbeidslivet.md`, `utkast: true`, laget med
+  `/home/claude/skript/lag_700000.py`. Teksten er hentet fra to karuseller: Sverige-karusellen 10. august 2026
+  (Instagram `Db3Q_wgjNi8`, bygger på Ali Esbatis kapittel i «For rikt for hvem?») og Spetalen-karusellen 3. november
+  2026 (`DfSt7MojFyp`), med bildetekstene.
+- Kontrollert 10. desember:
+  - Nav, Utenforskap fra arbeidslivet 2025: 702 000 (20,5 prosent av 20–66 år), 457 000 med trygd, 245 000 uten.
+    Unge 20–29 år: 110 000 (15,6 prosent, 18,7 i 2017). Justert for fordrevne fra Ukraina: 21,5 prosent i 2017,
+    19,9 i 2025. Karusellens «litt over 450 000 på tiltak eller Nav» stemmer.
+  - Eurostat 2025, hentet fra API-et: andel i jobb 15–74 år er 69,6 i Norge og 69,0 i Sverige. For 20–64 år er den
+    79,5 i Norge, 81,8 i Sverige, 76,1 i EU og 67,6 i Italia. Arbeidsstyrken 20–64 år: 82,3 og 88,5. Ledighet: 4,5 og
+    8,8. Med Italias andel ville 1,11 millioner av de 3,43 millionene mellom 20 og 66 år stått utenfor.
+- Avvik fra karusellene:
+  - Karusellen har 69,5 mot 69,4 prosent for Norge og Sverige (15–74 år). Siden bruker årstallene for 2025 og sier
+    også at Sverige ligger litt over for 20–64 år. «Har likevel ikke flere i jobb» har fått tillegget «når vi ser
+    på alle mellom 15 og 74 år».
+  - «En viktig detalj som Spetalen ikke vil fortelle deg» er blitt «som sjelden blir fortalt».
+- **Ikke kontrollert:** hvor og når Spetalen sa sitatet (kilden mangler på siden), og hvem på høyresida som bruker
+  arbeidsstyrken som mål. «En enorm arbeidskraftreserve» er fra stortingsdebatten 9. desember 2025 og er lenket,
+  uten navn, fordi det ikke er kontrollert hvem av talerne som sa det.
+- Ikke med: at Sysselsettingsutvalget (NOU 2019:7) mente sysselsettingen for 25–54 år var klart lavere enn i
+  Sverige, og at Nav og regjeringen selv kaller 700 000 «altfor mange».
