@@ -2067,3 +2067,29 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - **`/myter`:** ingressen slutter nå med «Flere kommer etter hvert.»
 - «Myter» ligger også i menyen øverst, mellom «Grunnkurs» og «Om» (`content/innstillinger.yml`). Gaute ba om det
   like etterpå. Lenkene i bunnteksten er ikke endret.
+
+## 10. desember 2026: utkast til myteside om utflyttingen til Sveits (bare på grenen `utkast/skattehullet`)
+
+- Gaute ba om at den første på lista over mulige mytesider lages, med teksten hans fra Instagram som grunnlag.
+  Siden bygger på karusellen fra 26. april 2026 (Instagram `DXmYVSHDBL2`, 82 000 visninger), alle åtte lysbildene og
+  hele bildeteksten. Mye av teksten er hans egne setninger.
+- Siden er `content/sider/flyttet-milliardaerene-til-sveits-pa-grunn-av-formuesskatten.md`, `utkast: true`, laget
+  med `/home/claude/skript/lag_skattehullet.py`. Overlinja er «Myter om norsk politikk».
+- **Viktig avvik fra karusellen: tallet for 2023.** Karusellen sier 134 mrd. i 2022 og 8 mrd. i 2023, etter Næss
+  (NHH Bulletin, april 2025), som viser til tall fra Finansdepartementet gjengitt i Finansavisen 25.3.2025 (142 mrd.
+  for 2022 og 2023 til sammen). Men Finansdepartementets svar til Stortinget 28.2.2025 (Dokument nr. 15:1236), som
+  også står på karusellens kildeliste, har 7,6 mrd. i 2021, 134,4 mrd. i 2022 og **42,1 mrd. i 2023**. Tallene er
+  lest rett fra PDF-en (`/home/claude/skattehull/dok1236.pdf`). Siden bruker Stortinget-tallene og sier «langt færre
+  etterpå», ikke «nesten ingen». Hvorfor de to kildene spriker, er ikke avklart. Finansavisen-saken er ikke lest.
+- Andre endringer fra karusellen:
+  - «48 av Norges rikeste» er byttet til «flere titalls». DN skriver 49 «i løpet av kort tid», andre gjengir DN med
+    «over 30» i 2022. Tallet 48 er ikke funnet.
+  - «De 0,01 % rikeste betaler 8 %» er byttet til tallene i Grunnkurset (Ring, Seim og Zucman): 47 prosent midt i
+    fordelingen, 22 prosent helt på toppen. Lenker til `/skatt-etter-inntekt-i-norge`.
+  - «Veldig tydelig bevis» er blitt «veldig tydelig tegn», siden 2023-tallet er 42 og ikke 8 milliarder.
+- Kontrollert: femårsregelen ble fjernet 29. november 2022 (Skatteetaten, SNL). Næss' tall: mer enn 50 mrd. i skatt,
+  rundt 0,77 mrd. i formuesskatt per år, skattefritt for godt fra 2027. 37,84 prosent av 134,4 mrd. er 50,9 mrd.
+  Utflytterne fra 2022 betalte 805 mill. kr i skatt til stat og kommune året før (samme stortingssvar).
+- Ikke med: den andre siden utover at utflytterne selv peker på formuesskatten. Civita (notat 20/2025) viser at
+  utflyttingen av personer med over 100 mill. i formue var høy også i 2023.
+- Siden er ikke lagt inn i listene på `/myter` og forsiden.
