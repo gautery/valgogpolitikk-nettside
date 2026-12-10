@@ -1988,3 +1988,9 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   med etter skjønn). Poenget om at størrelsen på offentlig sektor mot økonomien også teller overføringer, står uten
   tall. Tall fra SSB finnes i utkastet på grenen `offentlig-sektor-side` og bør sees sammen med denne siden.
 - Tallene er regjeringens forslag, før budsjettavtalen.
+
+## 10. desember 2026: `/hva-bruker-staten-penger-pa` lagt ut som utkast
+
+- Gaute sa ja. Siden ligger nå på master med `utkast: true`. Den er ikke lenket fra noe sted, og samlesiden for
+  spørsmål og svar er ikke laget.
+- Kommentarfeltene i lista «Hva ligger i hvert kakestykke?» er tomme. Gaute kan fylle dem i Pages CMS.
