@@ -1955,3 +1955,36 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   september, og uførepensjon i 2004 (10,4) er per september, fordi desembertabellen for uførepensjon alene starter
   i 2005. Y-aksen starter på null.
 - Grafen ligger i tekstklossen «Det korte svaret» (`graf` og `grafBeskrivelse`).
+
+## 10. desember 2026: utkast til spørsmålsside «Hva bruker staten mest penger på?» (`/hva-bruker-staten-penger-pa`, bare på grenen)
+
+- Gaute ba om en side med kakediagram over statsbudsjettet, med Nav-poenget (en tredel går gjennom Nav, men nesten
+  halvparten er alderspensjon og bare 2 prosent er drift) og skillet mellom penger til folk og drift av tjenester.
+  Han valgte den enkle versjonen: kakediagram fra Datawrapper, en liste som kan åpnes, og lenker til `/statsbudsjett`.
+  En full versjon med kakestykker man kan trykke på og årsvelger er ikke laget. `/statsbudsjett` har alt det meste
+  av dette, men er fortsatt utkast.
+- Siden ligger på grenen `utkast/hva-bruker-staten-penger-pa` med `utkast: true`. Laget med
+  `/home/claude/skript/lag_statenspenger.py`, som regner alle tall fra
+  `public/data/statsbudsjett/2027-forslag.json`. Kjør skriptet på nytt med en ny datafil for å oppdatere tallene.
+  Grafen må oppdateres for hånd i Datawrapper.
+- Gaute lastet opp Finansdepartementets regneark for Gul bok 2027. Det er samme kilde som datafila på nettsiden:
+  alle 1 158 utgiftspostene har samme beløp. Regnearket har i tillegg overføringen til oljefondet (568 mrd.), SDØE
+  (35 mrd.) og 17 lånetransaksjoner (228 mrd.), som er holdt utenfor på nettsiden og på denne siden.
+- **Inndelingen er Claudes egen**, ikke Finansdepartementets:
+  - «Pensjon og trygd (Nav)», 811 mrd.: programområdene 28, 29 og 33 (folketrygden uten helsetjenester) pluss
+    kapitlene 605 (Nav drift), 634 (arbeidsmarkedstiltak), 666 (AFP), 667 (supplerende stønad), 844 (kontantstøtte)
+    og 845 (barnetrygd). Nav og regjeringen sier selv «om lag en tredel». Navs tall for folketrygden i 2025 er
+    33,9 prosent.
+  - Helse og sykehus: programområde 10 og 30. Kommuner og fylker: programområde 13. Forsvar 04, utdanning og
+    forskning 07, samferdsel 21, politi og justis 06, bistand 03. Alt annet er resten.
+  - «Stønader rett til folk», 776 mrd.: programområde 28, 29 og 33 pluss barnetrygd og kontantstøtte.
+  - «Drift av tjenester», 1 023 mrd. (45 prosent): statens egne drifts­poster (post 01–29), alle overføringer til
+    kommuner og fylker (post 60–69), helseforetakene (kap. 732) og universiteter og høyskoler (kap. 260).
+- **Datawrapper:** `9HTwJ`, kakediagram, kopi av `gXWnU` med byttet graftype. Nav-stykket er rosa (`#cc0074`), resten
+  gråtoner. Viser prosent. Stykket for kommuner og fylker heter «Kommuner» i grafen, fordi det lange navnet
+  kolliderte med «Helse og sykehus» på mobil. Publisert, synlig for dem som har lenken. Deleknappene peker på
+  `https://valgogpolitikk.no/hva-bruker-staten-penger-pa`.
+- Ikke kontrollert: at Nav faktisk forvalter alle postene som er regnet med (AFP-tilskuddet og tiltakene er tatt
+  med etter skjønn). Poenget om at størrelsen på offentlig sektor mot økonomien også teller overføringer, står uten
+  tall. Tall fra SSB finnes i utkastet på grenen `offentlig-sektor-side` og bør sees sammen med denne siden.
+- Tallene er regjeringens forslag, før budsjettavtalen.
