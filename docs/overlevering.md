@@ -1879,3 +1879,34 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Tittelen er byttet til «FrPs egen tabell stopper på 5 800 kroner. Witzøe får 71 millioner», både på siden og i
   sakslista på `/frp`. Jeg spurte om publisering og tittelbytte i samme spørsmål, og Gaute svarte «Ja, legg den ut».
   Den gamle tittelen var «… Milliardæren får 2 millioner».
+
+## 10. desember 2026: utkast til side om FrP og de uføre (`/frp-ufore`, bare på grenen)
+
+- Gaute ba om et spisset innlegg om uføretrygd, rett på sak: Hva var viktigst av det FrP gjorde i regjering, fikk
+  uføre mer eller mindre, og hvilke regelendringer kom. Siden ligger på grenen `utkast/frp-ufore` med `utkast: true`,
+  og er lagt inn i sakslista i Del 3 på `/frp` (på grenen). Laget med `/home/claude/skript/lag_ufore.py`.
+- Inntekt: SSB «Svak inntektsutvikling for uføre» (januar 2021), lest gjennom et verktøy som oppsummerer. Realvekst
+  i inntekt etter skatt 2015–2018 var −3,1 prosent for uføre og −2,6 prosent for ikke-uføre 18–67 år. Uføretrygden
+  alene −0,3 prosent. Lavinntekt (EU60) 10,4 prosent i 2015 og 13,1 prosent i 2018. 14,1 prosent i 2019 er fra et
+  utdrag av SSBs artikkel «370 000 uføre i 2020». SSB har ikke tall for 2013 og 2014 i disse artiklene, så siden
+  sier ingenting sikkert om FrPs to første år.
+- Barnetillegget: Tallene er fra Robert Erikssons eget svar til Stortinget (Dokument 15:39 (2014–2015), 21. oktober
+  2014): 35 348 kroner som høyeste tillegg, 7 020 kroner i nytt tillegg, over 18 000 uføre og rundt 32 900 barn,
+  snittkutt 23 110 kroner per barn. Svaret er lest i sammendrag. At KrF og Venstre «fikk stoppet det», bygger på
+  budsjettforliket som ga taket på 95 prosent.
+- Taket: Nav (Lamøy 2022). 30 000 kroner mindre i 2021 er i 2022-kroner. Notatet fra 9. desember sier at taket ble
+  hevet til 99 prosent i 2020. Navs artikkel beskriver i stedet overgangsregler for dem som hadde tillegg fra før
+  (110, 107, 104, 101 og 98 prosent i 2016–2020). 99 prosent er derfor ikke brukt.
+- 2015: 188 000 fikk høyere og 127 000 lavere nettoinntekt ifølge Skattedirektoratet, gjengitt i Innst. 369 S
+  (2014–2015), lest i utdrag. At overgangsordningen var midlertidig, er skrevet etter hukommelsen og notatene.
+- AAP 2018: SSB (7 300 til 9 100). AAP 2020: Innst. 80 L (2019–2020) og Frischsenterets rapport 5/2023, begge i
+  utdrag. Endringen gjaldt fra 1. februar 2020. FrP gikk ut av regjeringen 24. januar 2020.
+- Skjermingstillegget: regjeringens pressemelding 17. september 2019 (høring) og Nav om utvidelsen i 2025, i utdrag.
+  Jeg har ikke funnet et eget vedtak. Tillegget ble ikke utvidet før 2025.
+- Bilstønaden: Innst. 98 S (2017–2018). Gruppe 1 ble avgrenset til dem som trenger bil til arbeid eller utdanning.
+- 36 000 flere uføre 2015–2019 og andelene 9,7 og 10,5 prosent er fra SSB «1 av 10 er uføretrygdet», i utdrag.
+- FrPs budsjett (−258 millioner) og programmet (40 år) er lest gjennom et verktøy som oppsummerer, som før.
+  BPA som rettighet i 2015 og FrPs støtte til høyere fribeløp i 2026 er fra notatene og er ikke kontrollert på nytt.
+- «Veien til uføretrygd går som regel gjennom AAP» er skrevet uten kilde. Må kontrolleres mot Navs statistikk.
+- Vurderinger i Gautes stemme: tittelen, «Forskjellen er at uføre hadde mindre å gå på fra før», «Pengene kommer
+  fra uføre med barn» og oppsummeringen.

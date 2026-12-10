@@ -85,6 +85,9 @@ seksjoner:
       - tittel: FrP kaller det et pensjonsran. I regjering lot de det fortsette
         lenke: /frp-pensjon
         tekst: Seks trygdeoppgjør med FrP i regjering, alle med underregulering.
+      - tittel: Med FrP i regjering sto uføretrygden stille. Kuttene traff dem med minst
+        lenke: /frp-ufore
+        tekst: Barnetillegget, arbeidsavklaringspengene og alderspensjonen. Uføre med barn og unge syke tapte.
     bakgrunn: lys
     type: saksliste
 ---
