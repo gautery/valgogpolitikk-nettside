@@ -1906,3 +1906,23 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - 150 milliarder kroner og 6,6 prosent er kap. 2655 post 70 i `public/data/statsbudsjett/2027-forslag.json`.
 - Ikke gjort: graf i Datawrapper (tabellen står i stedet), AAP og uføretrygd sett under ett, sammenligning med
   andre land, og hva «flere jobber for ufaglærte» betyr i tall.
+
+## 10. desember 2026: `/oker-andelen-ufore` skrevet om etter Gautes vurdering (fortsatt bare på grenen)
+
+- Gaute mente svaret bør være nei: andelen har stått omtrent stille siden 2020. Deretter detaljene: perioden etter
+  2010 med uføretrygd og AAP sammenlignet, og til slutt årene før 2010, med forbehold om at ordningene ikke kan
+  sammenlignes direkte. Siden er bygget om slik. Første utkast svarte «ja» fordi det målte fra 2013.
+- Nytt: AAP som andel av befolkningen per september 2010–2026, fra Navs regneark AAP320 (lastet ned til
+  `/home/claude/ufore/aapdata/`, tallene ligger i `aap_andel_sept.json`). 2010 5,4, 2013 5,0, 2017 4,2, 2019 3,4,
+  2021 3,8, 2023 4,2, 2026 4,7. Uføretrygd per september 2004–2017 er hentet fra Navs arkivtabeller
+  (`nav_sept.json`).
+- Summen av uføretrygd og AAP er egen utregning: 14,9 (2010), 14,3 (2013), 13,8 (2017), 13,6 (2019), 14,3 (2021),
+  14,6 (2023) og 15,3 (2026). Den er omtrentlig. Nav oppgir AAP som andel av befolkningen 18–66 år og uføretrygd som
+  andel av 18–67 år, og noen får begge ytelsene. Dette står i noten under tabellen. Aldersgrunnlaget for AAP er
+  ikke kontrollert i Navs «Om statistikken».
+- Egne vurderinger på siden: at økningen «handlet mer om at folk ble flyttet mellom ordninger, enn om at flere falt
+  ut av arbeidslivet», at «folk ble flyttet fra en midlertidig ytelse til en varig», og at andelen i dag «ligger
+  omtrent der den lå på begynnelsen av 2000-tallet» (10,4 prosent i 2003). «Erna Solbergs regjering» gjelder oktober
+  2013 til oktober 2021. At firårsgrensen i AAP er fra 2010 (Stoltenberg-regjeringen) og innstrammingen fra 2018,
+  står i teksten.
+- Ikke gjort: graf i Datawrapper. Samlesiden for spørsmål og svar er ikke laget.
