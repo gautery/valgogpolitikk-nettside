@@ -1879,3 +1879,30 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Tittelen er byttet til «FrPs egen tabell stopper på 5 800 kroner. Witzøe får 71 millioner», både på siden og i
   sakslista på `/frp`. Jeg spurte om publisering og tittelbytte i samme spørsmål, og Gaute svarte «Ja, legg den ut».
   Den gamle tittelen var «… Milliardæren får 2 millioner».
+
+## 10. desember 2026: utkast til spørsmålsside «Øker andelen uføre i Norge?» (`/oker-andelen-ufore`, bare på grenen)
+
+- Gaute sa nei til å legge ut `/frp-ufore` («ikke så mye av interesse der»). Den ligger fortsatt bare på grenen
+  `utkast/frp-ufore`. I stedet vil han ha sider bygget rundt spørsmål folk søker på, og kanskje en samleside med
+  spørsmål og svar. Bakgrunnen er tråden «Populære søk i Norge», der uføretrygd var blant de mest søkte ordene.
+- Rådet han fikk: én side per spørsmål, med beslektede spørsmål som underoverskrifter på samme side, og en samleside
+  som lenker til dem. Samlesiden er ikke laget.
+- Første side: `content/sider/oker-andelen-ufore.md`, `utkast: true`, på grenen `utkast/oker-andelen-ufore`. Laget
+  med `/home/claude/skript/lag_uforeandel.py`. Ikke lenket fra noe sted. Overlinjen er «Spørsmål og svar».
+- Tallene er hentet rett fra Navs tabeller med `/home/claude/ufore/hent_nav.py` (curl mot nav.no virker herfra) og
+  ligger i `/home/claude/ufore/nav_serier.json`. Skriptet kontrollerer tallene på siden mot det som ble hentet.
+  - Uføreytelser samlet (uførepensjon og tidsbegrenset uførestønad), per 31.12.: 1996 8,4, 2003 10,4, 2005 10,9,
+    2009 11,1.
+  - Uførepensjon/uføretrygd, per 31.12.: 2005 10,2, 2009 9,5, 2013 9,3, 2016 9,5, 2017 9,6, 2018 10,0, 2019 10,3,
+    2020 10,4, 2021 10,5, 2022 10,5, 2023 10,4, 2024 10,5, 2025 10,5. September 2026: 10,6 (379 300 personer).
+  - Aldersgrupper per 30. september 2017 og 2026 er fra Navs tabell «Andel av befolkningen. Kjønn og alder».
+  - SSB tabell 11714 har 9,7 prosent i 2015 og 10,7 i 2025. SSB teller annerledes og er bare nevnt i noten.
+- Forklaringene er fra Navs statistikknotat for 2025, statistikknotisen for september 2026 og Sigrid Landes artikkel
+  i Arbeid og velferd 1/2023, alle lest gjennom et verktøy som oppsummerer. To tredeler (66 prosent) gjelder nye
+  uføre under 30 år i 2015–2019. 10 400 unge uføre i 2013 er fra samme artikkel.
+- Egne vurderinger på siden: «Ned i statistikken» om 2004–2013, «Men andelen er ikke rekordhøy» og at økningen
+  2017–2020 «handler mye om reglene for AAP». Den første bygger på at den samlede serien steg til 11,1 prosent i
+  2009 mens uførepensjonen falt. Nav har ikke en samlet serie etter 2009, fordi stønaden gikk inn i AAP i 2010.
+- 150 milliarder kroner og 6,6 prosent er kap. 2655 post 70 i `public/data/statsbudsjett/2027-forslag.json`.
+- Ikke gjort: graf i Datawrapper (tabellen står i stedet), AAP og uføretrygd sett under ett, sammenligning med
+  andre land, og hva «flere jobber for ufaglærte» betyr i tall.
