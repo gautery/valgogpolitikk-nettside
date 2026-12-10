@@ -2184,3 +2184,6 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - `/myter` lister nå fem saker, de fire nye først. Beskrivelsen av siden er skrevet om, siden «Først ut» ikke passer
   lenger. Forsiden viser tre: trickle-down, Norge mot Sverige og USA, og Finland. Resten ligger bak «Se oversikten».
 - Sveits-siden og 700 000-siden er fortsatt utkast.
+- Den første utrullingen til produksjon (f587642) feilet hos Vercel med en gang, uten at bygget var endret;
+  forhåndsvisningen av samme commit gikk fint. En tom commit (369cfbe) startet en ny utrulling, og den gikk gjennom.
+  Årsaken er ikke funnet; loggen hos Vercel er ikke lest.
