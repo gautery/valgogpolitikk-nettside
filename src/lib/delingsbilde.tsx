@@ -60,13 +60,17 @@ export async function lagDelingsbilde({
   tittel,
   undertekst,
   bilde,
+  punkter,
 }: {
   overlinje?: string;
   tittel: string;
   undertekst?: string;
   /** Sti i public/, f.eks. /bilder/karuseller/x/01.webp. Vises til høyre. */
   bilde?: string;
+  /** Sakene på en oversiktsside (f.eks. påstandene på /myter). Da tegnes bildet som siden selv: tittel til venstre, sakene til høyre. */
+  punkter?: string[];
 }) {
+  if (punkter && punkter.length > 1) return lagOversiktsbilde({ tittel, undertekst, punkter });
   const [slide, merke] = await Promise.all([lesBilde(bilde), lesMerke()]);
   const tittelKort = kort(tittel || "valg og politikk", 90);
   const tittelStr = tittelKort.length > 55 ? 54 : tittelKort.length > 30 ? 64 : 76;
@@ -130,6 +134,69 @@ export async function lagDelingsbilde({
           // eslint-disable-next-line @next/next/no-img-element
           <img src={slide} alt="" height={630} style={{ height: 630 }} />
         )}
+      </div>
+    ),
+    { ...delingsStorrelse, fonts: await skrifter() },
+  );
+}
+
+/**
+ * Delingsbildet for en oversiktsside. Det ligner siden slik den ser ut på PC:
+ * hvit bakgrunn, tittelen og ingressen til venstre, og de første sakene til høyre med svart strek mellom.
+ */
+async function lagOversiktsbilde({ tittel, undertekst, punkter }: { tittel: string; undertekst?: string; punkter: string[] }) {
+  const merke = await lesMerke();
+  const tittelKort = kort(tittel || "valg og politikk", 60);
+  const vis = punkter.slice(0, 5).map((p) => kort(p, 76));
+  // Fire eller fem saker får plass med litt mindre skrift. Med to eller tre er det rom for større.
+  const str = vis.length > 3 ? 27 : 31;
+  const luft = vis.length > 3 ? 17 : 22;
+
+  return new ImageResponse(
+    (
+      <div style={{ width: "100%", height: "100%", display: "flex", background: "#fff" }}>
+        <div style={{ width: 12, height: "100%", background: AKSENT }} />
+        <div style={{ flex: 1, display: "flex", padding: "56px 60px 48px 56px" }}>
+          <div style={{ width: 430, display: "flex", flexDirection: "column", justifyContent: "space-between", marginRight: 56 }}>
+            <div style={{ display: "flex", flexDirection: "column" }}>
+              <div style={{ fontFamily: "Inter", fontWeight: 900, fontSize: 62, lineHeight: 1.03, letterSpacing: -1.5, color: BLEKK }}>
+                {tittelKort}
+              </div>
+              {undertekst && (
+                <div style={{ marginTop: 22, fontFamily: "Inter", fontSize: 24, lineHeight: 1.45, color: "#444" }}>
+                  {kort(undertekst, 90)}
+                </div>
+              )}
+            </div>
+            <div style={{ display: "flex", alignItems: "center" }}>
+              {merke && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={merke} alt="" width={44} height={44} style={{ borderRadius: 8, marginRight: 16 }} />
+              )}
+              <div style={{ fontFamily: "Inter", fontWeight: 600, fontSize: 24, color: BLEKK }}>valgogpolitikk.no</div>
+            </div>
+          </div>
+          <div style={{ flex: 1, alignSelf: "flex-start", display: "flex", flexDirection: "column", borderBottom: `2px solid ${BLEKK}` }}>
+            {vis.map((p, i) => (
+              <div
+                key={i}
+                style={{
+                  display: "flex",
+                  borderTop: `2px solid ${BLEKK}`,
+                  padding: `${luft}px 0`,
+                  fontFamily: "Inter",
+                  fontWeight: 900,
+                  fontSize: str,
+                  lineHeight: 1.22,
+                  letterSpacing: -0.5,
+                  color: BLEKK,
+                }}
+              >
+                {p}
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     ),
     { ...delingsStorrelse, fonts: await skrifter() },
