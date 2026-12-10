@@ -29,6 +29,8 @@ seksjoner:
 - type: tekst
   overskrift: Det korte svaret
   bakgrunn: hvit
+  graf: https://datawrapper.dwcdn.net/oDO69/
+  grafBeskrivelse: Linjediagram. Andelen med uføretrygd stiger fra 8,4 prosent i 1996 til 10,4 prosent i 2003, faller til 9,3 prosent i 2013, stiger til 10,4 prosent i 2020 og er 10,6 prosent i 2026. Medregnet tidsbegrenset uførestønad var andelen 11,1 prosent i 2009.
   tekst: |-
     Nei. Andelen som får uføretrygd, har ligget mellom 10,4 og 10,6 prosent siden 2020.
 

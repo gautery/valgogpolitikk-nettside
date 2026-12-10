@@ -1942,3 +1942,16 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
     mer forsiktig enn sammendraget.
 - Skjermbildene er ikke tatt på nytt etter denne rettelsen. Artikkelen er fortsatt lest gjennom et verktøy som
   oppsummerer, så sidetall og tall bør kontrolleres mot PDF-en.
+
+## 10. desember 2026: graf i Datawrapper og `/oker-andelen-ufore` lagt ut som utkast
+
+- Gaute sa ja til graf og til å legge siden ut som utkast. Siden ligger nå på master med `utkast: true`. Den er ikke
+  lenket fra noe sted.
+- **Datawrapper:** `oDO69`, kopi av `krafw` (linjediagrammet i leksjon 2). Tittel «Andelen uføre har stått omtrent
+  stille siden 2020». To serier: «Uføretrygd» 1996–2026 (svart) og «Med tidsbegrenset stønad» 2003–2009 (grå).
+  Navnene vises som forklaring over grafen, fordi de overlappet ved siden av linjene. Publisert, synlig for dem som
+  har lenken. Deleknappene peker på `https://valgogpolitikk.no/oker-andelen-ufore`.
+- Tallene i grafen er Navs tall per 31. desember, med to unntak som står i noten under grafen: 2026 er per
+  september, og uførepensjon i 2004 (10,4) er per september, fordi desembertabellen for uførepensjon alene starter
+  i 2005. Y-aksen starter på null.
+- Grafen ligger i tekstklossen «Det korte svaret» (`graf` og `grafBeskrivelse`).
