@@ -78,6 +78,35 @@ export function forelderSide(s: Side): Side | null {
   return hentAlleSider().find((a) => a.slug !== s.slug && !a.utkast && a.tittel && o.startsWith(a.tittel.trim().toLowerCase())) ?? null;
 }
 
+/**
+ * Neste sak i lista på oversiktssiden over, f.eks. neste myte på «Myter om norsk politikk».
+ * Gjelder bare når sakslista har fått et merke i feltet «Lenke til neste sak» (nesteMerke), og siden selv står i lista.
+ * Utkast regnes ikke med. Etter den siste saken kommer den første.
+ */
+export type NesteSak = { merke: string; tittel: string; lenke: string; tekst?: string; oversikt: string };
+export function nesteSak(s: Side): NesteSak | null {
+  const forelder = forelderSide(s);
+  if (!forelder) return null;
+  const slugFra = (lenke?: string) => (lenke ?? "").trim().replace(/^\//, "").replace(/\/$/, "");
+  for (const kloss of forelder.seksjoner) {
+    if (kloss.type !== "saksliste" || !kloss.nesteMerke?.trim()) continue;
+    const saker = (kloss.saker ?? [])
+      .map((sak) => ({ sak, slug: slugFra(sak.lenke), side: tilknyttetSide(sak.lenke) }))
+      .filter((x) => x.side && !x.side.utkast);
+    const her = saker.findIndex((x) => x.slug === s.slug);
+    if (her === -1 || saker.length < 2) continue;
+    const neste = saker[(her + 1) % saker.length];
+    return {
+      merke: kloss.nesteMerke.trim(),
+      tittel: neste.sak.tittel || neste.side!.tittel,
+      lenke: `/${neste.slug}`,
+      tekst: neste.sak.tekst,
+      oversikt: `/${forelder.slug}`,
+    };
+  }
+  return null;
+}
+
 // ── Innstillinger: meny, bunntekst og «Om»-boksen ───────────────
 
 export type Lenke = { tekst: string; lenke?: string };

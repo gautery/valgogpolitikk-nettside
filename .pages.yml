@@ -1139,6 +1139,10 @@ components:
               - name: tekst
                 label: Kort forklaring
                 type: text
+          - name: nesteMerke
+            label: Lenke til neste sak nederst på sidene
+            description: F.eks. «Neste myte». Står det noe her, får hver side i lista en lenke til den neste saken nederst på siden. Tomt gir ingen lenke.
+            type: string
           - name: bakgrunn
             component: bakgrunn
 

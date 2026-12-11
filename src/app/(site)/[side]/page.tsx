@@ -4,10 +4,11 @@ import Del from "@/components/Del";
 import KarusellSide from "@/components/KarusellSide";
 import KommentarSide, { passerSomKommentar } from "@/components/KommentarSide";
 import Klosser from "@/components/klosser/Klosser";
+import NesteSak from "@/components/NesteSak";
 import StrukturerteData from "@/components/StrukturerteData";
 import { hentAlleKaruseller, lesKarusell } from "@/lib/karuseller";
 import { artikkelData, brodsmuleData, NETTSTED, norskDato, sideMeta } from "@/lib/seo";
-import { forelderSide, hentAlleSider, lesForside, lesSide, overlinje, type Side as SideType } from "@/lib/sider";
+import { forelderSide, hentAlleSider, lesForside, lesSide, nesteSak, overlinje, type Side as SideType } from "@/lib/sider";
 
 // Sider på toppnivå: valgogpolitikk.no/<adresse>.
 // Adressen er enten en karusellside (content/karuseller) eller en side bygd av
@@ -96,6 +97,12 @@ export default async function Side({ params }: { params: Promise<{ side: string 
   const del = s.utkast ? undefined : { tittel: s.tittel, lenke: `${NETTSTED}/${s.slug}` };
   const kommentar = passerSomKommentar(s);
   const nyhetsbrev = kommentar ? [] : nyhetsbrevNederst(s);
+  // «Neste myte» o.l.: lenke til neste sak i lista på oversiktssiden. Slutter siden med en knapp tilbake til
+  // oversikten, står lenken rett over knappen. Ellers står den etter innholdet.
+  const neste = kommentar ? null : nesteSak(s);
+  const siste = s.seksjoner.at(-1);
+  const tilbakeknapp = neste && siste?.type === "knapp" && (siste.lenke ?? "").trim().replace(/\/$/, "") === neste.oversikt ? siste : null;
+  const innhold = tilbakeknapp ? s.seksjoner.slice(0, -1) : s.seksjoner;
   return (
     <>
       {!s.utkast && <StrukturerteData data={strukturert(s)} />}
@@ -106,7 +113,9 @@ export default async function Side({ params }: { params: Promise<{ side: string 
           </p>
         </div>
       )}
-      {kommentar ? <KommentarSide s={s} del={del} /> : <Klosser seksjoner={s.seksjoner} ktx={{ utkastSide: s.utkast, oppdatert: s.oppdatert, del }} />}
+      {kommentar ? <KommentarSide s={s} del={del} /> : <Klosser seksjoner={innhold} ktx={{ utkastSide: s.utkast, oppdatert: s.oppdatert, del }} />}
+      {neste && <NesteSak neste={neste} />}
+      {tilbakeknapp && <Klosser seksjoner={[tilbakeknapp]} />}
       {nyhetsbrev.length > 0 && <Klosser seksjoner={nyhetsbrev} />}
       {del && erArtikkel(s) && !kommentar && (
         <div className="border-t border-black bg-white px-6 py-10 md:py-12">

@@ -2266,3 +2266,21 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   `NewsletterForm`), så «rett i innboksen» står to ganger. Ikke endret.
 - Kontrollert lokalt på 390 og 1440 punkter: bygget går, én h1 på `/myter`, ett skjema per side, ingen sidelengs
   rulling.
+
+## 11. desember 2026, formiddag: «Neste myte» nederst på mytesidene
+
+- Tall etter natta: 100 besøkende fram til kl. 11.30, 5 nye abonnenter (0 av rundt 60 kvelden før, da `/myter` ikke
+  hadde påmelding). 77 % så bare én side. Gaute spurte hvordan flere kan klikke seg videre, og sa ja til «Neste myte».
+- **Sakslista har fått feltet «Lenke til neste sak nederst på sidene» (`nesteMerke`).** Står det noe der (på `/myter`:
+  «Neste myte»), får hver publiserte side i lista en lenke til den neste saken nederst, med samme tittel og tekst som i
+  lista. Etter den siste kommer den første. Tomt felt gir ingen lenke, så Grunnkurset, FrP-sidene og andre oversikter
+  er uendret. Rekkefølgen følger lista og endres ved å dra sakene i Pages CMS.
+- Koden: `nesteSak` i `src/lib/sider.ts`, `src/components/NesteSak.tsx`, og `src/app/(site)/[side]/page.tsx`. Slutter
+  siden med en knapp tilbake til oversikten («Til Myter om norsk politikk»), står lenken rett over knappen. Ellers
+  etter innholdet. Utkast (Sveits, 700 000) står ikke i den publiserte lista og får ingen lenke før de er publisert.
+- Kontrollert lokalt på 390 og 1440 punkter: alle fem mytesidene peker på riktig neste sak, ingen lenke på `/myter`,
+  forsiden, en leksjon, en kommentar eller et utkast. Bygg, `tsc` og `eslint` går.
+- **Ikke gjort, venter på Gaute:** gjøre hele raden på `/myter` trykkbar med «Se svaret» (han skjønte ikke forslaget,
+  det er forklart på nytt), og ideen hans om å bygge `/myter` som en nyhetsside (VG/NRK) i stedet for en liste.
+- Påmeldinger fra nettsiden merkes likt i Beehiiv (`utm_source: nettside`, `src/lib/beehiiv.ts`), så det går ikke an å
+  se hvilken side en abonnent kom fra. Tilbudt å legge til sidenavnet. Ikke svart.

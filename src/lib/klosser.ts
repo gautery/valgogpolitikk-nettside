@@ -162,6 +162,11 @@ export type Saksliste = {
    * Peker lenken på en side som er utkast, vises saken bare når oversiktssiden selv er utkast.
    */
   saker?: { tittel?: string; lenke?: string; tekst?: string }[];
+  /**
+   * F.eks. «Neste myte». Står det noe her, får hver side i lista en lenke til den neste saken nederst på siden.
+   * Etter den siste saken kommer den første. Tomt gir ingen lenke.
+   */
+  nesteMerke?: string;
   bakgrunn?: Bakgrunn;
 };
 

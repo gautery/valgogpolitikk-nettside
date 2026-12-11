@@ -12,6 +12,7 @@ seksjoner:
   farge: mork
 - type: saksliste
   bakgrunn: hvit
+  nesteMerke: Neste myte
   saker:
   - tittel: «Finlands statsbudsjett er halvparten så stort som Norges.»
     lenke: /er-finlands-statsbudsjett-halvparten-av-norges
