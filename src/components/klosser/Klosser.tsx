@@ -353,7 +353,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
                     <h1 className="font-display text-[32px] leading-[1.08] text-black sm:text-[42px] lg:text-[50px]">{kloss.overskrift}</h1>
                   )}
                   {kloss.tekst && (
-                    <div className="mt-5 max-w-[520px] text-[17px] leading-[1.6] text-black [&_a]:font-semibold [&_a]:underline [&_a]:underline-offset-4 [&_p]:m-0 [&_p]:text-[17px]">
+                    <div className="mt-4 max-w-[520px] font-display text-[21px] leading-[1.25] text-black sm:text-[25px] [&_a]:underline [&_a]:underline-offset-4 [&_p]:m-0 [&_p]:text-[21px] [&_p]:leading-[1.25] sm:[&_p]:text-[25px] [&_p]:text-black">
                       <Markdown kilde={kloss.tekst} />
                     </div>
                   )}

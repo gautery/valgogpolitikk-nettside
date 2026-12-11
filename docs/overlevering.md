@@ -2291,3 +2291,8 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Saksliste har tre nye valgfrie felt: `bilde`, `bildeAlt`, `bildeKreditt` (også i `.pages.yml`). Med bilde blir overskriften en stor h1 på rosa bakgrunn med bildet ved siden av (over på mobil). Uten bilde er alt som før.
 - Hovedsakens tittel er nå h2 (siden har bare én h1).
 - Kjent fra før, ikke fra denne endringen: scripts/test/seo.py melder «datoene er ulike» på /myter (synlig dato 10. desember, men ingen dateModified i ld+json).
+
+### 11. desember, ca. 15.00: toppen av forsida delt i to
+
+- Overskriften (h1) er nå bare påstanden: «Finland har halvparten så stort statsbudsjett som i Norge». Resten, «og andre påstander som preger norsk politikk. Er de sanne?», står i feltet Kommentar og vises i mindre display-skrift under (21/25 px). Gaute ba om dette.
+- «Er det sanne?» er rettet til «Er de sanne?» (meldt til Gaute). Linja «Påstander som blir gjentatt …» og lenken «Se alle mytene» er tatt ut av toppen (alle fem mytene står rett under, og Myter står i menyen).

@@ -2,9 +2,8 @@
 tittel: Forside
 seksjoner:
 - type: saksliste
-  overskrift: «Finland har halvparten så stort statsbudsjett som i Norge» og andre påstander som preger
-    norsk politikk. Er det sanne?
-  tekst: Påstander som blir gjentatt i norsk politikk, sjekket mot kildene. [Se alle mytene](/myter)
+  overskrift: «Finland har halvparten så stort statsbudsjett som i Norge»
+  tekst: og andre påstander som preger norsk politikk. Er de sanne?
   bilde: /bilder/finland-lada.webp
   bildeAlt: Blå Lada med to finske flagg og to høyttalere på taket, kjørende forbi en grå husvegg
   bildeKreditt: 'Foto: Juho Luomala / Unsplash'
