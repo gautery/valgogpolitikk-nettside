@@ -2245,3 +2245,24 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   med fem påstander på ny adresse, og `/progressiv-skatt-norge` har fortsatt det mørke.
 - **Ikke gjort:** beskrivelsene på de fire nye mytesidene er lengre enn 140 tegn og kuttes i det mørke bildet
   (f.eks. «… den rikeste pr…» på `/progressiv-skatt-norge`). Ikke sett: hvordan Facebook beskjærer bildet.
+
+## 11. desember 2026, natt: nye tekster i lista på `/myter`, og egen påmelding for mytene
+
+- Bakgrunn: Gaute delte `/myter` på Facebook 10. desember kl. 23. Rundt 60 besøkende, to av tre landet på `/myter`,
+  ingen nye abonnenter. Han ba om at tekstene i lista ble «mer interessante», og foreslo «Få neste myteknusing rett i
+  innboksen» for nyhetsbrevet.
+- **Tekstene under påstandene på `/myter` er skrevet om** (feltet `tekst` på hver sak). De gamle ga hele svaret. De
+  nye gir ett konkret tall eller faktum og lar konklusjonen stå på siden. Alle tall er hentet fra sidene de peker
+  til. Påstandene (`tittel`) og ingressen er ikke rørt. Tekstene var Claudes fra før, ikke Gautes.
+- **`/myter` hadde ingen påmelding til nyhetsbrevet** (oversiktssider får den ikke automatisk). Siden har nå en
+  `nyhetsbrev`-kloss mellom lista og «Har du en myte …»: overskrift «Få neste myteknusing rett i innboksen», og en
+  tekst som bygger på Gautes setning fra forsiden. Gaute ba om ordlyden, men ikke uttrykkelig om plasseringen på
+  `/myter`. Han er varslet. Klossen fjernes eller endres i Pages CMS.
+- **Mytesidene bruker samme tekst.** `nyhetsbrevNederst` i `src/app/(site)/[side]/page.tsx` henter nå
+  nyhetsbrev-klossen fra oversiktssiden over (`forelderSide`) hvis den har en, ellers fra forsiden som før. Teksten
+  for alle mytesidene endres derfor ett sted: nyhetsbrev-klossen på «Myter om norsk politikk». Leksjonene i
+  Grunnkurset, kommentarene og forsiden er uendret (sett lokalt).
+- Den rosa boksen sier fortsatt «Nyhetsbrev. Få nye analyser rett i innboksen.» (standardteksten i
+  `NewsletterForm`), så «rett i innboksen» står to ganger. Ikke endret.
+- Kontrollert lokalt på 390 og 1440 punkter: bygget går, én h1 på `/myter`, ett skjema per side, ingen sidelengs
+  rulling.

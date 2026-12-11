@@ -37,11 +37,14 @@ function erArtikkel(s: SideType) {
 // tittelen («Myter om norsk politikk», «Grunnkurs …, leksjon 1 av 8», «Spørsmål og svar»). Oversiktssider har ingen
 // slik linje eller har en saksliste, og får den ikke. Har siden alt en egen påmelding eller en oppfordring om å ta
 // kontakt, legges det ikke til en til. Teksten er den som står i nyhetsbrev-klossen på forsiden, så den endres ett sted.
+// Har oversiktssiden over (f.eks. «Myter om norsk politikk») sin egen nyhetsbrev-kloss, brukes teksten derfra i stedet.
 // Kommentarsider har samme påmelding fra KommentarSide.
 const UTEN_NYHETSBREV = new Set(["saksliste", "samarbeid", "nyhetsbrev", "feiring", "fremhevet"]);
 function nyhetsbrevNederst(s: SideType) {
   const artikkel = s.seksjoner[0]?.type === "toppfelt" && overlinje(s) !== "" && !s.seksjoner.some((k) => UTEN_NYHETSBREV.has(k.type));
   if (!artikkel) return [];
+  const fraForelder = (forelderSide(s)?.seksjoner ?? []).filter((k) => k.type === "nyhetsbrev").slice(0, 1);
+  if (fraForelder.length > 0) return fraForelder;
   return lesForside()
     .seksjoner.filter((k) => k.type === "nyhetsbrev")
     .slice(0, 1);
