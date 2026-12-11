@@ -2284,3 +2284,10 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   det er forklart på nytt), og ideen hans om å bygge `/myter` som en nyhetsside (VG/NRK) i stedet for en liste.
 - Påmeldinger fra nettsiden merkes likt i Beehiiv (`utm_source: nettside`, `src/lib/beehiiv.ts`), så det går ikke an å
   se hvilken side en abonnent kom fra. Tilbudt å legge til sidenavnet. Ikke svart.
+
+## 11. desember 2026: ny forside med myter øverst
+
+- `content/forside.md`: mytene (saksliste) står nå først, med Lada-bildet (`public/bilder/finland-lada.webp`, 1600x900, fra Gautes opplasting, Foto: Juho Luomala / Unsplash). Alle fem mytene fra /myter er med. Banner og hovedsakene (MDG, budsjettavtalen) ligger nå under mytene.
+- Saksliste har tre nye valgfrie felt: `bilde`, `bildeAlt`, `bildeKreditt` (også i `.pages.yml`). Med bilde blir overskriften en stor h1 på rosa bakgrunn med bildet ved siden av (over på mobil). Uten bilde er alt som før.
+- Hovedsakens tittel er nå h2 (siden har bare én h1).
+- Kjent fra før, ikke fra denne endringen: scripts/test/seo.py melder «datoene er ulike» på /myter (synlig dato 10. desember, men ingen dateModified i ld+json).

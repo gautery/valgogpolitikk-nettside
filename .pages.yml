@@ -1143,6 +1143,17 @@ components:
             label: Lenke til neste sak nederst på sidene
             description: F.eks. «Neste myte». Står det noe her, får hver side i lista en lenke til den neste saken nederst på siden. Tomt gir ingen lenke.
             type: string
+          - name: bilde
+            label: Bilde (gjør lista til en toppseksjon)
+            description: Står det et bilde her, blir overskriften en stor tittel med bildet ved siden av, og sakene kommer under. Tomt gir vanlig liste.
+            type: image
+          - name: bildeAlt
+            label: Beskrivelse av bildet (for skjermlesere)
+            type: string
+          - name: bildeKreditt
+            label: Bildekreditt
+            description: "F.eks. Foto fra Navn på Unsplash. Vises som liten tekst under bildet."
+            type: string
           - name: bakgrunn
             component: bakgrunn
 

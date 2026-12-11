@@ -341,6 +341,45 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
     case "saksliste": {
       const saker = synligeSaker(kloss, ktx);
       if (!kloss.overskrift && !kloss.tekst && saker.length === 0) return null;
+      if (kloss.bilde) {
+        // Toppseksjon med bilde: tittelen står ved siden av bildet (under det på mobil), og sakene kommer rett under.
+        return (
+          <>
+            <section className="bg-rosa px-6 py-10 md:py-14">
+              <div className="mx-auto grid max-w-[1100px] items-center gap-8 md:grid-cols-[1fr_1.05fr] md:gap-12">
+                <div className="order-2 md:order-1">
+                  {kloss.merke && <p className="mb-3 text-[15px] font-semibold text-black">{kloss.merke}</p>}
+                  {kloss.overskrift && (
+                    <h1 className="font-display text-[32px] leading-[1.08] text-black sm:text-[42px] lg:text-[50px]">{kloss.overskrift}</h1>
+                  )}
+                  {kloss.tekst && (
+                    <div className="mt-5 max-w-[520px] text-[17px] leading-[1.6] text-black [&_a]:font-semibold [&_a]:underline [&_a]:underline-offset-4 [&_p]:m-0 [&_p]:text-[17px]">
+                      <Markdown kilde={kloss.tekst} />
+                    </div>
+                  )}
+                </div>
+                <figure className="order-1 m-0 md:order-2">
+                  <Image
+                    src={kloss.bilde}
+                    alt={kloss.bildeAlt ?? ""}
+                    width={1600}
+                    height={900}
+                    priority
+                    sizes="(min-width: 1100px) 560px, (min-width: 768px) 50vw, 100vw"
+                    className="aspect-[16/10] w-full rounded-[6px] border border-black object-cover"
+                  />
+                  {kloss.bildeKreditt && <figcaption className="mt-2 text-[12.5px] text-black/70">{kloss.bildeKreditt}</figcaption>}
+                </figure>
+              </div>
+            </section>
+            {saker.length > 0 && (
+              <Seksjon bakgrunn={kloss.bakgrunn}>
+                <Saksrader saker={saker} klasse="max-w-[720px]" />
+              </Seksjon>
+            )}
+          </>
+        );
+      }
       return (
         <Seksjon bakgrunn={kloss.bakgrunn}>
           {kloss.merke && <p className="mb-3 text-[15px] font-semibold text-black">{kloss.merke}</p>}
@@ -976,7 +1015,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
           <div className="mx-auto grid max-w-[1100px] grid-cols-1 gap-7 md:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] md:items-center md:gap-16">
             <div>
               {kloss.overlinje && <p className={`mb-4 text-[15px] font-semibold ${farge}`}>{kloss.overlinje}</p>}
-              <h1 className={`font-display text-[31px] leading-[1.06] sm:text-[44px] lg:text-[52px] ${farge}`}>{tittel}</h1>
+              <h2 className={`font-display text-[31px] leading-[1.06] sm:text-[44px] lg:text-[52px] ${farge}`}>{tittel}</h2>
               {utkast && (
                 <span className="mt-4 inline-block rounded bg-amber-100 px-1.5 py-0.5 text-[13px] text-amber-900">Utkast</span>
               )}

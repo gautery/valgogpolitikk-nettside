@@ -167,6 +167,13 @@ export type Saksliste = {
    * Etter den siste saken kommer den første. Tomt gir ingen lenke.
    */
   nesteMerke?: string;
+  /**
+   * Bilde øverst. Står det noe her, blir lista en toppseksjon med overskriften som stor tittel og bildet ved siden av
+   * (over på mobil). Sakene kommer rett under.
+   */
+  bilde?: string;
+  bildeAlt?: string;
+  bildeKreditt?: string;
   bakgrunn?: Bakgrunn;
 };
 

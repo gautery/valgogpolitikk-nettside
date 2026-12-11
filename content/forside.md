@@ -1,6 +1,34 @@
 ---
 tittel: Forside
 seksjoner:
+- type: saksliste
+  overskrift: «Finland har halvparten så stort statsbudsjett som i Norge» og andre påstander som preger
+    norsk politikk. Er det sanne?
+  tekst: Påstander som blir gjentatt i norsk politikk, sjekket mot kildene. [Se alle mytene](/myter)
+  bilde: /bilder/finland-lada.webp
+  bildeAlt: Blå Lada med to finske flagg og to høyttalere på taket, kjørende forbi en grå husvegg
+  bildeKreditt: 'Foto: Juho Luomala / Unsplash'
+  saker:
+  - tittel: «Finlands statsbudsjett er halvparten så stort som Norges.»
+    lenke: /er-finlands-statsbudsjett-halvparten-av-norges
+    tekst: Tallet stemmer faktisk. Men i Finland ligger det meste av pensjonene utenfor statsbudsjettet.
+      Hvem har størst offentlig sektor når alt er med?
+  - tittel: «De rike betaler mer skatt i Norge enn i andre land.»
+    lenke: /betaler-de-rike-mer-skatt-i-norge-enn-i-sverige-og-usa
+    tekst: Norge er et høyskatteland for vanlige folk. Men hvor havner milliardærene våre når vi sammenligner
+      med USA og Sverige?
+  - tittel: «Skattekutt for de rike gir mer vekst.»
+    lenke: /trickle-down-gir-skattekutt-for-de-rike-vekst
+    tekst: Forskere har sjekket 30 store skattekutt for de rike, i 18 land over 50 år. Bare én ting økte,
+      og det var ikke veksten.
+  - tittel: «I Norge betaler de rikeste høyest andel skatt.»
+    lenke: /progressiv-skatt-norge
+    tekst: Skatten stiger med inntekten, helt opp til 56 prosent. Men se hva som skjer helt på toppen.
+  - tittel: «Høyres og FrPs velgere vil ha lavere skatt på de rike.»
+    lenke: /hva-mener-hoyres-og-frps-velgere-om-skatt-pa-de-rike
+    tekst: Et utvalg nordmenn fikk sette skattesatsene selv. Høyres og FrPs velgere ville ha nesten dobbelt
+      så høy skatt på toppen som milliardærene betaler i dag.
+  bakgrunn: hvit
 - type: banner
   merke: Kommentar
   tittel: 'Avtale mellom MDG og de andre: fornuftige men forsiktige grep for klima'
@@ -30,20 +58,6 @@ seksjoner:
   tekst: Ap, Sp, SV, Rødt og MDG er enige. Se hva hvert parti fikk gjennom, sak for sak.
   tilknyttetMerke: Kommentar
   tilknyttetLenke: /kommentar-budsjettavtalen
-- type: saksliste
-  overskrift: Myter om norsk politikk
-  tekst: Påstander som blir gjentatt i norsk politikk, sjekket mot kildene. Flere kommer etter hvert. [Se oversikten](/myter)
-  saker:
-  - tittel: «Finlands statsbudsjett er halvparten så stort som Norges.»
-    lenke: /er-finlands-statsbudsjett-halvparten-av-norges
-    tekst: Ja, tallet stemmer. Men det blir brukt til å si at den norske staten er uvanlig stor. Det stemmer ikke.
-  - tittel: «De rike betaler mer skatt i Norge enn i andre land.»
-    lenke: /betaler-de-rike-mer-skatt-i-norge-enn-i-sverige-og-usa
-    tekst: Norge er et høyskatteland for vanlige folk. Men milliardærene betaler like lite som i USA.
-  - tittel: «Skattekutt for de rike gir mer vekst.»
-    lenke: /trickle-down-gir-skattekutt-for-de-rike-vekst
-    tekst: Forskere har sjekket 30 store skattekutt for de rike. Effekten på vekst, arbeidsledighet og investeringer var null.
-  bakgrunn: hvit
 - type: fremhevet
   overskrift: Grunnkurs i økonomisk ulikhet
   tekst: Åtte korte sider om ulikhet i Norge, basert på noen av de viktigste rapportene som har kommet
