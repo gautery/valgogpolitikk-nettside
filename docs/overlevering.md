@@ -2245,3 +2245,32 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   med fem påstander på ny adresse, og `/progressiv-skatt-norge` har fortsatt det mørke.
 - **Ikke gjort:** beskrivelsene på de fire nye mytesidene er lengre enn 140 tegn og kuttes i det mørke bildet
   (f.eks. «… den rikeste pr…» på `/progressiv-skatt-norge`). Ikke sett: hvordan Facebook beskjærer bildet.
+
+## 11. desember 2026: FrP-sidene skrevet nærmere Gautes egne ord fra Instagram (grenen `utkast/frp-instagram`, ikke på master)
+
+- Gaute spurte om noen av FrP-sakene er noe han har skrevet om direkte på Instagram, og ba om at sidene det gjelder,
+  tar utgangspunkt i språket hans der. Lest i nettleseren hans (bare lesing): alle innlegg fra 30. september til
+  6. desember 2026. Tre handler direkte om FrP:
+  - 6. desember (DgnP5SGDa2H), «FrP skuffer sine egne», ni bilder: formuesskatt, bompenger («landeveisrøveri»),
+    eiendomsskatt, pensjonistparene, 90 mrd. Det er samme stoff som `/kommentar-frp`.
+  - 13. november (DfsVnUkjERl), «FrP vil kutte i staten. Ved å innføre mer byråkrati», sju bilder.
+  - 4. oktober (DeFjkofDClf), «Hei FrP! Lovde ikke dere velgerne krig mot byråkratiet?», seks bilder.
+  Ingen innlegg funnet om Altea, First House, Solberg om Listhaug, datasentre, distriktene, fagforeningsfradraget,
+  drivstoffavgifter eller strømkabler. Karusellene om bompenger og debattvegring som er laget i Figma, ligger ikke ute.
+- Endret, med setninger hentet fra bildene og bildetekstene:
+  - `frp-bompenger`: «Hva FrP lover nå» og siste avsnitt i «Oppsummert» (landeveisrøveri, «under en tidel»,
+    18,1 av 19,8 mrd.). Tallene er de samme som i `/kommentar-frp`.
+  - `frp-eiendomsskatt`: «Hva FrP lover nå» (ikke nevnt i budsjettet, kommunene må kompenseres, 0 kroner).
+  - `frp-pensjon`: ny bolk «Hva FrP lover nå» om avkortingen for gifte og samboende (rundt 6 mrd., 0 kroner).
+    Tallet 603 200 pensjonister fra bildet er ikke med, fordi det ikke er kontrollert.
+  - `frp-byrakrati` (som Gaute selv skrev om i Pages CMS 9. desember): to nye bolker foran oppsummeringen.
+    «Lovde ikke FrP krig mot byråkratiet?»: Anundsens kronikk (Dagbladet), Difi-rapporten fra 2016 og Aftenposten
+    3. mai 2017 om 1 000 nye byråkrater (gjengitt i Stortinget 11. juni 2018). «Mye å hente i helse og utdanning?
+    Enig. Start her»: sykehusene og jernbanen.
+- **Utelatt fordi det ikke er kontrollert:** sitatet «Vi må ha byråkrati …» (TV 2, 18.03.2015), overskriften «Nå vil
+  de slutte fred», at professorer bruker dobbelt så mye tid på søknader som i 2010, og at prisen per
+  passasjerkilometer økte 14 prosent. «11 direktører ble til 49» er med, uten lenke (NRK 2019 ifølge Gautes notater).
+- **Uoverensstemmelser som ikke er rettet:** karusellen sier at fem av ti forslag er økt rapportering, siden sier
+  fire (og to nye faste oppgaver). Karusellen sier at utvalg koster rundt 160 millioner i året (DN), bildeteksten
+  6. desember 140–160, `/kommentar-frp` rundt 140, og `frp-byrakrati` «litt over 100 millioner» (Altinget).
+- Alle fire sidene er fortsatt `utkast: true`.

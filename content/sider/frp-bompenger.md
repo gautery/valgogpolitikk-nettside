@@ -184,7 +184,15 @@ seksjoner:
   tekst: |-
     I 2025 betalte bilistene 16,8 milliarder kroner i bompenger, fordelt på 383 bomstasjoner. Begge tallene er de høyeste noen gang.
 
-    I det alternative statsbudsjettet for 2027 setter FrP av 1,7 milliarder kroner til lavere bompenger. Kravet om å betale ned bompengegjelden og avvikle hele ordningen står som et forslag uten beløp.
+    Har du sett dette innlegget fra FrP? «Regjeringen tar inn 20 milliarder i bompenger – Det er landeveisrøveri».
+
+    Landeveisrøveri! Og hva vil de gjøre med landeveisrøveriet?
+
+    Ikke så veldig mye. De kutter under en tidel av bompengene.
+
+    I det alternative statsbudsjettet for 2027 setter FrP av 1,7 milliarder kroner til lavere takster. Bilistene ventes å betale 19,8 milliarder i bompenger i 2027. Med FrPs budsjett blir det 18,1 milliarder.
+
+    Kravet om å betale ned bompengegjelden og avvikle hele ordningen står som et forslag uten beløp.
 - type: tabell
   bakgrunn: hvit
   beskrivelse: FrPs forslag om lavere bompenger i partiets alternative statsbudsjett for 2027, sammenlignet med innkrevde bompenger i 2025.
@@ -202,7 +210,7 @@ seksjoner:
   tekst: |-
     FrP lovet et bompengefritt Norge og leverte flere bomstasjoner og høyere regning. Partiets forklaring er at det tapte saken i forhandlinger, og det er riktig. Men FrP valgte å gå inn i regjering uten løftet, satt med samferdselsministeren i over seks år og gikk til valg i 2017 på et mye mindre løfte.
 
-    Nå er kravet om å avvikle bompengene tilbake i partiets forslag. I budsjettet der pengene skal på bordet, er det satt av 1,7 milliarder kroner mot en årlig innkreving på nær 17.
+    Nå kaller FrP bompengene landeveisrøveri. Men i [budsjettet](/kommentar-frp), der pengene skal på bordet, syns de selv at det blir feil prioritering å slutte med det. De beholder 18,1 av 19,8 milliarder.
 - type: kildeliste
   overskrift: Kilder
   bakgrunn: hvit
