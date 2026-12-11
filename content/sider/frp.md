@@ -79,6 +79,9 @@ seksjoner:
         tekst: >-
           FrP advarte mot nye utenlandskabler i 2013 og ga konsesjon til dem i
           2014.
+      - tittel: Jernbanereformen skulle spare milliarder. Slik gikk det
+        lenke: /frp-jernbanereformen
+        tekst: FrPs samferdselsminister delte opp jernbanen. Staten betaler nå 14 prosent mer per passasjerkilometer.
       - tittel: FrP lovet å fjerne eiendomsskatten. På boliger ble den doblet
         lenke: /frp-eiendomsskatt
         tekst: >-

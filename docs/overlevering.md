@@ -2266,3 +2266,32 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   `NewsletterForm`), så «rett i innboksen» står to ganger. Ikke endret.
 - Kontrollert lokalt på 390 og 1440 punkter: bygget går, én h1 på `/myter`, ett skjema per side, ingen sidelengs
   rulling.
+
+## 11. desember 2026: utkast til FrP-side om jernbanereformen (grenen `utkast/frp-jernbane`, ikke på master)
+
+- Gaute ba om saken om jernbanen «med samme instruks som før»: bygg på hans egen tekst, forklar godt, ikke si mer
+  enn nødvendig. Siden er `content/sider/frp-jernbanereformen.md`, `utkast: true`, laget av
+  `/home/claude/skript/lag_jernbane.py`. Den er lagt inn i lista «Hva FrP gjorde i regjering» på `/frp` (som også er utkast).
+- Bygget på karusellen 9. juni 2026 (Instagram DZYY8YDjBdR, sju bilder: «Hvordan det begynte» og «Hvordan det endte»)
+  med bildetekst, og bildet om jernbanen i karusellen 13. november. Ingress, mellomtitlene om Go-Ahead, «I åresvis
+  påstod de …», «Kanskje uendelig dobling i antall navnebytter», avsnittene om Storbritannia og ideologi og
+  oppsummeringen er Gautes ord.
+- Søkeord (Google-forslag): «jernbanereformen skulle spare milliarder» (tittelen), «privatisering av jernbanen norge»,
+  «hvem privatiserte jernbanen», «evaluering jernbanereformen». Ingen søker på «hva er jernbanereformen», men
+  mellomtittelen forklarer ordet.
+- Kontrollert mot kilden:
+  - 14 prosent: Stortingets utredningsseksjon, notat 2025285 (22.12.2025), tabell 3: 1,11 kr per passasjerkilometer
+    i 2016 og 1,26 i 2024, i 2024-kroner. Tabell 2: 4,1 og 4,9 mrd. Notatet er lest som PDF.
+  - 11 → 49 direktører: saksordfører Geir Adelsten Iversen (Sp) i Stortinget 11. april 2024, og Altinget. NRK-saken
+    fra 2019 er ikke lest.
+  - Go-Ahead: 2 005 avvik og 83 alvorlige (TU 11.3.2026), 470 mill. på buss og taxi (TU etter NRK), målet 1,3 mill.
+    reisende og rundt 700 000 (TU), gir seg i 2027 (TU). 150 mot 486 mill. og over 3 mrd. på ti år: Innst. 422 S (2018–2019).
+  - Solvik-Olsen «redusere kostnadene og øke kvaliteten»: pressemelding 2. mai 2017. FrP, H og V om «et bedre
+    togtilbud»: Innst. 212 S (2024–2025). Stordalen (FrP) om «uaktuelt» og direktører som «ikke var synlige»:
+    Stortinget 24. april 2025.
+- **Ikke kontrollert:** ordlyden i Dale-sitatet (hentet fra skjermbildet av pressemeldingen i karusellen;
+  pressemeldingen finnes, men regjeringen.no lot seg ikke lese herfra). Påstanden om at privatiseringen i Storbritannia
+  var «en fullstendig fiasko» er Gautes vurdering.
+- **Utelatt fra karusellen:** Solvik-Olsens kronikk i Aftenposten 28.07.2018 (ikke funnet), «flere forsinkelser» og
+  «oftere buss for tog» (ingen landstall funnet; siden bruker beløpet for Sørlandsbanen i stedet).
+- Tittelen i toppfeltet har mykt bindestrek i «Jernbane-reformen», så ordet deles riktig på mobil.
