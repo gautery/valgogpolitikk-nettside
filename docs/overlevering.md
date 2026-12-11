@@ -2303,3 +2303,7 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Lista viser tre myter (nr. 2–4 fra /myter) og knappen «Se alle mytene» (nye felt `knapp` og `knappLenke` på saksliste, virker også uten bilde).
 - De to kommentar-stripene (banner) er flyttet ned: de står etter budsjettavtalen-feltet, rett før Grunnkurs.
 - Nyhetsbrevet står fortsatt nederst (Gaute spurte, rådet var å la det stå).
+
+### 12. desember, ca. 00.45: luft mellom linjene i toppoverskriften
+
+- Når overskriften i toppseksjonen er en lenke (understreket), er linjeavstanden 1,24 i stedet for 1,08, og understreken ligger 5 px under teksten. Før traff streken toppen av bokstavene på linja under (Gaute sendte skjermbilde fra Samsung Internet).

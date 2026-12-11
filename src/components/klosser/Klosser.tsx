@@ -364,11 +364,11 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
                 <div className="order-2 md:order-1">
                   {kloss.merke && <p className="mb-3 text-[15px] font-semibold text-black">{kloss.merke}</p>}
                   {kloss.overskrift && (
-                    <h1 className="font-display text-[32px] leading-[1.08] text-black sm:text-[42px] lg:text-[50px]">
+                    <h1 className={`font-display text-[32px] text-black sm:text-[42px] lg:text-[50px] ${toppLenke ? "leading-[1.24]" : "leading-[1.08]"}`}>
                       {toppLenke ? (
                         <Link
                           href={toppLenke}
-                          className="underline decoration-[3px] underline-offset-[6px] hover:decoration-[5px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
+                          className="underline decoration-[3px] underline-offset-[5px] hover:decoration-[5px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
                           data-umami-event="forside-topp"
                         >
                           {kloss.overskrift}
