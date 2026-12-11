@@ -1154,6 +1154,18 @@ components:
             label: Bildekreditt
             description: "F.eks. Foto fra Navn på Unsplash. Vises som liten tekst under bildet."
             type: string
+          - name: toppLenke
+            label: Lenke på overskriften og bildet
+            description: Bare når lista har bilde. F.eks. /er-finlands-statsbudsjett-halvparten-av-norges. Tomt gir ingen lenke.
+            type: string
+          - name: knapp
+            label: Knapp under sakene
+            description: F.eks. «Se alle mytene». Vises bare når lenken under også er fylt ut.
+            type: string
+          - name: knappLenke
+            label: Lenke for knappen
+            description: F.eks. /myter
+            type: string
           - name: bakgrunn
             component: bakgrunn
 

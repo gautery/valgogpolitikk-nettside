@@ -174,6 +174,11 @@ export type Saksliste = {
   bilde?: string;
   bildeAlt?: string;
   bildeKreditt?: string;
+  /** Lenke på overskriften og bildet i toppseksjonen, f.eks. til saken overskriften handler om. */
+  toppLenke?: string;
+  /** Knapp under sakene, f.eks. «Se alle mytene». Vises bare når både tekst og lenke er fylt ut. */
+  knapp?: string;
+  knappLenke?: string;
   bakgrunn?: Bakgrunn;
 };
 

@@ -2296,3 +2296,10 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 
 - Overskriften (h1) er nå bare påstanden: «Finland har halvparten så stort statsbudsjett som i Norge». Resten, «og andre påstander som preger norsk politikk. Er de sanne?», står i feltet Kommentar og vises i mindre display-skrift under (21/25 px). Gaute ba om dette.
 - «Er det sanne?» er rettet til «Er de sanne?» (meldt til Gaute). Linja «Påstander som blir gjentatt …» og lenken «Se alle mytene» er tatt ut av toppen (alle fem mytene står rett under, og Myter står i menyen).
+
+### 11. desember, ca. 15.10: forsida, runde 3 (Gaute valgte forslag 1, 2 og 3)
+
+- Overskriften og bildet i toppen lenker til Finland-saken (nytt felt `toppLenke` på saksliste). Finland er tatt ut av lista under, så den ikke står to ganger.
+- Lista viser tre myter (nr. 2–4 fra /myter) og knappen «Se alle mytene» (nye felt `knapp` og `knappLenke` på saksliste, virker også uten bilde).
+- De to kommentar-stripene (banner) er flyttet ned: de står etter budsjettavtalen-feltet, rett før Grunnkurs.
+- Nyhetsbrevet står fortsatt nederst (Gaute spurte, rådet var å la det stå).

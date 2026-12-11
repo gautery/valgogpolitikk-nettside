@@ -8,10 +8,6 @@ seksjoner:
   bildeAlt: Blå Lada med to finske flagg og to høyttalere på taket, kjørende forbi en grå husvegg
   bildeKreditt: 'Foto: Juho Luomala / Unsplash'
   saker:
-  - tittel: «Finlands statsbudsjett er halvparten så stort som Norges.»
-    lenke: /er-finlands-statsbudsjett-halvparten-av-norges
-    tekst: Tallet stemmer faktisk. Men i Finland ligger det meste av pensjonene utenfor statsbudsjettet.
-      Hvem har størst offentlig sektor når alt er med?
   - tittel: «De rike betaler mer skatt i Norge enn i andre land.»
     lenke: /betaler-de-rike-mer-skatt-i-norge-enn-i-sverige-og-usa
     tekst: Norge er et høyskatteland for vanlige folk. Men hvor havner milliardærene våre når vi sammenligner
@@ -23,20 +19,10 @@ seksjoner:
   - tittel: «I Norge betaler de rikeste høyest andel skatt.»
     lenke: /progressiv-skatt-norge
     tekst: Skatten stiger med inntekten, helt opp til 56 prosent. Men se hva som skjer helt på toppen.
-  - tittel: «Høyres og FrPs velgere vil ha lavere skatt på de rike.»
-    lenke: /hva-mener-hoyres-og-frps-velgere-om-skatt-pa-de-rike
-    tekst: Et utvalg nordmenn fikk sette skattesatsene selv. Høyres og FrPs velgere ville ha nesten dobbelt
-      så høy skatt på toppen som milliardærene betaler i dag.
+  toppLenke: /er-finlands-statsbudsjett-halvparten-av-norges
+  knapp: Se alle mytene
+  knappLenke: /myter
   bakgrunn: hvit
-- type: banner
-  merke: Kommentar
-  tittel: 'Avtale mellom MDG og de andre: fornuftige men forsiktige grep for klima'
-  lenke: /kommentar-mdg-enighet
-  farge: svart
-- type: banner
-  merke: Kommentar
-  lenke: /kommentar-frp
-  farge: frp
 - type: hovedsak
   tavle: mdg
   overlinje: Oppdatert etter ny budsjettenighet 7. desember
@@ -57,6 +43,15 @@ seksjoner:
   tekst: Ap, Sp, SV, Rødt og MDG er enige. Se hva hvert parti fikk gjennom, sak for sak.
   tilknyttetMerke: Kommentar
   tilknyttetLenke: /kommentar-budsjettavtalen
+- type: banner
+  merke: Kommentar
+  tittel: 'Avtale mellom MDG og de andre: fornuftige men forsiktige grep for klima'
+  lenke: /kommentar-mdg-enighet
+  farge: svart
+- type: banner
+  merke: Kommentar
+  lenke: /kommentar-frp
+  farge: frp
 - type: fremhevet
   overskrift: Grunnkurs i økonomisk ulikhet
   tekst: Åtte korte sider om ulikhet i Norge, basert på noen av de viktigste rapportene som har kommet

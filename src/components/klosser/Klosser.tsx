@@ -341,7 +341,21 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
     case "saksliste": {
       const saker = synligeSaker(kloss, ktx);
       if (!kloss.overskrift && !kloss.tekst && saker.length === 0) return null;
+      const toppLenke = kloss.toppLenke?.trim();
+      const knapp =
+        kloss.knapp?.trim() && kloss.knappLenke?.trim() ? <KnappLenke href={kloss.knappLenke.trim()}>{kloss.knapp.trim()}</KnappLenke> : null;
       if (kloss.bilde) {
+        const bilde = (
+          <Image
+            src={kloss.bilde}
+            alt={kloss.bildeAlt ?? ""}
+            width={1600}
+            height={900}
+            priority
+            sizes="(min-width: 1100px) 560px, (min-width: 768px) 50vw, 100vw"
+            className="aspect-[16/10] w-full rounded-[6px] border border-black object-cover"
+          />
+        );
         // Toppseksjon med bilde: tittelen står ved siden av bildet (under det på mobil), og sakene kommer rett under.
         return (
           <>
@@ -350,7 +364,19 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
                 <div className="order-2 md:order-1">
                   {kloss.merke && <p className="mb-3 text-[15px] font-semibold text-black">{kloss.merke}</p>}
                   {kloss.overskrift && (
-                    <h1 className="font-display text-[32px] leading-[1.08] text-black sm:text-[42px] lg:text-[50px]">{kloss.overskrift}</h1>
+                    <h1 className="font-display text-[32px] leading-[1.08] text-black sm:text-[42px] lg:text-[50px]">
+                      {toppLenke ? (
+                        <Link
+                          href={toppLenke}
+                          className="underline decoration-[3px] underline-offset-[6px] hover:decoration-[5px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
+                          data-umami-event="forside-topp"
+                        >
+                          {kloss.overskrift}
+                        </Link>
+                      ) : (
+                        kloss.overskrift
+                      )}
+                    </h1>
                   )}
                   {kloss.tekst && (
                     <div className="mt-4 max-w-[520px] font-display text-[21px] leading-[1.25] text-black sm:text-[25px] [&_a]:underline [&_a]:underline-offset-4 [&_p]:m-0 [&_p]:text-[21px] [&_p]:leading-[1.25] sm:[&_p]:text-[25px] [&_p]:text-black">
@@ -359,22 +385,22 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
                   )}
                 </div>
                 <figure className="order-1 m-0 md:order-2">
-                  <Image
-                    src={kloss.bilde}
-                    alt={kloss.bildeAlt ?? ""}
-                    width={1600}
-                    height={900}
-                    priority
-                    sizes="(min-width: 1100px) 560px, (min-width: 768px) 50vw, 100vw"
-                    className="aspect-[16/10] w-full rounded-[6px] border border-black object-cover"
-                  />
+                  {toppLenke ? (
+                    // Bildet peker samme sted som overskriften. Det er skjult for tastatur og skjermleser, så lenken ikke leses to ganger.
+                    <Link href={toppLenke} tabIndex={-1} aria-hidden="true" data-umami-event="forside-topp-bilde">
+                      {bilde}
+                    </Link>
+                  ) : (
+                    bilde
+                  )}
                   {kloss.bildeKreditt && <figcaption className="mt-2 text-[12.5px] text-black/70">{kloss.bildeKreditt}</figcaption>}
                 </figure>
               </div>
             </section>
-            {saker.length > 0 && (
+            {(saker.length > 0 || knapp) && (
               <Seksjon bakgrunn={kloss.bakgrunn}>
-                <Saksrader saker={saker} klasse="max-w-[720px]" />
+                {saker.length > 0 && <Saksrader saker={saker} klasse="max-w-[720px]" />}
+                {knapp}
               </Seksjon>
             )}
           </>
@@ -386,6 +412,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
           <Overskrift>{kloss.overskrift}</Overskrift>
           {kloss.tekst && <Markdown kilde={kloss.tekst} />}
           {saker.length > 0 && <Saksrader saker={saker} klasse={`max-w-[720px] ${kloss.tekst ? "mt-8" : ""}`} />}
+          {knapp}
         </Seksjon>
       );
     }
