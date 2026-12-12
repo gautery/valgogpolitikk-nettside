@@ -2,7 +2,7 @@
 tittel: Jernbanereformen skulle spare milliarder. Slik gikk det
 beskrivelse: FrPs samferdselsminister delte opp jernbanen og la togene ut på anbud. Staten betaler nå 14 prosent mer per passasjerkilometer.
 utkast: true
-oppdatert: '2026-12-11'
+oppdatert: '2026-12-12'
 seksjoner:
 - type: toppfelt
   overlinje: 'Løfter og resultater: FrP i regjering 2013–2020'
@@ -41,7 +41,10 @@ seksjoner:
   kilde: Jon Georg Dale, FrPs samferdselsminister, i pressemeldingen «Jernbanereforma gir gevinst», 17. oktober 2018
 - type: tekst
   bakgrunn: lys
-  tekst: Go-Ahead skulle koste staten rundt 150 millioner kroner i året. NSB fikk 486 millioner for den samme trafikken i 2018. På ti år skulle staten [spare over 3 milliarder kroner](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2018-2019/inns-201819-422s/?all=true).
+  tekst: |-
+    Go-Ahead skulle koste staten rundt 150 millioner kroner i året. NSB fikk 486 millioner for den samme trafikken i 2018. På ti år skulle staten [spare over 3 milliarder kroner](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2018-2019/inns-201819-422s/?all=true).
+
+    FrP og Høyre sa at hvis de bare fikk igjennom reformen sin, så skulle [12,7 milliarder](https://stortinget.no/globalassets/pdf/utredningsseksjonen/utredningsnotater/2025/utviklingen-i-statlig-pengebruk-pa-drift-av-persontog-og-administrasjon-i-perioden-2012-til-na-2025285.pdf) spares i løpet av en tiårsperiode. Så mye skulle de tre første anbudene gi til sammen.
 - type: tekst
   overskrift: Hvordan det endte
   bakgrunn: hvit
@@ -57,6 +60,12 @@ seksjoner:
     ## Go-Ahead gir opp satsingen i Norge
 
     I 2026 sa selskapet at det [gir seg i Norge](https://www.tu.no/artikler/go-ahead-gir-seg-i-norge/573178) når avtalen går ut i 2027. Da tar Vy over Sørlandsbanen igjen.
+
+    ## Hvert fjerde tog er forsinket eller innstilt
+
+    Som om ikke det var nok, så er også hvert fjerde tog forsinket eller innstilt. [Riksrevisjonen](https://www.stortinget.no/globalassets/pdf/dokumentserien/2023-2024/dok3-202324-014.pdf) fant at 24 prosent av persontogene ikke var i rute i 2023. I 2016, året før reformen, var det 16 prosent.
+
+    Riksrevisjonen kaller det kritikkverdig. Den peker på at sporene har vært for dårlig vedlikeholdt, og at jernbanen er delt på mange aktører som samordner seg for dårlig.
 - type: tekst
   overskrift: Ble jernbanen billigere?
   bakgrunn: lys
@@ -82,7 +91,7 @@ seksjoner:
   tekst: |-
     Før reformen var det 11 direktører i jernbanesektoren. Etter reformen var det [49](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2023-2024/refs-202324-04-11/sak3).
 
-    Kanskje uendelig dobling i antall navnebytter også? NSB ble til Vy, og Jernbaneverket ble til Bane Nor.
+    Kanskje uendelig dobling i antall navnebytter også? NSB ble til Vy, og Jernbaneverket ble til Bane Nor. Bare navnebyttet til Vy kostet [280 millioner kroner](https://www.dagbladet.no/nyheter/galskapen-vil-ingen-ende-ta/70862438), ifølge NSBs styreleder.
 
     FrP svarer at det var flere direktører før også, men at de [«ikke var synlige»](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2024-2025/refs-202425-04-24/sak8).
 - type: tekst
@@ -98,11 +107,15 @@ seksjoner:
   overskrift: Oppsummert
   bakgrunn: hvit
   tekst: |-
+    FrP og Høyre lovte 12,7 milliarder spart. Det ble høyere løpende driftskostnader, og tog som sjeldnere kommer når de skal.
+
     Dette er slik effektivisering ser ut, på Fremskrittspartiets og Høyres vakt. Togdriften har blitt dyrere. Buss for tog har kostet nær en halv milliard bare på Sørlandsbanen. Og antallet direktører er flerdoblet.
 
     Når pengene brukes på alt annet enn drift og vedlikehold, er det ikke rart at det gikk som det gikk.
 
     Nå er det opp til Ap å faktisk rydde opp i rotet. Da kreves det et skikkelig brudd med privatiseringen og oppdelingen av jernbanen som FrP og Høyre gjennomførte.
+
+    Noe å ha i bakhodet neste gang FrP og Høyre lover at de skal «effektivisere».
 - type: kildeliste
   overskrift: Kilder
   bakgrunn: lys

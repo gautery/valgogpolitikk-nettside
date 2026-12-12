@@ -2,7 +2,7 @@
 tittel: FrP vil gjøre det 1 969 kroner dyrere å være fagorganisert
 beskrivelse: FrP vil fjerne hele fagforeningsfradraget. Det står i partiets alternative statsbudsjett for 2027, uten begrunnelse. For et vanlig medlem betyr det inntil 1 969 kroner mer i skatt i året.
 utkast: true
-oppdatert: '2026-12-09'
+oppdatert: '2026-12-12'
 seksjoner:
 - type: toppfelt
   overlinje: 'FrP: standpunkter som er lite kjent'
@@ -55,7 +55,19 @@ seksjoner:
   overskrift: Hvorfor det betyr noe
   bakgrunn: lys
   tekst: |-
-    [Rundt to millioner nordmenn](https://borsen.dagbladet.no/nyheter/freser-mot-forslag-alle-taper/81979761) er medlem i en fagforening. Fagforeningene forhandler fram lønna i store deler av arbeidslivet, også for dem som ikke er medlemmer. Fradraget er der for at flere skal ha råd til å være med.
+    [Rundt to millioner nordmenn](https://borsen.dagbladet.no/nyheter/freser-mot-forslag-alle-taper/81979761) er medlem i en fagforening. Fradraget er der for at flere skal ha råd til å være med.
+
+    Fagforeningene vi har i Norge er viktige for å skjønne hvorfor Norge har blitt som det har blitt. Norge har lenge hatt blant Europas sterkeste fagforeninger. Lønningene koordineres på tvers av hele bransjer, ikke isolert bedrift for bedrift. Dette er en grunnpilar i det vi kaller den norske modellen.
+
+    ## Hva forskningen sier
+
+    Forskningen knytter sterke fagforeninger og denne modellen til mindre lønnsforskjeller, mer produktive bedrifter og en sterkere velferdsstat.
+
+    - [OECD](https://www.oecd.org/en/publications/negotiating-our-way-up_1fd2da34-en.html) har sammenlignet medlemslandene sine. Der lønnsforhandlingene er koordinert på tvers av bransjer, som i Norge, er lønnsforskjellene mindre og sysselsettingen høyere.
+    - Halvparten av økningen i de rikestes inntektsandel i rike land knyttes til fall i fagorganisering, [ifølge to forskere i IMF](https://www.imf.org/en/news/articles/2015/09/28/04/53/soint071015a).
+    - Bedrifter med tariffavtale er mer produktive. Det viser [norske registerdata](https://fafo.no/publikasjoner/tidsskriftartikler/unions-collective-agreements-and-productivity) for 2002–2018.
+
+    Sosiologisk forskning, kanskje særlig komparativ, er alltid noe usikker, men det er en del interessant forskning som peker i denne retningen.
 
     Fjerner du fradraget, blir det dyrere å være organisert. Da er det grunn til å tro at færre blir det.
 - type: tekst

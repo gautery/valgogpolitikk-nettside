@@ -2,7 +2,7 @@
 tittel: Hva er FrPs plan for å kutte i staten?
 beskrivelse: FrP har lagt fram ti forslag for en slankere stat og for mindre byråkrati. Ingen av dem sier hva som skal bort, og fire av dem gir staten nye krav om rapportering.
 utkast: true
-oppdatert: 2026-12-09
+oppdatert: 2026-12-12
 seksjoner:
 - overlinje: FrPs standpunkter
   tittel: Hva er FrPs plan for å kutte i staten?
@@ -138,11 +138,17 @@ seksjoner:
 
     ## Sykehusene
 
-    Her trengs en omfattende reform. Stykkpris og foretaksmodellen må bort. Men FrP vil bare flikke litt på modellene, og beholde mesteparten av byråkratiet.
+    Her trengs en omfattende reform. Foretaksmodellen har bygget et svært byråkrati på toppen av driften. Stykkpris og foretaksmodellen må bort. Men FrP vil bare flikke litt på modellene, og beholde mesteparten av byråkratiet.
 
     ## Og ikke glem det ekstra byråkratiet de innførte
 
     Jernbanen ble delt opp og lagt ut på anbud under FrPs samferdselsminister. 11 direktører ble til 49.
+
+    ## Høyresida har vunnet kampen om organiseringen
+
+    Høyresida fremstiller det ofte som om de er de eneste som ønsker mer effektivitet i staten, og som om de er i opposisjon. Men det er de som har vunnet kampen om organisering av arbeidet i velferdsstaten.
+
+    Høyresida mener at fagfolka i staten ikke ønsker å jobbe hardt nok, og har derfor lagt til byråkrati som skal sørge for at folk ikke sluntrer unna. Venstresida mener at en bør stole på de dyktige fagfolka vi har i staten, og da vil det også bli lettere å kutte stillinger i administrasjonen.
 
     Jeg tror det trengs opprydning i markedsreformene som Ap og høyresida har støttet opp om, og da er stort sett alltid FrP på feil side.
   bakgrunn: hvit

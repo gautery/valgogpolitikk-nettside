@@ -2640,3 +2640,42 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Kontrollert lokalt på 390 punkter: lenken går til riktig oversikt, trykkflaten er 39 punkter høy, og sider uten
   oversikt har ingen lenke. Bygg, `tsc` og `eslint` på de endrede filene går.
 - Lagt ut på `master` etter at Gaute svarte ja på spørsmålet om å legge det ut.
+
+## 12. desember 2026 (ca. 18.00): Gautes ord fra eldre karuseller inn i tre FrP-utkast (gren `utkast/frp-instagram-2`)
+
+- Gaute ba om at alle karusellene hans på Instagram ble sjekket mot temaene på FrP-sidene, og at språket hans fra
+  bildene eller teksten under innlegget ble brukt der det passer. Alle 55 innleggene på profilen er gått gjennom
+  (lest i nettleseren hans, ingenting er endret på Instagram). **Ligger bare på grenen. Ikke på `master`.**
+  Alle tre sidene er fortsatt utkast. Skript: `/home/claude/skript/instagram2.py`.
+- **`frp-jernbanereformen`** (karusell 28. mars 2026, `DWcUI9kjKhL`):
+  - Under «Hvordan det begynte»: «FrP og Høyre sa at hvis de bare fikk igjennom reformen sin, så skulle 12,7 milliarder
+    spares i løpet av en tiårsperiode.» Tallet er kontrollert: Samferdselsdepartementet, gjengitt i Stortingets
+    utredningsnotat 2025285 (de tre første trafikkpakkene, ti år).
+  - Nytt avsnitt i «Hvordan det endte»: «Hvert fjerde tog er forsinket eller innstilt». Kontrollert mot Riksrevisjonens
+    Dokument 3:14 (2023–2024), lest som PDF: 24 prosent av persontogene var ikke i rute i 2023, mot 16 prosent i 2016.
+    Riksrevisjonen kaller det kritikkverdig og peker på dårlig vedlikehold og dårlig samordning mellom mange aktører.
+    Riksrevisjonen sier ikke at reformen er årsaken, og det gjør heller ikke siden.
+  - Navnebyttet til Vy: 280 millioner kroner, ifølge NSBs styreleder (Dagbladet 12. mars 2019).
+  - «Oppsummert»: «FrP og Høyre lovte 12,7 milliarder spart. Det ble høyere løpende driftskostnader, og tog som
+    sjeldnere kommer når de skal.» og «Noe å ha i bakhodet neste gang FrP og Høyre lover at de skal "effektivisere".»
+  - **Ikke tatt med fordi det ikke er kontrollert:** engangskostnadene på karusellens «regning» (omorganisering
+    1,3 mrd, konsulenter 3 mrd, sum ca. 4,6 mrd), 650 millioner ekstra i året, lederlønn fra 30 til 100 millioner,
+    «nesten dobbelt så mange forsinkede tog» (Riksrevisjonen sier at innstillingene er nær doblet) og ordlyden i
+    sitatet fra riksrevisoren.
+- **`frp-fagforeningsfradraget`** (karusell 30. april 2026, `DXxVYjjjCFF`): «Hvorfor det betyr noe» har fått hans
+  tekst om den norske modellen og et avsnitt «Hva forskningen sier» med tre punkter. Kontrollert: OECD, Negotiating
+  Our Way Up (2019), IMF (Jaumotte og Osorio Buitron 2015, «about half») og Svarstad og Kostøl (2022, tariffavtale
+  og produktivitet, 2002–2018). Forbeholdet hans om sosiologisk forskning er tatt med. **Ikke tatt med:** Western
+  og Rosenfeld (en tredel av lønnsulikheten blant amerikanske menn) og at kjønnsgapet er mindre (ikke kontrollert).
+- **`frp-byrakrati`** (Gautes egen fil; innlegg 17. august 2025, `DNdBgM9s5Dn`, og 19. mai 2026, `DYhq70TjGfm`):
+  én setning under «Sykehusene» («Foretaksmodellen har bygget et svært byråkrati på toppen av driften») og et nytt
+  avsnitt «Høyresida har vunnet kampen om organiseringen» med to avsnitt fra teksten under innlegget. Dette er
+  Gautes vurderinger, ikke kontrollerte fakta. Overskriften er satt av Claude ut fra teksten hans.
+- **Funnet, men ikke brukt:** «Topp 5 verste tingene Høyre og FrP gjorde» (5. august 2025, `DM_Oza4s_5N`). Punktet
+  om strømkabler sier at høyresida «skapte strømpriskrisa» og at økte strømpriser var et mål. Det går lenger enn
+  det `frp-stromkabler` kan belegge (Statnett: rundt 10 prosent av prisen i Sør-Norge i 2021), så det er ikke lagt
+  inn. Punktene om uføre og AAP hører til uføre-siden, som Gaute skriver om selv. Tallene om skattekutt (30 mrd,
+  1,5 millioner til de 1 000 rikeste, 5 800 kroner til resten) er ikke kontrollert.
+- **Ingen karuseller funnet** om bompenger, eiendomsskatt, pensjon, drivstoffavgifter, distriktene, datasentre
+  eller Listhaug-sakene, ut over de tre FrP-innleggene som ble brukt 11. desember.
+- Bygget går (første forsøk feilet på henting av skrifttype fra Google, andre gikk). Sett lokalt på 390 punkter.
