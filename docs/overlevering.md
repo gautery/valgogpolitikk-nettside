@@ -2388,3 +2388,33 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - **Ikke gjort:** egen side «Hva mener FrP om formuesskatten?» (foreslått som unntak, Gaute har ikke svart), og
   myten «Norge er det eneste landet med formuesskatt».
 - Tekstene er laget med et skript (`/tmp/gen/lag.py`, ikke i repoet). Fra nå redigeres sidene i Pages CMS.
+
+## 12. desember 2026 (kveld): Partisiden om skattereformen, område for område
+
+- Gaute syntes `/hva-mener-partiene-om-skattereformen` var tynn og for opptatt av formuesskatt. Siden er skrevet om
+  (fortsatt `utkast: true`). Den har nå en tabell med alle ni partiene for hvert område: formuesskatt, skatt på lønn,
+  utbytteskatt og selskapsskatt, holdingselskaper og skattehull, arv, bolig og hytte, moms, utflytting, og til slutt
+  hva de har sagt om selve forliket. «Parti for parti» med mellomtitler er borte, så ankrene `#hoyre` osv. finnes
+  ikke lenger på denne siden (ingen lenket til dem).
+- **Kilder:** partienes alternative statsbudsjetter for 2027 (lenker og sidetall i kildelista), Innst. 2 S (2026–2027)
+  og nyhetssakene som sto der fra før. Lest fra PDF-ene: FrP, Høyre, KrF, MDG, SV, Sp, Venstre. Rødts PDF lot seg ikke
+  laste ned (429) og er lest gjennom hente-verktøyet, to ganger. De siste 4 000 tegnene av dokumentet kom ikke med.
+- **«Ingen endring» / «har ikke funnet»** betyr at søk i budsjettet ikke ga treff. Det er ikke det samme som at
+  partiet har sagt nei.
+- **Ikke fra budsjettene, og svakere belagt:**
+  - Skatt på arv: at SV, Rødt og MDG er for, er fra NTB-saken i august 2025 og partiprogrammene, ikke slått opp på
+    nytt. Ingen av dem har det i budsjettet for 2027.
+  - Ap-raden bygger på regjeringens forslag til statsbudsjett, lekkasjen om 0,75 prosent (ikke bekreftet) og utsagn fra
+    Stoltenberg.
+  - Høyre i kommisjonen om hyttesalg (Huseierne) og FrP om bolig og hytte (Nettavisen) er fra utdrag i søk.
+  - At regjeringen droppet ny verdsetting av hytter i april 2026: pressemelding fra Norges Hytteforbund 22.4.2026 og
+    stortingsdebatten 21.4.2026.
+- **Avklart:** grensen på 14 mill. kr for høy verdsetting av primærbolig stemmer. FrP («avvikle 14 mill.-grensen»),
+  Høyre og Venstre (heve til 20 mill.) og Rødt bruker den alle.
+- **Vurderinger i Gautes stemme som han må stå for:** avsnittene under tabellene («Her er partiene mest enige»,
+  «Dette er det området der det skjer minst»), og hele «Hvorfor blir det vanskelig?», særlig «Går Arbeiderpartiet til
+  høyre … Går det til venstre …» og «er det få som vil gjøre noe med holdingselskapene».
+- Teksten om saken på `/skattereform` er oppdatert. Kontrollert lokalt på 390 og 1440 punkter: ni tabeller med ti
+  rader, ingen sidelengs rulling, én h1, ett skjema, «Neste»/«Forrige» som før. Bygg og `tsc` går. `eslint .` melder
+  to feil i `KildeListe.tsx` og `SisteFraKildene.tsx`, som ikke er rørt her.
+- Siden er lang på mobil (rundt 20 skjermer). Mulig neste steg: hopplenker øverst til hvert område.

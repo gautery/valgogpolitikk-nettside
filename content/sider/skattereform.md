@@ -69,7 +69,7 @@ seksjoner:
   saker:
   - tittel: Hva mener partiene om skattereformen?
     lenke: /hva-mener-partiene-om-skattereformen
-    tekst: Alle de ni partiene, og hva de har sagt om formuesskatten.
+    tekst: Alle de ni partiene, område for område. Formuesskatt, skatt på lønn, utbytte, skattehull, arv, bolig og moms.
   nesteMerke: Neste sak
   forrigeMerke: Forrige sak
   bakgrunn: lys
