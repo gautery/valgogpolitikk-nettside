@@ -2693,3 +2693,13 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   11. august 2026. Begge setningene står der ordrett («Det er likevel altfor mange som står utenfor arbeid og utdanning
   i Norge.» og «Jeg mener det er en av de største utfordringene vi har.»). Spetalen-sitatet er ifølge Gaute fra et
   intervju med Gutta før valget i 2025. Claude har ikke funnet opptaket.
+
+## 12. desember 2026 (kveld): Forslag til 700 000-myten (grein `utkast/700-000-bilde`, ikke lagt ut)
+
+- Gaute foreslo et bilde av en folkemengde (Unsplash, filnavn `buddy-an-SNwAVQ97KtI-unsplash.jpg`, fotografens navn
+  er lest fra filnavnet). Bildet er klippet til bare folkemengden, uten reklameskiltene med ansikter og japansk
+  tekst: `public/bilder/myter/folkemengde.webp`.
+- På greina er `/700-000-utenfor-arbeidslivet` satt til `utkast: false` og lagt inn som åttende sak på `/myter`.
+  Tittel og ingress på kortet er satt sammen av Gautes egne setninger fra siden.
+- Spetalen-sitatet har fått kilde i teksten: «i et intervju med Gutta før valget i 2025» (Gautes opplysning).
+- Ikke lagt på `master`. Venter på Gautes ja.

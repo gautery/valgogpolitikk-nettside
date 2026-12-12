@@ -1,8 +1,8 @@
 ---
 tittel: 700 000 står utenfor arbeidslivet i Norge. Er det mange?
 beskrivelse: 'Tallet stemmer: 702 000 mellom 20 og 66 år er verken i jobb eller utdanning. Men Norge er blant landene med flest i jobb, og ikke alle de 700 000 er på Nav. Her er tallene, også mot Sverige.'
-utkast: true
-oppdatert: '2026-12-10'
+utkast: false
+oppdatert: '2026-12-12'
 seksjoner:
 - type: toppfelt
   overlinje: Myter om norsk politikk
@@ -24,7 +24,7 @@ seksjoner:
   tekst: |-
     Det er en del myter ute og går om norsk politikk. En av de som blir gjentatt oftest, er at Norge har få mennesker som jobber, og at vi derfor bør kutte i velferdsstaten for å tvinge flere til å jobbe.
 
-    Investoren Øystein Stray Spetalen har sagt det slik: «Husk at det i dag er nesten 700 000 som ikke gjør noe. Som er på tiltak eller på Nav.»
+    Investoren Øystein Stray Spetalen sa det slik i et intervju med Gutta før valget i 2025: «Husk at det i dag er nesten 700 000 som ikke gjør noe. Som er på tiltak eller på Nav.»
 
     Det blir sagt fra det mange mener er et venstreparti, og ut til høyre. Arbeidsminister Kjersti Stenseng fra Ap sier det er [«altfor mange som står utenfor arbeid og utdanning i Norge»](https://www.regjeringen.no/no/aktuelt/farre-unge-er-utenfor-arbeid-og-utdanning/id3169875/), og kaller det en av de største utfordringene vi har.
 
