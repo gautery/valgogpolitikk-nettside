@@ -2733,3 +2733,20 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   bygningene og reklameskiltene. Bildet er derfor **hele** bildet, ikke klippet. Det er Gautes valg at skiltene med
   ansikter er med.
 - Lagt ut på `master` etter at Gaute svarte «Legg det ut ja».
+
+## 12. desember 2026 (kveld): Tall per ytelse på 700 000-siden
+
+- Gaute ba om tall for uføretrygd, dagpenger, AAP og én ytelse til under «Hvor mange er på Nav?», og om å kutte
+  setningen om at 457 000 får en trygd. Setningene er hans egne, med tallene fylt inn.
+- **Fordelingen per ytelse finnes bare for 2024.** Navs presentasjon for 2025 (15 sider), tabellen (xlsx),
+  pressemeldingen og statistikksiden har den ikke. Tallene er lest av side 12 i Navs presentasjon for 2024 (22 sider,
+  hentet fra Kudos): uføretrygd 288 569, AAP 82 120, sosialhjelp 38 192, dagpenger 25 042, introduksjonsstønad 13 806,
+  sykepenger 9 826, tiltakspenger 3 521, KVP 3 436, enslig forsørger 1 538. Summen er 466 050 («kun trygd» i 2024).
+  Hver person telles én gang, i prioritert rekkefølge med uføretrygd først.
+- Setningen «Tallene for hver ytelse er fra Navs oversikt for utgangen av 2024 …» er Claudes. «av de 700 000» er lagt
+  til i Gautes setning, fordi 373 000 fikk uføretrygd i alt i desember 2024.
+- **Parentesen om uføre i jobb:** Gaute foreslo «de 80 000». Kilden gir rundt 70 000: 18,6 prosent av 376 300 med
+  uførevedtak var registrert med arbeidsforhold i september 2024 (Navs statistikknotat for 2024, s. 17, figur 13).
+  70 000 er Claudes utregning. Forskjellen mellom 373 000 og 289 000 (84 000) rommer også uføre i utlandet og uføre
+  utenfor aldersgruppen 20–66 år. Gaute har fått beskjed.
+- Lagt ut på `master` etter at Gaute skrev «kan du bare legge ut».

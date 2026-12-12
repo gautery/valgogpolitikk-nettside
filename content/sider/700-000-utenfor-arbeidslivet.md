@@ -69,7 +69,7 @@ seksjoner:
 
     Av de omkring 450 000 mottar cirka 290 000 uføretrygd. 25 000 mottar dagpenger. 82 000 mottar AAP og 38 000 mottar sosialhjelp.
 
-    Når en sier 700 000, så er det nok flere som har trodd at 700 000 er på uføretrygd, men det er altså et mye lavere tall, ca 290 000 av de 700 000.
+    Når en sier 700 000, så er det nok flere som har trodd at 700 000 er på uføretrygd, men det er altså et mye lavere tall, ca 290 000 av de 700 000. ([Rundt 70 000 uføre](https://www.nav.no/_/attachment/download/9a4b8d86-15b3-4467-bf53-d5a5333995ed:0f30924d8dcfc1b94803cf340f35526dc3eeb770/Uf%C3%B8retrygd_Statistikknotat_Aaret_2024.pdf) er i noe jobb, og er derfor ikke med blant de 700 000.)
 
     Tallene for hver ytelse er fra [Navs oversikt for utgangen av 2024](https://kudos.dfo.no/dokument/fdb40bc0-d7d4-477a-81fe-3cbd73a02179/filer/cd6f451e-6f2a-4c31-bf43-9506720f626f.pdf). Nav har ikke lagt fram den samme fordelingen for 2025.
 
@@ -117,6 +117,9 @@ seksjoner:
   - navn: Utenforskap fra arbeidslivet. Presentasjon med tall for 2024, fordelt på ytelser
     utgiver: Nav, august 2025 (hentet fra Kudos, DFØ)
     lenke: https://kudos.dfo.no/dokument/fdb40bc0-d7d4-477a-81fe-3cbd73a02179/filer/cd6f451e-6f2a-4c31-bf43-9506720f626f.pdf
+  - navn: Utviklingen i uføretrygd 2024. Statistikknotat
+    utgiver: Nav
+    lenke: https://www.nav.no/_/attachment/download/9a4b8d86-15b3-4467-bf53-d5a5333995ed:0f30924d8dcfc1b94803cf340f35526dc3eeb770/Uf%C3%B8retrygd_Statistikknotat_Aaret_2024.pdf
   - navn: Employment rates by sex, age and citizenship
     utgiver: Eurostat, tall for 2025
     lenke: https://ec.europa.eu/eurostat/databrowser/view/lfsa_ergan/default/table
