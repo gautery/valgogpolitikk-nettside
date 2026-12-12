@@ -94,11 +94,11 @@ seksjoner:
   punkter:
   - tittel: Hva er formuesskatt, og hvor mange betaler den?
     tekst: |-
-      Formuesskatt er en skatt på det du eier, minus gjelden din. I 2026 betaler du 1 prosent av formue over 1,9 millioner kroner, og 1,1 prosent av formue over 21,5 millioner. Ektepar får dobbelt så høye grenser.
+      Formuesskatt er en skatt på det du eier, minus gjelden din. I 2027 betaler du 1 prosent av formue over 1,99 millioner kroner, og 1,1 prosent av formue over 21,5 millioner. Ektepar får dobbelt så høye grenser.
 
       Rundt 690 000 personer, eller 15 prosent, betaler formuesskatt. Skatten gir rundt 35 milliarder kroner i året.
   - tittel: Hva er et bunnfradrag?
-    tekst: Det er den delen av formuen du ikke betaler formuesskatt av. I 2026 er bunnfradraget 1,9 millioner kroner per person. Skattekommisjonen foreslår 2 millioner, og i tillegg et eget fradrag på minst 7 millioner kroner for boligen du bor i.
+    tekst: Det er den delen av formuen du ikke betaler formuesskatt av. I 2027 er bunnfradraget 1,99 millioner kroner per person. Skattekommisjonen foreslår 2 millioner, og i tillegg et eget fradrag på minst 7 millioner kroner for boligen du bor i.
   - tittel: Hva er et skatteforlik?
     tekst: Et skatteforlik er en avtale mellom partier på Stortinget om hvordan skattesystemet skal være. Poenget er at reglene skal ligge fast, også når regjeringen skiftes ut. Norge har hatt flere slike forlik, blant annet i 1992 og [i 2016](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2015-2016/inns-201516-273/?lvl=0).
   - tittel: Hva er en stortingsmelding?

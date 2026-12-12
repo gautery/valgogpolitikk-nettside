@@ -23,13 +23,15 @@ seksjoner:
     Fritaksmetoden står i skatteloven § 2-38. Den sier at selskaper som hovedregel ikke betaler skatt på utbytte og gevinst fra aksjer de eier i andre selskaper.
 
     Begrunnelsen er at overskuddet allerede er skattlagt én gang, i selskapet som tjente pengene. Uten regelen ville det samme overskuddet blitt skattlagt på nytt for hvert selskap det går gjennom.
+
+    Det finnes ett lite unntak, treprosentregelen: Selskapet må regne 3 prosent av utbyttet som inntekt, og betale skatt av det.
 - type: tekst
   overskrift: Hvordan brukes den?
   bakgrunn: lys
   tekst: |-
     De fleste som eier mye, eier ikke bedriftene sine direkte. De eier et holdingselskap, som igjen eier bedriftene.
 
-    Når bedriften går med overskudd, betaler den 22 prosent selskapsskatt. Resten kan deles ut som utbytte til holdingselskapet. Der kommer det ingen ny skatt.
+    Når bedriften går med overskudd, betaler den 22 prosent selskapsskatt. Resten kan deles ut som utbytte til holdingselskapet. Der kommer det nesten ingen ny skatt. Holdingselskapet må bare skatte av 3 prosent av utbyttet. Det blir 66 øre for hver hundrelapp. Eier holdingselskapet mer enn 90 prosent av bedriften, slipper det også dette.
 
     Holdingselskapet kan bruke pengene til å kjøpe nye aksjer, eiendom eller andre bedrifter. Eieren betaler først utbytteskatt når pengene tas ut privat. Det kan gå mange år. Og mange tar ut lite, fordi holdingselskapet er der formuen bor.
 - type: tabell
@@ -41,7 +43,7 @@ seksjoner:
     Hva skjer med pengene | Skatt | Skatt i alt
     Pengene blir stående i holdingselskapet | 22 kr selskapsskatt | 22 %
     Pengene tas ut privat | 22 kr selskapsskatt og 29,50 kr utbytteskatt | 51,5 %
-  note: Selskapsskatten er 22 prosent. Utbytteskatten er 37,84 prosent av de 78 kronene som er igjen.
+  note: Selskapsskatten er 22 prosent. Utbytteskatten er 37,84 prosent av de 78 kronene som er igjen. Jeg har sett bort fra treprosentregelen. Den gir rundt 50 øre ekstra i skatt når utbyttet går til holdingselskapet.
 - type: tekst
   bakgrunn: hvit
   tekst: |-
@@ -55,6 +57,8 @@ seksjoner:
     Skattekommisjonen vil beholde fritaksmetoden som den er.
 
     Kommisjonen var ikke enig med seg selv. Tre medlemmer pekte på at overskuddene som blir stående i selskapene, har økt mye, og ville utrede om regelen bør begrenses. Tre andre advarte mot i det hele tatt å utrede det. Flertallet landet på å ikke gjøre noe.
+
+    SV og Rødt vil gå et lite steg. I budsjettene sine for 2027 foreslår de at selskapene skal skatte av 7,5 og 5 prosent av utbyttet, i stedet for 3. [Se hva alle partiene mener](/hva-mener-partiene-om-skattereformen#holdingselskaper-og-skattehull).
 
     I høringen etterpå støttet [NHO](https://www.nho.no/tema/skatter-og-avgifter/artikler/2026/skattekommisjonen-peker-riktig-vei--men-stortinget-ma-ga-lenger/) å beholde regelen. [Tax Justice Norge](https://taxjustice.no/assets/documents/Importert/NOU-2026-9-TJNs-h%C3%B8ringsinnspill-1.pdf) pekte på at den gjør det mulig å samle opp overskudd i holdingselskaper i svært lang tid, og at det er de med høyest inntekt og formue som tjener på det.
 
@@ -71,6 +75,9 @@ seksjoner:
   - navn: 'Tax Justice Norges innspill til høring om NOU 2026: 9'
     utgiver: Tax Justice Norge, september 2026
     lenke: https://taxjustice.no/assets/documents/Importert/NOU-2026-9-TJNs-h%C3%B8ringsinnspill-1.pdf
+  - navn: Aksjer i næring – selskapets aksjer
+    utgiver: Skatteetaten
+    lenke: https://www.skatteetaten.no/bedrift-og-organisasjon/skatt/skattemelding-naringsdrivende/fradrag/aksjer/aksjer-i-naring-selskapets-aksjer/
 - type: knapp
   tekst: Til oversikten over skattereformen
   lenke: /skattereform

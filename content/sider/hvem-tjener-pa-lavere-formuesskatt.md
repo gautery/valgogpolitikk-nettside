@@ -57,18 +57,18 @@ seksjoner:
   tekst: Jeg har regnet på en person som har hele formuen sin i aksjer, og ingen gjeld.
   beskrivelse: Formuesskatt i dag og med en sats på 0,75 og 0,25 prosent, for aksjeformuer på 10 millioner, 50 millioner, 500 millioner og 5 milliarder kroner.
   tabell: |-
-    Formue i aksjer | Skatt i dag | Med 0,75 % | Med 0,25 %
-    10 mill. kr | 61 000 | 60 000 | 20 000
-    50 mill. kr | 399 500 | 360 000 | 120 000
+    Formue i aksjer | Skatt i 2027 | Med 0,75 % | Med 0,25 %
+    10 mill. kr | 60 100 | 60 000 | 20 000
+    50 mill. kr | 398 600 | 360 000 | 120 000
     500 mill. kr | 4,4 mill. | 3,7 mill. | 1,2 mill.
     5 mrd. kr | 44,0 mill. | 37,5 mill. | 12,5 mill.
-  note: 'Mitt eget regnestykke, i kroner per år. I dag: aksjer teller 80 prosent, bunnfradrag 1,9 millioner kroner, 1 prosent opp til 21,5 millioner og 1,1 prosent over. Forslaget: aksjer teller 100 prosent, bunnfradrag 2 millioner kroner, én sats.'
+  note: 'Mitt eget regnestykke, i kroner per år. Reglene for 2027: aksjer teller 80 prosent, bunnfradrag 1,99 millioner kroner, 1 prosent opp til 21,5 millioner og 1,1 prosent over. Forslaget: aksjer teller 100 prosent, bunnfradrag 2 millioner kroner, én sats.'
 - type: tekst
   bakgrunn: hvit
   tekst: |-
     En med 5 milliarder kroner i aksjer får altså 6,5 millioner kroner lavere skatt i året med den høyeste satsen, og over 31 millioner med den laveste.
 
-    En med 10 millioner kroner i aksjer får 1 000 kroner med den høyeste satsen.
+    En med 10 millioner kroner i aksjer får 100 kroner med den høyeste satsen.
 - type: tekst
   overskrift: De rikeste har allerede dratt fra
   bakgrunn: lys

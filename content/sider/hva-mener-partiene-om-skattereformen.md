@@ -13,7 +13,7 @@ seksjoner:
   farge: mork
 - type: kortfortalt
   tekst: |-
-    - Formuesskatten splitter mest. FrP vil fjerne den helt. Høyre, KrF og Venstre vil fjerne den på aksjer og bedrifter. SV og Rødt vil øke den med 16 milliarder kroner.
+    - Formuesskatten splitter mest. Høyre og FrP vil fjerne den helt. KrF og Venstre vil fjerne den på aksjer og bedrifter. SV og Rødt vil øke den med 16 milliarder kroner.
     - Alle partiene vil kutte skatten på lønn for folk flest. Uenigheten er om de med høy inntekt skal betale mer.
     - Rødt og MDG skriver i programmene at reglene for holdingselskaper bør endres. I budsjettene for 2027 er det bare SV og Rødt som har forslag, og de er små.
     - Arbeiderpartiets program sier lite konkret om skatt. Partiet lover å holde de samlede skattene på dagens nivå.
@@ -36,12 +36,12 @@ seksjoner:
   overskrift: Formuesskatten
   bakgrunn: lys
   tekst: |-
-    - FrP vil fjerne formuesskatten helt, men kutter satsene med bare 0,1 og 0,2 prosentpoeng i [sitt eget budsjett](/kommentar-frp).
-    - Høyre, KrF og Venstre vil fjerne den på aksjer og eiendeler i bedrifter.
+    - Høyre og FrP vil fjerne formuesskatten helt. FrP kutter likevel satsene med bare 0,1 og 0,2 prosentpoeng i [sitt eget budsjett](/kommentar-frp).
+    - KrF og Venstre vil fjerne den på aksjer og eiendeler i bedrifter.
     - SV og Rødt vil øke den med rundt 16 milliarder kroner. De vil fjerne rabattene, som kommisjonen, men sette satsene opp for de største formuene.
     - Arbeiderpartiets program nevner ikke formuesskatten. Ifølge en lekkasje vil regjeringen ha en sats på 0,75 prosent.
 
-    **I dag** er satsen 1 prosent av formue over 1,99 millioner kroner, og 1,1 prosent over 21,5 millioner. Aksjer teller 80 prosent av verdien.
+    **I 2027** er satsen 1 prosent av formue over 1,99 millioner kroner, og 1,1 prosent over 21,5 millioner. Aksjer teller 80 prosent av verdien.
 
     **[Skattekommisjonen foreslo](/skattekommisjonens-forslag)** en sats mellom 0,25 og 0,75 prosent, og å fjerne alle rabattene.
   tabell: |-
@@ -263,7 +263,7 @@ seksjoner:
   tekst: |-
     Arbeiderpartiet har i høst laget budsjett sammen med Sp, SV, Rødt og MDG. Men Stoltenberg vil ha et skatteforlik som også har med partier fra høyresida, slik at det blir stående selv om regjeringen skiftes ut.
 
-    Da må han finne en formuesskatt som både SV og Høyre kan leve med. SV og Rødt vil øke den med 16 milliarder kroner. FrP vil fjerne den, og Høyre skriver i budsjettet sitt at målet er det samme.
+    Da må han finne en formuesskatt som både SV og Høyre kan leve med. SV og Rødt vil øke den med 16 milliarder kroner. Høyre og FrP vil fjerne den helt.
 
     Går Arbeiderpartiet til høyre, får det flertall for lavere formuesskatt og for å lempe på skatten for dem som flytter ut. Går det til venstre, får det flertall for å beholde formuesskatten, men neppe for å kutte den.
 

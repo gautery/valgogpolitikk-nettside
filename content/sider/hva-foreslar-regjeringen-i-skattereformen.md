@@ -1,21 +1,25 @@
 ---
 tittel: 'Skattereformen 2027: Hva foreslår regjeringen?'
-beskrivelse: Regjeringen legger fram stortingsmeldingen om skattereform i januar 2027. Her er det vi vet så langt. Sida oppdateres når forslaget kommer.
+beskrivelse: Vi vet ikke ennå hva regjeringen foreslår. Stortingsmeldingen om skattereform kommer i januar 2027, og sida oppdateres samme dag.
 utkast: true
 oppdatert: '2026-12-12'
 seksjoner:
 - type: toppfelt
   overlinje: Skattereformen 2027
   tittel: 'Skattereformen 2027: Hva foreslår regjeringen?'
-  ingress: Regjeringen legger fram stortingsmeldingen om skattereform i januar 2027. Denne sida blir oppdatert samme dag.
+  ingress: Det vet vi ikke ennå. Regjeringen legger fram stortingsmeldingen om skattereform i januar 2027, og denne sida blir oppdatert samme dag.
   bokrygger: false
   konfetti: false
   farge: mork
 - type: kortfortalt
   tekst: |-
-    - Forslaget kommer i januar 2027.
+    - Vi vet ikke ennå hva regjeringen vil foreslå. Forslaget kommer i januar 2027, og da blir denne sida oppdatert.
     - Ifølge en lekkasje vil regjeringen ha en formuesskatt på 0,75 prosent, og fjerne alle verdsettelsesrabattene. Det er ikke bekreftet.
     - Etterpå skal partiene på Stortinget forhandle. Målet er et skatteforlik før sommeren.
+- type: nyhetsbrev
+  overskrift: Få beskjed når sida blir oppdatert
+  tekst: Meld deg på nyhetsbrevet, så får du en e-post den dagen regjeringens forslag kommer. Der står det hva de foreslår, og hvem som tjener på det. Du får også jevnlige oppdateringer om norsk politikk fra et venstresideperspektiv.
+  bakgrunn: lys
 - type: tekst
   overskrift: Dette vet vi så langt
   bakgrunn: hvit
