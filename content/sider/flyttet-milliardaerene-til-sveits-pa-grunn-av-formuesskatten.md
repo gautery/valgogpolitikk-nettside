@@ -1,8 +1,8 @@
 ---
 tittel: Flyttet milliardærene til Sveits på grunn av formuesskatten?
 beskrivelse: De flyttet mens et skattehull sto åpent. Utflytterne i 2022 tok med seg 134 milliarder kroner i aksjegevinster som ikke var skattlagt. Skatten de slapp, er rundt 65 ganger så stor som ett års formuesskatt.
-utkast: true
-oppdatert: '2026-12-10'
+utkast: false
+oppdatert: '2026-12-12'
 seksjoner:
 - type: toppfelt
   overlinje: Myter om norsk politikk

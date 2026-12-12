@@ -54,6 +54,13 @@ seksjoner:
     bildeAlt: Baby som sitter på gulvet med ansiktet nede i en kake
     bildeKreditt: 'Foto: Henley Design Studio / Unsplash'
     bildeFokus: venstre
+  - tittel: «Milliardærene flyttet til Sveits på grunn av formuesskatten.»
+    lenke: /flyttet-milliardaerene-til-sveits-pa-grunn-av-formuesskatten
+    tekst: De flyttet mens et skattehull sto åpent. Se hvor mye skatt de slapp unna.
+    bilde: /bilder/myter/sveits-flagg.webp
+    bildeAlt: Det sveitsiske flagget vaier over en innsjø, med en landsby og skydekte fjell bak
+    bildeKreditt: 'Foto: Thiago de Andrade / Unsplash'
+    bildeFokus: hoyre
 - type: nyhetsbrev
   overskrift: Få neste myteknusing rett i innboksen
   tekst: Meld deg på nyhetsbrevet, så får du nye myter sjekket mot fakta og jevnlige oppdateringer om norsk politikk fra et venstresideperspektiv.

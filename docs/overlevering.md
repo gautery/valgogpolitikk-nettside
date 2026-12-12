@@ -2676,3 +2676,20 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   av reell verdi, USAs skatt på holdingselskaper fra 1934, og de to løsningene (43 og 41 prosent).
 
 - Utrullingen av dc22c77 feilet hos Vercel (årsaken er ikke sett, loggen er ikke tilgjengelig herfra; koden bygger lokalt). En tom commit (c8bb43c) rullet ut uten feil, og sidene er kontrollert på nett etterpå.
+
+## 12. desember 2026 (kveld): Sveits-myten er lagt ut
+
+- `/flyttet-milliardaerene-til-sveits-pa-grunn-av-formuesskatten` er publisert (`utkast: false`) etter at Gaute sa
+  «Ja, legg ut Sveits-myten». Teksten er ikke endret. Gaute har fått beskjed om de tre stedene som avviker fra
+  karusellen (42 mrd. i 2023, «flere titalls», «veldig tydelig tegn»).
+- Den er sjuende sak på `/myter`, med `public/bilder/myter/sveits-flagg.webp` (Foto: Thiago de Andrade / Unsplash,
+  `bildeFokus: hoyre`). Tittelen på kortet («Milliardærene flyttet til Sveits på grunn av formuesskatten.») og
+  ingressen («De flyttet mens et skattehull sto åpent. Se hvor mye skatt de slapp unna.») er skrevet av Claude, første
+  setning er Gautes.
+- «Neste myte»-rekka: … → «Staten eser ut» → Sveits → Finland.
+- Kontrollert lokalt på 390 og 1440 punkter: sju saker med riktige lenker, sju bilder lastet, ett skjema, ingen
+  sideveis rulling.
+- **700 000-siden (fortsatt utkast):** Sitatet fra arbeidsminister Stenseng er kontrollert mot pressemeldingen
+  11. august 2026. Begge setningene står der ordrett («Det er likevel altfor mange som står utenfor arbeid og utdanning
+  i Norge.» og «Jeg mener det er en av de største utfordringene vi har.»). Spetalen-sitatet er ifølge Gaute fra et
+  intervju med Gutta før valget i 2025. Claude har ikke funnet opptaket.
