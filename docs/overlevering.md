@@ -2508,8 +2508,8 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   - **Delingsbildet for en nyhetsside** (`lagNyhetsbilde` i `src/lib/delingsbilde.tsx`) viser toppsaken: sidens
     tittel og påstanden på rosa til venstre, bildet til høyre. Det følger første sak i lista. Andre oversikter har
     det hvite bildet med sakene som før.
-  - **Ikke lagt på `master`:** sikkerhetsfilteret i arbeidsmiljøet stoppet det to ganger. Alt ligger på greina
-    `utkast/myter-nyhetsside` til Gaute sier uttrykkelig at det skal legges ut.
+  - **Lagt ut på `master` 12. desember ca. kl. 15.25**, etter at Gaute skrev «Legg den ut live». Sikkerhetsfilteret i
+    arbeidsmiljøet stoppet to forsøk før det, så alt lå først på greina `utkast/myter-nyhetsside`.
 - Kontrollert lokalt på 390, 800 og 1440 punkter: én h1, fem saker med riktige lenker, alle bildene lastes, ingen
   sidelengs rulling, ett skjema, klikk på et bilde åpner saken, synlig fokus med tastatur, «Neste myte» som før.
   Forsiden, Grunnkurset og en myteside er uendret. Bygg, `tsc` og `eslint` på de endrede filene går.
