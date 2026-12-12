@@ -67,9 +67,13 @@ seksjoner:
   tekst: |-
     Litt over 450 000 av de utenfor arbeidslivet er på tiltak eller Nav. Ikke alle 700 000.
 
-    [Nav oppgir](https://www.nav.no/_/attachment/download/a635f1fc-ba7b-4a9f-a924-8836e12b5fe6:db668ce98a6039dc229646779ae57044d6da1654/Utenforskap%20Norge%202025.pdf) at 457 000 av dem får en trygd. 245 000 får ingenting.
+    Av de omkring 450 000 mottar cirka 290 000 uføretrygd. 25 000 mottar dagpenger. 82 000 mottar AAP og 38 000 mottar sosialhjelp.
 
-    Resten lever nok på familie eller oppsparte midler. Kanskje har de barn eller annet omsorgsarbeid?
+    Når en sier 700 000, så er det nok flere som har trodd at 700 000 er på uføretrygd, men det er altså et mye lavere tall, ca 290 000 av de 700 000.
+
+    Tallene for hver ytelse er fra [Navs oversikt for utgangen av 2024](https://kudos.dfo.no/dokument/fdb40bc0-d7d4-477a-81fe-3cbd73a02179/filer/cd6f451e-6f2a-4c31-bf43-9506720f626f.pdf). Nav har ikke lagt fram den samme fordelingen for 2025.
+
+    [Cirka 245 000](https://www.nav.no/_/attachment/download/a635f1fc-ba7b-4a9f-a924-8836e12b5fe6:db668ce98a6039dc229646779ae57044d6da1654/Utenforskap%20Norge%202025.pdf) får ingenting, og lever nok på familie eller oppsparte midler. Kanskje har de barn eller annet omsorgsarbeid?
 
     [Over halvparten](https://www.altinget.no/arbeidsliv/artikkel/det-skjuler-seg-en-enorm-arbeidskraftreserve-i-norge) av alle som står utenfor, har en helserelatert ytelse, som uføretrygd. Det er altså helsa som er grunnen.
 - type: tekst
@@ -110,6 +114,9 @@ seksjoner:
   - navn: Utenforskap fra arbeidslivet. Statistikk for året 2025
     utgiver: Nav
     lenke: https://www.nav.no/no/nav-og-samfunn/statistikk/flere-statistikkomrader/utenforskap-fra-arbeidslivet
+  - navn: Utenforskap fra arbeidslivet. Presentasjon med tall for 2024, fordelt på ytelser
+    utgiver: Nav, august 2025 (hentet fra Kudos, DFØ)
+    lenke: https://kudos.dfo.no/dokument/fdb40bc0-d7d4-477a-81fe-3cbd73a02179/filer/cd6f451e-6f2a-4c31-bf43-9506720f626f.pdf
   - navn: Employment rates by sex, age and citizenship
     utgiver: Eurostat, tall for 2025
     lenke: https://ec.europa.eu/eurostat/databrowser/view/lfsa_ergan/default/table
