@@ -2721,12 +2721,15 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - **Bildetekstene på Instagram er ikke hentet.** Anbefalt vei: Instagrams egen eksport av kontoen, som Gaute laster
   opp i chatten. Ikke hent dem med skript mot Instagram.
 
-## 12. desember 2026 (kveld): Forslag til 700 000-myten (grein `utkast/700-000-bilde`, ikke lagt ut)
+## 12. desember 2026 (kveld): 700 000-myten er lagt ut
 
 - Gaute foreslo et bilde av en folkemengde (Unsplash, filnavn `buddy-an-SNwAVQ97KtI-unsplash.jpg`, fotografens navn
-  er lest fra filnavnet). Bildet er klippet til bare folkemengden, uten reklameskiltene med ansikter og japansk
-  tekst: `public/bilder/myter/folkemengde.webp`.
+  er lest fra filnavnet): `public/bilder/myter/handlegate-folkemengde.webp`. Første forslag var klippet til bare
+  folkemengden, uten reklameskiltene med ansikter og japansk tekst.
 - På greina er `/700-000-utenfor-arbeidslivet` satt til `utkast: false` og lagt inn som åttende sak på `/myter`.
   Tittel og ingress på kortet er satt sammen av Gautes egne setninger fra siden.
 - Spetalen-sitatet har fått kilde i teksten: «i et intervju med Gutta før valget i 2025» (Gautes opplysning).
-- Ikke lagt på `master`. Venter på Gautes ja.
+- Gaute syntes utsnittet med bare folkemengden så «fengselsaktig» ut (skyggene fra gjerdet foran) og ville ha med
+  bygningene og reklameskiltene. Bildet er derfor **hele** bildet, ikke klippet. Det er Gautes valg at skiltene med
+  ansikter er med.
+- Lagt ut på `master` etter at Gaute svarte «Legg det ut ja».

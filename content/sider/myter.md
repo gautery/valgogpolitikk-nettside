@@ -64,8 +64,8 @@ seksjoner:
   - tittel: «700 000 står utenfor arbeidslivet. Norge har for få i jobb.»
     lenke: /700-000-utenfor-arbeidslivet
     tekst: Tallet stemmer faktisk. Men Norge er blant landene med flest i jobb, og ikke alle de 700 000 er på Nav.
-    bilde: /bilder/myter/folkemengde.webp
-    bildeAlt: En stor folkemengde på en gågate, sett ovenfra
+    bilde: /bilder/myter/handlegate-folkemengde.webp
+    bildeAlt: En stor folkemengde i en handlegate mellom høye bygninger med reklameskilt, sett ovenfra
     bildeKreditt: 'Foto: Buddy AN / Unsplash'
 - type: nyhetsbrev
   overskrift: Få neste myteknusing rett i innboksen
