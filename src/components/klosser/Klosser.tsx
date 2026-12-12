@@ -451,7 +451,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
           {saker.length > 0 &&
             (harBilder(saker) ? (
               <div className={kloss.tekst ? "mt-8" : ""}>
-                <Nyhetsflate saker={saker} />
+                <Nyhetsflate saker={saker} merke={kloss.kortmerke?.trim()} />
               </div>
             ) : (
               <Saksrader saker={saker} klasse={`max-w-[720px] ${kloss.tekst ? "mt-8" : ""}`} />
@@ -1372,7 +1372,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
 
 // En tabell eller en liste som kan åpnes, uten egen overskrift, hører til seksjonen over når de har samme bakgrunn.
 // Det samme gjelder tekst uten overskrift rett etter en slik kloss. Andre klosser står som før.
-type Sak = { tittel: string; lenke?: string; tekst?: string; bilde?: string; bildeAlt?: string; bildeKreditt?: string; utkast: boolean };
+type Sak = { tittel: string; lenke?: string; tekst?: string; bilde?: string; bildeAlt?: string; bildeKreditt?: string; bildeFokus?: string; utkast: boolean };
 
 /** Saker som peker på et utkast, vises bare mens oversiktssiden selv er utkast. Da er de merket «Utkast». */
 function synligeSaker(kloss: Extract<Kloss, { type: "saksliste" }>, ktx: KlossKontekst): Sak[] {
@@ -1417,12 +1417,32 @@ function harBilder(saker: Sak[]) {
 
 type Kortform = "topp" | "smal" | "bred" | "liggende";
 
-function Sakskort({ sak, form }: { sak: Sak; form: Kortform }) {
+const FOKUS: Record<string, string> = { venstre: "object-left", hoyre: "object-right", topp: "object-top", bunn: "object-bottom" };
+
+/** «Foto: A / Unsplash» og «Foto: B / Unsplash» → «A og B / Unsplash». Ulike kilder står hver for seg. */
+function samletKreditt(saker: Sak[]) {
+  const alle = [...new Set(saker.map((s) => (s.bildeKreditt ?? "").trim().replace(/^foto:\s*/i, "")).filter(Boolean))];
+  const kilder = new Map<string, string[]>();
+  for (const k of alle) {
+    const skille = k.lastIndexOf(" / ");
+    const [navn, kilde] = skille > 0 ? [k.slice(0, skille), k.slice(skille + 3)] : [k, ""];
+    kilder.set(kilde, [...(kilder.get(kilde) ?? []), navn]);
+  }
+  const liste = (navn: string[]) => (navn.length > 1 ? `${navn.slice(0, -1).join(", ")} og ${navn[navn.length - 1]}` : navn[0]);
+  return [...kilder].map(([kilde, navn]) => (kilde ? `${liste(navn)} / ${kilde}` : liste(navn))).join(". ");
+}
+
+function Sakskort({ sak, form, merke }: { sak: Sak; form: Kortform; merke?: string }) {
   const merker = (
     <>
       {!sak.lenke && <span className="text-[13px] font-semibold text-text-muted">Kommer</span>}
       {sak.utkast && <span className="rounded-[4px] bg-amber-100 px-1.5 py-0.5 text-[12px] font-semibold text-amber-900">Utkast</span>}
     </>
+  );
+  const fokus = FOKUS[sak.bildeFokus ?? ""] ?? "";
+  // Merket (f.eks. «Myte») ligger oppå bildet. Det står foran tittelen i koden, så skjermlesere leser «Myte» først.
+  const bildemerke = merke && sak.bilde && (
+    <p className="absolute left-3 top-3 z-10 rounded-[4px] bg-black px-2.5 py-1 text-[13px] font-semibold leading-none text-white">{merke}</p>
   );
   // Hele kortet er trykkbart: lenken ligger på tittelen og strekkes ut over kortet.
   const tittel = (klasse: string) => (
@@ -1430,7 +1450,7 @@ function Sakskort({ sak, form }: { sak: Sak; form: Kortform }) {
       {sak.lenke ? (
         <Lenke
           href={sak.lenke}
-          className="decoration-[0.06em] underline-offset-[0.14em] after:absolute after:inset-0 after:content-[''] hover:underline focus-visible:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black group-hover:underline"
+          className="decoration-[0.06em] underline-offset-[0.14em] after:absolute after:inset-0 after:z-20 after:content-[''] hover:underline focus-visible:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black group-hover:underline"
         >
           {sak.tittel}
         </Lenke>
@@ -1443,6 +1463,7 @@ function Sakskort({ sak, form }: { sak: Sak; form: Kortform }) {
   if (form === "topp") {
     return (
       <article className="group relative overflow-hidden rounded-[6px] border border-black bg-rosa">
+        {bildemerke}
         {sak.bilde && (
           <Image
             src={sak.bilde}
@@ -1451,7 +1472,7 @@ function Sakskort({ sak, form }: { sak: Sak; form: Kortform }) {
             height={900}
             preload
             sizes="(min-width: 1148px) 1100px, 100vw"
-            className="aspect-[16/10] w-full border-b border-black object-cover sm:aspect-[2/1] lg:aspect-[2.2/1]"
+            className={`aspect-[16/10] w-full border-b border-black object-cover sm:aspect-[2/1] lg:aspect-[2.2/1] ${fokus}`}
           />
         )}
         <div className="px-5 pb-6 pt-5 sm:px-8 sm:pb-9 sm:pt-7">
@@ -1468,6 +1489,7 @@ function Sakskort({ sak, form }: { sak: Sak; form: Kortform }) {
   const format = form === "smal" ? "md:aspect-[8/9]" : "md:aspect-[16/9]";
   return (
     <article className={`group relative ${liggende ? "md:grid md:grid-cols-2 md:items-center md:gap-8" : ""}`}>
+      {bildemerke}
       {sak.bilde && (
         <Image
           src={sak.bilde}
@@ -1475,7 +1497,7 @@ function Sakskort({ sak, form }: { sak: Sak; form: Kortform }) {
           width={1600}
           height={1066}
           sizes={form === "smal" ? "(min-width: 1148px) 356px, (min-width: 768px) 33vw, 100vw" : "(min-width: 1148px) 712px, (min-width: 768px) 66vw, 100vw"}
-          className={`aspect-[3/2] w-full rounded-[6px] border border-black object-cover ${format}`}
+          className={`aspect-[3/2] w-full rounded-[6px] border border-black object-cover ${format} ${fokus}`}
         />
       )}
       <div className={sak.bilde && !liggende ? "mt-4" : sak.bilde ? "mt-4 md:mt-0" : "border-t border-black pt-4"}>
@@ -1488,32 +1510,57 @@ function Sakskort({ sak, form }: { sak: Sak; form: Kortform }) {
 }
 
 /**
- * Nyhetsflate: første sak stort øverst, resten to og to i bredden. Annenhver rad har det smale kortet til venstre
- * og til høyre. En sak som blir alene til slutt, får bildet ved siden av teksten. På telefon står alt under hverandre.
+ * Nyhetsflate: første sak stort øverst, resten to og to i bredden. Første rad har det brede kortet til venstre,
+ * neste rad til høyre, og så videre. En sak som blir alene til slutt, får bildet ved siden av teksten.
+ * På telefon står alt under hverandre. «mellom» (f.eks. påmelding til nyhetsbrevet) står etter første rad, altså etter sak tre.
  */
-function Nyhetsflate({ saker }: { saker: Sak[] }) {
+function Nyhetsflate({ saker, merke, mellom }: { saker: Sak[]; merke?: string; mellom?: ReactNode }) {
   const [topp, ...resten] = saker;
   const rader: Sak[][] = [];
   for (let i = 0; i < resten.length; i += 2) rader.push(resten.slice(i, i + 2));
-  const kreditt = [...new Set(saker.map((s) => (s.bildeKreditt ?? "").trim().replace(/^foto:\s*/i, "")).filter(Boolean))];
+  const kreditt = samletKreditt(saker);
   return (
     <div>
-      <Sakskort sak={topp} form="topp" />
+      <Sakskort sak={topp} form="topp" merke={merke} />
       {rader.map((rad, i) => {
-        const smalForst = i % 2 === 0;
-        return rad.length === 2 ? (
-          <div key={i} className={`mt-10 grid gap-x-8 gap-y-10 md:mt-12 ${smalForst ? "md:grid-cols-[1fr_2fr]" : "md:grid-cols-[2fr_1fr]"}`}>
-            <Sakskort sak={rad[0]} form={smalForst ? "smal" : "bred"} />
-            <Sakskort sak={rad[1]} form={smalForst ? "bred" : "smal"} />
-          </div>
-        ) : (
-          <div key={i} className="mt-10 md:mt-12">
-            <Sakskort sak={rad[0]} form="liggende" />
+        const bredForst = i % 2 === 0;
+        return (
+          <div key={i}>
+            {rad.length === 2 ? (
+              <div className={`mt-10 grid gap-x-8 gap-y-10 md:mt-12 ${bredForst ? "md:grid-cols-[2fr_1fr]" : "md:grid-cols-[1fr_2fr]"}`}>
+                <Sakskort sak={rad[0]} form={bredForst ? "bred" : "smal"} merke={merke} />
+                <Sakskort sak={rad[1]} form={bredForst ? "smal" : "bred"} merke={merke} />
+              </div>
+            ) : (
+              <div className="mt-10 md:mt-12">
+                <Sakskort sak={rad[0]} form="liggende" merke={merke} />
+              </div>
+            )}
+            {i === 0 && mellom}
           </div>
         );
       })}
-      {kreditt.length > 0 && <p className="mt-8 text-[12.5px] leading-[1.5] text-text-muted">Foto: {kreditt.join(", ")}</p>}
+      {kreditt && <p className="mt-8 text-[12.5px] leading-[1.5] text-text-muted">Foto: {kreditt}</p>}
     </div>
+  );
+}
+
+/** Påmelding til nyhetsbrevet inne i nyhetsflaten: overskriften og skjemaet på én linje, med strek over og under. */
+function NyhetsbrevIFlaten({ kloss }: { kloss: Extract<Kloss, { type: "nyhetsbrev" }> }) {
+  return (
+    <aside className="mt-10 grid items-center gap-5 border-y border-black py-7 md:mt-12 md:grid-cols-[minmax(0,1fr)_400px] md:gap-12 md:py-8">
+      <div>
+        {kloss.overskrift && <h2 className="font-display text-[25px] leading-[1.12] text-black md:text-[30px]">{kloss.overskrift}</h2>}
+        {kloss.tekst && (
+          <div className="mt-2.5 hidden max-w-[520px] space-y-3 text-[16px] leading-relaxed text-text-secondary md:block">
+            {avsnitt(kloss.tekst).map((a) => (
+              <p key={a}>{a}</p>
+            ))}
+          </div>
+        )}
+      </div>
+      <NewsletterForm />
+    </aside>
   );
 }
 
@@ -1529,7 +1576,18 @@ function erOversiktstopp(topp: Kloss | undefined, liste: Kloss | undefined) {
   );
 }
 
-function Oversiktstopp({ topp, liste, ktx }: { topp: Extract<Kloss, { type: "toppfelt" }>; liste: Extract<Kloss, { type: "saksliste" }>; ktx: KlossKontekst }) {
+function Oversiktstopp({
+  topp,
+  liste,
+  nyhetsbrev,
+  ktx,
+}: {
+  topp: Extract<Kloss, { type: "toppfelt" }>;
+  liste: Extract<Kloss, { type: "saksliste" }>;
+  /** Påmeldingen som står rett etter lista. På en nyhetsside tegnes den inne i flaten, etter sak tre. */
+  nyhetsbrev?: Extract<Kloss, { type: "nyhetsbrev" }>;
+  ktx: KlossKontekst;
+}) {
   const saker = synligeSaker(liste, ktx);
   if (harBilder(saker)) {
     // Nyhetsside: sidens tittel står som en liten linje øverst, og sakene med bilder er selve siden.
@@ -1547,7 +1605,7 @@ function Oversiktstopp({ topp, liste, ktx }: { topp: Extract<Kloss, { type: "top
             {ktx.del && <Del tittel={ktx.del.tittel} lenke={ktx.del.lenke} sted="topp" />}
           </div>
           <div className="order-2 md:order-3 md:col-span-2">
-            <Nyhetsflate saker={saker} />
+            <Nyhetsflate saker={saker} merke={liste.kortmerke?.trim()} mellom={nyhetsbrev && <NyhetsbrevIFlaten kloss={nyhetsbrev} />} />
           </div>
         </div>
       </div>
@@ -1567,6 +1625,19 @@ function Oversiktstopp({ topp, liste, ktx }: { topp: Extract<Kloss, { type: "top
       </div>
     </div>
   );
+}
+
+/**
+ * På en nyhetsside (oversikt der sakene har bilder) med fire saker eller flere flyttes påmeldingen til nyhetsbrevet,
+ * når den står rett etter lista, inn i flaten: etter sak tre. Ellers ville den havnet langt nede på telefon.
+ * «listeNr» er plassen til sakslista. Gir klossen som skal flyttes, ellers undefined.
+ */
+function nyhetsbrevIFlaten(seksjoner: Kloss[], listeNr: number, ktx: KlossKontekst) {
+  const liste = seksjoner[listeNr];
+  const brev = seksjoner[listeNr + 1];
+  if (liste?.type !== "saksliste" || brev?.type !== "nyhetsbrev" || !erOversiktstopp(seksjoner[listeNr - 1], liste)) return undefined;
+  const saker = synligeSaker(liste, ktx);
+  return harBilder(saker) && saker.length >= 4 ? brev : undefined;
 }
 
 function fortsetter(forrige: Kloss | undefined, k: Kloss) {
@@ -1599,10 +1670,12 @@ export default function Klosser({ seksjoner, ktx = {} }: { seksjoner: Kloss[]; k
       {seksjoner.map((k, i) => {
         const neste = seksjoner[i + 1];
         if (k.type === "toppfelt" && neste?.type === "saksliste" && erOversiktstopp(k, neste)) {
-          return <Oversiktstopp key={i} topp={k} liste={neste} ktx={medFremhevet} />;
+          return <Oversiktstopp key={i} topp={k} liste={neste} nyhetsbrev={nyhetsbrevIFlaten(seksjoner, i + 1, medFremhevet)} ktx={medFremhevet} />;
         }
         // Lista er alt vist ved siden av tittelen.
         if (k.type === "saksliste" && erOversiktstopp(seksjoner[i - 1], k)) return null;
+        // Påmeldingen er alt vist inne i nyhetsflaten.
+        if (k.type === "nyhetsbrev" && nyhetsbrevIFlaten(seksjoner, i - 1, medFremhevet) === k) return null;
         const overskrifter = k.type === "hopplenker" ? overskrifterUnder(seksjoner.slice(i + 1)) : undefined;
         return <EnKloss key={i} kloss={k} ktx={{ ...medFremhevet, fortsetter: fortsetter(seksjoner[i - 1], k), overskrifter }} />;
       })}

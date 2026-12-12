@@ -2485,12 +2485,31 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - **Toppen av `/myter`:** tittelen «Myter om norsk politikk» er fortsatt sidens eneste h1, men liten, med ingressen
   under. Dato og «Del» står til høyre på brede skjermer og under sakene på telefon. Sakstitlene er h2.
 - **Bildene** ligger i `public/bilder/myter/` (Finland bruker `public/bilder/finland-lada.webp` fra før):
-  `tjuvholmen.webp` (Daria Strategy, beskåret til det runde leilighetsbygget og båtene, så bankskiltet til høyre
-  ikke er med), `champagnetarn.webp` (Brett Wharton), `trapp.webp` (Sabrina B. Angell, beskåret til trinnene),
+  `champagnetarn.webp` (Brett Wharton), `monaco-havn.webp` (Victor He), `pengesekk.webp` (BP Miller),
   `valgurne.webp` (Arnaud Jaegers) og `sveits-flagg.webp` (Thiago de Andrade). Fotografnavnene er lest ut av
-  filnavnene fra Unsplash. Krediteringene samles i én linje under sakene.
+  filnavnene fra Unsplash. Krediteringene samles i én linje under sakene («A, B og C / Unsplash»).
 - **`sveits-flagg.webp` er ikke i bruk ennå.** Det er til Sveits-myten, som er utkast og ikke står i lista. Når den
   publiseres: legg saken inn i lista på `/myter` og velg bildet på saken.
+- **Runde 2 samme ettermiddag, etter at Gaute hadde sett skjermbildene:**
+  - Han byttet to bilder: trappa ut med veggmaleriet av pengesekken, og Tjuvholmen («litt grått») ut med ett av to
+    nye. Claude valgte havnen i Monaco framfor glasset og solbrillene ved bassenget. `trapp.webp` og
+    `tjuvholmen.webp` er slettet.
+  - **Pengesekk-bildet er et foto av et veggmaleri signert «ALEC».** Unsplash-lisensen gjelder fotoet, ikke
+    kunstverket på veggen. Gaute er varslet.
+  - Han ville ha champagneglassene høyt oppe. Rekkefølgen er nå Finland, skattekutt (champagne), de rike betaler
+    mer (Monaco), høyest andel skatt (pengesekk), Høyres og FrPs velgere (valgurne). «Neste myte» følger samme
+    rekkefølge. Første rad har nå det brede kortet til venstre, så champagnebildet er bredt.
+  - **Påmeldingen til nyhetsbrevet står inne i flaten, etter sak tre** (`nyhetsbrevIFlaten` og `NyhetsbrevIFlaten`).
+    Regelen: oversikt der sakene har bilder, minst fire saker, og en `nyhetsbrev`-kloss rett etter lista. Klossen
+    står fortsatt på samme sted i Pages CMS, og teksten redigeres der. På telefon vises bare overskriften og skjemaet.
+  - **Merke på bildene:** nytt felt på sakslista, «Merke på bildene» (`kortmerke`), satt til «Myte» på `/myter`.
+  - **Nytt felt på hver sak, «Viktigste del av bildet» (`bildeFokus`):** midten, venstre, høyre, toppen eller bunnen.
+    Styrer hvilken del som blir med når bildet beskjæres. Brukt på pengesekken (venstre) og Monaco (høyre).
+  - **Delingsbildet for en nyhetsside** (`lagNyhetsbilde` i `src/lib/delingsbilde.tsx`) viser toppsaken: sidens
+    tittel og påstanden på rosa til venstre, bildet til høyre. Det følger første sak i lista. Andre oversikter har
+    det hvite bildet med sakene som før.
+  - **Ikke lagt på `master`:** sikkerhetsfilteret i arbeidsmiljøet stoppet det to ganger. Alt ligger på greina
+    `utkast/myter-nyhetsside` til Gaute sier uttrykkelig at det skal legges ut.
 - Kontrollert lokalt på 390, 800 og 1440 punkter: én h1, fem saker med riktige lenker, alle bildene lastes, ingen
   sidelengs rulling, ett skjema, klikk på et bilde åpner saken, synlig fokus med tastatur, «Neste myte» som før.
   Forsiden, Grunnkurset og en myteside er uendret. Bygg, `tsc` og `eslint` på de endrede filene går.

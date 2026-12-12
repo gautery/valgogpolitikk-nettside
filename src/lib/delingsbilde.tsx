@@ -202,3 +202,53 @@ async function lagOversiktsbilde({ tittel, undertekst, punkter }: { tittel: stri
     { ...delingsStorrelse, fonts: await skrifter() },
   );
 }
+
+const ROSA = "#ff65c5";
+const SHARP_FOKUS: Record<string, string> = { venstre: "left", hoyre: "right", topp: "top", bunn: "bottom" };
+
+/**
+ * Delingsbildet for en nyhetsside (oversikt der sakene har bilder). Det ligner toppsaken på siden:
+ * påstanden stort på rosa til venstre, og bildet til høyre.
+ */
+export async function lagNyhetsbilde({ sidetittel, tittel, bilde, fokus }: { sidetittel: string; tittel: string; bilde: string; fokus?: string }) {
+  const BREDDE = 750;
+  let foto: string | null = null;
+  try {
+    const { default: sharp } = await import("sharp");
+    const png = await sharp(path.join(process.cwd(), "public", bilde))
+      .resize({ width: BREDDE, height: 630, fit: "cover", position: SHARP_FOKUS[fokus ?? ""] ?? "centre" })
+      .png()
+      .toBuffer();
+    foto = `data:image/png;base64,${png.toString("base64")}`;
+  } catch {
+    foto = null;
+  }
+  const merke = await lesMerke();
+  const tekst = kort(tittel, 110);
+  const str = tekst.length > 80 ? 38 : tekst.length > 58 ? 44 : 50;
+
+  return new ImageResponse(
+    (
+      <div style={{ width: "100%", height: "100%", display: "flex", background: ROSA }}>
+        <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "space-between", padding: "48px 32px 44px 48px" }}>
+          <div style={{ display: "flex", flexDirection: "column" }}>
+            <div style={{ fontFamily: "Inter", fontWeight: 600, fontSize: 24, color: BLEKK, marginBottom: 22 }}>{kort(sidetittel, 40)}</div>
+            <div style={{ fontFamily: "Inter", fontWeight: 900, fontSize: str, lineHeight: 1.08, letterSpacing: -1.2, color: BLEKK }}>{tekst}</div>
+          </div>
+          <div style={{ display: "flex", alignItems: "center" }}>
+            {merke && (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={merke} alt="" width={44} height={44} style={{ borderRadius: 8, marginRight: 16, border: `2px solid ${BLEKK}` }} />
+            )}
+            <div style={{ fontFamily: "Inter", fontWeight: 600, fontSize: 24, color: BLEKK }}>valgogpolitikk.no</div>
+          </div>
+        </div>
+        {foto && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={foto} alt="" width={BREDDE} height={630} style={{ width: BREDDE, height: 630, borderLeft: `3px solid ${BLEKK}` }} />
+        )}
+      </div>
+    ),
+    { ...delingsStorrelse, fonts: await skrifter() },
+  );
+}

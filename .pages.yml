@@ -1163,6 +1163,21 @@ components:
                 label: Bildekreditt
                 description: "F.eks. Foto: Navn / Unsplash. Alle krediteringene samles i én linje under sakene."
                 type: string
+              - name: bildeFokus
+                label: Viktigste del av bildet
+                description: Bildet beskjæres for å passe i ruta. Velg den delen som skal være med. Tomt gir midten.
+                type: select
+                options:
+                  values:
+                    - { value: midt, label: Midten }
+                    - { value: venstre, label: Venstre side }
+                    - { value: hoyre, label: Høyre side }
+                    - { value: topp, label: Toppen }
+                    - { value: bunn, label: Bunnen }
+          - name: kortmerke
+            label: Merke på bildene
+            description: F.eks. «Myte». Vises som et lite merke oppå bildet på hver sak når lista er en nyhetsside. Kan stå tom.
+            type: string
           - name: nesteMerke
             label: Lenke til neste sak nederst på sidene
             description: F.eks. «Neste myte». Står det noe her, får hver side i lista en lenke til den neste saken nederst på siden. Tomt gir ingen lenke.

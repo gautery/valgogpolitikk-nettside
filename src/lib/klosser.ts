@@ -177,7 +177,11 @@ export type Saksliste = {
     bildeAlt?: string;
     /** F.eks. «Foto: Navn / Unsplash». Alle krediteringene samles i én linje under sakene. */
     bildeKreditt?: string;
+    /** Den delen av bildet som skal være med når bildet beskjæres. Tomt gir midten. */
+    bildeFokus?: "midt" | "venstre" | "hoyre" | "topp" | "bunn";
   }[];
+  /** Lite merke oppå bildene når lista vises som nyhetsside, f.eks. «Myte». */
+  kortmerke?: string;
   /**
    * F.eks. «Neste myte». Står det noe her, får hver side i lista en lenke til den neste saken nederst på siden.
    * Etter den siste saken kommer den første. Tomt gir ingen lenke.

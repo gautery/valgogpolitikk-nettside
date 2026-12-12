@@ -13,6 +13,7 @@ seksjoner:
 - type: saksliste
   bakgrunn: hvit
   nesteMerke: Neste myte
+  kortmerke: Myte
   saker:
   - tittel: «Finlands statsbudsjett er halvparten så stort som Norges.»
     lenke: /er-finlands-statsbudsjett-halvparten-av-norges
@@ -20,24 +21,26 @@ seksjoner:
     bilde: /bilder/finland-lada.webp
     bildeAlt: Blå Lada med to finske flagg og to høyttalere på taket, kjørende forbi en grå husvegg
     bildeKreditt: 'Foto: Juho Luomala / Unsplash'
-  - tittel: «De rike betaler mer skatt i Norge enn i andre land.»
-    lenke: /betaler-de-rike-mer-skatt-i-norge-enn-i-sverige-og-usa
-    tekst: Norge er et høyskatteland for vanlige folk. Men hvor havner milliardærene våre når vi sammenligner med USA og Sverige?
-    bilde: /bilder/myter/tjuvholmen.webp
-    bildeAlt: Leilighetsbygg ved vannet på Tjuvholmen i Oslo, med mahognibåter fortøyd i forgrunnen
-    bildeKreditt: 'Foto: Daria Strategy / Unsplash'
   - tittel: «Skattekutt for de rike gir mer vekst.»
     lenke: /trickle-down-gir-skattekutt-for-de-rike-vekst
     tekst: Forskere har sjekket 30 store skattekutt for de rike, i 18 land over 50 år. Bare én ting økte, og det var ikke veksten.
     bilde: /bilder/myter/champagnetarn.webp
     bildeAlt: Et tårn av champagneglass, med de fulleste glassene øverst
     bildeKreditt: 'Foto: Brett Wharton / Unsplash'
+  - tittel: «De rike betaler mer skatt i Norge enn i andre land.»
+    lenke: /betaler-de-rike-mer-skatt-i-norge-enn-i-sverige-og-usa
+    tekst: Norge er et høyskatteland for vanlige folk. Men hvor havner milliardærene våre når vi sammenligner med USA og Sverige?
+    bilde: /bilder/myter/monaco-havn.webp
+    bildeAlt: Havnen i Monaco, full av yachter, med høyhus og fjell bak
+    bildeKreditt: 'Foto: Victor He / Unsplash'
+    bildeFokus: hoyre
   - tittel: «I Norge betaler de rikeste høyest andel skatt.»
     lenke: /progressiv-skatt-norge
     tekst: Skatten stiger med inntekten, helt opp til 56 prosent. Men se hva som skjer helt på toppen.
-    bilde: /bilder/myter/trapp.webp
-    bildeAlt: Trapp med svarte og hvite fliser som svinger oppover
-    bildeKreditt: 'Foto: Sabrina B. Angell / Unsplash'
+    bilde: /bilder/myter/pengesekk.webp
+    bildeAlt: Veggmaleri av en hånd i dress som holder en grønn pengesekk med dollartegn, mens sedler med vinger flyr av gårde
+    bildeKreditt: 'Foto: BP Miller / Unsplash'
+    bildeFokus: venstre
   - tittel: «Høyres og FrPs velgere vil ha lavere skatt på de rike.»
     lenke: /hva-mener-hoyres-og-frps-velgere-om-skatt-pa-de-rike
     tekst: Et utvalg nordmenn fikk sette skattesatsene selv. Høyres og FrPs velgere ville ha nesten dobbelt så høy skatt på toppen som milliardærene betaler i dag.
