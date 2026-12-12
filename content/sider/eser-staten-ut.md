@@ -1,7 +1,7 @@
 ---
 tittel: Eser den norske staten ut?
 beskrivelse: Skattenivået har gått ned siden 2000, og andelen som jobber i det offentlige, har ligget flatt i over 30 år. Tallene gir liten støtte til at staten eser ut.
-utkast: true
+utkast: false
 oppdatert: '2026-12-12'
 seksjoner:
 - type: toppfelt
@@ -18,6 +18,10 @@ seksjoner:
     - Skattenivået har gått ned. I 2000 tilsvarte skatter og avgifter 47 prosent av økonomien i Fastlands-Norge. I 2024 var det 41 prosent.
     - Andelen som jobber i det offentlige, har ikke økt siden tidlig på 1990-tallet. Den har ligget på rundt 30 prosent i over 30 år.
     - Offentlige utgifter har økt litt som andel av økonomien. En god del av økningen er overføringer: pensjoner og støtte til Ukraina.
+- type: sitat
+  sitat: «Staten eser ut samtidig som folk flest må snu på krona. Det er urimelig.»
+  kilde: Ola Svenneby, da leder i Unge Høyre, i Aftenposten i august 2025
+  bakgrunn: hvit
 - type: tekst
   overskrift: Hva ville en forvente om den norske staten eser ut?
   bakgrunn: hvit
@@ -120,6 +124,9 @@ seksjoner:
   overskrift: Kilder
   bakgrunn: lys
   kilder:
+  - navn: Staten eser ut samtidig som folk flest må snu på krona. Det er urimelig.
+    utgiver: Ola Svenneby, debattinnlegg i Aftenposten, august 2025
+    lenke: https://www.aftenposten.no/meninger/debatt/i/AvoR9r/unge-hoeyre-leder-ola-svenneby-staten-eser-ut-samtidig-som-folk-flest-maa-snu-paa-krona-det-er-urimelig
   - navn: Skattetrykk og offentlige utgifter. Norge sammenlignet med andre land
     utgiver: Olav Slettebø, Statistisk sentralbyrå, Rapporter 2025/8
     lenke: https://www.ssb.no/nasjonalregnskap-og-konjunkturer/konjunkturer/artikler/skattetrykk-og-offentlige-utgifter

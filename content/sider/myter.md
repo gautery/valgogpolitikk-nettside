@@ -2,7 +2,7 @@
 tittel: Myter om norsk politikk
 beskrivelse: Har du hørt disse påstandene? Her blir de sjekket mot fakta.
 utkast: false
-oppdatert: '2026-12-10'
+oppdatert: '2026-12-12'
 seksjoner:
 - type: toppfelt
   tittel: Myter om norsk politikk
@@ -47,6 +47,13 @@ seksjoner:
     bilde: /bilder/myter/valgurne.webp
     bildeAlt: En hånd legger en konvolutt ned i en valgurne
     bildeKreditt: 'Foto: Arnaud Jaegers / Unsplash'
+  - tittel: «Staten eser ut.»
+    lenke: /eser-staten-ut
+    tekst: Da burde skattene ha økt, og stadig flere jobbet i det offentlige. Se hva tallene viser.
+    bilde: /bilder/myter/kake.webp
+    bildeAlt: Baby som sitter på gulvet med ansiktet nede i en kake
+    bildeKreditt: 'Foto: Henley Design Studio / Unsplash'
+    bildeFokus: venstre
 - type: nyhetsbrev
   overskrift: Få neste myteknusing rett i innboksen
   tekst: Meld deg på nyhetsbrevet, så får du nye myter sjekket mot fakta og jevnlige oppdateringer om norsk politikk fra et venstresideperspektiv.

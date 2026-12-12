@@ -2584,7 +2584,7 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Tittelen i toppfeltet har mykt bindestrek i «Jernbane-reformen», så ordet deles riktig på mobil.
 - 12. desember: Gaute sa ja til å legge de fire endrede FrP-sidene og jernbanesiden inn på master som utkast.
 
-## 12. desember 2026 (ca. 16.40): utkast til myteside «Eser den norske staten ut?» (greina `utkast/eser-staten-ut`, ikke på master)
+## 12. desember 2026 (ca. 16.40): myteside «Eser den norske staten ut?» (publisert ca. kl. 17.10)
 
 - Gaute spurte om «staten eser ut» er noe folk søker på, og sa ja til et utkast bygd på karusellen hans fra
   6. september 2026 (instagram.com/p/Dc9ULfSjB5h, åtte slides) og teksten han skrev til den.
@@ -2610,6 +2610,18 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
     momsfritaket for elbiler fases ut (Gautes tekst). SSB-rapporten nevner pensjoner som forklaring på utgiftsveksten,
     ikke Ukraina og forsvar.
 - **Endret fra karusellen:** slide 6 sier «offentlig forbruk». Figuren viser samlede offentlige utgifter, så siden
-  bruker «offentlige utgifter». Sitatet fra Ola Svenneby («Staten eser ut samtidig som folk flest må snu på krona»)
-  er ikke tatt med, fordi Claude ikke fant kilden.
-- Kontrollert lokalt på 390 punkter: siden bygger, er merket utkast og noindex.
+  bruker «offentlige utgifter».
+- **Publisert 12. desember ca. kl. 17.10**, etter at Gaute skrev «Du kan legge det ut live på sida» og ba om
+  Svenneby-sitatet og bildet av babyen med kaka (førstesliden i karusellen).
+  - Sitatet står øverst, rett under «Kort fortalt»: «Staten eser ut samtidig som folk flest må snu på krona. Det er
+    urimelig.» Det er overskriften på Ola Svennebys debattinnlegg i Aftenposten i august 2025, da han var leder i
+    Unge Høyre (han er nestleder i Høyre fra februar 2026). Ordlyden er kontrollert mot Gautes skjermbilde og mot
+    Aftenpostens overskrift. Lenken står i kildelista.
+  - Siden står nå sist i lista på `/myter` som «Staten eser ut.», med `public/bilder/myter/kake.webp`
+    (Foto: Henley Design Studio / Unsplash, fokus venstre). Teksten på kortet er skrevet av Claude: «Da burde
+    skattene ha økt, og stadig flere jobbet i det offentlige. Se hva tallene viser.» Med seks saker står den
+    siste alene i full bredde med bildet ved siden av teksten.
+  - Siden står ikke i lista på forsiden (den viser tre myter). Selve artikkelen har ikke bilde, som de andre mytene.
+  - «Neste myte»: fra Høyre/FrP-velgerne til denne, og fra denne til Finland.
+- Kontrollert lokalt på 390 og 1440 punkter: seks saker på `/myter`, alle bildene lastes, ett skjema, ingen sidelengs
+  rulling. Siden er ikke lenger merket utkast eller noindex.
