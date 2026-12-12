@@ -2698,9 +2698,9 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 
 - Studien er lastet ned og lest som tekst: Ring, Seim og Zucman (2026), `https://gabriel-zucman.eu/files/RSZ2026.pdf`
   (70 sider). Det som er kontrollert:
-  - **USA:** «Personal Holding Company tax» ble innført i 1934, 20 prosent på inntekt som ikke deles ut (s. 2 og 12).
+  - **USA:** «Personal Holding Company tax» ble innført i 1934, 20 prosent på inntekt som ikke deles ut (trykt s. 1 og 11; s. 3 og 13 i PDF-en).
   - **Skattbar andel:** for de 0,0005 prosent med høyest inntekt er «less than 5%» av inntekten gjenstand for
-    personlig inntektsskatt (s. 4). For de 0,0002 prosent rikeste i USA er det 40 prosent (s. 29). Karusellen sier
+    personlig inntektsskatt (trykt s. 3). For de 0,0002 prosent rikeste i USA er det 40 prosent (trykt s. 28). Karusellen sier
     «under 2 prosent» (lest av figur 5b). Sidene bruker studiens egne ord: under 5 prosent.
   - **De to løsningene** står i konklusjonen (s. 29–30): formuesskatt på full markedsverdi med 2 prosent over
     50 mill. kr, og skatt på alt selskapsoverskudd som eierens inntekt. **43 og 41 prosent er lest av figur 11a**
