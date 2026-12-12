@@ -338,6 +338,17 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
     case "tabell": {
       const { hode, rader, tall } = lesTabell(kloss.tabell);
       if (hode.length === 0 || rader.length === 0) return null;
+      const bredde = kloss.bredde === "bred" ? "max-w-[900px]" : "max-w-[680px]";
+      const figur = (
+        <figure className={bredde}>
+          <Tabell hode={hode} rader={rader} tall={tall} vis={kloss.vis} beskrivelse={kloss.beskrivelse} />
+          {kloss.note && (
+            <figcaption className="mt-4">
+              <Markdown kilde={kloss.note} klasse="text-[13.5px] leading-relaxed text-text-muted" />
+            </figcaption>
+          )}
+        </figure>
+      );
       return (
         <Seksjon bakgrunn={kloss.bakgrunn} fortsetter={ktx.fortsetter}>
           <Overskrift>{kloss.overskrift}</Overskrift>
@@ -346,14 +357,20 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
               <Markdown kilde={kloss.tekst} />
             </div>
           )}
-          <figure className={kloss.bredde === "bred" ? "max-w-[900px]" : "max-w-[680px]"}>
-            <Tabell hode={hode} rader={rader} tall={tall} vis={kloss.vis} beskrivelse={kloss.beskrivelse} />
-            {kloss.note && (
-              <figcaption className="mt-4">
-                <Markdown kilde={kloss.note} klasse="text-[13.5px] leading-relaxed text-text-muted" />
-              </figcaption>
-            )}
-          </figure>
+          {kloss.lukket ? (
+            // Et vanlig <details>-element: åpnes med mus, berøring og tastatur uten skript. Tabellen ligger i siden hele tiden.
+            <details className={`group ${bredde}`}>
+              <summary className="flex cursor-pointer list-none items-center gap-3 border-y border-black px-3 py-4 hover:bg-black/[0.04] focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-black group-open:border-b-0 [&::-webkit-details-marker]:hidden">
+                <span className="flex-1 text-[16px] font-semibold leading-snug text-black">{kloss.apneTekst || "Vis tabellen"}</span>
+                <span aria-hidden="true" className="w-4 shrink-0 text-center text-[22px] leading-none text-black transition-transform group-open:rotate-45">
+                  +
+                </span>
+              </summary>
+              <div className="pt-2">{figur}</div>
+            </details>
+          ) : (
+            figur
+          )}
         </Seksjon>
       );
     }

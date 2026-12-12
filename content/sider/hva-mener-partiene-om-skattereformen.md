@@ -22,7 +22,7 @@ seksjoner:
   overskrift: Slik har jeg gjort det
   bakgrunn: hvit
   tekst: |-
-    For hvert parti står to ting:
+    Hver del begynner med hovedforskjellene. Under kan du åpne en liste med alle de ni partiene. Der står to ting for hvert parti:
 
     - **Programmet** er det partiet gikk til valg på i 2025. Det viser hva partiet vil oppnå fram til 2029.
     - **2027** er det partiet foreslo i sitt [alternative statsbudsjett for 2027](https://www.stortinget.no/no/Saker-og-publikasjoner/Statsbudsjettet/statsbudsjettet-2027/alternative-statsbudsjetter/). Det viser hva partiet vil gjøre først.
@@ -36,16 +36,18 @@ seksjoner:
   overskrift: Formuesskatten
   bakgrunn: lys
   tekst: |-
-    I dag er satsen 1 prosent av formue over 1,99 millioner kroner, og 1,1 prosent over 21,5 millioner. Aksjer teller 80 prosent av verdien.
+    - FrP vil fjerne formuesskatten helt, men kutter satsene med bare 0,1 og 0,2 prosentpoeng i [sitt eget budsjett](/kommentar-frp).
+    - Høyre, KrF og Venstre vil fjerne den på aksjer og eiendeler i bedrifter.
+    - SV og Rødt vil øke den med rundt 16 milliarder kroner. De vil fjerne rabattene, som kommisjonen, men sette satsene opp for de største formuene.
+    - Arbeiderpartiets program nevner ikke formuesskatten. Ifølge en lekkasje vil regjeringen ha en sats på 0,75 prosent.
 
-    [Skattekommisjonen foreslo](/skattekommisjonens-forslag) en sats mellom 0,25 og 0,75 prosent, og å fjerne alle rabattene.
+    **I dag** er satsen 1 prosent av formue over 1,99 millioner kroner, og 1,1 prosent over 21,5 millioner. Aksjer teller 80 prosent av verdien.
 
-    Flere partier skriver om «arbeidende kapital». Det betyr aksjer og eiendeler i bedrifter.
-  beskrivelse: De ni partienes standpunkt om formuesskatten, i programmet og i budsjettet for 2027.
+    **[Skattekommisjonen foreslo](/skattekommisjonens-forslag)** en sats mellom 0,25 og 0,75 prosent, og å fjerne alle rabattene.
   tabell: |-
     Parti | Hva de vil
     Arbeiderpartiet | **Programmet:** Nevner ikke formuesskatten <br> **Regjeringen:** Vil beholde den. Ifølge en lekkasje: 0,75 prosent, og ingen rabatter. Ikke bekreftet
-    Høyre | **Programmet:** Fjerne formuesskatten på arbeidende kapital, og øke bunnfradraget <br> **2027:** Kutter satsene med en fjerdedel (9,6 mrd. kr). Skriver at målet er å fjerne den helt
+    Høyre | **Programmet:** Fjerne formuesskatten på arbeidende kapital, altså aksjer og eiendeler i bedrifter. Øke bunnfradraget <br> **2027:** Kutter satsene med en fjerdedel (9,6 mrd. kr). Skriver at målet er å fjerne den helt
     FrP | **Programmet:** Avvikle formuesskatten <br> **2027:** Én sats på 0,9 prosent og bunnfradrag på 3 mill. kr (10,1 mrd. kr)
     Senterpartiet | **Programmet:** Lavere formuesskatt for eiere av små og mellomstore bedrifter, med høyere bunnfradrag og rabatter <br> **2027:** Ingen endring
     SV | **Programmet:** Øke skatten på store formuer <br> **2027:** Øker den med 16,1 mrd. kr. Fjerner rabatten på aksjer. Nye trinn: 1,7 prosent over 100 mill. kr og 2 prosent over 1 mrd. kr
@@ -53,22 +55,20 @@ seksjoner:
     MDG | **Programmet:** Øke bunnfradraget kraftig, og øke satsen for de aller største formuene <br> **2027:** Fjerner alle rabattene. Bunnfradrag på 8 mill. kr. Satser på 0,8, 1,4 og 1,7 prosent. Samlet 2,4 mrd. kr lavere
     KrF | **Programmet:** Fjerne formuesskatten på arbeidende kapital <br> **2027:** Aksjer og næringseiendom skal telle 60 prosent i stedet for 80 (5,8 mrd. kr)
     Venstre | **Programmet:** Fjerne formuesskatten på arbeidende kapital, og dekke noe av det med litt høyere selskapsskatt <br> **2027:** Aksjer og driftsmidler skal telle 60 prosent i stedet for 80 (5,8 mrd. kr). Fritak for eiere i nystartede bedrifter
-  note: 'Kilder: partienes programmer for 2025–2029 og alternative statsbudsjetter for 2027. Lenker og sidetall står nederst på siden. Lekkasjen: [Finansavisen](https://www.finansavisen.no/politikk/2026/12/08/8401748/foreslar-kutt-i-formuesskatten).'
-- type: tekst
-  bakgrunn: lys
-  tekst: |-
-    Høyre, KrF og Venstre har samme mål i programmene: å fjerne formuesskatten på aksjer og eiendeler i bedrifter. I kommisjonen ville medlemmene fra KrF og Venstre [det samme](https://www.nrk.no/norge/store-uenigheter.-her-stod-slagene-i-skattekommisjonen-1.17933933).
-
-    FrP vil fjerne hele formuesskatten, men kutter satsene med bare 0,1 og 0,2 prosentpoeng i sitt eget budsjett. Det har jeg skrevet om i [kommentaren «FrP skuffer sine egne»](/kommentar-frp).
-
-    SV, Rødt og MDG vil fjerne rabattene, akkurat som kommisjonen. Forskjellen er satsen. Kommisjonen vil sette den ned. De tre partiene vil sette den opp for de største formuene. I kommisjonen ville medlemmene fra SV og MDG ha en høyere sats for formuer over 50 millioner kroner.
-
-    Arbeiderpartiets program nevner ikke formuesskatten.
+  beskrivelse: De ni partienes standpunkt om formuesskatten, i programmet og i budsjettet for 2027.
+  lukket: true
+  apneTekst: Se hva hvert parti vil
+  note: 'Kilder: partienes programmer for 2025–2029 og alternative statsbudsjetter for 2027. Lenker og sidetall står nederst på siden. Lekkasjen: [Finansavisen](https://www.finansavisen.no/politikk/2026/12/08/8401748/foreslar-kutt-i-formuesskatten). I kommisjonen ville medlemmene fra KrF og Venstre fjerne formuesskatten helt på aksjer og eiendeler i selskaper. Medlemmene fra SV og MDG ville ha en høyere sats for formuer over 50 millioner kroner ([NRK](https://www.nrk.no/norge/store-uenigheter.-her-stod-slagene-i-skattekommisjonen-1.17933933)).'
 - type: tabell
   overskrift: Skatt på lønn
   bakgrunn: hvit
-  tekst: Kommisjonen foreslo å kutte trygdeavgiften med 0,5 prosentpoeng og øke personfradraget med 10 000 kroner. Det koster 18,5 milliarder kroner i året.
-  beskrivelse: De ni partienes standpunkt om skatt på lønn, i programmet og i budsjettet for 2027.
+  tekst: |-
+    - Her er partiene mest enige. Alle vil at folk flest skal betale mindre skatt på lønna.
+    - Høyre, FrP, KrF og Venstre gir kutt til alle i budsjettene for 2027, også dem som tjener mest. Høyre og FrP kutter mest, med rundt 20 milliarder kroner hver.
+    - Sp, SV, Rødt og MDG vil at de med høy inntekt skal betale mer.
+    - KrF skriver i programmet at partiet vil øke skatten på de høyeste inntektene. Det har jeg ikke funnet i budsjettet for 2027.
+
+    **Kommisjonen foreslo** å kutte trygdeavgiften med 0,5 prosentpoeng og øke personfradraget med 10 000 kroner. Det koster 18,5 milliarder kroner i året.
   tabell: |-
     Parti | Hva de vil
     Arbeiderpartiet | **Programmet:** Holde de samlede skattene og avgiftene på dagens nivå <br> **Regjeringen:** Kuttet inntektsskatten med 6,4 mrd. kr i forslaget til statsbudsjett for 2027
@@ -80,20 +80,20 @@ seksjoner:
     MDG | **Programmet:** Større bunnfradrag, og høyere sats for de høyeste inntektene <br> **2027:** Lavere skatt under 1 mill. kr, høyere over
     KrF | **Programmet:** Holde skattene omtrent som i dag, men øke skatten på de høyeste inntektene <br> **2027:** Arbeidsfradrag som gir 2 800 kr til alle i arbeid (7,5 mrd. kr)
     Venstre | **Programmet:** Senke skatten på inntekt, særlig de laveste. Skattefradrag for folk i arbeid <br> **2027:** 5 000 kr til alle som tjener over 223 000 kr (13,7 mrd. kr)
+  beskrivelse: De ni partienes standpunkt om skatt på lønn, i programmet og i budsjettet for 2027.
+  lukket: true
+  apneTekst: Se hva hvert parti vil
   note: 'Kilder: partienes programmer for 2025–2029 og alternative statsbudsjetter for 2027. Lenker og sidetall står nederst på siden. Regjeringen: [VG](https://www.vg.no/nyheter/i/9kvXOq/statsbudsjett-2027-regjeringen-foreslaar-skattekutt-paa-6-4-milliarder-kroner).'
-- type: tekst
-  bakgrunn: hvit
-  tekst: |-
-    Her er partiene mest enige. Alle vil at folk flest skal betale mindre skatt på lønna.
-
-    Uenigheten er hvem som skal betale. Høyre, FrP, KrF og Venstre gir kutt til alle i budsjettene for 2027, også dem som tjener mest. Sp, SV, Rødt og MDG vil at de med høy inntekt skal betale mer.
-
-    KrF skriver i programmet at partiet vil øke skatten på de høyeste inntektene. Det har jeg ikke funnet i budsjettet for 2027.
 - type: tabell
   overskrift: Utbytteskatt og selskapsskatt
   bakgrunn: lys
-  tekst: I dag er utbytteskatten 37,84 prosent og selskapsskatten 22 prosent. Kommisjonen foreslo å la begge stå.
-  beskrivelse: De ni partienes standpunkt om utbytteskatt og selskapsskatt, i programmet og i budsjettet for 2027.
+  tekst: |-
+    - De fleste partiene foreslår ingen endring.
+    - SV og Rødt vil øke skatten på utbytte. Rødt vil også øke selskapsskatten.
+    - Venstre vil senke utbytteskatten litt i 2027.
+    - Senterpartiet skriver i programmet at eiere skal skattes mer av det de tar ut, og mindre av verdien de eier.
+
+    **I dag** er utbytteskatten 37,84 prosent og selskapsskatten 22 prosent. **Kommisjonen foreslo** å la begge stå.
   tabell: |-
     Parti | Hva de vil
     Arbeiderpartiet | **Programmet:** Nevner ikke <br> **Regjeringen:** Ingen endring
@@ -105,15 +105,22 @@ seksjoner:
     MDG | **Programmet:** Nevner ikke <br> **2027:** Ingen endring
     KrF | **Programmet:** Nevner ikke <br> **2027:** Ingen endring
     Venstre | **Programmet:** Litt høyere selskapsskatt, for å betale for lavere formuesskatt <br> **2027:** Senker utbytteskatten litt (0,6 mrd. kr)
+  beskrivelse: De ni partienes standpunkt om utbytteskatt og selskapsskatt, i programmet og i budsjettet for 2027.
+  lukket: true
+  apneTekst: Se hva hvert parti vil
   note: 'Kilder: partienes programmer for 2025–2029 og alternative statsbudsjetter for 2027. Lenker og sidetall står nederst på siden.'
 - type: tabell
   overskrift: Holdingselskaper og skattehull
   bakgrunn: hvit
   tekst: |-
-    [De aller rikeste betaler lavest skatt av alle](/skatt-etter-inntekt-i-norge), fordi inntektene deres blir stående i holdingselskaper. Regelen som gjør det mulig, heter [fritaksmetoden](/hva-er-fritaksmetoden). I dag må selskaper bare skatte av 3 prosent av utbyttet de får fra andre selskaper.
+    - Dette er det området der det skjer minst.
+    - Bare SV og Rødt har forslag for 2027. De gir 1 og 0,4 milliarder kroner. Til sammenligning foreslo kommisjonen å kutte formuesskatten med mellom 6 og 25 milliarder.
+    - Rødt skriver i programmet at fritaksmetoden skal erstattes, men foreslår for 2027 bare å øke fra 3 til 5 prosent. MDG vil vurdere den på nytt, men har ingen forslag for 2027.
+    - Høyre, FrP, Sp og KrF nevner ikke holdingselskaper i programmene.
 
-    Kommisjonen foreslo å la fritaksmetoden stå som i dag. [Den vil tette to mindre hull](/skattehull-skattekommisjonen-ikke-tetter).
-  beskrivelse: De ni partienes standpunkt om holdingselskaper og skattehull, i programmet og i budsjettet for 2027.
+    **I dag:** [De aller rikeste betaler lavest skatt av alle](/skatt-etter-inntekt-i-norge), fordi inntektene deres blir stående i holdingselskaper. Regelen som gjør det mulig, heter [fritaksmetoden](/hva-er-fritaksmetoden). Selskaper må bare skatte av 3 prosent av utbyttet de får fra andre selskaper.
+
+    **Kommisjonen foreslo** å la fritaksmetoden stå som i dag. [Den vil tette to mindre hull](/skattehull-skattekommisjonen-ikke-tetter).
   tabell: |-
     Parti | Hva de vil
     Arbeiderpartiet | **Programmet:** Mer åpenhet om skatt, selskapsstrukturer og hvem som eier <br> **Regjeringen:** Stoltenberg har sagt at formuesskatten har hull som de rikeste bruker. Ingen forslag om holdingselskaper ennå
@@ -125,20 +132,19 @@ seksjoner:
     MDG | **Programmet:** Vurdere fritaksmetoden på nytt <br> **2027:** Ingen forslag
     KrF | **Programmet:** Nevner ikke <br> **2027:** Ingen forslag
     Venstre | **Programmet:** Et aksjeeierregister som viser hvem som eier, i sanntid <br> **2027:** Ingen forslag
+  beskrivelse: De ni partienes standpunkt om holdingselskaper og skattehull, i programmet og i budsjettet for 2027.
+  lukket: true
+  apneTekst: Se hva hvert parti vil
   note: 'Kilder: partienes programmer for 2025–2029 og alternative statsbudsjetter for 2027. Lenker og sidetall står nederst på siden. Stoltenberg: [NTB](https://sol.no/nyheter/en-prestasjon/84810392).'
-- type: tekst
-  bakgrunn: hvit
-  tekst: |-
-    Dette er det området der det skjer minst.
-
-    Rødt skriver i programmet at fritaksmetoden skal erstattes. MDG vil vurdere den på nytt. Men i budsjettene for 2027 er forslagene små. SV og Rødt vil at selskapene skal skatte av litt mer av utbyttet. Det gir 1 og 0,4 milliarder kroner.
-
-    Til sammenligning foreslo kommisjonen å kutte formuesskatten med mellom 6 og 25 milliarder kroner.
 - type: tabell
   overskrift: Skatt på arv
   bakgrunn: lys
-  tekst: Norge fjernet arveavgiften i 2014. Kommisjonen foreslo ikke å innføre den igjen. Høyre, FrP, KrF og Venstre krevde på forhånd at arveavgift ikke skulle være en del av arbeidet.
-  beskrivelse: De ni partienes standpunkt om skatt på arv, i programmet og nå.
+  tekst: |-
+    - SV, Rødt og MDG vil ha skatt på arv, med høyt bunnfradrag. SV foreslår 10 millioner kroner per arving.
+    - Ingen av de tre har det med i budsjettet for 2027.
+    - De seks andre partiene sier nei. Høyre og FrP har det i programmene. Arbeiderpartiet og Senterpartiet utelukket det før valget i 2025.
+
+    **I dag** har ikke Norge skatt på arv. Arveavgiften ble fjernet i 2014. **Kommisjonen foreslo** ikke å innføre den igjen. Høyre, FrP, KrF og Venstre krevde på forhånd at arveavgift ikke skulle være en del av arbeidet.
   tabell: |-
     Parti | Hva de vil
     Arbeiderpartiet | **Programmet:** Nevner ikke <br> **Nå:** Nei. Stoltenberg utelukket arveavgift før valget i 2025
@@ -150,12 +156,20 @@ seksjoner:
     MDG | **Programmet:** Arveavgift med høyt bunnfradrag <br> **2027:** Ikke med i budsjettet
     KrF | **Programmet:** Nevner ikke <br> **Nå:** Nei
     Venstre | **Programmet:** Nevner ikke <br> **Nå:** Nei
+  beskrivelse: De ni partienes standpunkt om skatt på arv, i programmet og nå.
+  lukket: true
+  apneTekst: Se hva hvert parti vil
   note: 'Kilder: partienes programmer for 2025–2029 og alternative statsbudsjetter for 2027. Lenker og sidetall står nederst på siden. Stoltenberg og Vedum: [ABC Nyheter/NTB](https://www.abcnyheter.no/nyheter/stoltenberg-og-vedum-utelukker-arveavgift/1180232), august 2025.'
 - type: tabell
   overskrift: Bolig og hytte
   bakgrunn: hvit
-  tekst: Kommisjonen foreslo at du må ha bodd lenger i boligen for å selge den skattefritt, og at gevinst ved salg av hytte skal skattlegges. Den foreslo ikke skatt på selve boligen du bor i.
-  beskrivelse: De ni partienes standpunkt om skatt på bolig og hytte, i programmet og i budsjettet for 2027.
+  tekst: |-
+    - SV vil ha mer skatt på dyre boliger og hytter, og følger kommisjonen om salg av bolig og hytte.
+    - FrP vil fjerne eiendomsskatten og dokumentavgiften, og har gått hardt ut mot kommisjonens forslag. Høyres medlem i kommisjonen gikk imot skatt på hyttesalg.
+    - KrF og Venstre skriver i programmene at de vil ha mer skatt på dyre boliger eller eiendom. I budsjettet for 2027 går Venstre motsatt vei, og hever grensen for hva som regnes som en dyr bolig.
+    - Regjeringen har ikke sagt hva den vil med kommisjonens forslag.
+
+    **Kommisjonen foreslo** at du må ha bodd lenger i boligen for å selge den skattefritt, og at gevinst ved salg av hytte skal skattlegges. Den foreslo ikke skatt på selve boligen du bor i.
   tabell: |-
     Parti | Hva de vil
     Arbeiderpartiet | **Programmet:** Nevner ikke skatt på bolig <br> **Regjeringen:** Droppet nye regler for verdien av hytter i april 2026. Har ikke sagt hva den vil med kommisjonens forslag
@@ -167,32 +181,45 @@ seksjoner:
     MDG | **Programmet:** Utrede boligskatt eller endringer i rentefradraget. Frita dem som kjøper sin første bolig, for dokumentavgift <br> **2027:** Kutter rentefradraget for de største lånene
     KrF | **Programmet:** Økt formuesskatt på de dyreste boligene <br> **2027:** Har ikke funnet noe forslag
     Venstre | **Programmet:** Øke skatten på fast eiendom. Fjerne dokumentavgiften for dem som kjøper sin første bolig <br> **2027:** Hever grensen for dyre boliger i formuesskatten til 20 mill. kr. Fjerner dokumentavgiften for dem som kjøper sin første bolig
+  beskrivelse: De ni partienes standpunkt om skatt på bolig og hytte, i programmet og i budsjettet for 2027.
+  lukket: true
+  apneTekst: Se hva hvert parti vil
   note: 'Kilder: partienes programmer for 2025–2029 og alternative statsbudsjetter for 2027. Lenker og sidetall står nederst på siden. Hyttereglene: [Norges Hytteforbund](https://kommunikasjon.ntb.no/pressemelding/18873100/regjeringen-trekker-skatteforslaget-en-seier-for-500-000-hytteeiere?publisherId=17848091). Høyre i kommisjonen: [Huseierne](https://www.huseierne.no/aktuelt/skattekommisjonen-lar-eierlinja-sta-men-sender-boligeierne-flere-nye-regninger/). FrP: [Nettavisen](https://www.nettavisen.no/okonomi/formuesskatt-bolig-slik-vil-skattekommisjonens-forslag-ramme-deg/s/5-95-3121012).'
-- type: tekst
-  bakgrunn: hvit
-  tekst: SV, KrF og Venstre skriver alle i programmene at de vil ha mer skatt på dyre boliger eller eiendom. Bare SV har det med i budsjettet for 2027. Venstre går motsatt vei der, og hever grensen for hva som regnes som en dyr bolig.
 - type: tabell
   overskrift: Moms
   bakgrunn: lys
-  tekst: Kommisjonen foreslo å øke den lave momssatsen fra 12 til 15 prosent, full moms på elbil, og moms på blant annet treningssentre, skadeforsikring og korttidsutleie.
-  beskrivelse: De ni partienes standpunkt om moms, i programmet og i budsjettet for 2027.
+  tekst: |-
+    - FrP og Rødt vil kutte momsen på all mat. Sp, MDG og Venstre vil fjerne den på frukt og grønt.
+    - Seks partier vil ha lavere eller ingen moms på reparasjoner: Ap, Sp, SV, Rødt, KrF og Venstre.
+    - Regjeringen faser ut momsfritaket for elbil. KrF vil fjerne det helt i 2027. Venstre vil gå saktere fram.
+    - SV og Rødt vil ha moms på korttidsutleie, som kommisjonen.
+
+    **Kommisjonen foreslo** å øke den lave momssatsen fra 12 til 15 prosent, full moms på elbil, og moms på blant annet treningssentre, skadeforsikring og korttidsutleie.
   tabell: |-
     Parti | Hva de vil
     Arbeiderpartiet | **Programmet:** Lavere moms på reparasjon og salg av brukte varer <br> **Regjeringen:** Fortsetter å fase ut momsfritaket for elbil. Fra 2027 er det moms på alt over 150 000 kr. Har ikke bestemt seg om treningssentre
     Høyre | **Programmet:** Nevner ikke satsene <br> **2027:** Ingen endring i satsene
     FrP | **Programmet:** Halvere momsen på mat <br> **2027:** Halverer momsen på mat (11,9 mrd. kr). Har reagert på forslaget om moms på treningssentre
-    Senterpartiet | **Programmet:** Fjerne momsen på vann og avløp, og på norsk frukt og grønt <br> **2027:** Ingen endring
+    Senterpartiet | **Programmet:** Fjerne momsen på vann og avløp, og på norsk frukt og grønt. Lavere moms på reparasjoner <br> **2027:** Ingen endring
     SV | **Programmet:** Fjerne momsen på reparasjon og bruktsalg. Moms på private helsetjenester <br> **2027:** Moms på korttidsutleie gjennom delingsplattformer, som kommisjonen. Fjerner momsen på reparasjoner
     Rødt | **Programmet:** Kutte momsen på norsk frukt og grønt. Momsfritak for brukte varer og reparasjoner <br> **2027:** Kutter momsen på mat til 10 prosent. Moms på korttidsutleie av bolig. Fjerner momsen på reparasjoner
     MDG | **Programmet:** Momsfritak for frukt og grønt <br> **2027:** Fjerner momsen på frukt og grønt. Full moms på flyreiser
     KrF | **Programmet:** Fjerne momsen på reparasjoner. Fortsette å trappe ned avgiftsfordelene for elbil <br> **2027:** Fjerner momsfritaket for elbil
     Venstre | **Programmet:** Øke skatten på forbruk. Redusere eller fjerne momsen på reparasjoner <br> **2027:** Fjerner momsen på frukt og grønt, og setter full moms på kjøtt. Vil fase ut fritaket for elbil saktere enn regjeringen
+  beskrivelse: De ni partienes standpunkt om moms, i programmet og i budsjettet for 2027.
+  lukket: true
+  apneTekst: Se hva hvert parti vil
   note: 'Kilder: partienes programmer for 2025–2029 og alternative statsbudsjetter for 2027. Lenker og sidetall står nederst på siden. Elbil: [Innst. 2 S (2026–2027)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-002s/). Treningssentre: [NTB](https://www.fosna-folket.no/nyheter/n/0pezxG/moms-paa-treningssentre-regjeringen-har-ikke-bestemt-seg).'
 - type: tabell
   overskrift: Skatt for dem som flytter ut
   bakgrunn: hvit
-  tekst: Den som flytter ut av Norge med store aksjeverdier, må betale skatt på gevinsten. Reglene ble strammet inn i 2024. Kommisjonen foreslo å lempe litt på dem.
-  beskrivelse: De ni partienes standpunkt om skatten for dem som flytter ut av Norge, i programmet og i budsjettet for 2027.
+  tekst: |-
+    - Høyre og Venstre vil fjerne innstrammingene fra 2024. FrP vil fjerne hele skatten.
+    - KrF vil endre den, og Senterpartiet støtter kommisjonens forslag om å lempe litt.
+    - SV og Rødt vil ha en streng skatt, så det blir vanskelig å flytte fra skatteregningen.
+    - Arbeiderpartiet foreslo ingen endringer for 2027.
+
+    **I dag** må den som flytter ut av Norge med store aksjeverdier, betale skatt på gevinsten. Reglene ble strammet inn i 2024. **Kommisjonen foreslo** å lempe litt på dem.
   tabell: |-
     Parti | Hva de vil
     Arbeiderpartiet | **Programmet:** Nevner ikke <br> **Regjeringen:** Foreslo ingen endringer i budsjettet for 2027
@@ -204,12 +231,17 @@ seksjoner:
     MDG | **Programmet:** Nevner ikke <br> **2027:** Har ikke funnet noe forslag
     KrF | **Programmet:** Endre skatten, slik at den ikke hindrer folk i å flytte når det er nødvendig <br> **2027:** Har ikke funnet noe forslag
     Venstre | **Programmet:** Fjerne de nye reglene <br> **2027:** Vil endre reglene (0,1 mrd. kr)
+  beskrivelse: De ni partienes standpunkt om skatten for dem som flytter ut av Norge, i programmet og i budsjettet for 2027.
+  lukket: true
+  apneTekst: Se hva hvert parti vil
   note: 'Kilder: partienes programmer for 2025–2029 og alternative statsbudsjetter for 2027. Lenker og sidetall står nederst på siden. SV: [Innst. 2 S (2026–2027)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-002s/).'
 - type: tabell
   overskrift: Vil de være med på et forlik?
   bakgrunn: lys
-  tekst: 'Til slutt: Hva har partiene sagt om selve forliket?'
-  beskrivelse: Hva de ni partiene har sagt om et skatteforlik.
+  tekst: |-
+    - Arbeiderpartiet vil ha et bredt forlik, helst med partier fra begge sider.
+    - Høyre sier bare ja hvis formuesskatten fjernes. FrP krever store kutt.
+    - SV og Rødt mener skattepolitikken må avgjøres på rødgrønn side.
   tabell: |-
     Parti | Hva de vil
     Arbeiderpartiet | **Programmet:** Holde de samlede skattene og avgiftene på dagens nivå <br> **Nå:** Vil ha et bredt forlik, helst med partier fra begge sider. Stoltenberg har sagt at han ikke er sikker på at det går
@@ -221,6 +253,9 @@ seksjoner:
     MDG | **Nå:** Etterlyste forslag som handler om miljø
     KrF | **Nå:** Savnet større kutt i formuesskatten, og lettelser for barnefamilier
     Venstre | **Nå:** Var med i kommisjonen. Vil kutte formuesskatten på aksjer
+  beskrivelse: Hva de ni partiene har sagt om et skatteforlik.
+  lukket: true
+  apneTekst: Se hva hvert parti har sagt
   note: 'Kilder: [Dagbladet Børsen](https://borsen.dagbladet.no/nyheter/innrommer-ikke-sikre-pa-at-det-gar/85322113), [Dagsavisen](https://www.dagsavisen.no/nyheter/stoltenberg-om-budsjettet-de-rikeste-betaler-ogsa-mest/10583137), [NRK](https://www.nrk.no/norge/frp-klar-for-a-forhandle-_-krever-kraftige-kutt-1.17933668), [Dagbladet Børsen](https://borsen.dagbladet.no/nyheter/slik-vil-de-endre-skatten/84809546), [Dagens Næringsliv](https://www.dn.no/politikk/skattekommisjonen/formuesskatt/kirsti-bergsto/sv-lederen-om-skatteforlik-det-er-noen-grenser/2-1-2005240), programmene til Ap, Høyre og Sp, og budsjettene til Sp og Rødt for 2027.'
 - type: tekst
   overskrift: Hvorfor blir det vanskelig?
@@ -246,7 +281,7 @@ seksjoner:
     utgiver: FrP, side 16, 39–41, 55 og 57
     lenke: https://www.frp.no/files/Program/2025/Program-2025-2029.pdf
   - navn: Senterpartiets stortingsvalgprogram 2025–2029
-    utgiver: Sp, side 68, 98 og 105–107
+    utgiver: Sp, side 19, 68, 98 og 105–107
     lenke: https://www.senterpartiet.no/politikk/program-uttaler/Nytt%20prinsipp-%20og%20handlingsprogram%202025-2029/_/attachment/download/ea7e4063-1374-47bf-8b10-839bf68904c0:3c54bc9ec99b5e017f069f2312b3962bd934c78a/Senterpartiets%20stortingsvalgprogram%202025-2029%20bokm%C3%A5l%20i%20PDF.pdf
   - navn: SVs arbeidsprogram 2025–2029
     utgiver: SV, side 6–7, 12–13, 20–23, 28–29, 58–59 og 78–79

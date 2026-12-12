@@ -2449,3 +2449,22 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Kontrollert lokalt på 390 og 1440 punkter: 11 hopplenker, alle har et mål, overskriften lander 96 punkter fra
   toppen (menyen er 65), ni tabeller med ti rader, ingen sidelengs rulling, ett skjema, «Neste»/«Forrige» som før.
   Bygg, `tsc` og `eslint` på de endrede filene går. Siden er rundt 28 skjermer lang på mobil.
+
+## 12. desember 2026 (middag): Oppsummering først, tabellene lukket
+
+- Gautes forslag: hver del på partisiden begynner med en kort oppsummering av hovedforskjellene, og lista med alle
+  partiene ligger lukket til leseren åpner den.
+- **Tabell-klossen har to nye felt:** «Lukket til leseren åpner den» (`lukket`) og «Teksten på linja som åpner
+  tabellen» (`apneTekst`, tomt gir «Vis tabellen»). Tabellen ligger i et vanlig `<details>`-element, så den er i
+  siden hele tiden, og åpnes med mus, berøring og tastatur. Innledningen står alltid synlig over. Andre tabeller er
+  som før.
+- **Partisiden:** hver del har nå tre–fire punkter med hovedforskjellene, så «I dag» og «Kommisjonen foreslo», og
+  til slutt linja «Se hva hvert parti vil». Avsnittene som sto under tabellene, er flyttet opp i punktene. Sitatet om
+  dissensene i kommisjonen står i teksten under formuesskatt-tabellen. Siden er nå rundt 16 skjermer lang på mobil
+  med alt lukket (28 før).
+- **Punktene er Claudes oppsummeringer i Gautes stemme.** Han bør lese dem. Særlig: «De seks andre partiene sier nei»
+  om arv (KrF og Venstre er svakest belagt), og «Seks partier vil ha lavere eller ingen moms på reparasjoner».
+- Nytt i tabellen: Sp vil ha lavere moms på reparasjoner (programmet s. 19).
+- Kontrollert lokalt på 390 og 1440 punkter: ni tabeller, alle lukket ved start, åpnes med klikk og med Enter,
+  linja er 56 punkter høy, ingen sidelengs rulling, 11 hopplenker, ett skjema. Bygg, `tsc` og `eslint` på de endrede
+  filene går.

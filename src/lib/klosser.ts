@@ -114,6 +114,10 @@ export type TabellKloss = {
   beskrivelse?: string;
   /** Så mange rader vises før knappen «Vis alle». Tomt viser alle. */
   vis?: number;
+  /** Tabellen ligger lukket bak en linje leseren kan åpne. Innledningen står alltid synlig over. */
+  lukket?: boolean;
+  /** Teksten på linja som åpner tabellen. Tom gir «Vis tabellen». */
+  apneTekst?: string;
   /** Liten tekst under tabellen: kilde og forklaringer. */
   note?: string;
   bredde?: "normal" | "bred";

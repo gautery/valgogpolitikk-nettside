@@ -1096,6 +1096,15 @@ components:
             label: Rader som vises først
             description: Lange tabeller kan vise f.eks. de 8 første radene og resten bak knappen «Vis alle». Tomt felt viser alle radene.
             type: number
+          - name: lukket
+            label: Lukket til leseren åpner den
+            description: Tabellen ligger bak en linje leseren kan trykke på. Innledningen står alltid synlig over, så skriv det viktigste der.
+            type: boolean
+            default: false
+          - name: apneTekst
+            label: Teksten på linja som åpner tabellen
+            description: 'For eksempel «Se hva hvert parti vil». Tomt felt gir «Vis tabellen». Brukes bare når tabellen er lukket.'
+            type: string
           - name: note
             label: Tekst under tabellen
             description: Kilde og forklaringer.
