@@ -165,7 +165,19 @@ export type Saksliste = {
    * Sidene som hører til. Uten lenke vises saken som «Kommer».
    * Peker lenken på en side som er utkast, vises saken bare når oversiktssiden selv er utkast.
    */
-  saker?: { tittel?: string; lenke?: string; tekst?: string }[];
+  saker?: {
+    tittel?: string;
+    lenke?: string;
+    tekst?: string;
+    /**
+     * Bilde til saken. Har minst én sak bilde, tegnes lista som en nyhetsflate: første sak stort øverst,
+     * resten som kort med bilde, to og to i bredden.
+     */
+    bilde?: string;
+    bildeAlt?: string;
+    /** F.eks. «Foto: Navn / Unsplash». Alle krediteringene samles i én linje under sakene. */
+    bildeKreditt?: string;
+  }[];
   /**
    * F.eks. «Neste myte». Står det noe her, får hver side i lista en lenke til den neste saken nederst på siden.
    * Etter den siste saken kommer den første. Tomt gir ingen lenke.

@@ -2468,3 +2468,29 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Kontrollert lokalt på 390 og 1440 punkter: ni tabeller, alle lukket ved start, åpnes med klikk og med Enter,
   linja er 56 punkter høy, ingen sidelengs rulling, 11 hopplenker, ett skjema. Bygg, `tsc` og `eslint` på de endrede
   filene går.
+
+## 12. desember 2026 (ettermiddag): `/myter` som nyhetsside med bilder
+
+- Gaute ba om at `/myter` bygges om til en nyhetsside «som VG eller NRK», og lastet opp seks bilder fra Unsplash.
+  VG og NRK ble åpnet og sett på først: bilde øverst, stor tittel under, én stor toppsak og resten i rader.
+- **Sakene i en saksliste har fått tre valgfrie felt: `bilde`, `bildeAlt`, `bildeKreditt`** (også i `.pages.yml`,
+  «Bilde til saken»). Har minst én sak bilde, tegnes lista som en nyhetsflate (`Nyhetsflate` og `Sakskort` i
+  `src/components/klosser/Klosser.tsx`). Uten bilder er alt som før, så forsiden, Grunnkurset, FrP-sidene og
+  skattereformen er uendret.
+- **Slik ser flaten ut:** første sak er toppsak (bilde i full bredde, påstanden stort på rosa under). Resten står to
+  og to: ett smalt og ett bredt kort, og annenhver rad har det smale til venstre og til høyre. Bildene i samme rad
+  er like høye (8:9 i en tredel, 16:9 i to tredeler). Blir en sak alene til slutt, står bildet ved siden av teksten.
+  På telefon står alt under hverandre. Hele kortet er trykkbart (lenken ligger på tittelen). Rekkefølgen følger
+  lista i Pages CMS, så toppsaken byttes ved å dra en annen sak øverst.
+- **Toppen av `/myter`:** tittelen «Myter om norsk politikk» er fortsatt sidens eneste h1, men liten, med ingressen
+  under. Dato og «Del» står til høyre på brede skjermer og under sakene på telefon. Sakstitlene er h2.
+- **Bildene** ligger i `public/bilder/myter/` (Finland bruker `public/bilder/finland-lada.webp` fra før):
+  `tjuvholmen.webp` (Daria Strategy, beskåret til det runde leilighetsbygget og båtene, så bankskiltet til høyre
+  ikke er med), `champagnetarn.webp` (Brett Wharton), `trapp.webp` (Sabrina B. Angell, beskåret til trinnene),
+  `valgurne.webp` (Arnaud Jaegers) og `sveits-flagg.webp` (Thiago de Andrade). Fotografnavnene er lest ut av
+  filnavnene fra Unsplash. Krediteringene samles i én linje under sakene.
+- **`sveits-flagg.webp` er ikke i bruk ennå.** Det er til Sveits-myten, som er utkast og ikke står i lista. Når den
+  publiseres: legg saken inn i lista på `/myter` og velg bildet på saken.
+- Kontrollert lokalt på 390, 800 og 1440 punkter: én h1, fem saker med riktige lenker, alle bildene lastes, ingen
+  sidelengs rulling, ett skjema, klikk på et bilde åpner saken, synlig fokus med tastatur, «Neste myte» som før.
+  Forsiden, Grunnkurset og en myteside er uendret. Bygg, `tsc` og `eslint` på de endrede filene går.

@@ -1152,6 +1152,17 @@ components:
               - name: tekst
                 label: Kort forklaring
                 type: text
+              - name: bilde
+                label: Bilde til saken
+                description: Har minst én sak bilde, vises lista som en nyhetsside. Første sak blir stor øverst, og resten står to og to med bilde. Tomt på alle sakene gir vanlig liste.
+                type: image
+              - name: bildeAlt
+                label: Beskrivelse av bildet (for skjermlesere)
+                type: string
+              - name: bildeKreditt
+                label: Bildekreditt
+                description: "F.eks. Foto: Navn / Unsplash. Alle krediteringene samles i én linje under sakene."
+                type: string
           - name: nesteMerke
             label: Lenke til neste sak nederst på sidene
             description: F.eks. «Neste myte». Står det noe her, får hver side i lista en lenke til den neste saken nederst på siden. Tomt gir ingen lenke.
