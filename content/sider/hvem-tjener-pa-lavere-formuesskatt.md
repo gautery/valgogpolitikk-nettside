@@ -90,7 +90,9 @@ seksjoner:
 
     Noen tusenlapper til folk flest, altså. Og mellom 63 000 og 329 800 kroner i snitt til den rikeste prosenten.
 
-    De rikeste bør få høyere skatt, så vi andre kan få lavere skatt. Dette forslaget gjør det motsatte.
+    Formuesskatten er ikke hellig for meg. Hvis vi hadde fått grep som sørget for at de rikeste ble beskattet effektivt på andre måter, kunne den godt vært kuttet. Det er bare det at den er en veldig effektiv skatt, fordi den er vanskeligere å sno seg unna enn andre skatter. Nå foreslås den kuttet, mens [hullene blir stående](/skattehull-skattekommisjonen-ikke-tetter).
+
+    De rikeste er de som betaler minst skatt, men likevel klager de og vil ha lavere skatt. De bør få høyere skatt, så vi andre kan få lavere. Dette forslaget gjør det motsatte.
 - type: kildeliste
   overskrift: Kilder
   kilder:

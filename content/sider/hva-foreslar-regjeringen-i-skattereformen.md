@@ -7,14 +7,14 @@ seksjoner:
 - type: toppfelt
   overlinje: Skattereformen 2027
   tittel: 'Skattereformen 2027: Hva foreslår regjeringen?'
-  ingress: Det vet vi ikke ennå. Regjeringen legger fram stortingsmeldingen om skattereform i januar 2027, og denne sida blir oppdatert samme dag.
+  ingress: Det vet vi ikke ennå. Regjeringen legger frem stortingsmeldingen om skattereform i januar 2027, og denne sida blir oppdatert samme dag.
   bokrygger: false
   konfetti: false
   farge: mork
 - type: kortfortalt
   tekst: |-
     - Vi vet ikke ennå hva regjeringen vil foreslå. Forslaget kommer i januar 2027, og da blir denne sida oppdatert.
-    - Ifølge en lekkasje vil regjeringen ha en formuesskatt på 0,75 prosent, og fjerne alle verdsettelsesrabattene. Det er ikke bekreftet.
+    - En lekkasje tyder på at regjeringen vil ha en formuesskatt på 0,75 prosent, og fjerne alle verdsettelsesrabattene. Det er ikke bekreftet.
     - Etterpå skal partiene på Stortinget forhandle. Målet er et skatteforlik før sommeren.
 - type: nyhetsbrev
   overskrift: Få beskjed når sida blir oppdatert
@@ -26,7 +26,7 @@ seksjoner:
   tekst: |-
     Regjeringens forslag kommer [i januar 2027](https://www.dn.no/politikk/stoltenberg-om-skatteforlik-vi-forstar-at-vi-ma-gi-og-jenke-oss/2-1-2077432). Da fyller jeg ut denne sida samme dag.
 
-    Det eneste vi vet så langt, er en lekkasje om formuesskatten. Ifølge [kilder til Dagens Næringsliv](https://www.finansavisen.no/politikk/2026/12/08/8401748/foreslar-kutt-i-formuesskatten) vil finansminister Jens Stoltenberg foreslå en sats på 0,75 prosent, og samtidig fjerne alle [verdsettelsesrabattene](/hva-er-verdsettelsesrabatt). Han har ikke bekreftet det.
+    Det eneste vi vet så langt, er en lekkasje om formuesskatten. [Kilder sier til Dagens Næringsliv](https://www.finansavisen.no/politikk/2026/12/08/8401748/foreslar-kutt-i-formuesskatten) at finansminister Jens Stoltenberg vil foreslå en sats på 0,75 prosent, og samtidig fjerne alle [verdsettelsesrabattene](/hva-er-verdsettelsesrabatt). Han har ikke bekreftet det.
 
     Det er øverst i spennet til skattekommisjonen, som foreslo en sats mellom 0,25 og 0,75 prosent.
 

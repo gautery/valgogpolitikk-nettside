@@ -1,13 +1,13 @@
 ---
 tittel: Lobbyisten som ble matminister
-beskrivelse: Sylvi Listhaug gikk rett fra PR-byrået First House til jobben som matminister i 2013. Kundelisten ble holdt hemmelig, og fire år senere kom det fram at hun hadde tatt betalt for å påvirke sitt eget parti.
+beskrivelse: Sylvi Listhaug gikk rett fra PR-byrået First House til jobben som matminister i 2013. Kundelisten ble holdt hemmelig, og fire år senere kom det frem at hun hadde tatt betalt for å påvirke sitt eget parti.
 utkast: true
 oppdatert: '2026-12-09'
 seksjoner:
 - type: toppfelt
   overlinje: Listhaug i First House 2012–2013
   tittel: Lobbyisten som ble matminister
-  ingress: Sylvi Listhaug gikk rett fra PR-byrået First House til jobben som landbruks- og matminister i 2013. Hvem hun hadde jobbet for, fikk verken Stortinget eller statsministeren vite. Fire år senere kom det fram at hun hadde tatt betalt for å påvirke sitt eget parti.
+  ingress: Sylvi Listhaug gikk rett fra PR-byrået First House til jobben som landbruks- og matminister i 2013. Hvem hun hadde jobbet for, fikk verken Stortinget eller statsministeren vite. Fire år senere kom det frem at hun hadde tatt betalt for å påvirke sitt eget parti.
   bokrygger: false
   konfetti: false
   farge: mork
@@ -23,7 +23,7 @@ seksjoner:
     kilde: Dagbladet
     lenke: https://www.dagbladet.no/sport/faktura-avslorer-sylvi-listhaug-ble-betalt-for-a-pavirke-fremskrittspartiet/69197695
   - tall: Fire år
-    tekst: gikk det før oppdraget ble kjent. Det skjedde da idrettsforbundet la fram regningene sine i 2017.
+    tekst: gikk det før oppdraget ble kjent. Det skjedde da idrettsforbundet la frem regningene sine i 2017.
     kilde: Stortinget
     lenke: https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=44552
 - type: tekst
@@ -39,13 +39,13 @@ seksjoner:
   overskrift: Hun tok betalt for å påvirke sitt eget parti
   bakgrunn: lys
   tekst: |-
-    Norges idrettsforbund ville ha vinter-OL til Oslo i 2022, og trengte støtte fra partiene. Motstanden var stor, også i FrP. Idrettsforbundet leide inn First House, og betalte ifølge [Dagbladet](https://www.dagbladet.no/kultur/snik-lobbyfisering/69201553) nærmere fem millioner kroner til byrået i 2012 og 2013.
+    Norges idrettsforbund ville ha vinter-OL til Oslo i 2022, og trengte støtte fra partiene. Motstanden var stor, også i FrP. Idrettsforbundet leide inn First House, og betalte nærmere fem millioner kroner til byrået i 2012 og 2013, skriver [Dagbladet](https://www.dagbladet.no/kultur/snik-lobbyfisering/69201553).
 
-    En av dem som jobbet med oppdraget, var Sylvi Listhaug. Fakturaen First House sendte 30. september 2013, [viser hva hun gjorde](https://www.dagbladet.no/sport/faktura-avslorer-sylvi-listhaug-ble-betalt-for-a-pavirke-fremskrittspartiet/69197695). En av linjene lyder «Arbeid med utkast strategi FrP». Hun arbeidet også med en liste over fylkeslagene i FrP og med en presentasjon om FrP og OL. Til sammen ble det fakturert 28,5 timer for arbeidet hennes, ifølge [Aftenposten](https://www.aftenposten.no/meninger/leder/i/Rx9Vv2/aftenposten-mener-fremskrittspartiet-er-et-pussig-parti).
+    En av dem som jobbet med oppdraget, var Sylvi Listhaug. Fakturaen First House sendte 30. september 2013, [viser hva hun gjorde](https://www.dagbladet.no/sport/faktura-avslorer-sylvi-listhaug-ble-betalt-for-a-pavirke-fremskrittspartiet/69197695). En av linjene lyder «Arbeid med utkast strategi FrP». Hun arbeidet også med en liste over fylkeslagene i FrP og med en presentasjon om FrP og OL. Til sammen ble det fakturert 28,5 timer for arbeidet hennes, skriver [Aftenposten](https://www.aftenposten.no/meninger/leder/i/Rx9Vv2/aftenposten-mener-fremskrittspartiet-er-et-pussig-parti).
 
     Listhaug satt altså i sentralstyret i FrP, og fikk samtidig betalt for å hjelpe en kunde med å få FrP til å mene noe bestemt. Drøyt to uker senere var hun statsråd.
 
-    Dette fikk ingen vite om før i desember 2017, da idrettsforbundet la fram regningene sine og Dagbladet skrev om dem. Det var altså ikke Listhaug, FrP eller First House som fortalte det.
+    Dette fikk ingen vite om før i desember 2017, da idrettsforbundet la frem regningene sine og Dagbladet skrev om dem. Det var altså ikke Listhaug, FrP eller First House som fortalte det.
 - type: sitat
   bakgrunn: hvit
   sitat: Det kommer til å gå helt fint.
@@ -92,7 +92,7 @@ seksjoner:
   overskrift: Hva Listhaug svarer
   bakgrunn: hvit
   tekst: |-
-    Om oppdraget for idrettsforbundet [sier Listhaug](https://www.nrk.no/norge/jensen-om-listhaugs-ol-lobbying_-_-helt-uproblematisk-1.13833833) at hun i september 2013 ikke visste at hun skulle bli statsråd, og at jobben i First House måtte gjøres profesjonelt. Hun sier at hun «erklærte meg inhabil i alle spørsmål om OL både i partiet og regjeringen». Siv Jensen, som var partileder, kalte det uproblematisk. Partiet visste ifølge henne om kundeforholdet, og Listhaug gikk ut når sentralstyret behandlet saker der hun kunne være inhabil.
+    Om oppdraget for idrettsforbundet [sier Listhaug](https://www.nrk.no/norge/jensen-om-listhaugs-ol-lobbying_-_-helt-uproblematisk-1.13833833) at hun i september 2013 ikke visste at hun skulle bli statsråd, og at jobben i First House måtte gjøres profesjonelt. Hun sier at hun «erklærte meg inhabil i alle spørsmål om OL både i partiet og regjeringen». Siv Jensen, som var partileder, kalte det uproblematisk. Hun sa at partiet visste om kundeforholdet, og Listhaug gikk ut når sentralstyret behandlet saker der hun kunne være inhabil.
 
     Om kundelisten sa Listhaug at hun var bundet av taushetsplikten i kontrakten, og at hun [kunne bli erstatningspliktig](https://frifagbevegelse.no/-bare-a-peke-nese-6.158.34140.9d2e4640e3) om hun brøt den. Hun ga listen til departementsråden for at han skulle kunne vurdere habiliteten hennes, og hun ba selv Lovavdelingen om en vurdering da Sivilombudsmannen tok det opp.
 
@@ -103,7 +103,7 @@ seksjoner:
   tekst: |-
     Problemet her er ikke at Listhaug jobbet i et PR-byrå. Politikere må få ha andre jobber. Problemet er at hun ville ha begge deler samtidig, og at hun ikke ville si hvem hun jobbet for.
 
-    Hun satt i ledelsen i FrP, og tok betalt for å hjelpe en kunde med å påvirke FrP. Det fikk vi vite fire år senere, og bare fordi idrettsforbundet la fram regningene sine. Da hun ble matminister, fikk ikke engang statsministeren se kundelisten. Og kravene om innsyn ble avslått av departementet hun selv ledet, helt til Lovavdelingen sa at hun var inhabil.
+    Hun satt i ledelsen i FrP, og tok betalt for å hjelpe en kunde med å påvirke FrP. Det fikk vi vite fire år senere, og bare fordi idrettsforbundet la frem regningene sine. Da hun ble matminister, fikk ikke engang statsministeren se kundelisten. Og kravene om innsyn ble avslått av departementet hun selv ledet, helt til Lovavdelingen sa at hun var inhabil.
 
     Hver gang har svaret vært det samme, nemlig at dette er uproblematisk. Det er kanskje det mest urovekkende. En som kan bli statsminister, bør jo skjønne hvorfor folk vil vite hvem hun har tatt betalt av.
 

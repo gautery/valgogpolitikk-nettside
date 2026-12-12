@@ -28,17 +28,17 @@ seksjoner:
   tekst: |-
     ## Hun inngår ikke kompromisser
 
-    Solberg skriver at Listhaug imponerte fra første dag som landbruksminister. Så kom jordbruksoppgjøret i 2014. Regjeringen hadde ikke flertall på Stortinget, og måtte finne en løsning sammen med andre partier. Ifølge Solberg ville Listhaug heller stå på sitt og tape enn å gi og ta, og det endte i [«totalt kaos»](https://www.dagbladet.no/nyheter/splitter-borgerlig-side/85382211). Solberg måtte [sende sin egen stabssjef](https://www.tv2.no/nyheter/ernas-nadelose-oppgjor-sylvi-oste-av-negativitet/19396210/) for å forhandle på vegne av regjeringen.
+    Solberg skriver at Listhaug imponerte fra første dag som landbruksminister. Så kom jordbruksoppgjøret i 2014. Regjeringen hadde ikke flertall på Stortinget, og måtte finne en løsning sammen med andre partier. Solberg skriver at Listhaug heller ville stå på sitt og tape enn å gi og ta, og det endte i [«totalt kaos»](https://www.dagbladet.no/nyheter/splitter-borgerlig-side/85382211). Solberg måtte [sende sin egen stabssjef](https://www.tv2.no/nyheter/ernas-nadelose-oppgjor-sylvi-oste-av-negativitet/19396210/) for å forhandle på vegne av regjeringen.
 
     ## Hun sier aldri unnskyld
 
-    I mars 2018 la Listhaug ut Facebook-innlegget om at Ap mente terroristenes rettigheter var viktigere enn nasjonens sikkerhet. Solberg kaller det [den alvorligste krisen](https://www.nrk.no/artikkel/solberg-hardt-ut-mot-listhaug-skapt-storre-avstand-1532179) i regjeringen sin. Dagen etter var regjeringen samlet i Hurdal. Solberg og rådgiverne ba Listhaug først om å slette innlegget, og så om å beklage. Svaret var ifølge Solberg: [«Jeg unnskylder aldri»](https://www.nettavisen.no/nyheter/listhaug-jeg-unnskylder-aldri/s/80-95-220989).
+    I mars 2018 la Listhaug ut Facebook-innlegget om at Ap mente terroristenes rettigheter var viktigere enn nasjonens sikkerhet. Solberg kaller det [den alvorligste krisen](https://www.nrk.no/artikkel/solberg-hardt-ut-mot-listhaug-skapt-storre-avstand-1532179) i regjeringen sin. Dagen etter var regjeringen samlet i Hurdal. Solberg og rådgiverne ba Listhaug først om å slette innlegget, og så om å beklage. Solberg skriver at svaret var: [«Jeg unnskylder aldri»](https://www.nettavisen.no/nyheter/listhaug-jeg-unnskylder-aldri/s/80-95-220989).
 
     Elleve dager etter innlegget gikk Listhaug av. Solberg pleide å stå sammen med statsrådene sine når de gikk. Listhaug [ville ikke ha henne der](https://www.adressa.no/nyheter/i/X9v7zx/erna-solberg-ut-mot-listhaug-i-bok-jeg-hadde-null-tro-paa-at-sylvi-listhaug-kunne-bli-statsminister).
 
     ## Hun «oste av negativitet»
 
-    I januar 2020, rett før FrP gikk ut av regjeringen, var statsrådene samlet for å legge en strategi. Flere av dem fortalte ifølge Solberg at Listhaug [«oste av negativitet»](https://www.tv2.no/nyheter/ernas-nadelose-oppgjor-sylvi-oste-av-negativitet/19396210/), og at hun ikke ville være med på å diskutere hvordan regjeringen kunne komme på offensiven.
+    I januar 2020, rett før FrP gikk ut av regjeringen, var statsrådene samlet for å legge en strategi. Solberg skriver at flere av dem fortalte at Listhaug [«oste av negativitet»](https://www.tv2.no/nyheter/ernas-nadelose-oppgjor-sylvi-oste-av-negativitet/19396210/), og at hun ikke ville være med på å diskutere hvordan regjeringen kunne komme på offensiven.
 
     ## Hun kjører solo
 
@@ -72,7 +72,7 @@ seksjoner:
 
     Da NRK ville ha de to i debatt, [sa Listhaug nei](https://www.nettavisen.no/nyheter/listhaug-nekter-a-mote-erna-ingen-grunn-til-a-diskutere-framtiden-med-en-avgatt-partileder/s/80-95-231957). Hun så ingen grunn til å diskutere framtiden med en avgått partileder.
 
-    Det skal også sies at Solberg ikke bare kritiserer. Hun kaller Listhaug flink til å få fram sakene sine. Høyres nye leder, Ine Eriksen Søreide, [sier at hun samarbeidet godt med Listhaug](https://www.adressa.no/nyheter/i/X9v7zx/erna-solberg-ut-mot-listhaug-i-bok-jeg-hadde-null-tro-paa-at-sylvi-listhaug-kunne-bli-statsminister) i regjering. Og flere kommentatorer mener Solberg går for langt. [Bergens Tidende](https://www.bt.no/btmeninger/kommentar/i/BMOazG/erna-solberg-mer-konsept-enn-menneske) skriver at omtalen er på grensen til karakterdrap.
+    Det skal også sies at Solberg ikke bare kritiserer. Hun kaller Listhaug flink til å få frem sakene sine. Høyres nye leder, Ine Eriksen Søreide, [sier at hun samarbeidet godt med Listhaug](https://www.adressa.no/nyheter/i/X9v7zx/erna-solberg-ut-mot-listhaug-i-bok-jeg-hadde-null-tro-paa-at-sylvi-listhaug-kunne-bli-statsminister) i regjering. Og flere kommentatorer mener Solberg går for langt. [Bergens Tidende](https://www.bt.no/btmeninger/kommentar/i/BMOazG/erna-solberg-mer-konsept-enn-menneske) skriver at omtalen er på grensen til karakterdrap.
 - type: tekst
   overskrift: Oppsummering
   bakgrunn: hvit

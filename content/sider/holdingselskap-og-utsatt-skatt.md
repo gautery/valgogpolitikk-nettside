@@ -52,6 +52,8 @@ seksjoner:
       Formuesskatten er altså liten sammenlignet med inntekten. Som vi så i leksjon 3, teller private selskaper bare med en brøkdel av verdien.
 
       De aller rikeste tar i praksis bare ut så mye som de trenger for å betale skatten. I studien går 80 prosent av inntekten de faktisk får utbetalt, til inntektsskatt og formuesskatt.
+
+      Resten kan de bruke på å bygge formuene sine enda fortere. Vi som er lønnsmottakere, må selvfølgelig betale full skatt før vi eventuelt kan investere eller spare. Rettferdig? Absolutt ikke, men dette er altså systemet vi har.
   - type: tekst
     overskrift: "Slik gjør USA det"
     bakgrunn: lys

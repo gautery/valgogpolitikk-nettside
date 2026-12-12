@@ -34,6 +34,8 @@ seksjoner:
     Når bedriften går med overskudd, betaler den 22 prosent selskapsskatt. Resten kan deles ut som utbytte til holdingselskapet. Der kommer det nesten ingen ny skatt. Holdingselskapet må bare skatte av 3 prosent av utbyttet. Det blir 66 øre for hver hundrelapp. Eier holdingselskapet mer enn 90 prosent av bedriften, slipper det også dette.
 
     Holdingselskapet kan bruke pengene til å kjøpe nye aksjer, eiendom eller andre bedrifter. Eieren betaler først utbytteskatt når pengene tas ut privat. Det kan gå mange år. Og mange tar ut lite, fordi holdingselskapet er der formuen bor.
+
+    Vi som er lønnsmottakere, må selvfølgelig betale full skatt før vi eventuelt kan investere eller spare.
 - type: tabell
   overskrift: Et regnestykke
   bakgrunn: hvit

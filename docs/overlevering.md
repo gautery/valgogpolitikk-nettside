@@ -2776,3 +2776,57 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   Nye innlegg etter 6. desember 2026 krever en ny eksport.
 - Samme kveld, i Figma-fila «Spetalen - enkel»: siste slide fikk bilde av /myter og lenketekst, slidene heter
   «Spetalen - 01» til «Spetalen - 13», og gamle slide 10 er satt til side (ikke slettet).
+
+## 12. desember 2026 (kveld, del 3): Gautes språk fra Instagram lagt inn i utkastene
+
+Gaute ba om en gjennomgang av de upubliserte sidene mot Instagram-arkivet, for at språket skal bli mer hans.
+
+**Stemmeprofil (bygd på 65 bildetekster og 613 kommentarer, 50 000 ord).** Hele profilen står i tekstarkivet
+(https://claude.ai/artifact/MXmQ84WLV9Z9LPeiu1MvdP, «Slik skriver Gaute»). Det viktigste:
+
+- Han skriver «en» (767) og ikke «man» (1), «syns» (102) og ikke «synes» (3), «frem» (23) og aldri «fram»,
+  «høyresida/venstresida». Han skriver nesten aldri «ifølge» (1), men «X sier at», «X viser at», «tyder på at».
+  Aldri «nemlig» eller «imidlertid».
+- Setningene hans har 15 ord i median. Hver femte er under 8 ord, hver femte over 25. Claudes utkast lå på 6–10.
+  Han binder sammen med «men», «så», «fordi» og «også», og bruker «jo», «altså», «veldig», «kanskje» og «litt».
+- Han skriver i jeg-form («Jeg tror», «syns jeg») og sier fra når han er usikker.
+- Faste uttrykk: «oss andre», «vanlige folk», «de som eier og de som arbeider for lønn», «sørge for at»,
+  «sno seg unna», «problemet er bare at», «Rettferdig? Absolutt ikke».
+- Nettsidas regel om «prosent» med hardt mellomrom står fast, selv om han skriver «%» på Instagram.
+
+**Gjort i utkastene (alle er fortsatt `utkast: true`):**
+
+- «fram» er byttet til «frem» 36 steder i 14 utkast som bare Claude har skrevet. Sitater og lenker er ikke rørt.
+  Ikke rørt: `frp`, `frp-byrakrati` og `frp-datasentre` (Gaute har redigert dem selv), og de publiserte sidene.
+- «ifølge» er skrevet om 18 steder (skattereform-sidene, first-house, solberg, strømkabler, bompenger, uføre).
+- Gautes egne setninger fra Instagram er lagt inn, og er meninger han må stå for:
+  - `skattehull-…`: «Den store forskjellen … ikke mellom legen og butikkmedarbeideren …» og «Det er den
+    grunnleggende skjevheten» (bildetekst 20. april 2026).
+  - `hvem-tjener-…`: «Formuesskatten er ikke hellig for meg …» (17. juni 2026) og «De rikeste er de som betaler
+    minst skatt, men likevel klager de …» (20. april 2026).
+  - `hva-er-fritaksmetoden` og `holdingselskap-og-utsatt-skatt`: «Vi som er lønnsmottakere, må selvfølgelig betale
+    full skatt …» og «Rettferdig? Absolutt ikke, men dette er altså systemet vi har» (11. september 2026).
+  - `hva-er-verdsettelsesrabatt`: «Her burde Finansdepartementet funnet en annen løsning …» (20. april 2026).
+- `privat-forbruk-i-selskaper` var bare stikkord. «Hovedpoenget» er nå satt sammen av bildetekstene hans fra
+  18. april og 31. august 2026. **Tallene (36 og 31 prosent, Leite 2024) er ikke kontrollert mot kilden** og er
+  merket [Sjekk]. Plassholderen for Skatteetatens kontroller står igjen.
+
+**Forslag som ikke er lagt inn (Gaute avgjør):**
+
+- Skjermingsfradraget: «Cirka 28 millioner i innskutt kapital gir 1 million skattefritt» (11. september 2026).
+  Passer i `skattehull-…`. Skjermingsrenta må sjekkes først.
+- «Dette er nesten så typisk Ap som det går an å bli …» (17. juni 2026). Passer i «Hvorfor blir det vanskelig?»
+  på partisiden.
+- Demokrati-argumentet (14. august 2026): makt som samles hos de rikeste, og kampanjer med feilinformasjon.
+- Lån med sikkerhet i aksjer som et eget skattehull (11. september 2026). Trenger kilde.
+- Jernbanen (28. mars 2026): 12,7 milliarder skulle spares, nesten 5 milliarder i engangsutgifter, hvert fjerde
+  tog forsinket eller innstilt, kritikk fra Riksrevisjonen. Trenger kilder før det kan inn i `frp-jernbanereformen`.
+- Strømkablene (reel 28. juli 2025): Tord Lien om høyere priser, og Acer. Trenger kilder.
+- Uføre (1. mars 2026): diskriminering, mangel på deltidsstillinger og universell utforming. Passer som avslutning
+  i `oker-andelen-ufore`.
+- **Ikke brukt:** «vanlige folk skal betale for formuesskattekuttet gjennom økt moms» (17. juni 2026). Det bygde på
+  lekkasjer. I den ferdige rapporten betaler momsøkningen for lavere skatt på lønn, ikke for formuesskatten.
+- De publiserte sidene har «fram» 5 steder, «ifølge» 3, «man» 5 og «synes» 1. Ikke endret.
+
+Kontroll: `npx next build` går gjennom. De nye setningene står i de bygde sidene, sidene har fortsatt noindex, og
+alle 29 utkast er fortsatt utkast. Sidene er ikke åpnet i nettleser etter endringen.

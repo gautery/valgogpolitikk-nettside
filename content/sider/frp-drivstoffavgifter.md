@@ -80,7 +80,7 @@ seksjoner:
   overskrift: Oppsummert
   bakgrunn: hvit
   tekst: |-
-    FrP lovet bilistene en krone lavere avgift per liter. Så fikk partiet finansministeren, og la fram seks budsjetter på rad uten kuttet. I ett av dem økte avgiftene kraftig.
+    FrP lovet bilistene en krone lavere avgift per liter. Så fikk partiet finansministeren, og la frem seks budsjetter på rad uten kuttet. I ett av dem økte avgiftene kraftig.
 
     Nå er løftet flere ganger så stort.
 - type: kildeliste

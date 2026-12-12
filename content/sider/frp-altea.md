@@ -60,13 +60,13 @@ seksjoner:
 
     ## Eldremeldingen sa at senteret var «under oppføring»
 
-    I mars 2008 la byrådet fram en melding om framtidens eldreomsorg, altså Listhaugs eget felt. Der sto det at Oslo kommune hadde et rehabiliteringssenter «under oppføring» i Altea. Bystyret behandlet meldingen i september samme år. Da fantes det ingen byggetillatelse, og byggingen var ikke i gang.
+    I mars 2008 la byrådet frem en melding om framtidens eldreomsorg, altså Listhaugs eget felt. Der sto det at Oslo kommune hadde et rehabiliteringssenter «under oppføring» i Altea. Bystyret behandlet meldingen i september samme år. Da fantes det ingen byggetillatelse, og byggingen var ikke i gang.
 
     Avdelingen hennes forklarte senere til Kommunerevisjonen at «under oppføring» ikke nødvendigvis betyr at oppføringen var påbegynt. Det er en ganske spesiell måte å lese de ordene på.
 
     ## Bystyret fikk ikke hele bildet
 
-    Kommunerevisjonen gikk gjennom det bystyret fikk vite i de faste rapportene i 2007 og 2008. Konklusjonen var at de ikke ga nødvendig informasjon om hvordan det sto til. Problemene var kjent i kommunen fra andre halvår 2008, men de kom ikke klart fram i årsmeldingen fra Omsorgsbygg eller i byrådets egen årsberetning.
+    Kommunerevisjonen gikk gjennom det bystyret fikk vite i de faste rapportene i 2007 og 2008. Konklusjonen var at de ikke ga nødvendig informasjon om hvordan det sto til. Problemene var kjent i kommunen fra andre halvår 2008, men de kom ikke klart frem i årsmeldingen fra Omsorgsbygg eller i byrådets egen årsberetning.
 
     Da Listhaug ble spurt om dette i høringen i 2010, sa hun at de ikke så «noen spesiell grunn til å informere bystyret utover det vi gjorde».
 

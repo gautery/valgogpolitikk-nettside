@@ -28,7 +28,7 @@ seksjoner:
   tekst: |-
     Jernbanereformen delte opp jernbanen og la togdriften ut på anbud. Før reformen kjørte NSB nesten alle togene, og Jernbaneverket hadde ansvaret for sporene.
 
-    FrPs samferdselsminister Ketil Solvik-Olsen [la fram reformen](https://www.regjeringen.no/nb/aktuelt/regjeringen-med-jernbanereform--bedre-hverdag-for-togpendlere-og-godstransportorer/id2411420/) i 2015, sammen med Høyre, Venstre og KrF. Den trådte i kraft 1. januar 2017. Konkurranse ville [«redusere kostnadene og øke kvaliteten»](https://www.regjeringen.no/no/aktuelt/nye-milepaler-i-jernbanereformen/id2551620/), sa Solvik-Olsen.
+    FrPs samferdselsminister Ketil Solvik-Olsen [la frem reformen](https://www.regjeringen.no/nb/aktuelt/regjeringen-med-jernbanereform--bedre-hverdag-for-togpendlere-og-godstransportorer/id2411420/) i 2015, sammen med Høyre, Venstre og KrF. Den trådte i kraft 1. januar 2017. Konkurranse ville [«redusere kostnadene og øke kvaliteten»](https://www.regjeringen.no/no/aktuelt/nye-milepaler-i-jernbanereformen/id2551620/), sa Solvik-Olsen.
 
     Ofte kalles det privatisering av jernbanen. Staten eier fortsatt sporene og de fleste selskapene, men private selskaper fikk konkurrere om å kjøre togene.
 - type: tekst

@@ -55,7 +55,7 @@ seksjoner:
   overskrift: Hvorfor det betyr noe
   bakgrunn: lys
   tekst: |-
-    [Rundt to millioner nordmenn](https://borsen.dagbladet.no/nyheter/freser-mot-forslag-alle-taper/81979761) er medlem i en fagforening. Fagforeningene forhandler fram lønna i store deler av arbeidslivet, også for dem som ikke er medlemmer. Fradraget er der for at flere skal ha råd til å være med.
+    [Rundt to millioner nordmenn](https://borsen.dagbladet.no/nyheter/freser-mot-forslag-alle-taper/81979761) er medlem i en fagforening. Fagforeningene forhandler frem lønna i store deler av arbeidslivet, også for dem som ikke er medlemmer. Fradraget er der for at flere skal ha råd til å være med.
 
     Fjerner du fradraget, blir det dyrere å være organisert. Da er det grunn til å tro at færre blir det.
 - type: tekst

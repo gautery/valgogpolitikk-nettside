@@ -72,7 +72,7 @@ seksjoner:
 
     Rødt sitt medlem, Astrid Hauge Rambøl, trakk seg en uke før rapporten kom. Hun mente forslaget ville gi [«massive skattekutt til de aller rikeste»](https://www.nrk.no/norge/advarer-ap-mot-skatteforlik-til-hoyre_-_-parodisk-1.17930194).
 
-    Da rapporten ble lagt fram, var det altså sju partier som hadde et medlem der.
+    Da rapporten ble lagt frem, var det altså sju partier som hadde et medlem der.
 - type: tekst
   overskrift: Hvorfor betyr dette noe?
   bakgrunn: lys

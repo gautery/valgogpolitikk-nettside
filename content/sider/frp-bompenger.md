@@ -23,7 +23,7 @@ seksjoner:
     kilde: Autopass
     lenke: https://www.autopass.no/no/bompengebransjen/arsrapporter/
   - tall: 2 av 3
-    tekst: av dagens 383 bomstasjoner står i prosjekter som regjeringen FrP satt i, la fram eller reviderte.
+    tekst: av dagens 383 bomstasjoner står i prosjekter som regjeringen FrP satt i, la frem eller reviderte.
     kilde: Autopass 2025 og egen opptelling
     lenke: https://www.autopass.no/siteassets/filer-og-vedlegg/10.-arsrapporter/2025-arsrapport-bompenger.pdf
   - tall: 1,7 mrd.
@@ -36,7 +36,7 @@ seksjoner:
   tekst: |-
     I FrPs program for 2013–2017 sto det at bompenger ikke skulle kreves inn på det offentlige veinettet. Partiet ville betale ned gjelden til bompengeselskapene og fjerne bomstasjonene.
 
-    I valgkampen gikk partiet lenger. I juni 2013 ga samferdselspolitisk talsmann Bård Hoksrud en garanti i Nettavisen. Ifølge Aftenposten gjaldt den hvis han selv ble samferdselsminister. Partileder Siv Jensen lovet gratis passering i bomringen i Oslo.
+    I valgkampen gikk partiet lenger. I juni 2013 ga samferdselspolitisk talsmann Bård Hoksrud en garanti i Nettavisen. Aftenposten skrev at den gjaldt hvis han selv ble samferdselsminister. Partileder Siv Jensen lovet gratis passering i bomringen i Oslo.
 - type: sitat
   sitat: «Jeg kan garantere at det blir bompengefritt over hele landet.»
   kilde: Bård Hoksrud, FrPs samferdselspolitiske talsmann, til Nettavisen i juni 2013
@@ -103,17 +103,17 @@ seksjoner:
   overskrift: Bommene fra FrPs regjeringstid står fortsatt
   bakgrunn: lys
   graf: https://datawrapper.dwcdn.net/gXWnU/
-  grafBeskrivelse: 'Liggende søylediagram: 155 av 383 bomstasjoner står i prosjekter lagt fram av regjeringen FrP satt i, 107 i eldre pakker den reviderte, 72 i prosjekter lagt fram etter januar 2020 og 49 i prosjekter fra før oktober 2013.'
+  grafBeskrivelse: 'Liggende søylediagram: 155 av 383 bomstasjoner står i prosjekter lagt frem av regjeringen FrP satt i, 107 i eldre pakker den reviderte, 72 i prosjekter lagt frem etter januar 2020 og 49 i prosjekter fra før oktober 2013.'
   tekst: |-
     Et bompengeprosjekt varer ofte i 15 år eller mer. Derfor betaler bilistene fortsatt for vedtakene som ble gjort mens FrP satt i regjering.
 
-    I 2025 var det 383 bomstasjoner i Norge. 155 av dem står i prosjekter som regjeringen FrP satt i, la fram for Stortinget. Blant dem er bypakkene på Nord-Jæren, i Bergen og i Grenland. Ytterligere 107 står i eldre pakker som den samme regjeringen reviderte, først og fremst Oslopakke 3, som fikk ny avtale i 2017 og nye bomstasjoner i 2019. Til sammen er det 262 bomstasjoner, to av tre i landet.
+    I 2025 var det 383 bomstasjoner i Norge. 155 av dem står i prosjekter som regjeringen FrP satt i, la frem for Stortinget. Blant dem er bypakkene på Nord-Jæren, i Bergen og i Grenland. Ytterligere 107 står i eldre pakker som den samme regjeringen reviderte, først og fremst Oslopakke 3, som fikk ny avtale i 2017 og nye bomstasjoner i 2019. Til sammen er det 262 bomstasjoner, to av tre i landet.
 
-    Alle forslagene ble lagt fram av en samferdselsminister fra FrP.
+    Alle forslagene ble lagt frem av en samferdselsminister fra FrP.
 - type: tabell
   overskrift: Så mye krever prosjektene inn nå
   bakgrunn: hvit
-  beskrivelse: Bompenger innkrevd i 2025 i åtte prosjekter som regjeringen FrP satt i, la fram eller reviderte.
+  beskrivelse: Bompenger innkrevd i 2025 i åtte prosjekter som regjeringen FrP satt i, la frem eller reviderte.
   tekst: 'Åtte av prosjektene krevde alene inn 8,3 milliarder kroner i 2025. Det er nær halvparten av alle bompenger i landet det året. Tallet er et minstemål: Tabellen har bare med prosjektene til bompengeselskapene Fjellinjen og Ferde. Miljøpakke Trondheim, Bypakke Grenland og veiprosjektene på Østlandet, i Trøndelag og i Nord-Norge kommer i tillegg.'
   tabell: |-
     Prosjekt | Bomstasjoner | Innkrevd i 2025 (mill. kr)
@@ -127,13 +127,13 @@ seksjoner:
     Nordhordlandspakken | 5 | 151
     * Sum åtte prosjekter | 170 | 8 259
     Alle bompengeprosjekter i landet | 383 | 16 807
-  note: 'Passeringsinntekter i løpende kroner. Summen er regnet ut av urundede tall. Oslopakke 3 er en eldre pakke som fikk ny avtale og nye bomstasjoner under regjeringen FrP satt i. De sju andre ble lagt fram av den regjeringen. Kilder: [Fjellinjens årsrapport for 2025](https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/20/668964_Fjellinjen%20%C3%85rsrapport%202025.pdf), [Ferdes årsrapport for 2025](https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/13/668329_Ferde%20%C3%85rsrapport%202025.pdf) og [Autopass'' årsrapport for 2025](https://www.autopass.no/siteassets/filer-og-vedlegg/10.-arsrapporter/2025-arsrapport-bompenger.pdf), tabell 24 og 51.'
+  note: 'Passeringsinntekter i løpende kroner. Summen er regnet ut av urundede tall. Oslopakke 3 er en eldre pakke som fikk ny avtale og nye bomstasjoner under regjeringen FrP satt i. De sju andre ble lagt frem av den regjeringen. Kilder: [Fjellinjens årsrapport for 2025](https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/20/668964_Fjellinjen%20%C3%85rsrapport%202025.pdf), [Ferdes årsrapport for 2025](https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/13/668329_Ferde%20%C3%85rsrapport%202025.pdf) og [Autopass'' årsrapport for 2025](https://www.autopass.no/siteassets/filer-og-vedlegg/10.-arsrapporter/2025-arsrapport-bompenger.pdf), tabell 24 og 51.'
 - type: tekst
   bakgrunn: hvit
   tekst: |-
     FrPs samferdselsminister Jon Georg Dale opplyste i april 2019 at prosjektene Stortinget hadde vedtatt siden regjeringsskiftet, innebar innkreving av 220–230 milliarder kroner over prosjektenes levetid. Summen inkluderer renter og innkrevingskostnader. Over 120 milliarder gjaldt bypakker.
 
-    FrP svarer at bypakkene bygger på lokale vedtak, og at regjeringen la dem fram etter lokalpolitisk initiativ. Det stemmer. Da trinn 2 av Oslopakke 3 ble behandlet, mente FrPs medlemmer i transportkomiteen dessuten at forslaget burde vært lagt ut til folkeavstemning. Forslagene kom likevel fra en FrP-statsråd.
+    FrP svarer at bypakkene bygger på lokale vedtak, og at regjeringen la dem frem etter lokalpolitisk initiativ. Det stemmer. Da trinn 2 av Oslopakke 3 ble behandlet, mente FrPs medlemmer i transportkomiteen dessuten at forslaget burde vært lagt ut til folkeavstemning. Forslagene kom likevel fra en FrP-statsråd.
 
     Bypakkene i Bergen og på Nord-Jæren avløste også eldre bomringer. Et vedtak er derfor ikke det samme som at alle bomstasjonene var nye.
 - type: tabell
@@ -141,10 +141,10 @@ seksjoner:
   bakgrunn: lys
   bredde: bred
   vis: 10
-  beskrivelse: De 31 bompengeprosjektene som regjeringen FrP satt i, la fram eller reviderte, med proposisjon og antall bomstasjoner i 2025.
-  tekst: Tabellen viser de 31 prosjektene med innkreving i 2025 som regjeringen FrP satt i, la fram eller reviderte. De tre øverste er eldre pakker som ble revidert.
+  beskrivelse: De 31 bompengeprosjektene som regjeringen FrP satt i, la frem eller reviderte, med proposisjon og antall bomstasjoner i 2025.
+  tekst: Tabellen viser de 31 prosjektene med innkreving i 2025 som regjeringen FrP satt i, la frem eller reviderte. De tre øverste er eldre pakker som ble revidert.
   tabell: |-
-    Prosjekt | Lagt fram for Stortinget i | Bomstasjoner 2025
+    Prosjekt | Lagt frem for Stortinget i | Bomstasjoner 2025
     Oslopakke 3 (ny avtale 2017, trinn 2 i 2018) | [Prop. 86 S (2016–17)](https://www.stortinget.no/id/PRP/86/20162017/000) | 83
     Miljøpakke Trondheim (trinn 3) | [Prop. 36 S (2017–18)](https://www.stortinget.no/id/PRP/36/20172018/000) | 22
     Fv. 714 Stokkhaugen–Sunde (trinn 2) | [Prop. 133 S (2016–17)](https://www.stortinget.no/id/PRP/133/20162017/000) | 2

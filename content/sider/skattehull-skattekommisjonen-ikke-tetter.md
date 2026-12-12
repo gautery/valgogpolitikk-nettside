@@ -20,9 +20,11 @@ seksjoner:
   overskrift: Hvorfor betaler de rikeste så lite?
   bakgrunn: hvit
   tekst: |-
+    Den store forskjellen i skattesystemet er ikke mellom legen og butikkmedarbeideren. Den er mellom de som eier og de som arbeider for lønn.
+
     Forskerne Marius Ring, David Seim og Gabriel Zucman har regnet ut hva alle grupper i Norge betaler i skatter og avgifter, medregnet blant annet moms. De fleste av oss betaler mellom 42 og 56 prosent av inntekten. [De aller rikeste betaler 22 prosent](/skatt-etter-inntekt-i-norge).
 
-    Grunnen er først og fremst at inntekten deres ligger i selskaper de eier. Den blir bare aldri personlig inntekt. Pengene kan investeres videre i holdingselskapet, og så lenge eieren aldri tar dem ut til seg selv, betaler han aldri utbytteskatt.
+    Grunnen er først og fremst at inntekten deres ligger i selskaper de eier. Den blir bare aldri personlig inntekt. Pengene kan investeres videre i holdingselskapet, og så lenge eieren aldri tar dem ut til seg selv, betaler han aldri utbytteskatt. Slik får de investert og re-investert penger med lav beskatning, på en måte som en vanlig lønnsmottaker ikke får gjøre. Det er den grunnleggende skjevheten.
 
     Forskerne anslår at under 5 prosent av inntekten til de aller rikeste i det hele tatt blir skattlagt som personlig inntekt. I USA er det 40 prosent. Regelen som gjør dette mulig, heter [fritaksmetoden](/hva-er-fritaksmetoden).
 

@@ -27,7 +27,7 @@ seksjoner:
     kilde: Egen utregning fra skattelistene for 2025
     lenke: https://www.nrk.no/artikkel/skattelistene-for-2025-gustav-magnar-witzoe-fortsatt-pa-formuestoppen-1534516
 - type: tekst
-  overskrift: Tabellen FrP viser fram
+  overskrift: Tabellen FrP viser frem
   bakgrunn: hvit
   tekst: |-
     På side 11 i [FrPs alternative statsbudsjett](https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf) står en tabell over hvor mye lavere skatt folk får. De som tjener under 194 200 kroner, får ingenting. De som tjener rundt 450 000, får 4 400 kroner. Fra 705 000 kroner og oppover får alle det samme, 5 800 kroner.
@@ -141,7 +141,7 @@ seksjoner:
   overskrift: Oppsummert
   bakgrunn: hvit
   tekst: |-
-    FrP viser fram en tabell der ingen får mer enn 5 800 kroner. Den tabellen mangler en tredel av skattekuttene.
+    FrP viser frem en tabell der ingen får mer enn 5 800 kroner. Den tabellen mangler en tredel av skattekuttene.
 
     Tar du med formuesskatten, får en milliardær rundt 2 millioner kroner i året. Landets rikeste får 71 millioner. Sykepleieren får fortsatt rundt 5 000. Det er fordelingsprofilen i FrPs budsjett, og det er den FrP har valgt å ikke lage tabell over.
 - type: kildeliste

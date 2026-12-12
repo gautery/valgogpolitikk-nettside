@@ -1,20 +1,20 @@
 ---
 tittel: 'Skattereformen 2027: Hva er foreslått, og hvem tjener på det?'
 kortnavn: Skattereformen 2027
-beskrivelse: Regjeringen legger fram skattereformen i januar. Se hva skattekommisjonen foreslo, hvem som får mest, og hvilke skattehull som blir stående.
+beskrivelse: Regjeringen legger frem skattereformen i januar. Se hva skattekommisjonen foreslo, hvem som får mest, og hvilke skattehull som blir stående.
 utkast: true
 oppdatert: '2026-12-12'
 seksjoner:
 - type: toppfelt
   overlinje: Skattereformen 2027
   tittel: 'Skattereformen 2027: Hva er foreslått, og hvem tjener på det?'
-  ingress: I januar legger regjeringen fram sitt forslag til skattereform. Målet er et skatteforlik som skal ligge fast i mange år. Her er en oversikt over hva som er foreslått så langt, hvem som tjener på det, og hva som ikke blir gjort noe med.
+  ingress: I januar legger regjeringen frem sitt forslag til skattereform. Målet er et skatteforlik som skal ligge fast i mange år. Her er en oversikt over hva som er foreslått så langt, hvem som tjener på det, og hva som ikke blir gjort noe med.
   bokrygger: false
   konfetti: false
   farge: mork
 - type: kortfortalt
   tekst: |-
-    - Regjeringen legger fram en stortingsmelding om skattereform i januar 2027. Denne sida blir oppdatert når den kommer.
+    - Regjeringen legger frem en stortingsmelding om skattereform i januar 2027. Denne sida blir oppdatert når den kommer.
     - Skattekommisjonen foreslo å kutte formuesskatten med mellom 6,3 og 25,2 milliarder kroner i året. Den rikeste prosenten får mellom 45 og 60 prosent av kuttet.
     - Holdingselskapene, som gjør at de aller rikeste kan utsette skatten i årevis, blir ikke rørt.
     - Høyre og FrP vil fjerne formuesskatten helt. SV og Rødt sier nei til store kutt for de rikeste.
@@ -24,13 +24,13 @@ seksjoner:
   tekst: |-
     Saken har tre steg:
 
-    1. Skattekommisjonen la fram sine forslag 24. juni 2026.
-    2. Regjeringen legger fram en stortingsmelding [i januar 2027](https://www.dn.no/politikk/stoltenberg-om-skatteforlik-vi-forstar-at-vi-ma-gi-og-jenke-oss/2-1-2077432). Der står det hva regjeringen selv vil.
+    1. Skattekommisjonen la frem sine forslag 24. juni 2026.
+    2. Regjeringen legger frem en stortingsmelding [i januar 2027](https://www.dn.no/politikk/stoltenberg-om-skatteforlik-vi-forstar-at-vi-ma-gi-og-jenke-oss/2-1-2077432). Der står det hva regjeringen selv vil.
     3. Etterpå skal partiene på Stortinget forhandle. Finansminister Jens Stoltenberg håper på et skatteforlik før sommeren.
 
     Blir partiene enige, kommer endringene i statsbudsjettene etterpå, [tidligst fra 2028](https://frifagbevegelse.no/nyheter/skatt-stoltenberg-har-en-bortimot-umulig-jobb-foran-seg-mener-ekspert-6.158.1216287.15885f5198).
 
-    Noe har allerede lekket. Ifølge [kilder til Dagens Næringsliv](https://www.finansavisen.no/politikk/2026/12/08/8401748/foreslar-kutt-i-formuesskatten) vil Stoltenberg foreslå en formuesskatt på 0,75 prosent, og samtidig fjerne alle verdsettelsesrabattene. Han har ikke bekreftet det.
+    Noe har allerede lekket. [Kilder sier til Dagens Næringsliv](https://www.finansavisen.no/politikk/2026/12/08/8401748/foreslar-kutt-i-formuesskatten) at Stoltenberg vil foreslå en formuesskatt på 0,75 prosent, og samtidig fjerne alle verdsettelsesrabattene. Han har ikke bekreftet det.
 - type: saksliste
   merke: Del 1
   overskrift: Skattekommisjonen
@@ -51,7 +51,7 @@ seksjoner:
 - type: saksliste
   merke: Del 2
   overskrift: Regjeringens forslag
-  tekst: Forslaget kommer i januar 2027. Ifølge en lekkasje vil regjeringen ha en formuesskatt på 0,75 prosent, og fjerne rabattene. Da får den rikeste prosenten rundt 45 prosent av kuttet.
+  tekst: Forslaget kommer i januar 2027. En lekkasje tyder på at regjeringen vil ha en formuesskatt på 0,75 prosent, og fjerne rabattene. Da får den rikeste prosenten rundt 45 prosent av kuttet.
   saker:
   - tittel: 'Skattereformen 2027: Hva foreslår regjeringen?'
     lenke: /hva-foreslar-regjeringen-i-skattereformen
@@ -108,7 +108,7 @@ seksjoner:
   note: 'Tall om dagens formuesskatt er fra [NOU 2026: 9](https://www.regjeringen.no/no/dokumenter/nou-2026-9/id3167167/?ch=7), kapittel 6.'
 - type: nyhetsbrev
   overskrift: Få beskjed når regjeringens forslag kommer
-  tekst: Meld deg på nyhetsbrevet, så får du en e-post når skattereformen legges fram, og jevnlige oppdateringer om norsk politikk fra et venstresideperspektiv.
+  tekst: Meld deg på nyhetsbrevet, så får du en e-post når skattereformen legges frem, og jevnlige oppdateringer om norsk politikk fra et venstresideperspektiv.
   bakgrunn: lys
 - type: kildeliste
   overskrift: Kilder

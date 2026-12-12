@@ -24,7 +24,7 @@ seksjoner:
   tekst: |-
     Hver del begynner med hovedforskjellene. Under kan du åpne en liste med alle de ni partiene. Der står to ting for hvert parti:
 
-    - **Programmet** er det partiet gikk til valg på i 2025. Det viser hva partiet vil oppnå fram til 2029.
+    - **Programmet** er det partiet gikk til valg på i 2025. Det viser hva partiet vil oppnå frem til 2029.
     - **2027** er det partiet foreslo i sitt [alternative statsbudsjett for 2027](https://www.stortinget.no/no/Saker-og-publikasjoner/Statsbudsjettet/statsbudsjettet-2027/alternative-statsbudsjetter/). Det viser hva partiet vil gjøre først.
 
     For Arbeiderpartiet har jeg brukt regjeringens forslag til statsbudsjett, og det regjeringen har sagt.
@@ -39,14 +39,14 @@ seksjoner:
     - Høyre og FrP vil fjerne formuesskatten helt. FrP kutter likevel satsene med bare 0,1 og 0,2 prosentpoeng i [sitt eget budsjett](/kommentar-frp).
     - KrF og Venstre vil fjerne den på aksjer og eiendeler i bedrifter.
     - SV og Rødt vil øke den med rundt 16 milliarder kroner. De vil fjerne rabattene, som kommisjonen, men sette satsene opp for de største formuene.
-    - Arbeiderpartiets program nevner ikke formuesskatten. Ifølge en lekkasje vil regjeringen ha en sats på 0,75 prosent.
+    - Arbeiderpartiets program nevner ikke formuesskatten. En lekkasje tyder på at regjeringen vil ha en sats på 0,75 prosent.
 
     **I 2027** er satsen 1 prosent av formue over 1,99 millioner kroner, og 1,1 prosent over 21,5 millioner. Aksjer teller 80 prosent av verdien.
 
     **[Skattekommisjonen foreslo](/skattekommisjonens-forslag)** en sats mellom 0,25 og 0,75 prosent, og å fjerne alle rabattene.
   tabell: |-
     Parti | Hva de vil
-    Arbeiderpartiet | **Programmet:** Nevner ikke formuesskatten <br> **Regjeringen:** Vil beholde den. Ifølge en lekkasje: 0,75 prosent, og ingen rabatter. Ikke bekreftet
+    Arbeiderpartiet | **Programmet:** Nevner ikke formuesskatten <br> **Regjeringen:** Vil beholde den. En lekkasje tyder på 0,75 prosent, og ingen rabatter. Ikke bekreftet
     Høyre | **Programmet:** Fjerne formuesskatten på arbeidende kapital, altså aksjer og eiendeler i bedrifter. Øke bunnfradraget <br> **2027:** Kutter satsene med en fjerdedel (9,6 mrd. kr). Skriver at målet er å fjerne den helt
     FrP | **Programmet:** Avvikle formuesskatten <br> **2027:** Én sats på 0,9 prosent og bunnfradrag på 3 mill. kr (10,1 mrd. kr)
     Senterpartiet | **Programmet:** Lavere formuesskatt for eiere av små og mellomstore bedrifter, med høyere bunnfradrag og rabatter <br> **2027:** Ingen endring
@@ -191,7 +191,7 @@ seksjoner:
   tekst: |-
     - FrP og Rødt vil kutte momsen på all mat. Sp, MDG og Venstre vil fjerne den på frukt og grønt.
     - Seks partier vil ha lavere eller ingen moms på reparasjoner: Ap, Sp, SV, Rødt, KrF og Venstre.
-    - Regjeringen faser ut momsfritaket for elbil. KrF vil fjerne det helt i 2027. Venstre vil gå saktere fram.
+    - Regjeringen faser ut momsfritaket for elbil. KrF vil fjerne det helt i 2027. Venstre vil gå saktere frem.
     - SV og Rødt vil ha moms på korttidsutleie, som kommisjonen.
 
     **Kommisjonen foreslo** å øke den lave momssatsen fra 12 til 15 prosent, full moms på elbil, og moms på blant annet treningssentre, skadeforsikring og korttidsutleie.

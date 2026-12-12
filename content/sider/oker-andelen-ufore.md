@@ -38,7 +38,7 @@ seksjoner:
 
     Økningen kom før 2020. Og den handlet mer om at folk ble flyttet mellom ordninger, enn om at flere falt ut av arbeidslivet.
 - type: tekst
-  overskrift: 'Da økte den: årene fram til 2020'
+  overskrift: 'Da økte den: årene frem til 2020'
   bakgrunn: lys
   tekst: |-
     Fra 2013 til 2021 steg andelen uføre fra 9,3 til 10,5 prosent. Det var årene med Erna Solbergs regjering.
@@ -69,7 +69,7 @@ seksjoner:
 
     [Nav har regnet på de unge](https://www.nav.no/_/attachment/download/36836ec9-8d43-41bf-a2cb-f0f747bf7fd3:6fa0c365f43260a73973392816bf48c2ae3d9461/10_0123_Arbeid_og_velferd-Hvorfor%20s%C3%A5%20sterk%20uf%C3%B8revekst%20blant%20unge%20i%20%C3%A5rene%202014-2019.pdf). I årene 2015–2019 ble det dobbelt så mange nye uføre under 30 år som i 2011–2013. To tredeler av økningen var folk som hadde brukt opp tiden sin på AAP.
 
-    Det handlet også om hvordan Nav jobbet. Når AAP-perioden nærmet seg slutten, gikk oppfølgingen over fra å handle om arbeid til å handle om uføretrygd. Ifølge en studie Nav viser til, kan noen ha blitt avklart til uføretrygd «litt for raskt».
+    Det handlet også om hvordan Nav jobbet. Når AAP-perioden nærmet seg slutten, gikk oppfølgingen over fra å handle om arbeid til å handle om uføretrygd. En studie Nav viser til, tyder på at noen kan ha blitt avklart til uføretrygd «litt for raskt».
 
     Resten av økningen er mer usikker. En femdel var unge som ikke hadde hatt AAP, de fleste under 20 år. Nav nevner mulige forklaringer uten å ha målt dem: mer åpenhet om psykiske lidelser og flere diagnoser, flere barn som overlever alvorlige tilstander, og høyere krav til kompetanse i arbeidslivet.
 

@@ -20,7 +20,7 @@ seksjoner:
 - type: tabell
   overskrift: Hovedpunktene
   bakgrunn: hvit
-  tekst: Skattekommisjonen la fram rapporten sin 24. juni 2026. Her er hovedpunktene, og hva de betyr for statens inntekter hvert år.
+  tekst: Skattekommisjonen la frem rapporten sin 24. juni 2026. Her er hovedpunktene, og hva de betyr for statens inntekter hvert år.
   beskrivelse: Skattekommisjonens forslag og hva de betyr for statens inntekter per år, i milliarder kroner.
   tabell: |-
     Forslag | Statens inntekter per år

@@ -98,11 +98,11 @@ seksjoner:
   tekst: |-
     Strømprisen har vært høyere hvert år siden 2021 enn i noen av årene før. Kraftprisen for husholdninger var i snitt 34,5 øre per kilowattime i 2013–2020 og 86,7 øre i 2021–2025.
 
-    Kablene forklarer bare en del av økningen. Statnett anslår at NordLink og North Sea Link forklarer rundt 10 prosent av prisen i Sør-Norge i 2021. Det viktigste for prisen er ifølge Statnett tilgangen på gass i Europa og hva den koster. For 2030 og 2040 regner Statnett med at kablene øker prisen med 3–4 øre per kilowattime.
+    Kablene forklarer bare en del av økningen. Statnett anslår at NordLink og North Sea Link forklarer rundt 10 prosent av prisen i Sør-Norge i 2021. Statnett sier at det viktigste for prisen er tilgangen på gass i Europa og hva den koster. For 2030 og 2040 regner Statnett med at kablene øker prisen med 3–4 øre per kilowattime.
 
     En studie fra fire forskere ved NHH fant at NordLink alene økte snittprisen på Sørvestlandet med to prosent, men ga større svingninger i prisen.
 
-    Kablene gir også inntekter og sikkerhet. Statnett tjener på prisforskjellen mellom landene, og pengene brukes til å holde nettleien nede. I tørre og kalde vintre, når Norge må importere, bidrar kablene ifølge Statnett til lavere pris.
+    Kablene gir også inntekter og sikkerhet. Statnett tjener på prisforskjellen mellom landene, og pengene brukes til å holde nettleien nede. I tørre og kalde vintre, når Norge må importere, bidrar kablene til lavere pris, sier Statnett.
 - type: tabell
   bakgrunn: lys
   beskrivelse: Eksport og import av strøm i terawattimer og kraftpris for husholdninger i øre per kilowattime, for hvert år fra 2013 til 2025.
