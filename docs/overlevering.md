@@ -2640,3 +2640,37 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Kontrollert lokalt på 390 punkter: lenken går til riktig oversikt, trykkflaten er 39 punkter høy, og sider uten
   oversikt har ingen lenke. Bygg, `tsc` og `eslint` på de endrede filene går.
 - Lagt ut på `master` etter at Gaute svarte ja på spørsmålet om å legge det ut.
+
+## 12. desember 2026 (kveld): Rettinger på skattereform-sidene, og et arkiv med Gautes egne tekster
+
+- **Gautes instrukser, punkt for punkt (alle sidene er fortsatt `utkast: true`):**
+  1. `/hva-foreslar-regjeringen-i-skattereformen` sier nå tydelig «Det vet vi ikke ennå» i ingress, «Kort fortalt» og
+     beskrivelse. Egen påmeldingskloss rett under «Kort fortalt»: «Få beskjed når sida blir oppdatert». Den lover en
+     e-post den dagen forslaget kommer. **Gaute må altså sende nyhetsbrev den dagen.** Siden har én påmelding (ingen
+     ekstra nederst).
+  2. `/hva-er-fritaksmetoden` forklarer treprosentregelen (3 prosent av utbyttet, 0,66 prosent i skatt, ikke i konsern
+     over 90 prosent). Kilde: Skatteetaten, lagt i kildelista. Lenker til partisiden, `#holdingselskaper-og-skattehull`.
+  3. Gaute: Høyre og FrP har begge sagt at de vil fjerne formuesskatten helt, og det overstyrer programmet.
+     Partisiden sier nå «Høyre og FrP vil fjerne den helt. KrF og Venstre vil fjerne den på aksjer og bedrifter». Raden
+     for Høyre i tabellen viser fortsatt både programmet og budsjettet.
+  4. Bunnfradraget står med 2027-tall overalt: 1,99 millioner kroner (regjeringens forslag for 2027,
+     `scripts/typetilfeller/regler2027.json`; ikke kontrollert mot det endelige vedtaket). Regnestykket på
+     `/hvem-tjener-pa-lavere-formuesskatt` er regnet på nytt: 10 mill. kr i aksjer gir 60 100 kr i skatt i 2027 og et
+     kutt på 100 kr (før 1 000 kr), 50 mill. kr gir 398 600 kr.
+  5. og 6. Lekkasjen om 0,75 prosent og regnestykket står som før. Gaute har sagt at det er greit.
+- **Arkivet med Gautes egne tekster ligger IKKE i repoet, fordi repoet er offentlig.** Det er et privat dokument:
+  «Tekstarkiv: Gautes egne tekster», https://claude.ai/artifact/MXmQ84WLV9Z9LPeiu1MvdP (leses med docs-verktøyene).
+  Det har en oversikt over hvor tekstene ligger, og full tekst fra tre karuseller, hentet fra Figma: «Betaler de rike
+  mer skatt i Norge?» (`gKCVL3pebncaoxJ0mDFhjQ`), «Hvor mye lavere skatt kunne du fått?» (`jOkgk2znR6B8rqCD6fgtid`) og
+  skjermingsfradraget (`lxCdB1XPVwf1iQ1CwAJiLq`).
+- **Enkleste vei til tekstene hans:** teksten på bildene leses rett fra Figma med ett `use_figma`-kall per fil
+  (les alle tekstlag per ramme, sortert ovenfra og ned). Nyhetsbrevene leses fra Beehiiv. Bare bildetekstene og hva
+  som faktisk ble publisert, finnes kun på Instagram. Ikke les Instagram i nettleseren på nytt uten å lagre teksten i
+  arkivet.
+- **Setninger hentet fra karusellen om de rikeste, lagt inn på to sider:** ingressen og andre avsnitt i «Hvorfor
+  betaler de rikeste så lite?» og siste avsnitt i «Oppsummert» på `/skattehull-skattekommisjonen-ikke-tetter`, og
+  siste avsnitt på `/hvem-tjener-pa-lavere-formuesskatt` («De rikeste bør få høyere skatt, så vi andre kan få
+  lavere skatt»).
+- **Fra karusellene, men IKKE lagt inn, fordi tallene ikke er kontrollert mot studien i denne økta:** at under
+  2 prosent av milliardærenes inntekt står på selvangivelsen, at unoterte aksjer verdsettes til rundt en tredjedel
+  av reell verdi, USAs skatt på holdingselskaper fra 1934, og de to løsningene (43 og 41 prosent).

@@ -7,7 +7,7 @@ seksjoner:
 - type: toppfelt
   overlinje: Skattereformen 2027
   tittel: Hvilke skattehull vil ikke skattekommisjonen tette?
-  ingress: De aller rikeste betaler lavest skatt av alle, fordi inntektene deres blir stående i holdingselskaper. Det gjør ikke kommisjonen noe med.
+  ingress: Norge er et høyskatteland, men bare for deg som jobber en vanlig jobb. De rikeste har andre regler, og dem vil ikke skattekommisjonen gjøre noe med.
   bokrygger: false
   konfetti: false
   farge: mork
@@ -22,7 +22,7 @@ seksjoner:
   tekst: |-
     Forskerne Marius Ring, David Seim og Gabriel Zucman har regnet ut hva alle grupper i Norge betaler i skatter og avgifter, medregnet blant annet moms. De fleste av oss betaler mellom 42 og 56 prosent av inntekten. [De aller rikeste betaler 22 prosent](/skatt-etter-inntekt-i-norge).
 
-    Grunnen er først og fremst at inntektene deres blir stående i holdingselskaper. Der kan pengene investeres videre uten at eieren betaler skatt, så lenge de ikke tas ut privat. Regelen som gjør dette mulig, heter [fritaksmetoden](/hva-er-fritaksmetoden).
+    Grunnen er først og fremst at inntekten deres ligger i selskaper de eier. Den blir bare aldri personlig inntekt. Pengene kan investeres videre i holdingselskapet, og så lenge eieren aldri tar dem ut til seg selv, betaler han aldri utbytteskatt. Regelen som gjør dette mulig, heter [fritaksmetoden](/hva-er-fritaksmetoden).
 
     Hva gjør kommisjonen med dette? Ikke så mye.
 - type: tabell
@@ -85,6 +85,8 @@ seksjoner:
     De to hullene kommisjonen vil tette, gir til sammen rundt 2,3 milliarder kroner i året. Kuttet i formuesskatten er på mellom 6,3 og 25,2 milliarder.
 
     Hullene som gjør at de aller rikeste betaler 22 prosent, blir altså stående. Samtidig får de samme folkene [lavere formuesskatt](/hvem-tjener-pa-lavere-formuesskatt).
+
+    De politiske løsningene er der, men en del av partiene ønsker rett og slett ikke å gjøre noe med det.
 - type: kildeliste
   overskrift: Kilder
   kilder:

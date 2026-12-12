@@ -85,6 +85,8 @@ seksjoner:
     Kommisjonen vil også kutte skatten på lønn. En som tjener 700 000 kroner, får 3 500 kroner lavere trygdeavgift, og inntil 2 200 kroner i tillegg fra økt personfradrag.
 
     Noen tusenlapper til folk flest, altså. Og mellom 63 000 og 329 800 kroner i snitt til den rikeste prosenten.
+
+    De rikeste bør få høyere skatt, så vi andre kan få lavere skatt. Dette forslaget gjør det motsatte.
 - type: kildeliste
   overskrift: Kilder
   kilder:
