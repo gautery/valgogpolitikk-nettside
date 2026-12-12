@@ -2867,3 +2867,20 @@ alle 29 utkast er fortsatt utkast. Sidene er ikke åpnet i nettleser etter endri
   sitater, kilder og tall.
 - Ikke lagt inn, trenger kilde: Tord Lien om at høyere strømpriser var ønsket (reel 28. juli 2025).
 - Alle er fortsatt `utkast: true`. Bygget går gjennom. Sidene er ikke åpnet i nettleser.
+
+## 12. desember 2026 (ca. 22.30): karusell-endringene i tre FrP-utkast lagt ut på `master`
+
+- Gaute svarte «Gjerne» på spørsmålet om å legge karusell-endringene inn på de tre FrP-utkastene på nettsida
+  (`frp-jernbanereformen`, `frp-fagforeningsfradraget`, `frp-byrakrati`). Alle tre er fortsatt `utkast: true`.
+- Grenen `utkast/frp-instagram-2` fra i ettermiddag (seksjonen «ca. 18.00») ble **ikke** flettet inn, fordi andre
+  økter hadde endret de samme sidene i mellomtiden (del 3 og del 5 over). Endringene er i stedet lagt på nytt oppå
+  fersk `master` med `/home/claude/skript/instagram2.py` (gren `utkast/frp-instagram-3`), så ingenting av det de
+  andre øktene gjorde er skrevet over. Innholdet og kontrollene er de samme som i seksjonen «ca. 18.00», med disse
+  forskjellene:
+  - «ifølge» er ikke brukt (stemmeprofilen): «… kostet 280 millioner kroner, sa styrelederen i NSB» og «Det viser
+    en studie fra to forskere i IMF».
+  - Setningen «Noe å ha i bakhodet neste gang FrP og Høyre lover at de skal "effektivisere"» sto allerede i
+    oppsummeringen på jernbanesiden (del 5), og er ikke lagt inn én gang til.
+  - På fagforeningssiden er de to avsnittene som sto fra før, beholdt slik de sto på `master`. Gautes tekst og
+    «Hva forskningen sier» står mellom dem.
+- Bygget går gjennom.
