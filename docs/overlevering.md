@@ -2583,3 +2583,33 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   «oftere buss for tog» (ingen landstall funnet; siden bruker beløpet for Sørlandsbanen i stedet).
 - Tittelen i toppfeltet har mykt bindestrek i «Jernbane-reformen», så ordet deles riktig på mobil.
 - 12. desember: Gaute sa ja til å legge de fire endrede FrP-sidene og jernbanesiden inn på master som utkast.
+
+## 12. desember 2026 (ca. 16.40): utkast til myteside «Eser den norske staten ut?» (greina `utkast/eser-staten-ut`, ikke på master)
+
+- Gaute spurte om «staten eser ut» er noe folk søker på, og sa ja til et utkast bygd på karusellen hans fra
+  6. september 2026 (instagram.com/p/Dc9ULfSjB5h, åtte slides) og teksten han skrev til den.
+- **Søk (sjekket i Googles autofullføring og toppresultater):** ingen forslag på «staten eser» eller «vokser offentlig
+  sektor». Det folk skriver, er «hvor stor er offentlig sektor i norge», «offentlige utgifter som andel av bnp»,
+  «offentlig sektor norge vs sverige», «antall offentlig ansatte i norge» og «hvor mange byråkrater er det i norge».
+  På «eser staten ut» ligger nesten bare meningsinnlegg som hevder det (Unge Høyre, DN, Finansavisen, Dagbladet Børsen).
+- **`content/sider/eser-staten-ut.md` (utkast).** Følger karusellen slide for slide, med Gautes formuleringer fra
+  slidene og innleggsteksten. Overlinje «Myter om norsk politikk», «Kort fortalt», og knapp tilbake til `/myter`.
+  Siden står ikke i listene på `/myter` og forsiden, og har ikke bilde.
+- **Tall og hva som er kontrollert:**
+  - Skattenivået (43, 47 og 41 prosent i 1978, 2000 og 2024) er regnet ut på nytt av Claude fra SSB tabell 14671
+    (skatt på inntekt og formue, avgifter, kapitalskatter og trygde- og pensjonspremier, uten petroleumsskattene) delt
+    på BNP for Fastlands-Norge i løpende priser (tabell 09189): 43,4, 46,9 og 40,7. Karusellen hadde 44, 47 og 41.
+    Avviket i 1978 skyldes trolig reviderte tall. Snittet 2000–2009 (44,2) stemmer med SSBs egen omtale (44,3).
+  - 16,9 → 13,8 prosent i avgifter, «rundt 30 prosent» offentlig ansatte siden tidlig på 1990-tallet, veksten i sykehus
+    og kommunal omsorg, og 55,6 → 58,2 prosent offentlige utgifter av petroleumskorrigert BNI (tabell 4.1) er fra
+    oppslag i SSB Rapporter 2025/8 (Slettebø) gjennom hente-verktøyet. Claude har ikke lest rapporten i sin helhet.
+  - «Rundt 3 prosent» → «under 1 prosent» for bilavgiftene og «rundt 17 prosent» ansatte i 1970 er lest av figurene
+    (3.2 og 4.5) slik de står i karusellen, ikke fra tall i teksten.
+  - 542 mrd. kr i oljepengebruk i 2025 er bekreftet mot Finansdepartementets pressemelding 15. mai 2025.
+  - Ikke kontrollert: det Holmøy og Slettebø skriver i «For rikt for hvem?» (gjengitt etter Gautes tekst), og at
+    momsfritaket for elbiler fases ut (Gautes tekst). SSB-rapporten nevner pensjoner som forklaring på utgiftsveksten,
+    ikke Ukraina og forsvar.
+- **Endret fra karusellen:** slide 6 sier «offentlig forbruk». Figuren viser samlede offentlige utgifter, så siden
+  bruker «offentlige utgifter». Sitatet fra Ola Svenneby («Staten eser ut samtidig som folk flest må snu på krona»)
+  er ikke tatt med, fordi Claude ikke fant kilden.
+- Kontrollert lokalt på 390 punkter: siden bygger, er merket utkast og noindex.
