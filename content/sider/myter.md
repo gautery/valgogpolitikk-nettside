@@ -61,6 +61,12 @@ seksjoner:
     bildeAlt: Det sveitsiske flagget vaier over en innsjø, med en landsby og skydekte fjell bak
     bildeKreditt: 'Foto: Thiago de Andrade / Unsplash'
     bildeFokus: hoyre
+  - tittel: «700 000 står utenfor arbeidslivet. Norge har for få i jobb.»
+    lenke: /700-000-utenfor-arbeidslivet
+    tekst: Tallet stemmer faktisk. Men Norge er blant landene med flest i jobb, og ikke alle de 700 000 er på Nav.
+    bilde: /bilder/myter/folkemengde.webp
+    bildeAlt: En stor folkemengde på en gågate, sett ovenfra
+    bildeKreditt: 'Foto: Buddy AN / Unsplash'
 - type: nyhetsbrev
   overskrift: Få neste myteknusing rett i innboksen
   tekst: Meld deg på nyhetsbrevet, så får du nye myter sjekket mot fakta og jevnlige oppdateringer om norsk politikk fra et venstresideperspektiv.
