@@ -2884,3 +2884,20 @@ alle 29 utkast er fortsatt utkast. Sidene er ikke åpnet i nettleser etter endri
   - På fagforeningssiden er de to avsnittene som sto fra før, beholdt slik de sto på `master`. Gautes tekst og
     «Hva forskningen sier» står mellom dem.
 - Bygget går gjennom.
+
+## 13. desember 2026: Analyse-fane i Instagram-arkivet
+
+- Gaute spurte hva Instagram-tekstene viser om temaer, vinklinger, argumentasjon og mulige karuseller. Svaret ligger
+  som fanen «Analyse» i Instagram-arkivet (privat artifakt), med dataene i `data/analyse.json`.
+- Metode: Temaene (åtte) er sortert av Claude ved å lese de 65 innleggene. Vinkling er lest med regler av første
+  slide og første linje. «Nye følgere» er nåværende følgere som kom etter innlegget og før det neste, i høyst sju
+  døgn. «Svar» er Gautes egne kommentarer under innlegget. Argumentgrep, hvem han nevner og emner er ordsøk.
+  Hull mot nettsida er målt med ordlikhet mellom hvert innlegg og hver side.
+- Hovedfunn: skatt på de rikeste er 17 av 65 innlegg og 36 prosent av følgerne. Myteinnlegg ga 52 nye følgere i
+  median, nyhetsinnlegg 14. Over 10 slides ga 61, 6 eller færre 22. Ap er nevnt i 51 prosent av innleggene.
+  Arbeid, trygd og velferd ga 6 i median.
+- Innlegg uten side på nettsida: fagforeninger (319), «topp 5 verste» (293), lakseskatten (131), renta (130),
+  klima og de rikeste (110), arbeidstid (86), strømleverandører (68), dagligvare (61).
+- Sider uten karusell: fagforeningsfradraget, fordelingsprofilen, de to sidene om hva velgerne mener om skatt på de
+  rike, hva staten bruker penger på, hva slags kommisjon, distriktene, drivstoff, First House, strømkablene.
+- Forbehold: 65 innlegg er få. Tall for rekkevidde og likerklikk per innlegg finnes ikke i eksporten.
