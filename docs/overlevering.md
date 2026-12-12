@@ -2750,3 +2750,29 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   70 000 er Claudes utregning. Forskjellen mellom 373 000 og 289 000 (84 000) rommer også uføre i utlandet og uføre
   utenfor aldersgruppen 20–66 år. Gaute har fått beskjed.
 - Lagt ut på `master` etter at Gaute skrev «kan du bare legge ut».
+
+## 12. desember 2026 (kveld): Instagram-arkivet (privat side, ikke i dette repoet)
+
+- Gaute lastet opp Instagrams egen eksport av @valgogpolitikk (zip, 162 MB) og ba om alt samlet på et sted som er
+  lett å bruke. Han foreslo en passordside på valgogpolitikk.no. **Det ble ikke gjort, fordi dette repoet er åpent.**
+  Arkivet er en privat artifakt: https://claude.ai/artifact/M9gcRLZGBozpaCyJifVnNg (bare Gaute ser den).
+- Innhold: 65 innlegg med bildetekst (55 publiserte, 10 arkiverte, 12. juli 2025 til 6. desember 2026), 549 slides
+  som bilder, 24 reels og 57 historier med tall, 613 egne kommentarer, nye følgere per uke, og Instagrams sammendrag
+  for kontoen. Faner: Innlegg, Reels, Historier, Kommentarer, Følgere, Kontotall. Søk i all tekst.
+- **Slik leser en ny Claude-økt dataene:** artifaktens filer `data/innlegg.json`, `data/kommentarer.json`,
+  `data/reels.json`, `data/historier.json`, `data/folgere.json`, `data/konto.json` (filverktøyene for artifakter).
+  Bildene ligger pakket per innlegg i `bilder/<id>.json`.
+- **Teksten på slidene er maskinlest** (tesseract, norsk) fra bildene. Rekkefølgen på linjer kan være feil, og tekst
+  oppå foto eller i grafer kan mangle. Sjekk mot bildet, eller mot Figma der fila er kjent, før teksten brukes.
+- «Nye følgere på tre døgn» er antall nåværende følgere som begynte å følge de første 72 timene etter innlegget.
+  Det viser sammenfall, ikke årsak. Innlegg som kom tett, deler de samme følgerne. De som har sluttet å følge, er
+  ikke med i Instagrams liste.
+- Tall for hvert enkelt innlegg (rekkevidde, likerklikk) finnes ikke i eksporten, bare for reels og historier.
+- **Privat innhold er ikke åpnet og ikke lagt i arkivet:** meldinger (49 samtaler, 20 forespørsler), likerklikk,
+  søk, innlogginger, posisjon og betalingsinformasjon. Følgerlista er bare brukt som antall per dag, uten navn.
+- Punktlista «Slik svarer du i kommentarfeltet» på Kommentarer-fanen er Claudes oppsummering, bygd på opptelling
+  av ord i de 613 kommentarene. Gaute har ikke gått gjennom den.
+- Tekstarkiv-dokumentet (https://claude.ai/artifact/MXmQ84WLV9Z9LPeiu1MvdP) peker nå til Instagram-arkivet.
+  Nye innlegg etter 6. desember 2026 krever en ny eksport.
+- Samme kveld, i Figma-fila «Spetalen - enkel»: siste slide fikk bilde av /myter og lenketekst, slidene heter
+  «Spetalen - 01» til «Spetalen - 13», og gamle slide 10 er satt til side (ikke slettet).
