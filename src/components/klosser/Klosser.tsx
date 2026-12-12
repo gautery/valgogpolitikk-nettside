@@ -1384,11 +1384,36 @@ function synligeSaker(kloss: Extract<Kloss, { type: "saksliste" }>, ktx: KlossKo
     .filter((sak) => sak.tittel && (!sak.utkast || ktx.utkastSide || DEMO));
 }
 
+/**
+ * Lite bilde til høyre for saken i en vanlig liste (f.eks. mytene på forsiden). Teksten flyter rundt bildet,
+ * så raden blir nesten ikke høyere. Bildet peker samme sted som tittelen, men er skjult for tastatur og skjermleser.
+ */
+function Minibilde({ sak }: { sak: Sak }) {
+  const bilde = (
+    <Image
+      src={sak.bilde!}
+      alt=""
+      width={240}
+      height={240}
+      sizes="104px"
+      className={`size-[84px] rounded-[6px] border border-black object-cover sm:size-[104px] ${FOKUS[sak.bildeFokus ?? ""] ?? ""}`}
+    />
+  );
+  return sak.lenke ? (
+    <Link href={sak.lenke} tabIndex={-1} aria-hidden="true" className="float-right mb-1 ml-4 block">
+      {bilde}
+    </Link>
+  ) : (
+    <span className="float-right mb-1 ml-4 block">{bilde}</span>
+  );
+}
+
 function Saksrader({ saker, klasse = "" }: { saker: Sak[]; klasse?: string }) {
   return (
     <ul className={klasse}>
       {saker.map((sak, i) => (
-        <li key={i} className="border-t border-black py-5 last:border-b">
+        <li key={i} className="flow-root border-t border-black py-5 last:border-b">
+          {sak.bilde && <Minibilde sak={sak} />}
           <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
             {sak.lenke ? (
               <Lenke

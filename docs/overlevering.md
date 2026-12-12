@@ -2513,3 +2513,14 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - Kontrollert lokalt på 390, 800 og 1440 punkter: én h1, fem saker med riktige lenker, alle bildene lastes, ingen
   sidelengs rulling, ett skjema, klikk på et bilde åpner saken, synlig fokus med tastatur, «Neste myte» som før.
   Forsiden, Grunnkurset og en myteside er uendret. Bygg, `tsc` og `eslint` på de endrede filene går.
+
+## 12. desember 2026 (ca. 15.40): forslag om minibilder i mytelista på forsiden (greina `utkast/forside-minibilder`, ikke på master)
+
+- Gaute spurte om de tre mytene i lista på forsiden kunne få små bilder ved siden av teksten, uten at siden blir
+  lengre, og om det blir for smått på mobil.
+- **Forslaget:** saker med bilde i en vanlig saksrad (`Saksrader`, brukt i toppseksjonen på forsiden) får et lite
+  kvadratisk bilde til høyre (`Minibilde`): 84 punkter på telefon, 104 på større skjermer. Teksten flyter rundt
+  bildet. Bildet peker samme sted som tittelen. `content/forside.md` har fått `bilde` og `bildeFokus` på de tre
+  sakene (Monaco, champagne, pengesekk).
+- Målt lokalt: lista blir 55 punkter høyere på telefon (543 → 598) og 56 på PC (392 → 448). Ingen sidelengs rulling.
+- Venter på svar fra Gaute før det legges på master.

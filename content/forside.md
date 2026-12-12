@@ -12,13 +12,19 @@ seksjoner:
     lenke: /betaler-de-rike-mer-skatt-i-norge-enn-i-sverige-og-usa
     tekst: Norge er et høyskatteland for vanlige folk. Men hvor havner milliardærene våre når vi sammenligner
       med USA og Sverige?
+    bilde: /bilder/myter/monaco-havn.webp
+    bildeFokus: hoyre
   - tittel: «Skattekutt for de rike gir mer vekst.»
     lenke: /trickle-down-gir-skattekutt-for-de-rike-vekst
     tekst: Forskere har sjekket 30 store skattekutt for de rike, i 18 land over 50 år. Bare én ting økte,
       og det var ikke veksten.
+    bilde: /bilder/myter/champagnetarn.webp
+    bildeFokus: hoyre
   - tittel: «I Norge betaler de rikeste høyest andel skatt.»
     lenke: /progressiv-skatt-norge
     tekst: Skatten stiger med inntekten, helt opp til 56 prosent. Men se hva som skjer helt på toppen.
+    bilde: /bilder/myter/pengesekk.webp
+    bildeFokus: venstre
   toppLenke: /er-finlands-statsbudsjett-halvparten-av-norges
   knapp: Se alle mytene
   knappLenke: /myter
