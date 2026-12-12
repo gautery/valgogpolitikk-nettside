@@ -22,7 +22,9 @@ seksjoner:
   tekst: |-
     Forskerne Marius Ring, David Seim og Gabriel Zucman har regnet ut hva alle grupper i Norge betaler i skatter og avgifter, medregnet blant annet moms. De fleste av oss betaler mellom 42 og 56 prosent av inntekten. [De aller rikeste betaler 22 prosent](/skatt-etter-inntekt-i-norge).
 
-    Grunnen er først og fremst at inntekten deres ligger i selskaper de eier. Den blir bare aldri personlig inntekt. Pengene kan investeres videre i holdingselskapet, og så lenge eieren aldri tar dem ut til seg selv, betaler han aldri utbytteskatt. Regelen som gjør dette mulig, heter [fritaksmetoden](/hva-er-fritaksmetoden).
+    Grunnen er først og fremst at inntekten deres ligger i selskaper de eier. Den blir bare aldri personlig inntekt. Pengene kan investeres videre i holdingselskapet, og så lenge eieren aldri tar dem ut til seg selv, betaler han aldri utbytteskatt.
+
+    Forskerne anslår at under 5 prosent av inntekten til de aller rikeste i det hele tatt blir skattlagt som personlig inntekt. I USA er det 40 prosent. Regelen som gjør dette mulig, heter [fritaksmetoden](/hva-er-fritaksmetoden).
 
     Hva gjør kommisjonen med dette? Ikke så mye.
 - type: tabell
@@ -79,8 +81,24 @@ seksjoner:
     - **Innbetalt kapital.** I dag kan eiere ta ut penger fra selskapet skattefritt, som tilbakebetaling av det som en gang ble skutt inn. Regjeringen har allerede hatt et forslag om dette på høring, og kommisjonen mener det bør følges opp. Det gir rundt 2 milliarder kroner i året på sikt.
     - **Selskaper som legges ned.** Kommisjonen vil utrede om utbetalinger til eiere i utlandet skal regnes som utbytte, slik at Norge kan kreve skatt. Det er anslått til 300 millioner kroner i året, og kommisjonen sier selv at tallet er svært usikkert.
 - type: tekst
-  overskrift: Oppsummert
+  overskrift: Hva kunne vært gjort?
   bakgrunn: lys
+  tekst: |-
+    USA har siden 1934 hatt en egen skatt på inntekt som blir liggende i personlige holdingselskaper. I dag er den 20 prosent. Det kan vi også gjøre i Norge.
+
+    Ring, Seim og Zucman har regnet på to større løsninger for Norge:
+
+    - **Formuesskatt på det aksjene er verdt.** Aksjene verdsettes til reell verdi, og formuer over 50 millioner kroner får 2 prosent formuesskatt. Da går skatten på de aller rikeste fra 22 til rundt 43 prosent.
+    - **Skatt på overskuddet det året det tjenes.** Alt overskudd skattlegges som eierens inntekt, enten det tas ut eller ikke. Da går skatten til rundt 41 prosent.
+
+    Tallene er lest av figur 11 i studien.
+
+    Forskerne mener en skatt bare på holdingselskapene virker dårligere enn disse to. Da kan pengene bli stående i driftsselskapene i stedet.
+
+    Skattekommisjonen foreslo ingen av delene.
+- type: tekst
+  overskrift: Oppsummert
+  bakgrunn: hvit
   tekst: |-
     De to hullene kommisjonen vil tette, gir til sammen rundt 2,3 milliarder kroner i året. Kuttet i formuesskatten er på mellom 6,3 og 25,2 milliarder.
 

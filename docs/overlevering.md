@@ -2693,3 +2693,30 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   11. august 2026. Begge setningene står der ordrett («Det er likevel altfor mange som står utenfor arbeid og utdanning
   i Norge.» og «Jeg mener det er en av de største utfordringene vi har.»). Spetalen-sitatet er ifølge Gaute fra et
   intervju med Gutta før valget i 2025. Claude har ikke funnet opptaket.
+
+## 12. desember 2026 (kveld, del 2): Fire poeng fra karusellen kontrollert mot studien og lagt inn
+
+- Studien er lastet ned og lest som tekst: Ring, Seim og Zucman (2026), `https://gabriel-zucman.eu/files/RSZ2026.pdf`
+  (70 sider). Det som er kontrollert:
+  - **USA:** «Personal Holding Company tax» ble innført i 1934, 20 prosent på inntekt som ikke deles ut (s. 2 og 12).
+  - **Skattbar andel:** for de 0,0005 prosent med høyest inntekt er «less than 5%» av inntekten gjenstand for
+    personlig inntektsskatt (s. 4). For de 0,0002 prosent rikeste i USA er det 40 prosent (s. 29). Karusellen sier
+    «under 2 prosent» (lest av figur 5b). Sidene bruker studiens egne ord: under 5 prosent.
+  - **De to løsningene** står i konklusjonen (s. 29–30): formuesskatt på full markedsverdi med 2 prosent over
+    50 mill. kr, og skatt på alt selskapsoverskudd som eierens inntekt. **43 og 41 prosent er lest av figur 11a**
+    (oransje og blå firkant-linje i gruppen helt til høyre). De står ikke i teksten. Sidene sier «rundt» og at tallene
+    er lest av figuren. Forskerne skriver at en skatt bare på holdingselskaper gir mindre enn de to brede løsningene.
+  - **Unoterte aksjer:** NOU 2026: 9 kap. 6.5.2 (lest gjennom hente-verktøyet): kommisjonen foreslår ingen endring i
+    den generelle verdsettelsen av ikke-børsnoterte aksjer, bare å fjerne rabatten (80 → 100 prosent av skattemessig
+    formuesverdi). «Cirka en tredjedel» er SSB Rapporter 2022/31, slik det står på `/formuesfordelingen-i-norge`.
+    Ikke slått opp på nytt i SSB-rapporten.
+- **Lagt inn:** ny bolk «Hva kunne vært gjort?» og setningen om under 5 prosent på
+  `/skattehull-skattekommisjonen-ikke-tetter`; avsnitt om rabatten kommisjonen ikke rører på
+  `/hvem-tjener-pa-lavere-formuesskatt` og `/hva-er-verdsettelsesrabatt` (SSB-rapporten lagt i kildelistene).
+  «Det kan vi også gjøre i Norge» og «Formuesskatten kunne vært en viktig skatt på de rike …» er Gautes egne setninger
+  fra karusellen. «Skattekommisjonen foreslo ingen av delene» er Claudes setning.
+- **Tekstarkivet** har nå en oversikt over 15 Figma-filer med filnøkkel og antall bilder. Full tekst er bare kopiert
+  for tre. Resten leses fra Figma ved behov (Gaute redigerer teksten der selv). Fila om skjult eierskap bygger på
+  materiale merket konfidensielt og er ikke lest inn.
+- **Bildetekstene på Instagram er ikke hentet.** Anbefalt vei: Instagrams egen eksport av kontoen, som Gaute laster
+  opp i chatten. Ikke hent dem med skript mot Instagram.

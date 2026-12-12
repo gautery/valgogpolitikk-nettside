@@ -46,6 +46,8 @@ seksjoner:
     Alle som eier bolig, tjener på rabatten for boligen. Den er den største.
 
     Men rabatten på aksjer er verdt mest for de aller rikeste, fordi de har det meste av formuen sin i aksjer. Folk som har sparepengene sine i banken, får ingen rabatt.
+
+    I tillegg kommer en rabatt som ikke står i tabellen. Aksjer i selskaper som ikke er på børs, telles etter den skattemessige verdien av det selskapet eier, og ikke etter hva aksjene kunne vært solgt for. [SSB anslår](/formuesfordelingen-i-norge) at de står i skattemeldingen med cirka en tredjedel av den reelle verdien. Den rabatten blir stående, også hvis de andre fjernes.
 - type: tekst
   overskrift: Hva vil skattekommisjonen?
   bakgrunn: hvit
@@ -76,6 +78,9 @@ seksjoner:
   - navn: 'NOU 2026: 9 Veien mot et bedre og mer forutsigbart skattesystem'
     utgiver: Skattekommisjonen, juni 2026
     lenke: https://www.regjeringen.no/no/dokumenter/nou-2026-9/id3167167/
+  - navn: Verdsetting av unoterte selskaper
+    utgiver: Martin Eckhoff Andresen og Erlend Eide Bø, SSB Rapporter 2022/31
+    lenke: https://www.ssb.no/virksomheter-foretak-og-regnskap/skatt-for-naeringsvirksomhet/artikler/verdsetting-av-unoterte-selskaper
 - type: knapp
   tekst: Til oversikten over skattereformen
   lenke: /skattereform

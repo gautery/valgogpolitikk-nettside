@@ -51,6 +51,10 @@ seksjoner:
     Kommisjonen vil fjerne [verdsettelsesrabattene](/hva-er-verdsettelsesrabatt). Det høres ut som en skjerpelse for dem som har mye aksjer. Men satsen settes ned mer enn rabatten er verdt.
 
     De rikeste har formuen sin i aksjer. For aksjer er satsen i praksis 0,88 prosent i dag, på grunn av rabatten. Selv med den høyeste satsen kommisjonen foreslår, 0,75 prosent, går skatten ned.
+
+    Og så er det en rabatt kommisjonen ikke rører. Formuesskatten kunne vært en viktig skatt på de rike, men mesteparten av grunnlaget, altså verdien av aksjer, er verdsatt mye lavere enn reell verdi.
+
+    Aksjer i selskaper som ikke er på børs, telles ikke etter hva de kunne vært solgt for. De telles etter den skattemessige verdien av det selskapet eier. [SSB anslår](/formuesfordelingen-i-norge) at slike aksjer står i skattemeldingen med cirka en tredjedel av den reelle verdien. Kommisjonen skriver selv at verdien ofte er lavere enn markedsverdien, men foreslår ikke å endre måten den regnes ut på.
 - type: tabell
   overskrift: 'Eksempel: en formue i aksjer'
   bakgrunn: hvit
@@ -93,6 +97,9 @@ seksjoner:
   - navn: 'NOU 2026: 9 Veien mot et bedre og mer forutsigbart skattesystem'
     utgiver: Skattekommisjonen, juni 2026
     lenke: https://www.regjeringen.no/no/dokumenter/nou-2026-9/id3167167/
+  - navn: Verdsetting av unoterte selskaper
+    utgiver: Martin Eckhoff Andresen og Erlend Eide Bø, SSB Rapporter 2022/31
+    lenke: https://www.ssb.no/virksomheter-foretak-og-regnskap/skatt-for-naeringsvirksomhet/artikler/verdsetting-av-unoterte-selskaper
   - navn: Norges rikeste kan spare enorme summer på nye skatteregler
     utgiver: NRK, juni 2026
     lenke: https://www.nrk.no/norge/norges-rikeste-kan-spare-enorme-summer-pa-nye-skatteregler-1.17934947
