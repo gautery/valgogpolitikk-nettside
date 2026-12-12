@@ -41,6 +41,8 @@ export type KlossKontekst = {
   del?: { tittel: string; lenke: string };
   /** Klossen hører til seksjonen rett over (en tabell uten egen overskrift): ingen strek og mindre luft mellom dem. */
   fortsetter?: boolean;
+  /** Overskriftene i klossene under en «Hopp til»-kloss. Settes av Klosser. */
+  overskrifter?: string[];
 };
 
 // Karusell eller skråblikk etter filnavn, i samme form, til hovedsaken på forsiden.
@@ -103,10 +105,11 @@ function KnappLenke({ href, children }: { href: string; children: ReactNode }) {
   );
 }
 
+// Overskriften får et anker av teksten («Skatt på lønn» → #skatt-pa-lonn), så det går an å lenke rett til seksjonen.
 function Overskrift({ children }: { children?: ReactNode }) {
   if (!children) return null;
   return (
-    <h2 className="mb-6 font-display text-[30px] leading-tight text-black sm:text-[36px]">
+    <h2 id={anker(children)} className="mb-6 scroll-mt-24 font-display text-[30px] leading-tight text-black sm:text-[36px]">
       {children}
     </h2>
   );
@@ -517,6 +520,31 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
                 klasse="text-[17px] leading-[1.55] text-black [&_li]:pl-1 [&_ol]:space-y-3 [&_ul]:space-y-3 [&_ul]:marker:text-accent"
               />
             </div>
+          </div>
+        </section>
+      );
+    }
+
+    case "hopplenker": {
+      const lenker = (ktx.overskrifter ?? []).map((o) => ({ tekst: o, id: anker(o) })).filter((l) => l.id);
+      if (lenker.length < 2) return null;
+      const navn = kloss.overskrift || "Hopp til";
+      // Hver lenke står på egen linje og er høy nok til å treffe med en finger.
+      return (
+        <section className="bg-background px-6 pb-2 pt-8">
+          <div className="mx-auto max-w-[1100px]">
+            <nav aria-label={navn} className="max-w-[680px]">
+              <p className="mb-2 text-[15px] font-semibold text-black">{navn}</p>
+              <ul className="grid gap-x-10 sm:grid-cols-2">
+                {lenker.map((l) => (
+                  <li key={l.id}>
+                    <a href={`#${l.id}`} className={`${lenkeStil} inline-block py-1.5 text-[16px] leading-snug`}>
+                      {l.tekst}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           </div>
         </section>
       );
@@ -1395,6 +1423,15 @@ function fortsetter(forrige: Kloss | undefined, k: Kloss) {
   return k.type === "tekst" && !k.overskrift && (forrige.type === "tabell" || forrige.type === "utdypingsliste");
 }
 
+// Klossene som viser overskriften sin med anker. Kilder, nyhetsbrev og knapper er ikke med i «Hopp til».
+function overskrifterUnder(klosser: Kloss[]): string[] {
+  return klosser.flatMap((k) =>
+    (k.type === "tekst" || k.type === "tabell" || k.type === "utdypingsliste" || k.type === "saksliste") && k.overskrift?.trim()
+      ? [k.overskrift.trim()]
+      : [],
+  );
+}
+
 export default function Klosser({ seksjoner, ktx = {} }: { seksjoner: Kloss[]; ktx?: KlossKontekst }) {
   // Det som alt er løftet fram på siden (Grunnkurs-feltet, hovedsaken), gjentas ikke i listene under.
   const fremhevet = seksjoner.flatMap((k) => {
@@ -1412,7 +1449,8 @@ export default function Klosser({ seksjoner, ktx = {} }: { seksjoner: Kloss[]; k
         }
         // Lista er alt vist ved siden av tittelen.
         if (k.type === "saksliste" && erOversiktstopp(seksjoner[i - 1], k)) return null;
-        return <EnKloss key={i} kloss={k} ktx={{ ...medFremhevet, fortsetter: fortsetter(seksjoner[i - 1], k) }} />;
+        const overskrifter = k.type === "hopplenker" ? overskrifterUnder(seksjoner.slice(i + 1)) : undefined;
+        return <EnKloss key={i} kloss={k} ktx={{ ...medFremhevet, fortsetter: fortsetter(seksjoner[i - 1], k), overskrifter }} />;
       })}
     </>
   );

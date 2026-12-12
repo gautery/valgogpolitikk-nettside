@@ -2418,3 +2418,34 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   rader, ingen sidelengs rulling, én h1, ett skjema, «Neste»/«Forrige» som før. Bygg og `tsc` går. `eslint .` melder
   to feil i `KildeListe.tsx` og `SisteFraKildene.tsx`, som ikke er rørt her.
 - Siden er lang på mobil (rundt 20 skjermer). Mulig neste steg: hopplenker øverst til hvert område.
+
+## 12. desember 2026 (senere): Hopplenker, og partiprogrammene inn på partisiden
+
+- **Valg:** Gaute lot Claude velge mellom hopplenker og å dele partisiden i egne sider per tema. Valgt: én side med
+  hopplenker. Ni temasider ville blitt tynne hver for seg, og serien under `/skattereform` ville gått fra 8 til 16
+  saker. Å skille ut formuesskatten som egen side kan vurderes når regjeringens forslag er lagt fram.
+- **Ny kloss «Hopp til» (`hopplenker`):** lager av seg selv en liste med lenker til overskriftene i klossene under
+  (tekst, tabell, utdypingsliste, saksliste). Den vises bare når det er minst to overskrifter. Ett valgfritt felt:
+  overskrift. Koden: `src/components/klosser/Klosser.tsx` (`overskrifterUnder`, `case "hopplenker"`), typen i
+  `src/lib/klosser.ts`, feltet i `.pages.yml`, og et eksempel i kloss-katalogen.
+- **Alle seksjonsoverskrifter (h2) har nå et anker** av teksten («Skatt på lønn» → `#skatt-pa-lonn`), så det går an
+  å lenke rett til en seksjon på alle sider. Kontrollert at ingen av de 52 sidene har to like anker.
+- **Tabeller:** `<br>` i en rute gir ny linje i samme rute (`Tabell.tsx`). Brukes på partisiden for å vise «Programmet»
+  og «2027» under hverandre.
+- **Partisiden** (`/hva-mener-partiene-om-skattereformen`, fortsatt utkast): hver rad har nå to linjer, hva partiet
+  skriver i programmet for 2025–2029, og hva det foreslo i budsjettet for 2027. For Ap står «Regjeringen».
+- **Programmene:** alle ni er lastet ned og lest som tekst (søk på skatt, formue, arv, utbytte, fritaksmetoden,
+  eiendomsskatt, dokumentavgift, moms, exit/utflytting, forlik), og skattekapitlene er lest i sin helhet. Sidetallene i
+  kildelista er de som står trykt på sidene. Rødts program lot seg ikke hente fra roedt.no (429). Det er lest fra en
+  kopi hos Norges idrettsforbund («Rødts arbeidsprogram 2025–2029», 106 sider). Kildelista lenker til
+  roedt.no/arbeidsprogram.
+- **«Nevner ikke»** betyr at søk i programmet ikke ga treff på temaet. Programmer kan omtale et tema med andre ord.
+- **Funn som endret tidligere tekst:** Høyres program sier «fjerne formuesskatten på arbeidende kapital», ikke hele.
+  Budsjettet for 2027 (s. 9) sier at målet er å fjerne den «helt». «Kort fortalt» og «Hvorfor blir det vanskelig?» er
+  rettet etter det. Aps program nevner ikke formuesskatt, arv, bolig eller utflytting.
+- **Nye vurderinger i Gautes stemme:** «Arbeiderpartiets program sier lite konkret om skatt», avsnittet om at Rødt og
+  MDG har mer i programmet enn i budsjettet om fritaksmetoden, og avsnittet om at Venstre «går motsatt vei» om dyre
+  boliger. KrF: programmet vil øke skatten på de høyeste inntektene, ikke funnet i budsjettet.
+- Kontrollert lokalt på 390 og 1440 punkter: 11 hopplenker, alle har et mål, overskriften lander 96 punkter fra
+  toppen (menyen er 65), ni tabeller med ti rader, ingen sidelengs rulling, ett skjema, «Neste»/«Forrige» som før.
+  Bygg, `tsc` og `eslint` på de endrede filene går. Siden er rundt 28 skjermer lang på mobil.

@@ -50,6 +50,12 @@ function katalog(): Oppføring[] {
       },
     },
     {
+      navn: "Hopp til",
+      bruk: "Lenker til overskriftene lenger ned på siden. Lista lages av seg selv. Passer på lange sider.",
+      felt: "Overskrift",
+      kloss: { type: "hopplenker" },
+    },
+    {
       navn: "Nøkkeltall",
       bruk: "Fire tall eller færre, med kilde. Gir best effekt rett etter toppfeltet.",
       felt: "Overskrift, tall (tall, forklaring, kilde, lenke), bakgrunn",

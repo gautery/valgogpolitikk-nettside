@@ -10,10 +10,10 @@ import type { TabellRad } from "@/lib/klosser";
 const lenkeStil =
   "font-medium text-text-primary underline decoration-border-light underline-offset-[3px] hover:text-accent hover:decoration-accent";
 
-// Lenker ([tekst](adresse)) og fet skrift (**tekst**) inne i en celle.
+// Lenker ([tekst](adresse)), fet skrift (**tekst**) og linjeskift (<br>) inne i en celle.
 function celleInnhold(tekst: string): ReactNode[] {
   const biter: ReactNode[] = [];
-  const monster = /\[([^\]]+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*/g;
+  const monster = /\[([^\]]+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*|\s*<br\s*\/?>\s*/g;
   let sist = 0;
   let treff: RegExpExecArray | null;
   while ((treff = monster.exec(tekst)) !== null) {
@@ -30,6 +30,9 @@ function celleInnhold(tekst: string): ReactNode[] {
           {treff[1]}
         </a>,
       );
+    } else if (treff[3] === undefined) {
+      // To linjer i samme celle, med litt luft mellom.
+      biter.push(<span key={treff.index} className="block h-1.5" />);
     } else {
       biter.push(
         <strong key={treff.index} className="font-semibold text-text-primary">

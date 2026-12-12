@@ -1084,7 +1084,7 @@ components:
             type: rich-text
           - name: tabell
             label: Tabellen
-            description: 'Første linje er overskriftene. Eksempel: «År | Bompenger | Bomstasjoner», og på neste linje «2013 | 8,03 | 170». Begynn en linje med * for å utheve raden, f.eks. en sumlinje. Lenker skrives [tekst](adresse).'
+            description: 'Første linje er overskriftene. Eksempel: «År | Bompenger | Bomstasjoner», og på neste linje «2013 | 8,03 | 170». Begynn en linje med * for å utheve raden, f.eks. en sumlinje. Lenker skrives [tekst](adresse), fet skrift **tekst**, og <br> gir ny linje i samme rute.'
             type: text
             options:
               rows: 12
@@ -1244,6 +1244,14 @@ components:
             label: Punktene
             description: Det viktigste på siden i to til fire korte punkter. Bruk punktliste. Boksen står best rett under toppfeltet, og utdypingen kommer i klossene under.
             type: rich-text
+
+      - name: hopplenker
+        label: Hopp til (lenker til overskriftene)
+        fields:
+          - name: overskrift
+            label: Overskrift
+            description: Lista lages av seg selv, av overskriftene i tekst, tabeller og lister lenger ned på siden. Passer på lange sider. Tomt felt gir «Hopp til».
+            type: string
 
       - name: sitat
         label: Sitat

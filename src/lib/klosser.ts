@@ -222,6 +222,13 @@ export type KortFortalt = {
   tekst?: string;
 };
 
+/** Liste med lenker til overskriftene lenger ned på siden. Lista lages av seg selv. */
+export type Hopplenker = {
+  type: "hopplenker";
+  /** Står over lista. Tom gir «Hopp til». */
+  overskrift?: string;
+};
+
 export type Sitat = {
   type: "sitat";
   sitat?: string;
@@ -430,6 +437,7 @@ export type Kloss =
   | Loftetabell
   | Nokkeltall
   | KortFortalt
+  | Hopplenker
   | Bilde
   | Datawrapper
   | TabellKloss
