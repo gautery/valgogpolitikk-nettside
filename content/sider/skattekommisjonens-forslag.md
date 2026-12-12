@@ -33,14 +33,14 @@ seksjoner:
   note: 'Kilde: [NOU 2026: 9](https://www.regjeringen.no/no/dokumenter/nou-2026-9/id3167167/?ch=12), tabell 11.1. Tall i 2026-kroner, etter at endringene er faset inn.'
 - type: tekst
   bakgrunn: hvit
-  tekst: Samlet går skattene altså ned. Hvor mye, avhenger nesten bare av formuesskatten.
+  tekst: Samlet går skattene altså ned, og hvor mye avhenger nesten bare av formuesskatten.
 - type: tekst
   overskrift: Formuesskatten
   bakgrunn: lys
   tekst: |-
     Formuesskatten beholdes, men kuttes.
 
-    I dag er satsen 1 prosent, og 1,1 prosent for formuer over 21,5 millioner kroner. Kommisjonen ble ikke enig om en ny sats. Den foreslo at satsen skal ligge et sted mellom 0,25 og 0,75 prosent, og overlot resten til politikerne.
+    I dag er satsen 1 prosent, og 1,1 prosent for formuer over 21,5 millioner kroner. Kommisjonen ble ikke enig om en ny sats, så den foreslo at satsen skal ligge et sted mellom 0,25 og 0,75 prosent, og overlot resten til politikerne.
 
     Samtidig fjernes alle [verdsettelsesrabattene](/hva-er-verdsettelsesrabatt). Bunnfradraget økes til 2 millioner kroner, og det kommer et eget fradrag på minst 7 millioner kroner for boligen du bor i.
 
@@ -55,7 +55,7 @@ seksjoner:
     - Personfradraget økes med 10 000 kroner. Det koster 8,5 milliarder.
     - Det særskilte skattefradraget for pensjonister skal bare gjelde fra 67 år. Det gir staten 1,7 milliarder.
 
-    En som tjener 700 000 kroner, får 3 500 kroner lavere trygdeavgift. Økt personfradrag gir inntil 2 200 kroner i tillegg.
+    En som tjener 700 000 kroner, får 3 500 kroner lavere trygdeavgift, og økt personfradrag gir inntil 2 200 kroner i tillegg.
 - type: tekst
   overskrift: Moms
   bakgrunn: lys
@@ -65,7 +65,7 @@ seksjoner:
     - Den lave satsen økes fra 12 til 15 prosent. Den gjelder blant annet kollektivbilletter, hotell og kino. Det gir 1,3 milliarder kroner.
     - Elbiler får full moms. Det gir 10 milliarder.
 
-    Kommisjonen vil også ha moms på flere ting, og har regnet med inntektene. Noe av dette skal utredes først:
+    Kommisjonen vil også ha moms på flere ting, og har regnet med inntektene, selv om noe av dette skal utredes først:
 
     - Skadeforsikring: 2,5 milliarder kroner.
     - Kommersielle idrettstilbud, som treningssentre: 1,5 milliarder.
@@ -76,7 +76,7 @@ seksjoner:
   tekst: |-
     Du må ha bodd i og eid boligen i lengre tid, for eksempel tre år, for å selge den uten skatt på gevinsten. Det gir staten 1,5 milliarder kroner.
 
-    Flertallet vil også at gevinst ved salg av hytte skal skattlegges. Det gir 1,2 milliarder.
+    Flertallet vil også at gevinst ved salg av hytte skal skattlegges, og det gir 1,2 milliarder.
 
     Kommisjonen foreslår ikke skatt på selve boligen du bor i.
 - type: tekst
@@ -89,7 +89,7 @@ seksjoner:
     - Utbytteskatten blir som i dag, 37,84 prosent.
     - Fritaksmetoden, som gjør at de rikeste kan samle inntektene sine i holdingselskaper, blir som i dag.
 
-    Kommisjonen vil tette ett skattehull: Eiere skal ikke lenger kunne ta ut penger skattefritt som tilbakebetaling av innbetalt kapital. Det gir 2 milliarder kroner. Resten er forslag om å utrede ting videre.
+    Kommisjonen vil tette ett skattehull: Eiere skal ikke lenger kunne ta ut penger skattefritt som tilbakebetaling av innbetalt kapital. Det gir 2 milliarder kroner, mens resten er forslag om å utrede ting videre.
 
     Mer om dette står i [Hvilke skattehull vil ikke skattekommisjonen tette?](/skattehull-skattekommisjonen-ikke-tetter)
 - type: tekst
@@ -103,9 +103,9 @@ seksjoner:
   overskrift: Hvem betaler for kuttene?
   bakgrunn: lys
   tekst: |-
-    Hvis vi ser bort fra formuesskatten, går regnestykket omtrent i null. Lavere skatt på lønn koster 18,5 milliarder kroner. Høyere moms, skatt på salg av bolig og hytte og endringene for selskaper gir til sammen 20,7 milliarder.
+    Hvis vi ser bort fra formuesskatten, går regnestykket omtrent i null: Lavere skatt på lønn koster 18,5 milliarder kroner, mens høyere moms, skatt på salg av bolig og hytte og endringene for selskaper gir til sammen 20,7 milliarder.
 
-    Kommisjonen [skriver selv](https://www.regjeringen.no/no/dokumenter/nou-2026-9/id3167167/?ch=12) at endringene i inntektsskatt og moms til sammen gir mest til dem med lave og midlere inntekter, målt i andel av inntekten. Det skyldes i stor grad full moms på elbil.
+    Kommisjonen [skriver selv](https://www.regjeringen.no/no/dokumenter/nou-2026-9/id3167167/?ch=12) at endringene i inntektsskatt og moms til sammen gir mest til dem med lave og midlere inntekter, målt i andel av inntekten, og det skyldes i stor grad full moms på elbil.
 
     Men så kommer kuttet i formuesskatten på toppen. Det er dette som gjør at skattene samlet går ned, og [det er de rikeste som får det](/hvem-tjener-pa-lavere-formuesskatt).
 - type: kildeliste

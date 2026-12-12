@@ -261,9 +261,9 @@ seksjoner:
   overskrift: Hvorfor blir det vanskelig?
   bakgrunn: hvit
   tekst: |-
-    Arbeiderpartiet har i høst laget budsjett sammen med Sp, SV, Rødt og MDG. Men Stoltenberg vil ha et skatteforlik som også har med partier fra høyresida, slik at det blir stående selv om regjeringen skiftes ut.
+    Arbeiderpartiet har i høst laget budsjett sammen med Sp, SV, Rødt og MDG, men Stoltenberg vil ha et skatteforlik som også har med partier fra høyresida, slik at det blir stående selv om regjeringen skiftes ut.
 
-    Da må han finne en formuesskatt som både SV og Høyre kan leve med. SV og Rødt vil øke den med 16 milliarder kroner. Høyre og FrP vil fjerne den helt.
+    Da må han finne en formuesskatt som både SV og Høyre kan leve med, og det er vanskelig når SV og Rødt vil øke den med 16 milliarder kroner, mens Høyre og FrP vil fjerne den helt.
 
     Går Arbeiderpartiet til høyre, får det flertall for lavere formuesskatt og for å lempe på skatten for dem som flytter ut. Går det til venstre, får det flertall for å beholde formuesskatten, men neppe for å kutte den.
 

@@ -8,7 +8,7 @@ seksjoner:
 - type: toppfelt
   overlinje: Skattereformen 2027
   tittel: 'Skattereformen 2027: Hva er foreslått, og hvem tjener på det?'
-  ingress: I januar legger regjeringen frem sitt forslag til skattereform. Målet er et skatteforlik som skal ligge fast i mange år. Her er en oversikt over hva som er foreslått så langt, hvem som tjener på det, og hva som ikke blir gjort noe med.
+  ingress: I januar legger regjeringen frem sitt forslag til skattereform, og målet er et skatteforlik som skal ligge fast i mange år. Her er en oversikt over hva som er foreslått så langt, hvem som tjener på det, og hva som ikke blir gjort noe med.
   bokrygger: false
   konfetti: false
   farge: mork
@@ -30,7 +30,7 @@ seksjoner:
 
     Blir partiene enige, kommer endringene i statsbudsjettene etterpå, [tidligst fra 2028](https://frifagbevegelse.no/nyheter/skatt-stoltenberg-har-en-bortimot-umulig-jobb-foran-seg-mener-ekspert-6.158.1216287.15885f5198).
 
-    Noe har allerede lekket. [Kilder sier til Dagens Næringsliv](https://www.finansavisen.no/politikk/2026/12/08/8401748/foreslar-kutt-i-formuesskatten) at Stoltenberg vil foreslå en formuesskatt på 0,75 prosent, og samtidig fjerne alle verdsettelsesrabattene. Han har ikke bekreftet det.
+    Noe har allerede lekket: [Kilder sier til Dagens Næringsliv](https://www.finansavisen.no/politikk/2026/12/08/8401748/foreslar-kutt-i-formuesskatten) at Stoltenberg vil foreslå en formuesskatt på 0,75 prosent, og samtidig fjerne alle verdsettelsesrabattene, men han har ikke bekreftet det.
 - type: saksliste
   merke: Del 1
   overskrift: Skattekommisjonen
@@ -51,7 +51,7 @@ seksjoner:
 - type: saksliste
   merke: Del 2
   overskrift: Regjeringens forslag
-  tekst: Forslaget kommer i januar 2027. En lekkasje tyder på at regjeringen vil ha en formuesskatt på 0,75 prosent, og fjerne rabattene. Da får den rikeste prosenten rundt 45 prosent av kuttet.
+  tekst: Forslaget kommer i januar 2027, men en lekkasje tyder på at regjeringen vil ha en formuesskatt på 0,75 prosent, og fjerne rabattene. Da får den rikeste prosenten rundt 45 prosent av kuttet.
   saker:
   - tittel: 'Skattereformen 2027: Hva foreslår regjeringen?'
     lenke: /hva-foreslar-regjeringen-i-skattereformen
@@ -65,7 +65,7 @@ seksjoner:
 - type: saksliste
   merke: Del 3
   overskrift: Partiene
-  tekst: Regjeringen trenger flertall på Stortinget, og vil helst ha med partier fra begge sider. Høyre og FrP vil fjerne formuesskatten helt. SV og Rødt sier nei til store kutt.
+  tekst: Regjeringen trenger flertall på Stortinget, og vil helst ha med partier fra begge sider. Problemet er bare at Høyre og FrP vil fjerne formuesskatten helt, mens SV og Rødt sier nei til store kutt.
   saker:
   - tittel: Hva mener partiene om skattereformen?
     lenke: /hva-mener-partiene-om-skattereformen
@@ -102,7 +102,7 @@ seksjoner:
   - tittel: Hva er et skatteforlik?
     tekst: Et skatteforlik er en avtale mellom partier på Stortinget om hvordan skattesystemet skal være. Poenget er at reglene skal ligge fast, også når regjeringen skiftes ut. Norge har hatt flere slike forlik, blant annet i 1992 og [i 2016](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2015-2016/inns-201516-273/?lvl=0).
   - tittel: Hva er en stortingsmelding?
-    tekst: En stortingsmelding er en rapport fra regjeringen til Stortinget. Den endrer ingen lover. Regjeringen forteller hva den vil, og så diskuterer Stortinget det. Selve endringene må vedtas etterpå, i de årlige statsbudsjettene.
+    tekst: En stortingsmelding er en rapport fra regjeringen til Stortinget, og den endrer ingen lover. Regjeringen forteller hva den vil, og så diskuterer Stortinget det. Selve endringene må vedtas etterpå, i de årlige statsbudsjettene.
   - tittel: Når begynner de nye reglene å gjelde?
     tekst: Tidligst fra 2028, hvis partiene blir enige i løpet av 2027.
   note: 'Tall om dagens formuesskatt er fra [NOU 2026: 9](https://www.regjeringen.no/no/dokumenter/nou-2026-9/id3167167/?ch=7), kapittel 6.'

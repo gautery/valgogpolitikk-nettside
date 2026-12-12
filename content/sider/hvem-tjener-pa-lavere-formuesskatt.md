@@ -39,18 +39,18 @@ seksjoner:
   tekst: |-
     Den rikeste prosenten er rundt 46 600 personer.
 
-    Med en sats på 0,75 prosent koster kuttet 6,3 milliarder kroner i året. Den rikeste prosenten får 45 prosent av det, altså rundt 2,8 milliarder.
+    Med en sats på 0,75 prosent koster kuttet 6,3 milliarder kroner i året, og den rikeste prosenten får 45 prosent av det, altså rundt 2,8 milliarder.
 
     Med en sats på 0,25 prosent koster kuttet 25,2 milliarder kroner. Da får den rikeste prosenten 60 prosent, altså rundt 15 milliarder kroner i året.
 
-    Og dette er snittet for den rikeste prosenten. De aller rikeste får mye mer. [NRK har regnet ut](https://www.nrk.no/norge/norges-rikeste-kan-spare-enorme-summer-pa-nye-skatteregler-1.17934947) at eierne av de største formuene i Norge kan spare i størrelsesorden hundre millioner kroner i året hver.
+    Og dette er bare snittet for den rikeste prosenten, for de aller rikeste får mye mer. [NRK har regnet ut](https://www.nrk.no/norge/norges-rikeste-kan-spare-enorme-summer-pa-nye-skatteregler-1.17934947) at eierne av de største formuene i Norge kan spare i størrelsesorden hundre millioner kroner i året hver.
 - type: tekst
   overskrift: Hvorfor får de rikeste kutt, når rabattene fjernes?
   bakgrunn: lys
   tekst: |-
-    Kommisjonen vil fjerne [verdsettelsesrabattene](/hva-er-verdsettelsesrabatt). Det høres ut som en skjerpelse for dem som har mye aksjer. Men satsen settes ned mer enn rabatten er verdt.
+    Kommisjonen vil fjerne [verdsettelsesrabattene](/hva-er-verdsettelsesrabatt). Det høres jo ut som en skjerpelse for dem som har mye aksjer, men satsen settes ned mer enn rabatten er verdt.
 
-    De rikeste har formuen sin i aksjer. For aksjer er satsen i praksis 0,88 prosent i dag, på grunn av rabatten. Selv med den høyeste satsen kommisjonen foreslår, 0,75 prosent, går skatten ned.
+    De rikeste har formuen sin i aksjer, og for aksjer er satsen i praksis 0,88 prosent i dag, på grunn av rabatten. Selv med den høyeste satsen kommisjonen foreslår, 0,75 prosent, går skatten altså ned.
 
     Og så er det en rabatt kommisjonen ikke rører. Formuesskatten kunne vært en viktig skatt på de rike, men mesteparten av grunnlaget, altså verdien av aksjer, er verdsatt mye lavere enn reell verdi.
 
@@ -77,14 +77,14 @@ seksjoner:
   overskrift: De rikeste har allerede dratt fra
   bakgrunn: lys
   tekst: |-
-    Kommisjonen viser selv at formuen til den rikeste prosenten har økt mye raskere enn for alle andre. Fra 2012 til 2024 økte snittformuen til den rikeste prosenten [med 142 prosent](https://www.regjeringen.no/no/dokumenter/nou-2026-9/id3167167/?ch=4). For resten av befolkningen økte den med 88 prosent.
+    Kommisjonen viser selv at formuen til den rikeste prosenten har økt mye raskere enn for alle andre. Fra 2012 til 2024 økte snittformuen til den rikeste prosenten [med 142 prosent](https://www.regjeringen.no/no/dokumenter/nou-2026-9/id3167167/?ch=4), mens den økte med 88 prosent for resten av befolkningen.
 
     Mer om dette står i [Har formuesulikheten i Norge økt?](/har-formuesulikheten-okt)
 - type: tekst
   overskrift: Hva får vanlige folk?
   bakgrunn: hvit
   tekst: |-
-    Rundt 690 000 personer betaler formuesskatt i dag. De fleste av dem betaler lite, og får lite av kuttet.
+    Rundt 690 000 personer betaler formuesskatt i dag, men de fleste av dem betaler lite, og får lite av kuttet.
 
     Kommisjonen vil også kutte skatten på lønn. En som tjener 700 000 kroner, får 3 500 kroner lavere trygdeavgift, og inntil 2 200 kroner i tillegg fra økt personfradrag.
 

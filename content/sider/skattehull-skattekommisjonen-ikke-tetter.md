@@ -22,11 +22,11 @@ seksjoner:
   tekst: |-
     Den store forskjellen i skattesystemet er ikke mellom legen og butikkmedarbeideren. Den er mellom de som eier og de som arbeider for lønn.
 
-    Forskerne Marius Ring, David Seim og Gabriel Zucman har regnet ut hva alle grupper i Norge betaler i skatter og avgifter, medregnet blant annet moms. De fleste av oss betaler mellom 42 og 56 prosent av inntekten. [De aller rikeste betaler 22 prosent](/skatt-etter-inntekt-i-norge).
+    Forskerne Marius Ring, David Seim og Gabriel Zucman har regnet ut hva alle grupper i Norge betaler i skatter og avgifter, medregnet blant annet moms. De fleste av oss betaler mellom 42 og 56 prosent av inntekten, mens [de aller rikeste betaler 22 prosent](/skatt-etter-inntekt-i-norge).
 
     Grunnen er først og fremst at inntekten deres ligger i selskaper de eier. Den blir bare aldri personlig inntekt. Pengene kan investeres videre i holdingselskapet, og så lenge eieren aldri tar dem ut til seg selv, betaler han aldri utbytteskatt. Slik får de investert og re-investert penger med lav beskatning, på en måte som en vanlig lønnsmottaker ikke får gjøre. Det er den grunnleggende skjevheten.
 
-    Forskerne anslår at under 5 prosent av inntekten til de aller rikeste i det hele tatt blir skattlagt som personlig inntekt. I USA er det 40 prosent. Regelen som gjør dette mulig, heter [fritaksmetoden](/hva-er-fritaksmetoden).
+    Forskerne anslår at under 5 prosent av inntekten til de aller rikeste i det hele tatt blir skattlagt som personlig inntekt, mens det i USA er 40 prosent. Regelen som gjør dette mulig, heter [fritaksmetoden](/hva-er-fritaksmetoden).
 
     Hva gjør kommisjonen med dette? Ikke så mye.
 - type: tabell
@@ -46,27 +46,27 @@ seksjoner:
   overskrift: Holdingselskapene
   bakgrunn: hvit
   tekst: |-
-    Dette er det store hullet. Kommisjonen var uenig med seg selv.
+    Dette er det store hullet, og her var kommisjonen uenig med seg selv.
 
-    Tre av medlemmene pekte på at overskuddene som blir stående i selskapene, har økt mye. De mente det kan gi en uheldig opphopning av kapital, og ville utrede om fritaksmetoden bør begrenses. Tre andre medlemmer advarte mot i det hele tatt å utrede det.
+    Tre av medlemmene pekte på at overskuddene som blir stående i selskapene, har økt mye. De mente det kan gi en uheldig opphopning av kapital, og ville utrede om fritaksmetoden bør begrenses, mens tre andre medlemmer advarte mot i det hele tatt å utrede det.
 
     Flertallet landet på å la reglene stå som de er.
 - type: tekst
   overskrift: Arv av aksjer
   bakgrunn: lys
   tekst: |-
-    Når noen arver aksjer i dag, overtar de også den gamle inngangsverdien. Gevinsten som har bygd seg opp, blir ikke skattlagt før arvingen selger. Hvis aksjene aldri selges, kommer skatten aldri.
+    Når noen arver aksjer i dag, overtar de også den gamle inngangsverdien. Gevinsten som har bygd seg opp, blir ikke skattlagt før arvingen selger, og hvis aksjene aldri selges, kommer skatten aldri.
 
-    Tre medlemmer ville skattlegge gevinsten når aksjer går i arv eller gis bort. Flertallet sa nei, så lenge arvingen er en person som bor i Norge.
+    Tre medlemmer ville skattlegge gevinsten når aksjer går i arv eller gis bort, men flertallet sa nei, så lenge arvingen er en person som bor i Norge.
 
     Det eneste flertallet vil, er å utrede skatt når aksjer overføres til selskaper og andre som ikke er personer.
 - type: tekst
   overskrift: Privat forbruk som selskapet betaler
   bakgrunn: hvit
   tekst: |-
-    Biler, boliger og båter som eies av selskapet, men brukes privat av eieren, er et kjent problem. Finansdepartementet sendte ut et forslag om strengere regler i 2022. Det er ikke innført.
+    Biler, boliger og båter som eies av selskapet, men brukes privat av eieren, er et kjent problem. Finansdepartementet sendte ut et forslag om strengere regler i 2022, men det er ikke innført.
 
-    Kommisjonen mener saken bør vurderes på nytt, med mer målrettede regler enn sist. Den foreslår ingen konkret regel.
+    Kommisjonen mener saken bør vurderes på nytt, med mer målrettede regler enn sist, men den foreslår ingen konkret regel.
 - type: tekst
   overskrift: Skjermingsfradraget blir litt større
   bakgrunn: lys
@@ -86,7 +86,7 @@ seksjoner:
   overskrift: Hva kunne vært gjort?
   bakgrunn: lys
   tekst: |-
-    USA har siden 1934 hatt en egen skatt på inntekt som blir liggende i personlige holdingselskaper. I dag er den 20 prosent. Det kan vi også gjøre i Norge.
+    USA har siden 1934 hatt en egen skatt på inntekt som blir liggende i personlige holdingselskaper, og i dag er den 20 prosent. Det kan vi også gjøre i Norge.
 
     Ring, Seim og Zucman har regnet på to større løsninger for Norge:
 
@@ -95,16 +95,16 @@ seksjoner:
 
     Tallene er lest av figur 11 i studien.
 
-    Forskerne mener en skatt bare på holdingselskapene virker dårligere enn disse to. Da kan pengene bli stående i driftsselskapene i stedet.
+    Forskerne mener en skatt bare på holdingselskapene virker dårligere enn disse to, fordi pengene da kan bli stående i driftsselskapene i stedet.
 
     Skattekommisjonen foreslo ingen av delene.
 - type: tekst
   overskrift: Oppsummert
   bakgrunn: hvit
   tekst: |-
-    De to hullene kommisjonen vil tette, gir til sammen rundt 2,3 milliarder kroner i året. Kuttet i formuesskatten er på mellom 6,3 og 25,2 milliarder.
+    De to hullene kommisjonen vil tette, gir til sammen rundt 2,3 milliarder kroner i året, mens kuttet i formuesskatten er på mellom 6,3 og 25,2 milliarder.
 
-    Hullene som gjør at de aller rikeste betaler 22 prosent, blir altså stående. Samtidig får de samme folkene [lavere formuesskatt](/hvem-tjener-pa-lavere-formuesskatt).
+    Hullene som gjør at de aller rikeste betaler 22 prosent, blir altså stående, samtidig som de samme folkene får [lavere formuesskatt](/hvem-tjener-pa-lavere-formuesskatt).
 
     De politiske løsningene er der, men en del av partiene ønsker rett og slett ikke å gjøre noe med det.
 - type: kildeliste

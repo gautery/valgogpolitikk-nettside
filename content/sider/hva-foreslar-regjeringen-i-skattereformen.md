@@ -24,13 +24,13 @@ seksjoner:
   overskrift: Dette vet vi så langt
   bakgrunn: hvit
   tekst: |-
-    Regjeringens forslag kommer [i januar 2027](https://www.dn.no/politikk/stoltenberg-om-skatteforlik-vi-forstar-at-vi-ma-gi-og-jenke-oss/2-1-2077432). Da fyller jeg ut denne sida samme dag.
+    Regjeringens forslag kommer [i januar 2027](https://www.dn.no/politikk/stoltenberg-om-skatteforlik-vi-forstar-at-vi-ma-gi-og-jenke-oss/2-1-2077432), og da fyller jeg ut denne sida samme dag.
 
-    Det eneste vi vet så langt, er en lekkasje om formuesskatten. [Kilder sier til Dagens Næringsliv](https://www.finansavisen.no/politikk/2026/12/08/8401748/foreslar-kutt-i-formuesskatten) at finansminister Jens Stoltenberg vil foreslå en sats på 0,75 prosent, og samtidig fjerne alle [verdsettelsesrabattene](/hva-er-verdsettelsesrabatt). Han har ikke bekreftet det.
+    Det eneste vi vet så langt, er en lekkasje om formuesskatten. [Kilder sier til Dagens Næringsliv](https://www.finansavisen.no/politikk/2026/12/08/8401748/foreslar-kutt-i-formuesskatten) at finansminister Jens Stoltenberg vil foreslå en sats på 0,75 prosent, og samtidig fjerne alle [verdsettelsesrabattene](/hva-er-verdsettelsesrabatt), men han har ikke bekreftet det.
 
     Det er øverst i spennet til skattekommisjonen, som foreslo en sats mellom 0,25 og 0,75 prosent.
 
-    Noe er også gjort allerede. I statsbudsjettet for 2027 foreslo regjeringen å [kutte inntektsskatten med 6,4 milliarder kroner](https://www.vg.no/nyheter/i/9kvXOq/statsbudsjett-2027-regjeringen-foreslaar-skattekutt-paa-6-4-milliarder-kroner), og viste til kommisjonen.
+    Noe er også gjort allerede: I statsbudsjettet for 2027 foreslo regjeringen å [kutte inntektsskatten med 6,4 milliarder kroner](https://www.vg.no/nyheter/i/9kvXOq/statsbudsjett-2027-regjeringen-foreslaar-skattekutt-paa-6-4-milliarder-kroner), og viste til kommisjonen.
 - type: tabell
   overskrift: Kommisjonen og regjeringen, punkt for punkt
   bakgrunn: lys
@@ -48,9 +48,7 @@ seksjoner:
   overskrift: Hvem tjener på det?
   bakgrunn: hvit
   tekst: |-
-    Det vet vi først når forslaget kommer.
-
-    Men hvis lekkasjen stemmer, kan vi bruke kommisjonens egne tall. Med en sats på 0,75 prosent får den rikeste prosenten i snitt 63 000 kroner lavere formuesskatt i året, og 45 prosent av hele kuttet. Det avhenger av hvilke bunnfradrag regjeringen velger, så tallene kan endre seg.
+    Det vet vi først når forslaget kommer, men hvis lekkasjen stemmer, kan vi bruke kommisjonens egne tall. Med en sats på 0,75 prosent får den rikeste prosenten i snitt 63 000 kroner lavere formuesskatt i året, og 45 prosent av hele kuttet. Det avhenger av hvilke bunnfradrag regjeringen velger, så tallene kan endre seg.
 
     Tallene står i [Hvem tjener på lavere formuesskatt?](/hvem-tjener-pa-lavere-formuesskatt)
 - type: tekst
@@ -59,7 +57,7 @@ seksjoner:
   tekst: |-
     Forslaget kommer som en stortingsmelding. Det er en rapport fra regjeringen til Stortinget, og den endrer ingen lover i seg selv.
 
-    Etterpå skal partiene forhandle. Stoltenberg håper på et skatteforlik før sommeren, og vil helst ha med partier fra begge sider. [Partiene står langt fra hverandre](/hva-mener-partiene-om-skattereformen).
+    Etterpå skal partiene forhandle, og Stoltenberg håper på et skatteforlik før sommeren, helst med partier fra begge sider. Problemet er bare at [partiene står langt fra hverandre](/hva-mener-partiene-om-skattereformen).
 
     Blir de enige, kommer endringene i statsbudsjettene etterpå, [tidligst fra 2028](https://frifagbevegelse.no/nyheter/skatt-stoltenberg-har-en-bortimot-umulig-jobb-foran-seg-mener-ekspert-6.158.1216287.15885f5198).
 - type: kildeliste

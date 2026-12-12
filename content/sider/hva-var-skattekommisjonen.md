@@ -20,13 +20,13 @@ seksjoner:
   overskrift: Ikke et ekspertutvalg
   bakgrunn: hvit
   tekst: |-
-    Når vi hører ordet kommisjon, tenker nok mange på en gruppe eksperter som utreder en sak grundig. Det var ikke dette.
+    Når vi hører ordet kommisjon, tenker nok mange på en gruppe eksperter som utreder en sak grundig, men det var ikke dette.
 
-    Skattekommisjonen hadde tolv medlemmer. Åtte av dem var foreslått av hvert sitt parti på Stortinget. Alle partiene utenom FrP var med. I tillegg satt det to skattejurister og to samfunnsøkonomer der. Lederen var Eigil Knutsen, som tidligere ledet finanskomiteen på Stortinget for Arbeiderpartiet.
+    Skattekommisjonen hadde tolv medlemmer, og åtte av dem var foreslått av hvert sitt parti på Stortinget. Alle partiene utenom FrP var med. I tillegg satt det to skattejurister og to samfunnsøkonomer der, og lederen var Eigil Knutsen, som tidligere ledet finanskomiteen på Stortinget for Arbeiderpartiet.
 
     Dette var altså mer en slags forhandling før forhandlingene, enn en utredning.
 
-    Kommisjonen hadde også en referansegruppe med LO, NHO, Revisorforeningen, Tax Justice Norge og gründerorganisasjonen NAST. Den hadde tre møter.
+    Kommisjonen hadde også en referansegruppe med LO, NHO, Revisorforeningen, Tax Justice Norge og gründerorganisasjonen NAST, som hadde tre møter.
 - type: tabell
   overskrift: Hvem satt i kommisjonen?
   bakgrunn: lys
@@ -50,34 +50,34 @@ seksjoner:
   overskrift: Kommisjonen hadde dårlig tid
   bakgrunn: hvit
   tekst: |-
-    Kommisjonen ble [oppnevnt 19. desember 2025](https://www.regjeringen.no/no/dokumenter/nou-2026-9/id3167167/?ch=3) og leverte rapporten 24. juni 2026. I praksis jobbet den fra midten av januar til midten av juni, altså i fem måneder. Den hadde 17 møter.
+    Kommisjonen ble [oppnevnt 19. desember 2025](https://www.regjeringen.no/no/dokumenter/nou-2026-9/id3167167/?ch=3) og leverte rapporten 24. juni 2026. I praksis jobbet den fra midten av januar til midten av juni, altså i fem måneder, og den hadde 17 møter.
 
-    Til sammenligning: Det forrige skatteutvalget, som bare besto av fagfolk, ble [oppnevnt i juni 2021 og leverte i desember 2022](https://www.regjeringen.no/no/dokumenter/horing-nou-2022-20-et-helhetlig-skattesystem/id2952276/). Det brukte halvannet år.
+    Til sammenligning ble det forrige skatteutvalget, som bare besto av fagfolk, [oppnevnt i juni 2021 og leverte i desember 2022](https://www.regjeringen.no/no/dokumenter/horing-nou-2022-20-et-helhetlig-skattesystem/id2952276/). Det brukte altså halvannet år.
 
-    Det merkes i rapporten. På flere viktige områder, som privat forbruk i selskaper og arv av aksjer, lander kommisjonen på at dette bør utredes videre.
+    Det merkes i rapporten: På flere viktige områder, som privat forbruk i selskaper og arv av aksjer, lander kommisjonen på at dette bør utredes videre.
 - type: tekst
   overskrift: Oppdraget var bestemt på forhånd
   bakgrunn: lys
   tekst: |-
-    Og så er det mandatet, altså oppdraget kommisjonen fikk av regjeringen.
+    Så er det mandatet, altså oppdraget kommisjonen fikk av regjeringen.
 
-    Kommisjonen skulle gi råd om en skattereform som bidrar til et «konkurransedyktig skattenivå for norsk næringsliv». Den skulle foreslå ting som et flertall på Stortinget kan stille seg bak, på tvers av blokkene. Og den fikk beskjed om å peke på hvilke skattelettelser som er viktigst, hvis forliket ender med lavere skatter samlet.
+    Kommisjonen skulle gi råd om en skattereform som bidrar til et «konkurransedyktig skattenivå for norsk næringsliv». Den skulle foreslå ting som et flertall på Stortinget kan stille seg bak, på tvers av blokkene, og den fikk beskjed om å peke på hvilke skattelettelser som er viktigst, hvis forliket ender med lavere skatter samlet.
 
-    Legg merke til hva som ikke står der. Mandatet spør ikke om de rikeste betaler for lite skatt. [De aller rikeste i Norge betaler 22 prosent av inntekten sin i skatt](/skatt-etter-inntekt-i-norge), mens resten av oss betaler mellom 42 og 56 prosent. Det var ikke det kommisjonen skulle gjøre noe med.
+    Legg merke til hva som ikke står der: Mandatet spør ikke om de rikeste betaler for lite skatt. [De aller rikeste i Norge betaler 22 prosent av inntekten sin i skatt](/skatt-etter-inntekt-i-norge), mens vi andre betaler mellom 42 og 56 prosent. Men det var altså ikke det kommisjonen skulle gjøre noe med.
 - type: tekst
   overskrift: To partier var ikke med til slutt
   bakgrunn: hvit
   tekst: |-
     FrP ville ikke være med i kommisjonen i det hele tatt.
 
-    Rødt sitt medlem, Astrid Hauge Rambøl, trakk seg en uke før rapporten kom. Hun mente forslaget ville gi [«massive skattekutt til de aller rikeste»](https://www.nrk.no/norge/advarer-ap-mot-skatteforlik-til-hoyre_-_-parodisk-1.17930194).
+    Rødt sitt medlem, Astrid Hauge Rambøl, trakk seg en uke før rapporten kom, og mente forslaget ville gi [«massive skattekutt til de aller rikeste»](https://www.nrk.no/norge/advarer-ap-mot-skatteforlik-til-hoyre_-_-parodisk-1.17930194).
 
     Da rapporten ble lagt frem, var det altså sju partier som hadde et medlem der.
 - type: tekst
   overskrift: Hvorfor betyr dette noe?
   bakgrunn: lys
   tekst: |-
-    Når regjeringen i januar viser til «skattekommisjonens anbefalinger», er det lett å tro at det er snakk om faglige råd. Det er det bare delvis.
+    Når regjeringen i januar viser til «skattekommisjonens anbefalinger», er det lett å tro at det er snakk om faglige råd, men det er det bare delvis.
 
     Det er først og fremst et kompromiss mellom partier, laget før de egentlige forhandlingene har begynt. Og rammene for kompromisset var lagt på forhånd: Skattene på næringslivet og eierne skulle ned.
 - type: kildeliste

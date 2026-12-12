@@ -2830,3 +2830,15 @@ Gaute ba om en gjennomgang av de upubliserte sidene mot Instagram-arkivet, for a
 
 Kontroll: `npx next build` går gjennom. De nye setningene står i de bygde sidene, sidene har fortsatt noindex, og
 alle 29 utkast er fortsatt utkast. Sidene er ikke åpnet i nettleser etter endringen.
+
+## 12. desember 2026 (kveld, del 4): Setningsrytmen på de ni skattereform-sidene
+
+- Gaute sa ja til å få setningsrytmen skrevet om på de ni skattereform-utkastene, etter stemmeprofilen over.
+- 69 steder er korte setninger bundet sammen med «men», «og», «så», «mens», «fordi» eller kolon. Ingen tall, lenker,
+  tabeller, punktlister eller «Kort fortalt» er endret. «Resten av oss» er blitt «vi andre», og «Problemet er bare
+  at» er brukt to steder.
+- Ord per setning i løpende tekst, median før og etter: skattekommisjonen 11 → 15, forslagene 8 → 11,
+  skattehullene 12 → 13, regjeringen 10 → 15, hvem tjener 11 → 14, verdsettelsesrabatt 11 → 11,5,
+  fritaksmetoden 10 → 13, partiene 12 → 12, oversikten 8 → 8 (snittet gikk fra 9,5 til 11,4). Gaute ligger på 15.
+- Skriptet og lista over alle byttene ligger i Claudes arbeidsområde (`/home/claude/stemme/rytme.json`), ikke i repoet.
+- Alle ni er fortsatt `utkast: true`. Bygget går gjennom. Sidene er ikke åpnet i nettleser.

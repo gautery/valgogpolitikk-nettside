@@ -34,18 +34,16 @@ seksjoner:
   overskrift: Et eksempel
   bakgrunn: hvit
   tekst: |-
-    Si at du har aksjer for 100 millioner kroner. Da betaler du formuesskatt som om du hadde 80 millioner.
-
-    Har du 100 millioner kroner i banken, betaler du skatt av hele summen.
+    Si at du har aksjer for 100 millioner kroner. Da betaler du formuesskatt som om du hadde 80 millioner. Har du 100 millioner kroner i banken, må du derimot betale skatt av hele summen.
 
     Derfor er satsen for aksjer i praksis 0,88 prosent, og ikke 1,1.
 - type: tekst
   overskrift: Hvem tjener på rabattene?
   bakgrunn: lys
   tekst: |-
-    Alle som eier bolig, tjener på rabatten for boligen. Den er den største.
+    Alle som eier bolig, tjener på rabatten for boligen, og den er den største.
 
-    Men rabatten på aksjer er verdt mest for de aller rikeste, fordi de har det meste av formuen sin i aksjer. Folk som har sparepengene sine i banken, får ingen rabatt.
+    Men rabatten på aksjer er verdt mest for de aller rikeste, fordi de har det meste av formuen sin i aksjer, mens folk som har sparepengene sine i banken, ikke får noen rabatt.
 
     I tillegg kommer en rabatt som ikke står i tabellen. Aksjer i selskaper som ikke er på børs, telles etter den skattemessige verdien av det selskapet eier, og ikke etter hva aksjene kunne vært solgt for. [SSB anslår](/formuesfordelingen-i-norge) at de står i skattemeldingen med cirka en tredjedel av den reelle verdien. Den rabatten blir stående, også hvis de andre fjernes. Her burde Finansdepartementet funnet en annen løsning, siden de vet at dagens løsning undervurderer selskapene.
 - type: tekst
@@ -65,9 +63,9 @@ seksjoner:
   tekst: |-
     For de fleste, nei.
 
-    For aksjer går satsen i praksis ned fra 0,88 prosent til mellom 0,25 og 0,75 prosent. Selv med den høyeste satsen blir skatten lavere.
+    For aksjer går satsen i praksis ned fra 0,88 prosent til mellom 0,25 og 0,75 prosent, så selv med den høyeste satsen blir skatten lavere.
 
-    For boligen din forsvinner rabatten, men du får et eget fradrag på minst 7 millioner kroner i stedet. Har du en veldig dyr bolig, kan skatten gå opp.
+    For boligen din forsvinner rabatten, men du får et eget fradrag på minst 7 millioner kroner i stedet. Har du en veldig dyr bolig, kan skatten likevel gå opp.
 
     For penger i banken går satsen ned, siden det ikke var noen rabatt å miste.
 

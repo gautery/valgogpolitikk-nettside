@@ -20,20 +20,20 @@ seksjoner:
   overskrift: Hva sier regelen?
   bakgrunn: hvit
   tekst: |-
-    Fritaksmetoden står i skatteloven § 2-38. Den sier at selskaper som hovedregel ikke betaler skatt på utbytte og gevinst fra aksjer de eier i andre selskaper.
+    Fritaksmetoden står i skatteloven § 2-38, og den sier at selskaper som hovedregel ikke betaler skatt på utbytte og gevinst fra aksjer de eier i andre selskaper.
 
-    Begrunnelsen er at overskuddet allerede er skattlagt én gang, i selskapet som tjente pengene. Uten regelen ville det samme overskuddet blitt skattlagt på nytt for hvert selskap det går gjennom.
+    Begrunnelsen er at overskuddet allerede er skattlagt én gang, i selskapet som tjente pengene, og uten regelen ville det samme overskuddet blitt skattlagt på nytt for hvert selskap det går gjennom.
 
     Det finnes ett lite unntak, treprosentregelen: Selskapet må regne 3 prosent av utbyttet som inntekt, og betale skatt av det.
 - type: tekst
   overskrift: Hvordan brukes den?
   bakgrunn: lys
   tekst: |-
-    De fleste som eier mye, eier ikke bedriftene sine direkte. De eier et holdingselskap, som igjen eier bedriftene.
+    De fleste som eier mye, eier ikke bedriftene sine direkte, men gjennom et holdingselskap som igjen eier bedriftene.
 
-    Når bedriften går med overskudd, betaler den 22 prosent selskapsskatt. Resten kan deles ut som utbytte til holdingselskapet. Der kommer det nesten ingen ny skatt. Holdingselskapet må bare skatte av 3 prosent av utbyttet. Det blir 66 øre for hver hundrelapp. Eier holdingselskapet mer enn 90 prosent av bedriften, slipper det også dette.
+    Når bedriften går med overskudd, betaler den 22 prosent selskapsskatt. Resten kan deles ut som utbytte til holdingselskapet, og der kommer det nesten ingen ny skatt. Holdingselskapet må bare skatte av 3 prosent av utbyttet, altså 66 øre for hver hundrelapp. Eier holdingselskapet mer enn 90 prosent av bedriften, slipper det også dette.
 
-    Holdingselskapet kan bruke pengene til å kjøpe nye aksjer, eiendom eller andre bedrifter. Eieren betaler først utbytteskatt når pengene tas ut privat. Det kan gå mange år. Og mange tar ut lite, fordi holdingselskapet er der formuen bor.
+    Holdingselskapet kan bruke pengene til å kjøpe nye aksjer, eiendom eller andre bedrifter. Eieren betaler først utbytteskatt når pengene tas ut privat, og det kan gå mange år. Og mange tar ut lite, fordi holdingselskapet er der formuen bor.
 
     Vi som er lønnsmottakere, må selvfølgelig betale full skatt før vi eventuelt kan investere eller spare.
 - type: tabell
@@ -51,16 +51,16 @@ seksjoner:
   tekst: |-
     Så lenge pengene blir stående i selskapet, er skatten altså 22 prosent.
 
-    Det er omtrent så mye de aller rikeste i Norge betaler i skatt. Forskerne Marius Ring, David Seim og Gabriel Zucman har regnet ut hva alle grupper betaler i skatter og avgifter, medregnet blant annet moms. [Helt på toppen er skatten 22 prosent](/skatt-etter-inntekt-i-norge). Resten av oss betaler mellom 42 og 56 prosent.
+    Det er omtrent så mye de aller rikeste i Norge betaler i skatt. Forskerne Marius Ring, David Seim og Gabriel Zucman har regnet ut hva alle grupper betaler i skatter og avgifter, medregnet blant annet moms. [Helt på toppen er skatten 22 prosent](/skatt-etter-inntekt-i-norge), mens vi andre betaler mellom 42 og 56 prosent.
 - type: tekst
   overskrift: Hva vil skattekommisjonen?
   bakgrunn: lys
   tekst: |-
     Skattekommisjonen vil beholde fritaksmetoden som den er.
 
-    Kommisjonen var ikke enig med seg selv. Tre medlemmer pekte på at overskuddene som blir stående i selskapene, har økt mye, og ville utrede om regelen bør begrenses. Tre andre advarte mot i det hele tatt å utrede det. Flertallet landet på å ikke gjøre noe.
+    Kommisjonen var ikke enig med seg selv. Tre medlemmer pekte på at overskuddene som blir stående i selskapene, har økt mye, og ville utrede om regelen bør begrenses, mens tre andre advarte mot i det hele tatt å utrede det. Flertallet landet på å ikke gjøre noe.
 
-    SV og Rødt vil gå et lite steg. I budsjettene sine for 2027 foreslår de at selskapene skal skatte av 7,5 og 5 prosent av utbyttet, i stedet for 3. [Se hva alle partiene mener](/hva-mener-partiene-om-skattereformen#holdingselskaper-og-skattehull).
+    SV og Rødt vil gå et lite steg: I budsjettene sine for 2027 foreslår de at selskapene skal skatte av 7,5 og 5 prosent av utbyttet, i stedet for 3. [Se hva alle partiene mener](/hva-mener-partiene-om-skattereformen#holdingselskaper-og-skattehull).
 
     I høringen etterpå støttet [NHO](https://www.nho.no/tema/skatter-og-avgifter/artikler/2026/skattekommisjonen-peker-riktig-vei--men-stortinget-ma-ga-lenger/) å beholde regelen. [Tax Justice Norge](https://taxjustice.no/assets/documents/Importert/NOU-2026-9-TJNs-h%C3%B8ringsinnspill-1.pdf) pekte på at den gjør det mulig å samle opp overskudd i holdingselskaper i svært lang tid, og at det er de med høyest inntekt og formue som tjener på det.
 
