@@ -2894,7 +2894,9 @@ alle 29 utkast er fortsatt utkast. Sidene er ikke åpnet i nettleser etter endri
   døgn. «Svar» er Gautes egne kommentarer under innlegget. Argumentgrep, hvem han nevner og emner er ordsøk.
   Hull mot nettsida er målt med ordlikhet mellom hvert innlegg og hver side.
 - Hovedfunn: skatt på de rikeste er 17 av 65 innlegg og 36 prosent av følgerne. Myteinnlegg ga 52 nye følgere i
-  median, nyhetsinnlegg 14. Over 10 slides ga 61, 6 eller færre 22. Ap er nevnt i 51 prosent av innleggene.
+  median, nyhetsinnlegg 14. Over 10 slides ga 61, 6 eller færre 22. Ap, FrP og Høyre er nevnt i hvert fjerde innlegg hver (26, 25 og 24 prosent,
+  målt i løpende tekst). Første versjon sa 51 prosent for Ap. Det var feil, fordi partinavnene på siste linje i
+  bildetekstene ble talt med.
   Arbeid, trygd og velferd ga 6 i median.
 - Innlegg uten side på nettsida: fagforeninger (319), «topp 5 verste» (293), lakseskatten (131), renta (130),
   klima og de rikeste (110), arbeidstid (86), strømleverandører (68), dagligvare (61).
