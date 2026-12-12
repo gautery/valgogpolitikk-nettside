@@ -47,6 +47,10 @@ content:
         description: Vises i nettleserfanen og i søkeresultater.
         type: string
         required: true
+      - name: kortnavn
+        label: Kort navn (bare for oversiktssider)
+        description: F.eks. «Skattereformen 2027». Sider som har dette i linja over tittelen, hører til denne oversiktssiden og får «Neste sak» nederst. Trengs bare når tittelen er for lang til å stå i den linja. Ellers tomt.
+        type: string
       - name: beskrivelse
         label: Beskrivelse for søkemotorer
         type: text
@@ -1142,6 +1146,10 @@ components:
           - name: nesteMerke
             label: Lenke til neste sak nederst på sidene
             description: F.eks. «Neste myte». Står det noe her, får hver side i lista en lenke til den neste saken nederst på siden. Tomt gir ingen lenke.
+            type: string
+          - name: forrigeMerke
+            label: Lenke til forrige sak nederst på sidene
+            description: F.eks. «Forrige sak». Står det noe her også, leses sakene i rekkefølge. Hver side får en liten lenke til saken foran, rekka fortsetter i neste saksliste på siden, og den siste saken peker ikke tilbake til den første. Tomt gir bare lenke til neste sak.
             type: string
           - name: bilde
             label: Bilde (gjør lista til en toppseksjon)

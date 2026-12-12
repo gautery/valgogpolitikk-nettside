@@ -2340,3 +2340,51 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - **Videre plan (ikke gjort):** egne sider for «Hvem tjener på lavere formuesskatt?», «Hva er verdsettelsesrabatt?»,
   myten «Norge er det eneste landet med formuesskatt», «Skattehullene reformen ikke tetter» (utkastene om
   holdingselskaper og privat forbruk finnes) og «Hva mener partiene om skattereformen?». Sveits-siden er utkast.
+
+## 12. desember 2026, formiddag: skattereformen delt i åtte saker, med «Forrige» og «Neste»
+
+- Gaute ville ha mer flyttet ut i egne saker: en kort intro foran hver del, en liste med sakene, og piler nederst.
+  Han sa ja til åtte saker, partiene samlet på én side, og oversikten bygd om. Alt er utkast.
+- **`/skattereform` er nå oversikt:** «Kort fortalt», «Hvor står saken nå?», fire sakslister (Del 1–4) med intro,
+  «Korte svar» (liste som kan åpnes), påmelding til nyhetsbrevet og kilder. Den lange teksten er flyttet ut.
+- **De åtte sakene** (alle har «Skattereformen 2027» i linja over tittelen, og slutter med knappen «Til oversikten
+  over skattereformen»):
+  1. `/hva-var-skattekommisjonen`
+  2. `/skattekommisjonens-forslag`
+  3. `/skattehull-skattekommisjonen-ikke-tetter`
+  4. `/hva-foreslar-regjeringen-i-skattereformen` (fylles ut den dagen meldingen kommer)
+  5. `/hvem-tjener-pa-lavere-formuesskatt`
+  6. `/hva-mener-partiene-om-skattereformen` (tabell øverst, så ett avsnitt per parti med anker, f.eks. `#hoyre`)
+  7. `/hva-er-verdsettelsesrabatt`
+  8. `/hva-er-fritaksmetoden`
+- **Nytt i koden:**
+  - Sider har fått feltet «Kort navn (bare for oversiktssider)» (`kortnavn`). Sider som har det korte navnet i linja
+    over tittelen, hører til oversikten. Trengs fordi tittelen på `/skattereform` er for lang til å stå i den linja.
+  - Sakslista har fått «Lenke til forrige sak nederst på sidene» (`forrigeMerke`). Står det noe der, leses sakene i
+    rekkefølge på tvers av sakslistene på oversikten: første sak har ingen «forrige», siste har ingen «neste».
+    Uten det feltet er alt som før (mytene: bare «Neste myte», og etter den siste kommer den første).
+    Koden: `sakrekke` i `src/lib/sider.ts`, `src/components/NesteSak.tsx`.
+  - En oversikt som er utkast, regnes nå som oversikt for sider som selv er utkast (`forelderSide`). Publiserte sider
+    ser fortsatt bare publiserte oversikter og saker.
+  - Mellomtitler i tekstklosser (`##`) får et anker av teksten («Høyre» → `#hoyre`).
+- **Ny tekst som ikke sto i det første utkastet, og som Gaute bør lese ekstra nøye:**
+  - Medlemslista i kommisjonen (navn og stilling fra NOU kap. 2).
+  - Eksempelet med aksjeformuer på 10, 50, 500 mill. og 5 mrd. kr på `/hvem-tjener-pa-lavere-formuesskatt`. Det er
+    Claudes regnestykke, merket «Mitt eget regnestykke»: i dag 80 prosent verdsetting, bunnfradrag 1,9 mill., 1 prosent
+    opp til 21,5 mill. og 1,1 prosent over. Forslaget: 100 prosent, bunnfradrag 2 mill., én sats. Ingen bolig, ingen gjeld.
+  - Regnestykket 22 → 51,5 prosent på `/hva-er-fritaksmetoden` (22 + 78 × 37,84 prosent).
+  - Grensen på 14 mill. kr for høy verdsetting av primærbolig i 2026 er fra et oppslag i NOU kap. 6. Statsbudsjettet
+    for 2026 ble omtalt med 10 mill. kr. Ikke avklart.
+  - At forslaget om privat konsum i selskap fra 2022 «ikke er innført», er fra Claudes kunnskap, ikke slått opp.
+  - Høringssvarene fra NHO og Tax Justice Norge er gjengitt fra utdrag i søk.
+  - Nyhetsbrev-teksten på oversikten lover «en e-post når skattereformen legges fram». Gaute har ikke bedt om den.
+- **Vurderinger i Gautes stemme, i tillegg til dem fra første utkast:** «Rammene for kompromisset var lagt på forhånd:
+  Skattene på næringslivet og eierne skulle ned», «Noen tusenlapper til folk flest, altså», «Hullene som gjør at de
+  aller rikeste betaler 22 prosent, blir altså stående», og at 22 prosent i holdingselskapet er «omtrent så mye de
+  aller rikeste betaler».
+- Kontrollert lokalt på 390 og 1440 punkter: alle åtte har riktig «Neste» og «Forrige», knappen til oversikten,
+  ett skjema, én h1, ingen sidelengs rulling. Tabellen på `/hva-foreslar-regjeringen-i-skattereformen` ruller
+  sideveis i egen boks på mobil. Mytene er som før. Bygg, `tsc` og `eslint` går.
+- **Ikke gjort:** egen side «Hva mener FrP om formuesskatten?» (foreslått som unntak, Gaute har ikke svart), og
+  myten «Norge er det eneste landet med formuesskatt».
+- Tekstene er laget med et skript (`/tmp/gen/lag.py`, ikke i repoet). Fra nå redigeres sidene i Pages CMS.

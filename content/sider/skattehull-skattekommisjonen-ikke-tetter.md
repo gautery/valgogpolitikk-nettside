@@ -1,0 +1,101 @@
+---
+tittel: Hvilke skattehull vil ikke skattekommisjonen tette?
+beskrivelse: De aller rikeste betaler lavest skatt, fordi inntektene blir stående i holdingselskaper. Det gjør ikke skattekommisjonen noe med.
+utkast: true
+oppdatert: '2026-12-12'
+seksjoner:
+- type: toppfelt
+  overlinje: Skattereformen 2027
+  tittel: Hvilke skattehull vil ikke skattekommisjonen tette?
+  ingress: De aller rikeste betaler lavest skatt av alle, fordi inntektene deres blir stående i holdingselskaper. Det gjør ikke kommisjonen noe med.
+  bokrygger: false
+  konfetti: false
+  farge: mork
+- type: kortfortalt
+  tekst: |-
+    - Reglene for holdingselskaper blir som i dag.
+    - Arvinger kan fortsatt overta aksjer uten at gevinsten blir skattlagt.
+    - De to hullene kommisjonen vil tette, gir 2,3 milliarder kroner i året. Kuttet i formuesskatten er på mellom 6,3 og 25,2 milliarder.
+- type: tekst
+  overskrift: Hvorfor betaler de rikeste så lite?
+  bakgrunn: hvit
+  tekst: |-
+    Forskerne Marius Ring, David Seim og Gabriel Zucman har regnet ut hva alle grupper i Norge betaler i skatter og avgifter, medregnet blant annet moms. De fleste av oss betaler mellom 42 og 56 prosent av inntekten. [De aller rikeste betaler 22 prosent](/skatt-etter-inntekt-i-norge).
+
+    Grunnen er først og fremst at inntektene deres blir stående i holdingselskaper. Der kan pengene investeres videre uten at eieren betaler skatt, så lenge de ikke tas ut privat. Regelen som gjør dette mulig, heter [fritaksmetoden](/hva-er-fritaksmetoden).
+
+    Hva gjør kommisjonen med dette? Ikke så mye.
+- type: tabell
+  overskrift: Hull for hull
+  bakgrunn: lys
+  beskrivelse: Skattehull og hva skattekommisjonen foreslår å gjøre med hvert av dem.
+  tabell: |-
+    Skattehull | Hva kommisjonen vil | Gir staten per år
+    Holdingselskaper (fritaksmetoden) | Beholde reglene som i dag | 0
+    Utbytteskatten | Uendret, 37,84 prosent | 0
+    Arv av aksjer med gevinst som ikke er skattlagt | Flertallet vil ikke skattlegge gevinsten når personer arver. Arv til selskaper skal utredes | Ikke anslått
+    Privat forbruk som selskapet betaler | Skal vurderes på nytt. Ingen konkret regel | Ikke anslått
+    Skattefri tilbakebetaling av innbetalt kapital | Tettes | +2,0 mrd. kr
+    Utbetalinger til utlandet når selskaper legges ned | Skal utredes | +0,3 mrd. kr
+  note: 'Kilde: [NOU 2026: 9](https://www.regjeringen.no/no/dokumenter/nou-2026-9/id3167167/?ch=6), kapittel 5, og tabell 11.1.'
+- type: tekst
+  overskrift: Holdingselskapene
+  bakgrunn: hvit
+  tekst: |-
+    Dette er det store hullet. Kommisjonen var uenig med seg selv.
+
+    Tre av medlemmene pekte på at overskuddene som blir stående i selskapene, har økt mye. De mente det kan gi en uheldig opphopning av kapital, og ville utrede om fritaksmetoden bør begrenses. Tre andre medlemmer advarte mot i det hele tatt å utrede det.
+
+    Flertallet landet på å la reglene stå som de er.
+- type: tekst
+  overskrift: Arv av aksjer
+  bakgrunn: lys
+  tekst: |-
+    Når noen arver aksjer i dag, overtar de også den gamle inngangsverdien. Gevinsten som har bygd seg opp, blir ikke skattlagt før arvingen selger. Hvis aksjene aldri selges, kommer skatten aldri.
+
+    Tre medlemmer ville skattlegge gevinsten når aksjer går i arv eller gis bort. Flertallet sa nei, så lenge arvingen er en person som bor i Norge.
+
+    Det eneste flertallet vil, er å utrede skatt når aksjer overføres til selskaper og andre som ikke er personer.
+- type: tekst
+  overskrift: Privat forbruk som selskapet betaler
+  bakgrunn: hvit
+  tekst: |-
+    Biler, boliger og båter som eies av selskapet, men brukes privat av eieren, er et kjent problem. Finansdepartementet sendte ut et forslag om strengere regler i 2022. Det er ikke innført.
+
+    Kommisjonen mener saken bør vurderes på nytt, med mer målrettede regler enn sist. Den foreslår ingen konkret regel.
+- type: tekst
+  overskrift: Skjermingsfradraget blir litt større
+  bakgrunn: lys
+  tekst: |-
+    Skjermingsfradraget gjør at en del av utbyttet er skattefritt. Flertallet vil gjøre det litt rausere: Fradrag som ikke er brukt, skal ikke lenger gå tapt når aksjene selges.
+
+    Flertallet vil også endre renta som brukes til å regne ut fradraget. Det koster staten rundt 200 millioner kroner i året.
+- type: tekst
+  overskrift: Det kommisjonen faktisk vil tette
+  bakgrunn: hvit
+  tekst: |-
+    To ting:
+
+    - **Innbetalt kapital.** I dag kan eiere ta ut penger fra selskapet skattefritt, som tilbakebetaling av det som en gang ble skutt inn. Regjeringen har allerede hatt et forslag om dette på høring, og kommisjonen mener det bør følges opp. Det gir rundt 2 milliarder kroner i året på sikt.
+    - **Selskaper som legges ned.** Kommisjonen vil utrede om utbetalinger til eiere i utlandet skal regnes som utbytte, slik at Norge kan kreve skatt. Det er anslått til 300 millioner kroner i året, og kommisjonen sier selv at tallet er svært usikkert.
+- type: tekst
+  overskrift: Oppsummert
+  bakgrunn: lys
+  tekst: |-
+    De to hullene kommisjonen vil tette, gir til sammen rundt 2,3 milliarder kroner i året. Kuttet i formuesskatten er på mellom 6,3 og 25,2 milliarder.
+
+    Hullene som gjør at de aller rikeste betaler 22 prosent, blir altså stående. Samtidig får de samme folkene [lavere formuesskatt](/hvem-tjener-pa-lavere-formuesskatt).
+- type: kildeliste
+  overskrift: Kilder
+  kilder:
+  - navn: 'NOU 2026: 9 Veien mot et bedre og mer forutsigbart skattesystem'
+    utgiver: Skattekommisjonen, juni 2026
+    lenke: https://www.regjeringen.no/no/dokumenter/nou-2026-9/id3167167/
+  - navn: Personal Holding Companies, Tax Progressivity, and Inequality
+    utgiver: Marius Ring, David Seim og Gabriel Zucman, NBER Working Paper 35534, 2026
+    lenke: https://www.nber.org/papers/w35534
+- type: knapp
+  tekst: Til oversikten over skattereformen
+  lenke: /skattereform
+  bakgrunn: hvit
+---

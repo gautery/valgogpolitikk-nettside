@@ -12,6 +12,11 @@ const INNHOLD = path.join(process.cwd(), "content");
 export type Side = {
   slug: string;
   tittel: string;
+  /**
+   * Kort navn på en oversiktsside, f.eks. «Skattereformen 2027». Sider som har dette i linja over tittelen, hører til
+   * oversiktssiden. Trengs bare når tittelen er for lang til å stå i den linja.
+   */
+  kortnavn: string;
   beskrivelse: string;
   utkast: boolean;
   /** «Sist oppdatert» som ÅÅÅÅ-MM-DD. Vises under ingressen i toppfeltet og sendes til søkemotorene. */
@@ -27,6 +32,7 @@ function lesFil(fil: string, slug: string): Side | null {
   return {
     slug,
     tittel: data.tittel ?? "",
+    kortnavn: typeof data.kortnavn === "string" ? data.kortnavn.trim() : "",
     beskrivelse: data.beskrivelse ?? "",
     utkast: data.utkast === true,
     oppdatert: datoFelt(data.oppdatert),
@@ -40,6 +46,7 @@ export function lesForside(): Side {
     lesFil(path.join(INNHOLD, "forside.md"), "") ?? {
       slug: "",
       tittel: "",
+      kortnavn: "",
       beskrivelse: "",
       utkast: false,
       mal: "",
@@ -70,41 +77,64 @@ export function overlinje(s: Side): string {
 
 /**
  * Siden denne hører inn under. En leksjon med overlinja «Grunnkurs i økonomisk ulikhet, leksjon 1 av 8» hører til siden
- * som heter «Grunnkurs i økonomisk ulikhet». Brukes til brødsmulestien søkemotorene får. Utkast regnes ikke med.
+ * som heter «Grunnkurs i økonomisk ulikhet». Har oversiktssiden et kort navn («Skattereformen 2027»), holder det at
+ * overlinja begynner med det. Brukes til brødsmulestien søkemotorene får, og til «Neste sak».
+ * En oversiktsside som er utkast, regnes bare med for sider som selv er utkast.
  */
 export function forelderSide(s: Side): Side | null {
   const o = overlinje(s).toLowerCase();
   if (!o) return null;
-  return hentAlleSider().find((a) => a.slug !== s.slug && !a.utkast && a.tittel && o.startsWith(a.tittel.trim().toLowerCase())) ?? null;
+  const passer = (navn: string) => navn.trim() !== "" && o.startsWith(navn.trim().toLowerCase());
+  return hentAlleSider().find((a) => a.slug !== s.slug && (!a.utkast || s.utkast) && (passer(a.tittel) || passer(a.kortnavn))) ?? null;
 }
 
 /**
- * Neste sak i lista på oversiktssiden over, f.eks. neste myte på «Myter om norsk politikk».
+ * Lenkene nederst på en side som står i en saksliste på oversiktssiden over: neste sak, og eventuelt forrige.
  * Gjelder bare når sakslista har fått et merke i feltet «Lenke til neste sak» (nesteMerke), og siden selv står i lista.
- * Utkast regnes ikke med. Etter den siste saken kommer den første.
+ *
+ * Uten merke for forrige sak (f.eks. mytene): bare «neste», og etter den siste saken kommer den første.
+ * Med merke for forrige sak (f.eks. skattereformen): sakene leses i rekkefølge, på tvers av alle sakslistene på
+ * oversiktssiden som har slikt merke. Den første har ingen «forrige», og den siste har ingen «neste».
+ *
+ * Saker som er utkast, regnes bare med når siden selv er utkast.
  */
-export type NesteSak = { merke: string; tittel: string; lenke: string; tekst?: string; oversikt: string };
-export function nesteSak(s: Side): NesteSak | null {
+export type SakLenke = { merke: string; tittel: string; lenke: string; tekst?: string };
+export type Sakrekke = { neste?: SakLenke; forrige?: SakLenke; oversikt: string };
+export function sakrekke(s: Side): Sakrekke | null {
   const forelder = forelderSide(s);
   if (!forelder) return null;
   const slugFra = (lenke?: string) => (lenke ?? "").trim().replace(/^\//, "").replace(/\/$/, "");
-  for (const kloss of forelder.seksjoner) {
-    if (kloss.type !== "saksliste" || !kloss.nesteMerke?.trim()) continue;
+  const lister = forelder.seksjoner.flatMap((kloss) => {
+    if (kloss.type !== "saksliste" || !kloss.nesteMerke?.trim()) return [];
     const saker = (kloss.saker ?? [])
       .map((sak) => ({ sak, slug: slugFra(sak.lenke), side: tilknyttetSide(sak.lenke) }))
-      .filter((x) => x.side && !x.side.utkast);
-    const her = saker.findIndex((x) => x.slug === s.slug);
-    if (her === -1 || saker.length < 2) continue;
-    const neste = saker[(her + 1) % saker.length];
-    return {
-      merke: kloss.nesteMerke.trim(),
-      tittel: neste.sak.tittel || neste.side!.tittel,
-      lenke: `/${neste.slug}`,
-      tekst: neste.sak.tekst,
-      oversikt: `/${forelder.slug}`,
-    };
+      .filter((x) => x.side && (!x.side.utkast || s.utkast));
+    return [{ neste: kloss.nesteMerke.trim(), forrige: kloss.forrigeMerke?.trim() ?? "", saker }];
+  });
+  const min = lister.find((l) => l.saker.some((x) => x.slug === s.slug));
+  if (!min) return null;
+  const lenke = (x: (typeof min.saker)[number], merke: string): SakLenke => ({
+    merke,
+    tittel: x.sak.tittel || x.side!.tittel,
+    lenke: `/${x.slug}`,
+    tekst: x.sak.tekst,
+  });
+  const oversikt = `/${forelder.slug}`;
+  if (!min.forrige) {
+    const her = min.saker.findIndex((x) => x.slug === s.slug);
+    if (min.saker.length < 2) return null;
+    return { neste: lenke(min.saker[(her + 1) % min.saker.length], min.neste), oversikt };
   }
-  return null;
+  const rekke = lister.filter((l) => l.forrige).flatMap((l) => l.saker);
+  const her = rekke.findIndex((x) => x.slug === s.slug);
+  const neste = rekke[her + 1];
+  const forrige = rekke[her - 1];
+  if (!neste && !forrige) return null;
+  return {
+    neste: neste ? lenke(neste, min.neste) : undefined,
+    forrige: forrige ? lenke(forrige, min.forrige) : undefined,
+    oversikt,
+  };
 }
 
 // ── Innstillinger: meny, bunntekst og «Om»-boksen ───────────────

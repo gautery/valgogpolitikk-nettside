@@ -140,12 +140,29 @@ function Avsnitt(p: ComponentProps<"p">) {
 }
 
 // Markdown fra rik tekst-feltet i Pages CMS. «md» betyr ren markdown: ingen kode kjøres.
+/** «Høyre» → «hoyre». Brukes som anker på mellomtitler, så det går an å lenke rett til dem (/side#hoyre). */
+function anker(barn: ReactNode): string | undefined {
+  const tekst = Children.toArray(barn)
+    .map((b) => (typeof b === "string" || typeof b === "number" ? String(b) : ""))
+    .join("");
+  const id = tekst
+    .toLowerCase()
+    .replace(/æ/g, "ae")
+    .replace(/ø/g, "o")
+    .replace(/å/g, "a")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+  return id || undefined;
+}
+
 export async function Markdown({ kilde, klasse }: { kilde: string; klasse?: string }) {
   const { content } = await compileMDX({
     source: kilde,
     options: { mdxOptions: { format: "md" } },
     components: {
-      h2: (p) => <h3 className="mb-3 mt-8 font-display text-xl text-text-primary" {...p} />,
+      h2: (p) => <h3 id={anker(p.children)} className="mb-3 mt-8 scroll-mt-24 font-display text-xl text-text-primary" {...p} />,
       h3: (p) => <h4 className="mb-2 mt-6 text-[17px] font-semibold text-text-primary" {...p} />,
       p: Avsnitt,
       a: ({ href = "", children }) => (

@@ -168,6 +168,11 @@ export type Saksliste = {
    */
   nesteMerke?: string;
   /**
+   * F.eks. «Forrige sak». Står det noe her (og i feltet over), leses sakene i rekkefølge: hver side får også en lenke
+   * til saken foran, rekka går på tvers av sakslistene på siden, og den siste saken peker ikke tilbake til den første.
+   */
+  forrigeMerke?: string;
+  /**
    * Bilde øverst. Står det noe her, blir lista en toppseksjon med overskriften som stor tittel og bildet ved siden av
    * (over på mobil). Sakene kommer rett under.
    */

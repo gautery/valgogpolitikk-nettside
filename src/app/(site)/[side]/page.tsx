@@ -8,7 +8,7 @@ import NesteSak from "@/components/NesteSak";
 import StrukturerteData from "@/components/StrukturerteData";
 import { hentAlleKaruseller, lesKarusell } from "@/lib/karuseller";
 import { artikkelData, brodsmuleData, NETTSTED, norskDato, sideMeta } from "@/lib/seo";
-import { forelderSide, hentAlleSider, lesForside, lesSide, nesteSak, overlinje, type Side as SideType } from "@/lib/sider";
+import { forelderSide, hentAlleSider, lesForside, lesSide, overlinje, sakrekke, type Side as SideType } from "@/lib/sider";
 
 // Sider på toppnivå: valgogpolitikk.no/<adresse>.
 // Adressen er enten en karusellside (content/karuseller) eller en side bygd av
@@ -77,7 +77,7 @@ function strukturert(s: SideType) {
       ? [
           brodsmuleData([
             { navn: "Forsiden", sti: "/" },
-            { navn: forelder.tittel, sti: `/${forelder.slug}` },
+            { navn: forelder.kortnavn || forelder.tittel, sti: `/${forelder.slug}` },
             { navn: s.tittel, sti },
           ]),
         ]
@@ -97,11 +97,11 @@ export default async function Side({ params }: { params: Promise<{ side: string 
   const del = s.utkast ? undefined : { tittel: s.tittel, lenke: `${NETTSTED}/${s.slug}` };
   const kommentar = passerSomKommentar(s);
   const nyhetsbrev = kommentar ? [] : nyhetsbrevNederst(s);
-  // «Neste myte» o.l.: lenke til neste sak i lista på oversiktssiden. Slutter siden med en knapp tilbake til
-  // oversikten, står lenken rett over knappen. Ellers står den etter innholdet.
-  const neste = kommentar ? null : nesteSak(s);
+  // «Neste myte», «Neste sak» og «Forrige sak»: lenker til sakene ved siden av i lista på oversiktssiden. Slutter siden
+  // med en knapp tilbake til oversikten, står lenkene rett over knappen. Ellers står de etter innholdet.
+  const rekke = kommentar ? null : sakrekke(s);
   const siste = s.seksjoner.at(-1);
-  const tilbakeknapp = neste && siste?.type === "knapp" && (siste.lenke ?? "").trim().replace(/\/$/, "") === neste.oversikt ? siste : null;
+  const tilbakeknapp = rekke && siste?.type === "knapp" && (siste.lenke ?? "").trim().replace(/\/$/, "") === rekke.oversikt ? siste : null;
   const innhold = tilbakeknapp ? s.seksjoner.slice(0, -1) : s.seksjoner;
   return (
     <>
@@ -114,7 +114,7 @@ export default async function Side({ params }: { params: Promise<{ side: string 
         </div>
       )}
       {kommentar ? <KommentarSide s={s} del={del} /> : <Klosser seksjoner={innhold} ktx={{ utkastSide: s.utkast, oppdatert: s.oppdatert, del }} />}
-      {neste && <NesteSak neste={neste} />}
+      {rekke && <NesteSak rekke={rekke} />}
       {tilbakeknapp && <Klosser seksjoner={[tilbakeknapp]} />}
       {nyhetsbrev.length > 0 && <Klosser seksjoner={nyhetsbrev} />}
       {del && erArtikkel(s) && !kommentar && (
