@@ -2625,3 +2625,18 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   - «Neste myte»: fra Høyre/FrP-velgerne til denne, og fra denne til Finland.
 - Kontrollert lokalt på 390 og 1440 punkter: seks saker på `/myter`, alle bildene lastes, ett skjema, ingen sidelengs
   rulling. Siden er ikke lenger merket utkast eller noindex.
+
+## 12. desember 2026 (ca. 17.20): linja over tittelen lenker tilbake til oversikten (greina `utkast/overlinje-lenke`)
+
+- Gaute ba om at den lille linja øverst på mytesidene, «Myter om norsk politikk», blir klikkbar og går tilbake til
+  `/myter`, så leseren har en vei tilbake.
+- **Løsningen gjelder alle sider som hører til en oversikt** (`forelderSide`): navnet på oversikten i linja over
+  tittelen er en understreket lenke med pil foran, «← Myter om norsk politikk». Det som står etter navnet, er
+  vanlig tekst («← Grunnkurs i økonomisk ulikhet, leksjon 1 av 8»: bare navnet er lenke). Gjelder mytene,
+  leksjonene i Grunnkurset og sakene under skattereformen. Sider uten oversikt (Om, kommentarene, FrP-sidene) er
+  uendret. Teksten i linja redigeres som før i Pages CMS.
+- Koden: `oversikt` i `KlossKontekst` og toppfeltet i `src/components/klosser/Klosser.tsx`, og
+  `src/app/(site)/[side]/page.tsx`. Klikk måles i Umami som `overlinje-til-oversikt`.
+- Kontrollert lokalt på 390 punkter: lenken går til riktig oversikt, trykkflaten er 39 punkter høy, og sider uten
+  oversikt har ingen lenke. Bygg, `tsc` og `eslint` på de endrede filene går.
+- Sikkerhetsfilteret i arbeidsmiljøet stoppet push til `master`. Venter på at Gaute sier uttrykkelig at det skal ut.

@@ -41,6 +41,11 @@ export type KlossKontekst = {
   del?: { tittel: string; lenke: string };
   /** Klossen hører til seksjonen rett over (en tabell uten egen overskrift): ingen strek og mindre luft mellom dem. */
   fortsetter?: boolean;
+  /**
+   * Oversiktssiden denne siden hører til (f.eks. /myter). Da blir navnet på oversikten i linja over tittelen en lenke
+   * tilbake dit. «tegn» er hvor mange tegn av linja som er navnet på oversikten.
+   */
+  oversikt?: { sti: string; tegn: number };
   /** Overskriftene i klossene under en «Hopp til»-kloss. Settes av Klosser. */
   overskrifter?: string[];
 };
@@ -193,7 +198,26 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
           <div className="relative mx-auto max-w-[1100px]">
             <div className="flex flex-col gap-10 md:flex-row md:items-center md:justify-between">
               <div className="max-w-[640px]">
-                {kloss.overlinje && <p className={`mb-5 text-[15px] font-semibold ${tekst}`}>{kloss.overlinje}</p>}
+                {kloss.overlinje && (
+                  <p className={`mb-5 text-[15px] font-semibold ${tekst}`}>
+                    {ktx.oversikt ? (
+                      <>
+                        {/* Navnet på oversikten er en lenke tilbake dit. Det som står etter navnet (f.eks. «, leksjon 1 av 8»), er vanlig tekst. */}
+                        <Link
+                          href={ktx.oversikt.sti}
+                          className="-my-2 inline-block py-2 underline decoration-2 underline-offset-4 hover:text-accent-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black"
+                          data-umami-event="overlinje-til-oversikt"
+                        >
+                          <span aria-hidden="true">← </span>
+                          {kloss.overlinje.trim().slice(0, ktx.oversikt.tegn)}
+                        </Link>
+                        {kloss.overlinje.trim().slice(ktx.oversikt.tegn)}
+                      </>
+                    ) : (
+                      kloss.overlinje
+                    )}
+                  </p>
+                )}
                 {kloss.tittel && (
                   <h1 className={`font-display text-[42px] leading-[1.02] sm:text-[56px] lg:text-[68px] ${tekst}`}>
                     {kloss.tittel}

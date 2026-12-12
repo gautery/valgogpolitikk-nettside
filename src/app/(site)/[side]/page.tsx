@@ -100,6 +100,11 @@ export default async function Side({ params }: { params: Promise<{ side: string 
   // «Neste myte», «Neste sak» og «Forrige sak»: lenker til sakene ved siden av i lista på oversiktssiden. Slutter siden
   // med en knapp tilbake til oversikten, står lenkene rett over knappen. Ellers står de etter innholdet.
   const rekke = kommentar ? null : sakrekke(s);
+  // Linja over tittelen («Myter om norsk politikk») lenker tilbake til oversiktssiden siden hører til.
+  const forelder = forelderSide(s);
+  const linje = overlinje(s).toLowerCase();
+  const navn = forelder ? [forelder.tittel, forelder.kortnavn].find((n) => n?.trim() && linje.startsWith(n.trim().toLowerCase())) : undefined;
+  const oversikt = forelder && navn ? { sti: `/${forelder.slug}`, tegn: navn.trim().length } : undefined;
   const siste = s.seksjoner.at(-1);
   const tilbakeknapp = rekke && siste?.type === "knapp" && (siste.lenke ?? "").trim().replace(/\/$/, "") === rekke.oversikt ? siste : null;
   const innhold = tilbakeknapp ? s.seksjoner.slice(0, -1) : s.seksjoner;
@@ -113,7 +118,7 @@ export default async function Side({ params }: { params: Promise<{ side: string 
           </p>
         </div>
       )}
-      {kommentar ? <KommentarSide s={s} del={del} /> : <Klosser seksjoner={innhold} ktx={{ utkastSide: s.utkast, oppdatert: s.oppdatert, del }} />}
+      {kommentar ? <KommentarSide s={s} del={del} /> : <Klosser seksjoner={innhold} ktx={{ utkastSide: s.utkast, oppdatert: s.oppdatert, del, oversikt }} />}
       {rekke && <NesteSak rekke={rekke} />}
       {tilbakeknapp && <Klosser seksjoner={[tilbakeknapp]} />}
       {nyhetsbrev.length > 0 && <Klosser seksjoner={nyhetsbrev} />}
