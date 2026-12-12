@@ -47,9 +47,9 @@ seksjoner:
   tekst: |-
     Eiendomsskatten forsvant ikke. Den spredte seg.
 
-    I 2013 hadde 205 kommuner eiendomsskatt på boliger. I 2019, FrPs siste hele år i regjering, var det 288. Det er 83 flere, i en periode der det ble færre kommuner i landet.
+    I 2013 hadde 205 kommuner eiendomsskatt på boliger, og i 2019, FrPs siste hele år i regjering, var det 288. Det er 83 flere, i en periode der det ble færre kommuner i landet.
 
-    Huseierne fikk merke det. I 2013 betalte eiere av boliger og hytter 3,7 milliarder kroner i eiendomsskatt. I 2019 betalte de 7,7 milliarder. Det er mer enn en dobling. Trekker vi fra prisveksten, er økningen 80 prosent.
+    Huseierne fikk merke det. I 2013 betalte eiere av boliger og hytter 3,7 milliarder kroner i eiendomsskatt, mens de i 2019 betalte 7,7 milliarder. Det er mer enn en dobling, og selv om vi trekker fra prisveksten, er økningen 80 prosent.
 
     For en enebolig på 120 kvadratmeter gikk regningen fra 3 100 til 4 200 kroner i året, i kommunene som hadde skatten.
 - type: tabell
@@ -69,14 +69,14 @@ seksjoner:
 - type: tekst
   overskrift: FrPs egne kommuner krevde den inn
   bakgrunn: hvit
-  tekst: FrP forklarer gjerne at det er kommunene som bestemmer. Men FrP styrer også kommuner. Da VG gikk gjennom dem i 2013, [krevde 21 av 50 kommuner](https://frifagbevegelse.no/article-6.158.70693.7389a3af86) med ordfører eller varaordfører fra FrP selv inn eiendomsskatt.
+  tekst: FrP forklarer gjerne at det er kommunene som bestemmer, men FrP styrer jo også kommuner. Da VG gikk gjennom dem i 2013, [krevde 21 av 50 kommuner](https://frifagbevegelse.no/article-6.158.70693.7389a3af86) med ordfører eller varaordfører fra FrP selv inn eiendomsskatt.
 - type: tekst
   overskrift: Det FrP fikk til
   bakgrunn: lys
   tekst: |-
     Etter seks år fikk FrP gjennom et tak. Fra 2020 ble den høyeste lovlige satsen på bolig senket fra 7 til 5 promille, og kommunene måtte gi 30 prosent rabatt på boligverdien. Året etter ble taket 4 promille.
 
-    Det hjalp litt. Regningen for boliger og hytter gikk ned fra 7,7 til 7,2 milliarder kroner i 2020. Så fortsatte den oppover. I 2025 var den 8,6 milliarder, og kommunene fikk inn 18 milliarder i eiendomsskatt til sammen.
+    Det hjalp litt: Regningen for boliger og hytter gikk ned fra 7,7 til 7,2 milliarder kroner i 2020, men så fortsatte den oppover. I 2025 var den 8,6 milliarder, og kommunene fikk inn 18 milliarder i eiendomsskatt til sammen.
 
     FrP [mener selv](https://www.faktisk.no/artikler/zlgrj/mindre-eiendomsskatt-med-frp) at partiet har fått gjennom kutt. Faktisk.no kalte påstanden «mindre eiendomsskatt med Frp» misvisende allerede i 2018.
 - type: tekst
@@ -92,9 +92,9 @@ seksjoner:
   overskrift: Oppsummert
   bakgrunn: lys
   tekst: |-
-    FrP gikk til valg i 2013 og i 2017 på å fjerne eiendomsskatten. Partiet hadde finansministeren i over seks år. I den tiden fikk 83 flere kommuner eiendomsskatt på bolig, og huseierne betalte dobbelt så mye.
+    FrP gikk til valg i 2013 og i 2017 på å fjerne eiendomsskatten, og partiet hadde finansministeren i over seks år. I den tiden fikk 83 flere kommuner eiendomsskatt på bolig, og huseierne betalte dobbelt så mye.
 
-    Nå lover FrP det samme en gang til. Pengene er ikke i budsjettet denne gangen heller.
+    Nå lover FrP det samme en gang til, men pengene er ikke i budsjettet denne gangen heller. De har lovet mye, mye mer enn de har dekning for.
 - type: kildeliste
   overskrift: Kilder
   bakgrunn: hvit

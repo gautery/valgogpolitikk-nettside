@@ -32,7 +32,7 @@ seksjoner:
   tekst: |-
     Da FrP gikk ut av byrådet i Oslo høsten 2011, [gikk Sylvi Listhaug til PR-byrået First House](https://www.dn.no/second-house/1-1-1882697). Der var hun seniorrådgiver fra 2012 til 2013. First House lever av å hjelpe kunder med å påvirke politikere, og hvem kundene er, holder byrået hemmelig.
 
-    Listhaug sluttet ikke i politikken av den grunn. Hun var fortsatt vararepresentant til Stortinget, og i mai 2013 lot hun seg gjenvelge til FrPs sentralstyre. Hun skulle altså selge råd til kunder som ville påvirke politikken, og samtidig sitte i ledelsen i et parti som kunne havne i regjering samme høst. Det kom til å gå helt fint, [sa Listhaug selv](https://www.dn.no/fra-first-saus-til-first-fjos/1-1-2014653), også hvis FrP kom i regjering.
+    Listhaug sluttet ikke i politikken av den grunn, for hun var fortsatt vararepresentant til Stortinget, og i mai 2013 lot hun seg gjenvelge til FrPs sentralstyre. Hun skulle altså selge råd til kunder som ville påvirke politikken, og samtidig sitte i ledelsen i et parti som kunne havne i regjering samme høst. Det kom til å gå helt fint, [sa Listhaug selv](https://www.dn.no/fra-first-saus-til-first-fjos/1-1-2014653), også hvis FrP kom i regjering.
 
     Den 16. oktober 2013 ble hun landbruks- og matminister. Hun var [den første statsråden som kom rett fra PR-bransjen](https://www.dagsavisen.no/nyheter/politikk/2013/10/24/listene-eller-listhaug-ma-ut/).
 - type: tekst
@@ -56,11 +56,11 @@ seksjoner:
   tekst: |-
     Som matminister skulle Listhaug styre et felt der First House hadde mange kunder. VG skrev at blant andre Bondelaget, Coop, Orkla og Dagligvareleverandørenes Forening [hadde kjøpt tjenester av byrået](https://www.nrk.no/norge/_-erna-ma-sja-til-a-redde-listhaug-1.11318331). Hvem av dem Listhaug selv hadde jobbet for, ville hun ikke si. Hun viste til taushetsplikten i kontrakten med First House.
 
-    Listen ga hun til departementsråden i sitt eget departement. Stortinget fikk ikke se den. [Erna Solberg fikk heller ikke se den](https://www.aftenposten.no/norge/i/J1Vj8/solberg-faar-ikke-se-hemmelige-lister).
+    Listen ga hun til departementsråden i sitt eget departement, men Stortinget fikk ikke se den. [Erna Solberg fikk heller ikke se den](https://www.aftenposten.no/norge/i/J1Vj8/solberg-faar-ikke-se-hemmelige-lister).
 
     Så bekreftet Rema 1000 at [Listhaug hadde jobbet for dem](https://www.nrk.no/norge/_-erna-ma-sja-til-a-redde-listhaug-1.11318331). Etter valget hadde hun vurdert formuleringen om søndagsåpne butikker i regjeringsplattformen for kjeden. I slutten av oktober satt hun som statsråd [i møte med de fire store dagligvarekjedene](https://www.dagsavisen.no/nyheter/far-holde-private-kunder-hemmelig/6593602), Rema 1000 blant dem.
 
-    Avisene ba om innsyn i listen. Departementet Listhaug selv ledet, sa nei, og First House nektet å gi samtykke. Fem aviser klaget til [Sivilombudsmannen](https://www.sivilombudet.no/uttalelser/sak-om-innsyn-i-statsrad-sylvi-listhaugs-kundeliste/), som mente at offentlige kunder ikke kunne holdes hemmelige, og som ba departementet vurdere om Listhaug var inhabil. [Lovavdelingen i Justisdepartementet](https://www.nrk.no/norge/_-sylvi-listhaug-er-inhabil-1.11455850) kom til at hun var det. Hun kunne ikke behandle krav om innsyn i sin egen kundeliste. Det burde hun vel ha skjønt selv.
+    Avisene ba om innsyn i listen. Departementet Listhaug selv ledet, sa nei, og First House nektet å gi samtykke. Fem aviser klaget til [Sivilombudsmannen](https://www.sivilombudet.no/uttalelser/sak-om-innsyn-i-statsrad-sylvi-listhaugs-kundeliste/), som mente at offentlige kunder ikke kunne holdes hemmelige, og som ba departementet vurdere om Listhaug var inhabil. [Lovavdelingen i Justisdepartementet](https://www.nrk.no/norge/_-sylvi-listhaug-er-inhabil-1.11455850) kom til at hun var det: Hun kunne ikke behandle krav om innsyn i sin egen kundeliste. Det burde hun vel ha skjønt selv.
 
     Børge Brende måtte settes inn som statsråd i saken. I januar 2014 [frigjorde han de offentlige kundene](https://www.dn.no/samfunn/her-er-listhaugs-offentlige-kunder-i-first-house/1-1-5025409). Listhaug hadde hatt kundeansvar for Ski kommune og for Våler og Åsnes, og hadde jobbet for blant andre Ahus, NSB og Drammen kommune. Kundene fra næringslivet er fortsatt hemmelige.
 - type: tabell
@@ -83,7 +83,7 @@ seksjoner:
   overskrift: Båndene til First House ble ikke brutt
   bakgrunn: lys
   tekst: |-
-    Som folkehelseminister i 2019 behandlet Listhaug spørsmålet om Vinmonopolet skulle overta taxfree-salget på flyplassene. Mye sto på spill for selskapet Travel Retail Norway, som hun hadde jobbet for i First House. Regjeringen mente ifølge [DN](https://www.dn.no/politikk/sylvi-listhaug/first-house/travel-retail-norway/listhaug-handterer-sak-i-regjering-der-mye-star-pa-spill-for-gammel-first-house-kunde/2-1-618978) at hun ikke var inhabil.
+    Som folkehelseminister i 2019 behandlet Listhaug spørsmålet om Vinmonopolet skulle overta taxfree-salget på flyplassene. Mye sto på spill for selskapet Travel Retail Norway, som hun hadde jobbet for i First House. Regjeringen mente, skriver [DN](https://www.dn.no/politikk/sylvi-listhaug/first-house/travel-retail-norway/listhaug-handterer-sak-i-regjering-der-mye-star-pa-spill-for-gammel-first-house-kunde/2-1-618978), at hun ikke var inhabil.
 
     Før partilederdebatten i Arendal i august 2025 [fikk hun hjelp av Ole Berget](https://www.vg.no/nyheter/i/Jb0pzX/listhaug-fikk-debatthjelp-fra-pr-topp-godt-kjent-at-jeg-er-aktiv-frp-er), som er partner i First House og tidligere statssekretær for FrP. Hjelpen var gratis, og [FrP mener det var dugnad](https://www.vg.no/nyheter/i/8qgWJQ/frp-mener-sylvi-listhaugs-debatthjelp-fra-first-house-topp-var-dugnad) fra et partimedlem. Senere gikk [pressesjefen hennes](https://www.altinget.no/digital/artikkel/listhaug-mister-pressesjefen-sin-gaar-til-first-house) til First House. Byrået ledes i dag av Jon Georg Dale, som overtok etter Listhaug som landbruksminister.
 
@@ -101,11 +101,11 @@ seksjoner:
   overskrift: Oppsummering
   bakgrunn: lys
   tekst: |-
-    Problemet her er ikke at Listhaug jobbet i et PR-byrå. Politikere må få ha andre jobber. Problemet er at hun ville ha begge deler samtidig, og at hun ikke ville si hvem hun jobbet for.
+    Problemet her er ikke at Listhaug jobbet i et PR-byrå, for politikere må få ha andre jobber. Problemet er at hun ville ha begge deler samtidig, og at hun ikke ville si hvem hun jobbet for.
 
     Hun satt i ledelsen i FrP, og tok betalt for å hjelpe en kunde med å påvirke FrP. Det fikk vi vite fire år senere, og bare fordi idrettsforbundet la frem regningene sine. Da hun ble matminister, fikk ikke engang statsministeren se kundelisten. Og kravene om innsyn ble avslått av departementet hun selv ledet, helt til Lovavdelingen sa at hun var inhabil.
 
-    Hver gang har svaret vært det samme, nemlig at dette er uproblematisk. Det er kanskje det mest urovekkende. En som kan bli statsminister, bør jo skjønne hvorfor folk vil vite hvem hun har tatt betalt av.
+    Hver gang har svaret vært det samme: at dette er uproblematisk. Det er kanskje det mest urovekkende. En som kan bli statsminister, bør jo skjønne hvorfor folk vil vite hvem hun har tatt betalt av.
 
     Kundene hennes fra næringslivet er fortsatt hemmelige.
 - type: kildeliste

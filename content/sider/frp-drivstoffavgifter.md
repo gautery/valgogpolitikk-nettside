@@ -41,11 +41,11 @@ seksjoner:
   overskrift: Seks år med FrPs finansminister
   bakgrunn: lys
   tekst: |-
-    Høsten 2013 ble Siv Jensen finansminister. Det er finansministeren som foreslår avgiftene.
+    Høsten 2013 ble Siv Jensen finansminister, og det er jo finansministeren som foreslår avgiftene.
 
-    Kuttet på en krone kom ikke i det første budsjettet. Avgiftene ble justert opp. Det kom ikke i det andre eller det tredje heller.
+    Kuttet på en krone kom ikke i det første budsjettet, der avgiftene heller ble justert opp. Det kom ikke i det andre eller det tredje heller.
 
-    I budsjettet for 2017 gikk det motsatt vei. Avgiften på bensin økte med 27 øre og avgiften på diesel med 44 øre på ett år. Bilistene fikk [tidenes høyeste bensinpris](https://e24.no/privat/arbeiderpartiet/naa-faar-vi-tidenes-hoeyeste-bensinpris/23886223). Siv Jensen kalte det [en krevende beslutning](https://www.aftenposten.no/norge/politikk/i/1JKLe/aldri-foer-har-bensinen-vaert-saa-dyr-i-norge) for FrP. Den ble vedtatt med FrPs stemmer.
+    I budsjettet for 2017 gikk det motsatt vei: Avgiften på bensin økte med 27 øre og avgiften på diesel med 44 øre på ett år. Bilistene fikk [tidenes høyeste bensinpris](https://e24.no/privat/arbeiderpartiet/naa-faar-vi-tidenes-hoeyeste-bensinpris/23886223). Siv Jensen kalte det [en krevende beslutning](https://www.aftenposten.no/norge/politikk/i/1JKLe/aldri-foer-har-bensinen-vaert-saa-dyr-i-norge) for FrP, men den ble vedtatt med FrPs stemmer.
 - type: tabell
   bakgrunn: lys
   beskrivelse: Avgift per liter bensin og diesel 1. januar hvert år fra 2013 til 2020. Summen av veibruksavgift og CO2-avgift, uten merverdiavgift.
@@ -64,7 +64,7 @@ seksjoner:
   overskrift: Men prisveksten, da?
   bakgrunn: hvit
   tekst: |-
-    FrP svarer at avgiftene stort sett bare har fulgt prisveksten. For bensin er det omtrent riktig. Regnet i faste kroner var avgiften 14 øre lavere i 2019 enn i 2013. For diesel var den 12 øre høyere.
+    FrP svarer at avgiftene stort sett bare har fulgt prisveksten. For bensin er det omtrent riktig. Regnet i faste kroner var avgiften 14 øre lavere i 2019 enn i 2013, mens den for diesel var 12 øre høyere.
 
     I det siste budsjettet FrP var med på, ble veibruksavgiften satt ned. Siv Jensen [sa da](https://www.dagbladet.no/nyheter/anklages-for-tall-bloff/71923045) at bensinavgiften var over 50 øre lavere enn da de rødgrønne styrte, regnet i faste kroner. Dieselavgiften var omtrent den samme som før.
 
@@ -82,7 +82,7 @@ seksjoner:
   tekst: |-
     FrP lovet bilistene en krone lavere avgift per liter. Så fikk partiet finansministeren, og la frem seks budsjetter på rad uten kuttet. I ett av dem økte avgiftene kraftig.
 
-    Nå er løftet flere ganger så stort.
+    Nå er løftet flere ganger så stort, hvis vi skal ta dem på deres ord (alltid risikabelt med FrP).
 - type: kildeliste
   overskrift: Kilder
   bakgrunn: lys

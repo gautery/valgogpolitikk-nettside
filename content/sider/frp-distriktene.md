@@ -7,7 +7,7 @@ seksjoner:
 - type: toppfelt
   overlinje: 'FrP: standpunkter som er lite kjent'
   tittel: FrP vil kutte milliarder i distriktene. Her er lista
-  ingress: FrP lover billigere diesel og bedre fylkesveier. Resten av lista snakker partiet mindre om. I budsjettet for 2027 kutter FrP 3,2 milliarder til bøndene, fjerner slettingen av studielån i distriktene og tar 1,7 milliarder fra fylkeskommunene. Partiprogrammet går enda lenger.
+  ingress: FrP lover billigere diesel og bedre fylkesveier, men resten av lista snakker partiet mindre om. I budsjettet for 2027 kutter FrP 3,2 milliarder til bøndene, fjerner slettingen av studielån i distriktene og tar 1,7 milliarder fra fylkeskommunene. Partiprogrammet går enda lenger.
   bokrygger: false
   konfetti: false
   farge: mork
@@ -50,7 +50,7 @@ seksjoner:
   overskrift: Bøndene
   bakgrunn: lys
   tekst: |-
-    Det største kuttet går til jordbruket. FrP vil sette statens bevilgning til jordbruksavtalen tilbake til nivået i 2025. Det er 3 237 millioner kroner mindre på ett år. Budsjettet gir ingen begrunnelse.
+    Det største kuttet går til jordbruket. FrP vil sette statens bevilgning til jordbruksavtalen tilbake til nivået i 2025. Det er 3 237 millioner kroner mindre på ett år, og budsjettet gir ingen begrunnelse.
 
     Og dette er bare starten. I [partiprogrammet](https://www.frp.no/files/Program/2025/FrP-Partiprogram-2025-2029.pdf) står det at overføringene til jordbruket skal ned gradvis, og at norske tollsatser «bør derfor gradvis fjernes/reduseres». Tollvernet er det som gjør at norsk melk og kjøtt ikke blir utkonkurrert av billigere import.
 
@@ -72,7 +72,7 @@ seksjoner:
 
     Tilskuddene til etablerere og bedrifter skal halveres, og det samme skal støtten til reiselivet. Bygdevekstavtalene skal avvikles.
 
-    Mediestøtten kuttes med 320 millioner kroner, og i programmet står det at pressestøtten skal fjernes. Det er den som holder liv i mange lokalaviser. Folkehøgskolene mister 100 millioner.
+    Mediestøtten kuttes med 320 millioner kroner, og i programmet står det at pressestøtten skal fjernes, selv om det er den som holder liv i mange lokalaviser. Folkehøgskolene mister 100 millioner.
 - type: tekst
   overskrift: Kysten og Finnmark
   bakgrunn: hvit
@@ -86,14 +86,14 @@ seksjoner:
   tekst: |-
     FrP vil svare at distriktene får mye igjen. Budsjettet har 1 500 millioner kroner til vedlikehold av fylkesveier, mer til fiskerihavner og Kystverket, og lavere avgifter på drivstoff. Fiskeflåten slipper CO2-avgift, og havbruket får lavere grunnrenteskatt.
 
-    Det stemmer. Men legg merke til hvem som får. Veier, drivstoff og lakseoppdrett får mer. Bonden, sykepleieren med studielån, fylkeskommunen og lokalavisa får mindre.
+    Det stemmer, men legg merke til hvem som får: Veier, drivstoff og lakseoppdrett får mer, mens bonden, sykepleieren med studielån, fylkeskommunen og lokalavisa får mindre.
 - type: tekst
   overskrift: Oppsummert
   bakgrunn: hvit
   tekst: |-
     FrP snakker gjerne om drivstoff, strøm og rovdyr. Det partiet ikke snakker om, er at det vil kutte over tre milliarder til bøndene på ett år, fjerne slettingen av studielån og legge ned fylkeskommunen.
 
-    På lang sikt vil FrP fjerne tollvernet, odelsloven og boplikten. Det er selve reisverket i norsk landbrukspolitikk. Alt står i partiets egne dokumenter.
+    På lang sikt vil FrP fjerne tollvernet, odelsloven og boplikten, som er selve reisverket i norsk landbrukspolitikk. Alt står i partiets egne dokumenter.
 - type: kildeliste
   overskrift: Kilder
   bakgrunn: lys

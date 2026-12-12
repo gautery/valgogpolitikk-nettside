@@ -34,7 +34,7 @@ seksjoner:
 - type: tekst
   overskrift: Hvordan det begynte
   bakgrunn: lys
-  tekst: I oktober 2018 vant britiske Go-Ahead den første konkurransen. Den gjaldt Sørlandsbanen. FrPs samferdselsminister Jon Georg Dale var fornøyd.
+  tekst: I oktober 2018 vant britiske Go-Ahead den første konkurransen, som gjaldt Sørlandsbanen, og FrPs samferdselsminister Jon Georg Dale var fornøyd.
 - type: sitat
   bakgrunn: lys
   sitat: «Vi som kjenner landbruket veit at ein skal hauste som ein sår. Eg gler meg over at vi no har kome til den fasen der vi kan begynne å hauste resultata av jernbanereforma.»
@@ -63,7 +63,7 @@ seksjoner:
   tekst: |-
     I åresvis påstod de at vi sparte penger på privatiseringen.
 
-    Stortingets utredningsseksjon [har regnet på det](https://stortinget.no/globalassets/pdf/utredningsseksjonen/utredningsnotater/2025/utviklingen-i-statlig-pengebruk-pa-drift-av-persontog-og-administrasjon-i-perioden-2012-til-na-2025285.pdf). I 2016, året før reformen, betalte staten 1,11 kroner for hver kilometer én passasjer reiste med tog. I 2024 var prisen 1,26 kroner. Det er 14 prosent mer, også når prisveksten er trukket fra.
+    Stortingets utredningsseksjon [har regnet på det](https://stortinget.no/globalassets/pdf/utredningsseksjonen/utredningsnotater/2025/utviklingen-i-statlig-pengebruk-pa-drift-av-persontog-og-administrasjon-i-perioden-2012-til-na-2025285.pdf). I 2016, året før reformen, betalte staten 1,11 kroner for hver kilometer én passasjer reiste med tog, og i 2024 var prisen 1,26 kroner. Det er 14 prosent mer, også når prisveksten er trukket fra.
 
     Til sammen kjøpte staten togtrafikk for 4,1 milliarder kroner i 2016 og 4,9 milliarder i 2024.
 - type: tabell
@@ -100,7 +100,7 @@ seksjoner:
   tekst: |-
     Dette er slik effektivisering ser ut, på Fremskrittspartiets og Høyres vakt. Togdriften har blitt dyrere. Buss for tog har kostet nær en halv milliard bare på Sørlandsbanen. Og antallet direktører er flerdoblet.
 
-    Når pengene brukes på alt annet enn drift og vedlikehold, er det ikke rart at det gikk som det gikk.
+    Når pengene brukes på alt annet enn drift og vedlikehold, er det ikke rart at det gikk som det gikk. Noe å ha i bakhodet neste gang FrP og Høyre lover at de skal «effektivisere».
 
     Nå er det opp til Ap å faktisk rydde opp i rotet. Da kreves det et skikkelig brudd med privatiseringen og oppdelingen av jernbanen som FrP og Høyre gjennomførte.
 - type: kildeliste

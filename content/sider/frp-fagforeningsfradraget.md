@@ -41,7 +41,7 @@ seksjoner:
   tekst: |-
     Fra 2013 til 2021 styrte Høyre og FrP. I hele den perioden [sto fradraget stille på 3 850 kroner](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2022-2023/inns-202223-004l/?m=2). Prisene steg med over 20 prosent, så fradraget ble mindre verdt for hvert år.
 
-    Etter regjeringsskiftet ble det mer enn doblet. Nå vil FrP fjerne det helt. I partiprogrammet står det at fradraget [bør erstattes](https://www.frp.no/files/Program/2025/FrP-Partiprogram-2025-2029.pdf) av et fradrag for alle som jobber. FrP har sagt til [Dagbladet](https://borsen.dagbladet.no/nyheter/freser-mot-forslag-alle-taper/81979761) at partiet vil ha full organisasjonsfrihet, og at staten ikke skal forskjellsbehandle folk økonomisk.
+    Etter regjeringsskiftet ble det mer enn doblet, men nå vil FrP fjerne det helt. I partiprogrammet står det at fradraget [bør erstattes](https://www.frp.no/files/Program/2025/FrP-Partiprogram-2025-2029.pdf) av et fradrag for alle som jobber. FrP har sagt til [Dagbladet](https://borsen.dagbladet.no/nyheter/freser-mot-forslag-alle-taper/81979761) at partiet vil ha full organisasjonsfrihet, og at staten ikke skal forskjellsbehandle folk økonomisk.
 - type: tekst
   overskrift: Men FrP kutter jo skatten?
   bakgrunn: hvit
@@ -57,7 +57,7 @@ seksjoner:
   tekst: |-
     [Rundt to millioner nordmenn](https://borsen.dagbladet.no/nyheter/freser-mot-forslag-alle-taper/81979761) er medlem i en fagforening. Fagforeningene forhandler frem lønna i store deler av arbeidslivet, også for dem som ikke er medlemmer. Fradraget er der for at flere skal ha råd til å være med.
 
-    Fjerner du fradraget, blir det dyrere å være organisert. Da er det grunn til å tro at færre blir det.
+    Fjerner du fradraget, blir det dyrere å være organisert, og da er det grunn til å tro at færre blir det.
 - type: tekst
   overskrift: Oppsummert
   bakgrunn: hvit

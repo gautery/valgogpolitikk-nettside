@@ -2842,3 +2842,28 @@ alle 29 utkast er fortsatt utkast. Sidene er ikke åpnet i nettleser etter endri
   fritaksmetoden 10 → 13, partiene 12 → 12, oversikten 8 → 8 (snittet gikk fra 9,5 til 11,4). Gaute ligger på 15.
 - Skriptet og lista over alle byttene ligger i Claudes arbeidsområde (`/home/claude/stemme/rytme.json`), ikke i repoet.
 - Alle ni er fortsatt `utkast: true`. Bygget går gjennom. Sidene er ikke åpnet i nettleser.
+
+## 12. desember 2026 (kveld, del 5): FrP-utkastene etter Gautes egne FrP-tekster
+
+- Gaute ba Claude først lese det han selv har skrevet om FrP, ta utgangspunkt i det, og så rette resten av
+  setningene etter stemmeprofilen. Lest: 196 setninger om FrP fra Instagram (86 i bildetekster, 68 på slides,
+  42 i kommentarer), blant annet karusellene 6. desember (alternativt budsjett), 13. november (ti forslag),
+  4. oktober («Hei FrP!»), 9. juni og 28. mars (jernbanen) og reelen 28. juli 2025 (strøm).
+- Han har skrevet mye om budsjettet, byråkrati og jernbanen. Han har ikke skrevet om pensjon, drivstoff,
+  distriktene, fagforeningsfradraget, datasentre, Altea eller First House på Instagram.
+- **Hans egne formuleringer lagt inn som avslutninger eller overganger (meninger han må stå for):**
+  - `frp-bompenger`: «Så fikk FrP makt, og hva skjedde da?» og «Store ord, altså, men veldig lite konkret.»
+  - `frp-eiendomsskatt`: «De har lovet mye, mye mer enn de har dekning for.»
+  - `frp-pensjon`: «Er ikke det pinlig da?»
+  - `frp-drivstoffavgifter`: «… hvis vi skal ta dem på deres ord (alltid risikabelt med FrP).»
+  - `frp-fordelingsprofil`: «Hvorfor slipper FrP unna med dette?»
+  - `frp-jernbanereformen`: «Noe å ha i bakhodet neste gang FrP og Høyre lover at de skal «effektivisere».»
+  - `frp-stromkabler`: «Problemet er bare at Statnett selv hadde anslått …»
+- **Setningsrytmen:** 73 steder i de tolv FrP-utkastene som bare Claude har skrevet. Korte setninger er bundet
+  sammen der de var flate opplistinger. Korte poenger som «Eiendomsskatten forsvant ikke. Den spredte seg.» er
+  beholdt, fordi han skriver slik på slidene. «makten» er blitt «makta», «dessuten» «også», «selvsagt»
+  «selvfølgelig», og «nemlig» og det siste «ifølge» på First House-siden er borte.
+- Ikke rørt: `frp`, `frp-byrakrati`, `frp-datasentre` og `listhaug` (Gautes egen tekst), tabeller, nøkkeltall,
+  sitater, kilder og tall.
+- Ikke lagt inn, trenger kilde: Tord Lien om at høyere strømpriser var ønsket (reel 28. juli 2025).
+- Alle er fortsatt `utkast: true`. Bygget går gjennom. Sidene er ikke åpnet i nettleser.

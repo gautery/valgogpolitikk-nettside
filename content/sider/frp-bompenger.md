@@ -34,9 +34,9 @@ seksjoner:
   overskrift: Hva FrP sa før de fikk makt
   bakgrunn: hvit
   tekst: |-
-    I FrPs program for 2013–2017 sto det at bompenger ikke skulle kreves inn på det offentlige veinettet. Partiet ville betale ned gjelden til bompengeselskapene og fjerne bomstasjonene.
+    I FrPs program for 2013–2017 sto det at bompenger ikke skulle kreves inn på det offentlige veinettet, og partiet ville betale ned gjelden til bompengeselskapene og fjerne bomstasjonene.
 
-    I valgkampen gikk partiet lenger. I juni 2013 ga samferdselspolitisk talsmann Bård Hoksrud en garanti i Nettavisen. Aftenposten skrev at den gjaldt hvis han selv ble samferdselsminister. Partileder Siv Jensen lovet gratis passering i bomringen i Oslo.
+    I valgkampen gikk partiet lenger. I juni 2013 ga samferdselspolitisk talsmann Bård Hoksrud en garanti i Nettavisen. Aftenposten skrev at den gjaldt hvis han selv ble samferdselsminister, og partileder Siv Jensen lovet gratis passering i bomringen i Oslo.
 - type: sitat
   sitat: «Jeg kan garantere at det blir bompengefritt over hele landet.»
   kilde: Bård Hoksrud, FrPs samferdselspolitiske talsmann, til Nettavisen i juni 2013
@@ -45,11 +45,11 @@ seksjoner:
   overskrift: Hva FrP gjorde da de satt med makta
   bakgrunn: lys
   tekst: |-
-    Løftet røk i regjeringsforhandlingene. Dagen etter at regjeringsplattformen var klar, sa nestleder Per Sandberg at FrP hadde tapt bompengesaken. Plattformen sa bare at bompengeandelen i nye prosjekter skulle ned. Bypakkene i de store byene var unntatt.
+    Så fikk FrP makt, og hva skjedde da? Løftet røk allerede i regjeringsforhandlingene. Dagen etter at regjeringsplattformen var klar, sa nestleder Per Sandberg at FrP hadde tapt bompengesaken. Plattformen sa bare at bompengeandelen i nye prosjekter skulle ned, og bypakkene i de store byene var unntatt.
 
     FrP fikk samferdselsministeren i hele perioden, først Ketil Solvik-Olsen og senere Jon Georg Dale. Regjeringen betalte ned gjelden i tre veiprosjekter og innførte en tilskuddsordning for lavere takster. Samtidig fortsatte den å bygge vei med bompenger, og la i Nasjonal transportplan opp til å kreve inn 10,9 milliarder kroner i året i tolv år.
 
-    I 2017 erkjente Solvik-Olsen at programløftet hadde vært umulig å innfri. FrP gikk til valg det året på lavere bompenger, ikke på å fjerne dem.
+    I 2017 erkjente Solvik-Olsen at programløftet hadde vært umulig å innfri, og FrP gikk til valg det året på lavere bompenger, ikke på å fjerne dem.
 - type: tabell
   bakgrunn: lys
   beskrivelse: Tidslinje over FrPs bompengepolitikk fra valgkampen i 2013 til partiet gikk ut av regjering i januar 2020.
@@ -77,9 +77,9 @@ seksjoner:
   tekst: |-
     I 2013 betalte bilistene 8,03 milliarder kroner i bompenger. I 2019, FrPs siste hele år i regjering, var beløpet 11,57 milliarder. Det er en økning på 44 prosent i løpende kroner, og 25 prosent når prisveksten er trukket fra. Til sammen ble det krevd inn 60,4 milliarder kroner i årene 2014–2019.
 
-    Antall bomstasjoner gikk fra 170 til 335. Antall bompengeprosjekter med innkreving gikk fra 58 til 64.
+    Antall bomstasjoner gikk fra 170 til 335, og antall bompengeprosjekter med innkreving gikk fra 58 til 64.
 
-    FrP peker på at staten tok en større del av regningen for hver nye vei, og at samferdselsbudsjettet økte med nær 75 prosent. Begge deler stemmer. Men fordi det ble bygget mye mer vei, økte summen bilistene betalte likevel.
+    FrP peker på at staten tok en større del av regningen for hver nye vei, og at samferdselsbudsjettet økte med nær 75 prosent. Begge deler stemmer, men fordi det ble bygget mye mer vei, økte summen bilistene betalte likevel.
 - type: tabell
   bakgrunn: hvit
   beskrivelse: Innkrevde bompenger i milliarder kroner, i løpende kroner og i 2025-kroner, og antall bomstasjoner for hvert år fra 2013 til 2025.
@@ -105,7 +105,7 @@ seksjoner:
   graf: https://datawrapper.dwcdn.net/gXWnU/
   grafBeskrivelse: 'Liggende søylediagram: 155 av 383 bomstasjoner står i prosjekter lagt frem av regjeringen FrP satt i, 107 i eldre pakker den reviderte, 72 i prosjekter lagt frem etter januar 2020 og 49 i prosjekter fra før oktober 2013.'
   tekst: |-
-    Et bompengeprosjekt varer ofte i 15 år eller mer. Derfor betaler bilistene fortsatt for vedtakene som ble gjort mens FrP satt i regjering.
+    Et bompengeprosjekt varer ofte i 15 år eller mer, og derfor betaler bilistene fortsatt for vedtakene som ble gjort mens FrP satt i regjering.
 
     I 2025 var det 383 bomstasjoner i Norge. 155 av dem står i prosjekter som regjeringen FrP satt i, la frem for Stortinget. Blant dem er bypakkene på Nord-Jæren, i Bergen og i Grenland. Ytterligere 107 står i eldre pakker som den samme regjeringen reviderte, først og fremst Oslopakke 3, som fikk ny avtale i 2017 og nye bomstasjoner i 2019. Til sammen er det 262 bomstasjoner, to av tre i landet.
 
@@ -133,7 +133,7 @@ seksjoner:
   tekst: |-
     FrPs samferdselsminister Jon Georg Dale opplyste i april 2019 at prosjektene Stortinget hadde vedtatt siden regjeringsskiftet, innebar innkreving av 220–230 milliarder kroner over prosjektenes levetid. Summen inkluderer renter og innkrevingskostnader. Over 120 milliarder gjaldt bypakker.
 
-    FrP svarer at bypakkene bygger på lokale vedtak, og at regjeringen la dem frem etter lokalpolitisk initiativ. Det stemmer. Da trinn 2 av Oslopakke 3 ble behandlet, mente FrPs medlemmer i transportkomiteen dessuten at forslaget burde vært lagt ut til folkeavstemning. Forslagene kom likevel fra en FrP-statsråd.
+    FrP svarer at bypakkene bygger på lokale vedtak, og at regjeringen la dem frem etter lokalpolitisk initiativ. Det stemmer. Da trinn 2 av Oslopakke 3 ble behandlet, mente FrPs medlemmer i transportkomiteen også at forslaget burde vært lagt ut til folkeavstemning, men forslagene kom likevel fra en FrP-statsråd.
 
     Bypakkene i Bergen og på Nord-Jæren avløste også eldre bomringer. Et vedtak er derfor ikke det samme som at alle bomstasjonene var nye.
 - type: tabell
@@ -210,7 +210,7 @@ seksjoner:
   tekst: |-
     FrP lovet et bompengefritt Norge og leverte flere bomstasjoner og høyere regning. Partiets forklaring er at det tapte saken i forhandlinger, og det er riktig. Men FrP valgte å gå inn i regjering uten løftet, satt med samferdselsministeren i over seks år og gikk til valg i 2017 på et mye mindre løfte.
 
-    Nå kaller FrP bompengene landeveisrøveri. Men i [budsjettet](/kommentar-frp), der pengene skal på bordet, syns de selv at det blir feil prioritering å slutte med det. De beholder 18,1 av 19,8 milliarder.
+    Nå kaller FrP bompengene landeveisrøveri. Men i [budsjettet](/kommentar-frp), der pengene skal på bordet, syns de selv at det blir feil prioritering å slutte med det. De beholder 18,1 av 19,8 milliarder. Store ord, altså, men veldig lite konkret.
 - type: kildeliste
   overskrift: Kilder
   bakgrunn: hvit

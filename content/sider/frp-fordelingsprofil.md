@@ -32,7 +32,7 @@ seksjoner:
   tekst: |-
     På side 11 i [FrPs alternative statsbudsjett](https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf) står en tabell over hvor mye lavere skatt folk får. De som tjener under 194 200 kroner, får ingenting. De som tjener rundt 450 000, får 4 400 kroner. Fra 705 000 kroner og oppover får alle det samme, 5 800 kroner.
 
-    Ser du bare på denne tabellen, virker det nesten rettferdig. Sykepleieren og direktøren får omtrent like mye.
+    Ser du bare på denne tabellen, virker det nesten rettferdig, for sykepleieren og direktøren får omtrent like mye.
 - type: tabell
   bakgrunn: hvit
   beskrivelse: FrPs egen tabell over gjennomsnittlig endring i inntektsskatt etter bruttoinntekt, fra partiets alternative statsbudsjett for 2027.
@@ -52,9 +52,9 @@ seksjoner:
   tekst: |-
     Tabellen har bare med inntektsskatten. Formuesskatten er ikke med.
 
-    FrP vil senke formuesskatten til 0,9 prosent og heve bunnfradraget til 3 millioner kroner. Det koster 10 060 millioner kroner. Lavere verdsetting av boliger kommer i tillegg. Til sammen er det 11,5 milliarder kroner, over en tredel av alle skattekuttene i budsjettet.
+    FrP vil senke formuesskatten til 0,9 prosent og heve bunnfradraget til 3 millioner kroner. Det koster 10 060 millioner kroner, og lavere verdsetting av boliger kommer i tillegg. Til sammen er det 11,5 milliarder kroner, over en tredel av alle skattekuttene i budsjettet.
 
-    [Rundt 690 000 personer](https://civita.no/content/uploads/2025/11/Notat_48_2025_Den-foreslatte-eierbeskatningen-i-statsbudsjettet-for-2026.pdf) betaler formuesskatt. Nesten fire millioner voksne betaler den ikke, og får ingenting av disse pengene.
+    [Rundt 690 000 personer](https://civita.no/content/uploads/2025/11/Notat_48_2025_Den-foreslatte-eierbeskatningen-i-statsbudsjettet-for-2026.pdf) betaler formuesskatt, mens nesten fire millioner voksne ikke betaler den, og får ingenting av disse pengene.
 
     Blant dem som betaler, er det formuen som bestemmer hvor mye de får. Tabellen under viser hva FrPs forslag betyr for ulike formuer.
 - type: tabell
@@ -77,7 +77,7 @@ seksjoner:
   overskrift: Hva de rikeste i landet får
   bakgrunn: hvit
   tekst: |-
-    Milliardæren i tabellen over er et regneeksempel. Men 2. desember kom [skattelistene for 2025](https://www.nrk.no/artikkel/skattelistene-for-2025-gustav-magnar-witzoe-fortsatt-pa-formuestoppen-1534516), og der står de virkelige formuene. Jeg har regnet ut hva FrPs forslag gir de seks som står øverst.
+    Milliardæren i tabellen over er et regneeksempel, men 2. desember kom [skattelistene for 2025](https://www.nrk.no/artikkel/skattelistene-for-2025-gustav-magnar-witzoe-fortsatt-pa-formuestoppen-1534516), og der står de virkelige formuene. Jeg har regnet ut hva FrPs forslag gir de seks som står øverst.
 
     Laksearvingen Gustav Magnar Witzøe står med 35,5 milliarder kroner i formue. Han får 70,9 millioner kroner i lavere skatt. Hvert år. Det er like mye som 12 200 personer får til sammen, hvis alle får det høyeste beløpet i FrPs tabell.
 
@@ -144,6 +144,8 @@ seksjoner:
     FrP viser frem en tabell der ingen får mer enn 5 800 kroner. Den tabellen mangler en tredel av skattekuttene.
 
     Tar du med formuesskatten, får en milliardær rundt 2 millioner kroner i året. Landets rikeste får 71 millioner. Sykepleieren får fortsatt rundt 5 000. Det er fordelingsprofilen i FrPs budsjett, og det er den FrP har valgt å ikke lage tabell over.
+
+    Hvorfor slipper FrP unna med dette?
 - type: kildeliste
   overskrift: Kilder
   bakgrunn: lys

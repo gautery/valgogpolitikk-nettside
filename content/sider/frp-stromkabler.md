@@ -49,13 +49,13 @@ seksjoner:
   tekst: |-
     FrP hadde olje- og energiministeren hele tiden partiet satt i regjering: Tord Lien, Terje Søviknes, Kjell-Børge Freiberg og Sylvi Listhaug.
 
-    Den 13. oktober 2014 ga Tord Lien Statnett konsesjon til to nye kabler, NordLink til Tyskland og North Sea Link til Storbritannia. Hver av dem er på 1 400 megawatt. Departementet skrev at kablene ville øke Norges kapasitet for kraftutveksling med nesten 50 prosent. Lien sa at de ville bidra til «betydelig verdiskapning». Til Teknisk Ukeblad sa han at økt eksport ikke nødvendigvis betyr høyere strømpriser i Norge.
+    Den 13. oktober 2014 ga Tord Lien Statnett konsesjon til to nye kabler, NordLink til Tyskland og North Sea Link til Storbritannia. Hver av dem er på 1 400 megawatt. Departementet skrev at kablene ville øke Norges kapasitet for kraftutveksling med nesten 50 prosent. Lien sa at de ville bidra til «betydelig verdiskapning», og til Teknisk Ukeblad sa han at økt eksport ikke nødvendigvis betyr høyere strømpriser i Norge.
 
-    Statnett hadde selv anslått at kablene ville øke strømprisen. Analysen som lå ved søknaden, regnet med 5 euro per megawattime i 2020, rundt 4 øre per kilowattime.
+    Problemet er bare at Statnett selv hadde anslått at kablene ville øke strømprisen. Analysen som lå ved søknaden, regnet med 5 euro per megawattime i 2020, rundt 4 øre per kilowattime.
 
-    I 2016 fikk Lien Stortinget med på å endre energiloven slik at også andre enn Statnett kunne eie utenlandskabler. Det åpnet for den private kabelen NorthConnect til Skottland. I 2018 stemte FrP for EUs tredje energimarkedspakke, med energibyrået Acer.
+    I 2016 fikk Lien Stortinget med på å endre energiloven slik at også andre enn Statnett kunne eie utenlandskabler. Det åpnet for den private kabelen NorthConnect til Skottland, og i 2018 stemte FrP for EUs tredje energimarkedspakke, med energibyrået Acer.
 
-    I desember 2019 snudde partiet i NorthConnect-saken og signaliserte at kabelen burde stanses. Partiets egen statsråd svarte at søknaden skulle behandles på vanlig måte. En måned senere gikk FrP ut av regjeringen.
+    I desember 2019 snudde partiet i NorthConnect-saken og signaliserte at kabelen burde stanses. Partiets egen statsråd svarte at søknaden skulle behandles på vanlig måte, og en måned senere gikk FrP ut av regjeringen.
 - type: tabell
   bakgrunn: lys
   beskrivelse: Tidslinje over hva FrP sa og gjorde om utenlandskabler fra 2013 til 2020.
@@ -130,7 +130,7 @@ seksjoner:
   tekst: |-
     I programmet for 2025–2029 skriver FrP at partiet vil ta initiativ til å reforhandle avtalene om kablene til Tyskland og Storbritannia. Det skal ikke bygges utenlandskabler som presser strømprisene opp, og Norge skal si nei til EUs fjerde energimarkedspakke.
 
-    I Stortinget har FrP gått lenger. I 2025 foreslo partiet at regjeringen skulle få mandat til å si opp avtalene hvis en reforhandling ikke ga mindre prissmitte. FrP vil heller ikke fornye de to eldste kablene til Danmark. Forslagene fikk ikke flertall. I juni 2026 gjentok FrP kravet om reforhandling i Stortinget. Forslagene partiet var med på, ble stemt ned.
+    I Stortinget har FrP gått lenger. I 2025 foreslo partiet at regjeringen skulle få mandat til å si opp avtalene hvis en reforhandling ikke ga mindre prissmitte. FrP vil heller ikke fornye de to eldste kablene til Danmark. Forslagene fikk ikke flertall. I juni 2026 gjentok FrP kravet om reforhandling i Stortinget, men forslagene partiet var med på, ble stemt ned.
 
     FrP legger ikke skjul på at partiet har snudd. I debatten i juni 2026 kalte stortingsrepresentant Rikard Spets konsesjonene en uklok beslutning.
 - type: sitat
@@ -149,7 +149,7 @@ seksjoner:
   tekst: |-
     FrP advarte mot dyrere strøm i 2013, ga konsesjon til kablene i 2014, åpnet for private kabler i 2016 og stemte for Acer i 2018. Partiet snudde først i 2019, da kablene alt var under bygging.
 
-    Nå peker FrP på kablene som en årsak til høye strømpriser. Partiet har selv kalt konsesjonene ukloke. Men kravet om reforhandling gjelder avtaler som FrPs egen statsråd la grunnlaget for, og Statnetts tall tyder på at kablene forklarer en mindre del av prisøkningen i 2021.
+    Nå peker FrP på kablene som en årsak til høye strømpriser, og partiet har selv kalt konsesjonene ukloke. Men kravet om reforhandling gjelder avtaler som FrPs egen statsråd la grunnlaget for, og Statnetts tall tyder på at kablene forklarer en mindre del av prisøkningen i 2021.
 - type: kildeliste
   overskrift: Kilder
   bakgrunn: hvit

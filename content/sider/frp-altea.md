@@ -50,17 +50,17 @@ seksjoner:
   tekst: |-
     ## Grunnstein før det var lov å bygge
 
-    I 2006 reiste Listhaug til Altea og la ned grunnsteinen. En grunnstein legger en jo ned når alt er klart for å bygge. Det var det ikke. Tomten var regulert til jordbruk, og godkjenningen av bruksendringen kom først i november 2007, over et år senere. Byggetillatelsen kom ikke før i 2013, altså fire år etter at prosjektet var lagt dødt.
+    I 2006 reiste Listhaug til Altea og la ned grunnsteinen. En grunnstein legger en jo ned når alt er klart for å bygge, men det var det ikke. Tomten var regulert til jordbruk, og godkjenningen av bruksendringen kom først i november 2007, over et år senere. Byggetillatelsen kom ikke før i 2013, altså fire år etter at prosjektet var lagt dødt.
 
     ## Hun sa nei da hun ble bedt om å stoppe
 
-    I april 2008 spurte Nina Bache fra Arbeiderpartiet rett ut i bystyret om byråden ville vurdere å skrinlegge prosjektet, og heller leie plasser av norske kommuner. Da var senteret allerede på overtid, og det fantes fortsatt ingen byggetillatelse. Listhaug svarte at det ville være feil. Hun viste til at hun dessverre ikke rådde over lokale politikere i Spania.
+    I april 2008 spurte Nina Bache fra Arbeiderpartiet rett ut i bystyret om byråden ville vurdere å skrinlegge prosjektet, og heller leie plasser av norske kommuner. Da var senteret allerede på overtid, og det fantes fortsatt ingen byggetillatelse. Listhaug svarte at det ville være feil, og viste til at hun dessverre ikke rådde over lokale politikere i Spania.
 
     Sju måneder senere fikk prosjektet tilbud om å kjøpe seg byggetillatelse med bestikkelser.
 
     ## Eldremeldingen sa at senteret var «under oppføring»
 
-    I mars 2008 la byrådet frem en melding om framtidens eldreomsorg, altså Listhaugs eget felt. Der sto det at Oslo kommune hadde et rehabiliteringssenter «under oppføring» i Altea. Bystyret behandlet meldingen i september samme år. Da fantes det ingen byggetillatelse, og byggingen var ikke i gang.
+    I mars 2008 la byrådet frem en melding om framtidens eldreomsorg, altså Listhaugs eget felt. Der sto det at Oslo kommune hadde et rehabiliteringssenter «under oppføring» i Altea. Bystyret behandlet meldingen i september samme år, men da fantes det ingen byggetillatelse, og byggingen var ikke i gang.
 
     Avdelingen hennes forklarte senere til Kommunerevisjonen at «under oppføring» ikke nødvendigvis betyr at oppføringen var påbegynt. Det er en ganske spesiell måte å lese de ordene på.
 
@@ -80,7 +80,7 @@ seksjoner:
 
     ## Det gikk et år fra bestikkelsene til prosjektet ble stanset
 
-    Tilbudet om bestikkelser kom 27. november 2008. Omsorgsbygg anmeldte saken og sa opp entreprenøren. I mars 2009 krevde Husbanken tilskuddet tilbake. Likevel ble ikke prosjektet avsluttet før 7. desember 2009. I [høringen](https://www.nrk.no/ostlandssendingen/overtalt-til-sykehjem-i-spania-1.7042300) året etter var det mange som ville vite hvorfor Listhaug ikke stanset det tidligere.
+    Tilbudet om bestikkelser kom 27. november 2008. Omsorgsbygg anmeldte saken og sa opp entreprenøren, og i mars 2009 krevde Husbanken tilskuddet tilbake. Likevel ble ikke prosjektet avsluttet før 7. desember 2009. I [høringen](https://www.nrk.no/ostlandssendingen/overtalt-til-sykehjem-i-spania-1.7042300) året etter var det mange som ville vite hvorfor Listhaug ikke stanset det tidligere.
 - type: sitat
   bakgrunn: lys
   sitat: Jeg mener det vil være feil å legge til side dette prosjektet nå.
@@ -89,7 +89,7 @@ seksjoner:
   overskrift: Hva pengene gikk til
   bakgrunn: hvit
   beskrivelse: De største utgiftspostene i Altea-prosjektet fra 2005 til 2009, i millioner kroner.
-  tekst: Det var Omsorgsbygg som gjorde innkjøpene, ikke Listhaug. Men det er verdt å se hva pengene gikk til i prosjektet hun frontet.
+  tekst: Det var Omsorgsbygg som gjorde innkjøpene, ikke Listhaug, men det er verdt å se hva pengene gikk til i prosjektet hun frontet.
   tabell: |-
     Post | Mill. kr
     Rådgivere og konsulenter | 11,6
@@ -151,7 +151,7 @@ seksjoner:
 
     Listhaug kjøpte ikke tomten, og ingen har påvist at hun brøt noen regler. Men hun la ned grunnstein før det var lov å bygge, hun sa nei da hun ble bedt om å stoppe, og bystyret fikk ikke vite hvor ille det sto til. Det er dårlig dømmekraft, og det kostet Oslos innbyggere millioner.
 
-    Flertallet i bystyret lot henne bli sittende. Det er en politisk vurdering. Det hun gjorde, står uansett svart på hvitt i Kommunerevisjonens rapport.
+    Flertallet i bystyret lot henne bli sittende, og det er en politisk vurdering. Men det hun gjorde, står uansett svart på hvitt i Kommunerevisjonens rapport.
 - type: kildeliste
   overskrift: Kilder
   bakgrunn: hvit

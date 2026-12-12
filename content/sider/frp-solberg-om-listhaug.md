@@ -19,7 +19,7 @@ seksjoner:
   overskrift: Hvorfor Solberg er verdt å høre på
   bakgrunn: hvit
   tekst: |-
-    Mye av kritikken mot Sylvi Listhaug kommer fra venstresida, og da er den lett å avfeie som politisk spill. Dette er noe annet. Erna Solberg var statsminister fra 2013 til 2021, og [Listhaug var statsråd hos henne](https://regjeringen.no/en/historical-archive/solbergs-government/andre-dokumenter/jd/2015/minister-of-immigration-and-integration-sylvi-listhaug/id2467581) i til sammen fem år. Få har sett henne jobbe på nærmere hold.
+    Mye av kritikken mot Sylvi Listhaug kommer fra venstresida, og da er den lett å avfeie som politisk spill, men dette er noe annet. Erna Solberg var statsminister fra 2013 til 2021, og [Listhaug var statsråd hos henne](https://regjeringen.no/en/historical-archive/solbergs-government/andre-dokumenter/jd/2015/minister-of-immigration-and-integration-sylvi-listhaug/id2467581) i til sammen fem år. Få har sett henne jobbe på nærmere hold.
 
     Boka «Mitt liv som Erna» kom 5. november 2026. Det som står her, er hentet fra avisenes gjengivelser av boka.
 - type: tekst
@@ -34,7 +34,7 @@ seksjoner:
 
     I mars 2018 la Listhaug ut Facebook-innlegget om at Ap mente terroristenes rettigheter var viktigere enn nasjonens sikkerhet. Solberg kaller det [den alvorligste krisen](https://www.nrk.no/artikkel/solberg-hardt-ut-mot-listhaug-skapt-storre-avstand-1532179) i regjeringen sin. Dagen etter var regjeringen samlet i Hurdal. Solberg og rådgiverne ba Listhaug først om å slette innlegget, og så om å beklage. Solberg skriver at svaret var: [«Jeg unnskylder aldri»](https://www.nettavisen.no/nyheter/listhaug-jeg-unnskylder-aldri/s/80-95-220989).
 
-    Elleve dager etter innlegget gikk Listhaug av. Solberg pleide å stå sammen med statsrådene sine når de gikk. Listhaug [ville ikke ha henne der](https://www.adressa.no/nyheter/i/X9v7zx/erna-solberg-ut-mot-listhaug-i-bok-jeg-hadde-null-tro-paa-at-sylvi-listhaug-kunne-bli-statsminister).
+    Elleve dager etter innlegget gikk Listhaug av. Solberg pleide å stå sammen med statsrådene sine når de gikk, men Listhaug [ville ikke ha henne der](https://www.adressa.no/nyheter/i/X9v7zx/erna-solberg-ut-mot-listhaug-i-bok-jeg-hadde-null-tro-paa-at-sylvi-listhaug-kunne-bli-statsminister).
 
     ## Hun «oste av negativitet»
 
@@ -46,7 +46,7 @@ seksjoner:
 
     ## Hun splitter borgerlig side
 
-    Solberg sammenligner Listhaug med Siv Jensen, som hun samarbeidet tett med i mange år. Jensen prøvde å bygge ned motsetningene mellom de borgerlige partiene. Listhaug har gjort det motsatte, skriver Solberg: [«Hun har skapt større avstand på borgerlig side.»](https://www.smp.no/nyheter/n/lKpj7y/erna-solberg-i-ny-bok-aksjesaken-ble-den-stoerste-krisen-i-vaart-ekteskap)
+    Solberg sammenligner Listhaug med Siv Jensen, som hun samarbeidet tett med i mange år. Jensen prøvde å bygge ned motsetningene mellom de borgerlige partiene, mens Listhaug har gjort det motsatte, skriver Solberg: [«Hun har skapt større avstand på borgerlig side.»](https://www.smp.no/nyheter/n/lKpj7y/erna-solberg-i-ny-bok-aksjesaken-ble-den-stoerste-krisen-i-vaart-ekteskap)
 
     Derfor trodde Solberg heller aldri at Listhaug kunne bli statsminister. Venstre og KrF ville neppe ha henne, mener hun.
 - type: nokkeltall
@@ -77,7 +77,7 @@ seksjoner:
   overskrift: Oppsummering
   bakgrunn: hvit
   tekst: |-
-    Solberg har selvsagt sine grunner. Høyre gjorde et av sine dårligste valg i 2025, mens FrP gjorde sitt beste. Det er lett å bli bitter av sånt.
+    Solberg har selvfølgelig sine grunner. Høyre gjorde et av sine dårligste valg i 2025, mens FrP gjorde sitt beste. Det er lett å bli bitter av sånt.
 
     Det var også Solberg som ga Listhaug fem statsrådsposter, og som tok henne tilbake i regjeringen et drøyt år etter krisen i 2018. Det er lov å spørre hvorfor hun gjorde det, når hun så alt dette.
 
