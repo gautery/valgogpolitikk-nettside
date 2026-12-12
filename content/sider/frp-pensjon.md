@@ -81,15 +81,22 @@ seksjoner:
   bakgrunn: hvit
   tekst: FrP sier selv at underreguleringen har [kostet pensjonistene 61 milliarder kroner](https://www.frp.no/nyheter/frp-vil-styrke-pensjonistenes-okonomi). Regelen gjaldt i ti trygdeoppgjør. FrP satt i regjering under seks av dem.
 - type: tekst
-  overskrift: Oppsummert
+  overskrift: Hva FrP lover nå
   bakgrunn: lys
+  tekst: |-
+    Gifte og samboende pensjonister får 10 prosent lavere grunnpensjon enn enslige. I FrPs program står det at de vil fjerne denne avkortingen.
+
+    Løftet til pensjonistparene koster rundt 6 milliarder kroner i året. I sitt [alternative statsbudsjett for 2027](/kommentar-frp) setter FrP ikke av 1 krone.
+- type: tekst
+  overskrift: Oppsummert
+  bakgrunn: hvit
   tekst: |-
     FrP lovet pensjonistene å fjerne underreguleringen, og fikk stemmene deres. Så satt partiet seks år med både makta og pengesekken, og lot regelen stå. Da andre partier ville endre den, sa FrP nei.
 
     Først da FrP var tilbake i opposisjon, ble regelen endret. Da kalte partiet det et pensjonsran, og tok æren for å ha stoppet det.
 - type: kildeliste
   overskrift: Kilder
-  bakgrunn: hvit
+  bakgrunn: lys
   kilder:
   - navn: Meld. St. 6 (2023–2024) Et forbedret pensjonssystem med en styrket sosial profil, kapittel 7
     utgiver: Arbeids- og inkluderingsdepartementet

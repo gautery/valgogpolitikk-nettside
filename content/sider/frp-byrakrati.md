@@ -117,6 +117,36 @@ seksjoner:
     Da han videre ble utfordret på hva de faktisk ville kutte, så nevnte han bare offentlige utvalg. Offentlige utvalg jobber for å gjennomgå relevant litteratur og statistikk slik at reformer i staten er kunnskapsbasert. Jeg regner med at FrP ikke vil kutte alle utvalg, men bare ha noen færre. Total kostnad per år for utvalg er bare [litt over 100 millioner](https://www.altinget.no/statogstyring/artikkel/stor-oversikt-de-har-brukt-nesten-en-milliard-paa-utvalg-siden-2017), så det kommer ikke til å monne.
   bakgrunn: hvit
   type: tekst
+- overskrift: Lovde ikke FrP «krig mot byråkratiet»?
+  tekst: |-
+    Hei FrP! Lovde ikke dere velgerne «krig mot byråkratiet»? Så fikk dere makt, og hva skjedde da?
+
+    Det var FrPs Anders Anundsen som [varslet krigen](https://www.dagbladet.no/kultur/anundsens-direktorot/63305825), i en kronikk før valget i 2013.
+
+    Tre år senere hadde Høyre og FrP selv fått laget [en rapport](https://www.regjeringen.no/no/dokumenter/utviklingen-i-antall-ansatte-i-sentral-statsforvaltning/id2508986/) som viste at byråkratiet vokste, også under dem.
+
+    Men etter fire år da? I mai 2017 skrev Aftenposten at staten hadde fått [1 000 nye byråkrater](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2017-2018/refs-201718-06-11/11) i departementer og direktorater.
+
+    Så kom de seg ut av regjering igjen, og da er det tilbake til de samme talepunktene. Er ikke det pinlig da?
+
+    Det er litt latterlig at et parti som har prøvd og mislyktes med å redusere byråkrati, liksom skal kunne spare titalls milliarder neste gang de prøver.
+  bakgrunn: lys
+  type: tekst
+- overskrift: Mye å hente i helse og utdanning? Enig. Start her
+  tekst: |-
+    FrP sier det er mye å hente i helse og skole, men ikke hva. Her kan det faktisk kuttes i byråkratiet.
+
+    ## Sykehusene
+
+    Her trengs en omfattende reform. Stykkpris og foretaksmodellen må bort. Men FrP vil bare flikke litt på modellene, og beholde mesteparten av byråkratiet.
+
+    ## Og ikke glem det ekstra byråkratiet de innførte
+
+    Jernbanen ble delt opp og lagt ut på anbud under FrPs samferdselsminister. 11 direktører ble til 49.
+
+    Jeg tror det trengs opprydning i markedsreformene som Ap og høyresida har støttet opp om, og da er stort sett alltid FrP på feil side.
+  bakgrunn: hvit
+  type: tekst
 - overskrift: Oppsummering
   tekst: |-
     FrP har endelig avslørt hva som faktisk er planen deres for å kutte i staten, og til tross for ambisjoner om å kutte 100–150 milliarder, så er hovedforslagene deres noe som krever at vi ansetter flere byråkrater.

@@ -83,9 +83,11 @@ seksjoner:
   overskrift: Hva FrP lover nå
   bakgrunn: hvit
   tekst: |-
-    I programmet for 2025–2029 står det fortsatt at FrP vil «avvikle eiendomsskatten». Det ville kostet kommunene 18 milliarder kroner i året.
+    I programmet for 2025–2029 står det fortsatt at FrP vil «avvikle eiendomsskatten». Men det nevnes ikke i [budsjettet](/kommentar-frp).
 
-    I FrPs alternative statsbudsjett for 2027 er eiendomsskatten [ikke nevnt](/kommentar-frp).
+    Kommunene får inn rundt 18 milliarder kroner hvert år. Skal eiendomsskatten bort, må kommunene kompenseres for det tapet, med mindre FrP vil kutte 18 milliarder i kommunene.
+
+    Satt av i FrPs alternative statsbudsjett for 2027: 0 kroner.
 - type: tekst
   overskrift: Oppsummert
   bakgrunn: lys

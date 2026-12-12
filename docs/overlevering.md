@@ -2524,3 +2524,62 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
   sakene (Monaco, champagne, pengesekk).
 - Målt lokalt: lista blir 55 punkter høyere på telefon (543 → 598) og 56 på PC (392 → 448). Ingen sidelengs rulling.
 - Lagt ut på `master` etter at Gaute sa «Ja, gjør det» til å legge det ut.
+
+## 11. desember 2026: FrP-sidene skrevet nærmere Gautes egne ord fra Instagram (lagt inn som utkast 12. desember)
+
+- Gaute spurte om noen av FrP-sakene er noe han har skrevet om direkte på Instagram, og ba om at sidene det gjelder,
+  tar utgangspunkt i språket hans der. Lest i nettleseren hans (bare lesing): alle innlegg fra 30. september til
+  6. desember 2026. Tre handler direkte om FrP:
+  - 6. desember (DgnP5SGDa2H), «FrP skuffer sine egne», ni bilder: formuesskatt, bompenger («landeveisrøveri»),
+    eiendomsskatt, pensjonistparene, 90 mrd. Det er samme stoff som `/kommentar-frp`.
+  - 13. november (DfsVnUkjERl), «FrP vil kutte i staten. Ved å innføre mer byråkrati», sju bilder.
+  - 4. oktober (DeFjkofDClf), «Hei FrP! Lovde ikke dere velgerne krig mot byråkratiet?», seks bilder.
+  Ingen innlegg funnet om Altea, First House, Solberg om Listhaug, datasentre, distriktene, fagforeningsfradraget,
+  drivstoffavgifter eller strømkabler. Karusellene om bompenger og debattvegring som er laget i Figma, ligger ikke ute.
+- Endret, med setninger hentet fra bildene og bildetekstene:
+  - `frp-bompenger`: «Hva FrP lover nå» og siste avsnitt i «Oppsummert» (landeveisrøveri, «under en tidel»,
+    18,1 av 19,8 mrd.). Tallene er de samme som i `/kommentar-frp`.
+  - `frp-eiendomsskatt`: «Hva FrP lover nå» (ikke nevnt i budsjettet, kommunene må kompenseres, 0 kroner).
+  - `frp-pensjon`: ny bolk «Hva FrP lover nå» om avkortingen for gifte og samboende (rundt 6 mrd., 0 kroner).
+    Tallet 603 200 pensjonister fra bildet er ikke med, fordi det ikke er kontrollert.
+  - `frp-byrakrati` (som Gaute selv skrev om i Pages CMS 9. desember): to nye bolker foran oppsummeringen.
+    «Lovde ikke FrP krig mot byråkratiet?»: Anundsens kronikk (Dagbladet), Difi-rapporten fra 2016 og Aftenposten
+    3. mai 2017 om 1 000 nye byråkrater (gjengitt i Stortinget 11. juni 2018). «Mye å hente i helse og utdanning?
+    Enig. Start her»: sykehusene og jernbanen.
+- **Utelatt fordi det ikke er kontrollert:** sitatet «Vi må ha byråkrati …» (TV 2, 18.03.2015), overskriften «Nå vil
+  de slutte fred», at professorer bruker dobbelt så mye tid på søknader som i 2010, og at prisen per
+  passasjerkilometer økte 14 prosent. «11 direktører ble til 49» er med, uten lenke (NRK 2019 ifølge Gautes notater).
+- **Uoverensstemmelser som ikke er rettet:** karusellen sier at fem av ti forslag er økt rapportering, siden sier
+  fire (og to nye faste oppgaver). Karusellen sier at utvalg koster rundt 160 millioner i året (DN), bildeteksten
+  6. desember 140–160, `/kommentar-frp` rundt 140, og `frp-byrakrati` «litt over 100 millioner» (Altinget).
+- Alle fire sidene er fortsatt `utkast: true`.
+
+## 11. desember 2026: utkast til FrP-side om jernbanereformen (lagt inn som utkast 12. desember)
+
+- Gaute ba om saken om jernbanen «med samme instruks som før»: bygg på hans egen tekst, forklar godt, ikke si mer
+  enn nødvendig. Siden er `content/sider/frp-jernbanereformen.md`, `utkast: true`, laget av
+  `/home/claude/skript/lag_jernbane.py`. Den er lagt inn i lista «Hva FrP gjorde i regjering» på `/frp` (som også er utkast).
+- Bygget på karusellen 9. juni 2026 (Instagram DZYY8YDjBdR, sju bilder: «Hvordan det begynte» og «Hvordan det endte»)
+  med bildetekst, og bildet om jernbanen i karusellen 13. november. Ingress, mellomtitlene om Go-Ahead, «I åresvis
+  påstod de …», «Kanskje uendelig dobling i antall navnebytter», avsnittene om Storbritannia og ideologi og
+  oppsummeringen er Gautes ord.
+- Søkeord (Google-forslag): «jernbanereformen skulle spare milliarder» (tittelen), «privatisering av jernbanen norge»,
+  «hvem privatiserte jernbanen», «evaluering jernbanereformen». Ingen søker på «hva er jernbanereformen», men
+  mellomtittelen forklarer ordet.
+- Kontrollert mot kilden:
+  - 14 prosent: Stortingets utredningsseksjon, notat 2025285 (22.12.2025), tabell 3: 1,11 kr per passasjerkilometer
+    i 2016 og 1,26 i 2024, i 2024-kroner. Tabell 2: 4,1 og 4,9 mrd. Notatet er lest som PDF.
+  - 11 → 49 direktører: saksordfører Geir Adelsten Iversen (Sp) i Stortinget 11. april 2024, og Altinget. NRK-saken
+    fra 2019 er ikke lest.
+  - Go-Ahead: 2 005 avvik og 83 alvorlige (TU 11.3.2026), 470 mill. på buss og taxi (TU etter NRK), målet 1,3 mill.
+    reisende og rundt 700 000 (TU), gir seg i 2027 (TU). 150 mot 486 mill. og over 3 mrd. på ti år: Innst. 422 S (2018–2019).
+  - Solvik-Olsen «redusere kostnadene og øke kvaliteten»: pressemelding 2. mai 2017. FrP, H og V om «et bedre
+    togtilbud»: Innst. 212 S (2024–2025). Stordalen (FrP) om «uaktuelt» og direktører som «ikke var synlige»:
+    Stortinget 24. april 2025.
+- **Ikke kontrollert:** ordlyden i Dale-sitatet (hentet fra skjermbildet av pressemeldingen i karusellen;
+  pressemeldingen finnes, men regjeringen.no lot seg ikke lese herfra). Påstanden om at privatiseringen i Storbritannia
+  var «en fullstendig fiasko» er Gautes vurdering.
+- **Utelatt fra karusellen:** Solvik-Olsens kronikk i Aftenposten 28.07.2018 (ikke funnet), «flere forsinkelser» og
+  «oftere buss for tog» (ingen landstall funnet; siden bruker beløpet for Sørlandsbanen i stedet).
+- Tittelen i toppfeltet har mykt bindestrek i «Jernbane-reformen», så ordet deles riktig på mobil.
+- 12. desember: Gaute sa ja til å legge de fire endrede FrP-sidene og jernbanesiden inn på master som utkast.
