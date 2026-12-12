@@ -2674,3 +2674,5 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 - **Fra karusellene, men IKKE lagt inn, fordi tallene ikke er kontrollert mot studien i denne økta:** at under
   2 prosent av milliardærenes inntekt står på selvangivelsen, at unoterte aksjer verdsettes til rundt en tredjedel
   av reell verdi, USAs skatt på holdingselskaper fra 1934, og de to løsningene (43 og 41 prosent).
+
+- Utrullingen av dc22c77 feilet hos Vercel (årsaken er ikke sett, loggen er ikke tilgjengelig herfra; koden bygger lokalt). En tom commit (c8bb43c) rullet ut uten feil, og sidene er kontrollert på nett etterpå.
