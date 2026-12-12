@@ -1184,6 +1184,11 @@ components:
             label: Merke foran kommentaren
             description: Står foran kommentaren i hvert punkt. Tomt felt gir «I praksis».
             type: string
+          - name: utenKommentar
+            label: Lista har ikke kommentarer
+            description: Slå på for lister som ofte stilte spørsmål. Da vises ikke den tomme plassen til kommentar mens siden er utkast.
+            type: boolean
+            default: false
           - name: punkter
             label: Punkter
             description: Dra for å endre rekkefølgen.

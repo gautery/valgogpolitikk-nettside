@@ -190,6 +190,8 @@ export type Utdypingsliste = {
   tekst?: string;
   /** Merket foran kommentaren i hvert punkt. Tomt gir «I praksis». */
   kommentarmerke?: string;
+  /** Lista skal ikke ha kommentarer (f.eks. ofte stilte spørsmål). Da vises ikke den tomme plassen til kommentar på utkast. */
+  utenKommentar?: boolean;
   punkter?: {
     tittel?: string;
     /** Kort merkelapp til høyre, f.eks. «Ny rapportering». */

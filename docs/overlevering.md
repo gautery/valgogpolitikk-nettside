@@ -2307,3 +2307,36 @@ Ligger på greina `utkast/frp-bompenger`, IKKE på `master`. Gaute har bedt om u
 ### 12. desember, ca. 00.45: luft mellom linjene i toppoverskriften
 
 - Når overskriften i toppseksjonen er en lenke (understreket), er linjeavstanden 1,24 i stedet for 1,08, og understreken ligger 5 px under teksten. Før traff streken toppen av bokstavene på linja under (Gaute sendte skjermbilde fra Samsung Internet).
+
+## 12. desember 2026: utkast til samleside om skattereformen, `/skattereform`
+
+- Bakgrunn: Regjeringen legger fram stortingsmeldingen om skattereform i januar 2027 (DN/Finansavisen), og Stoltenberg
+  vil ha et forlik før sommeren. Gaute vil ha sider klare før det. Han ba om en samleside som utkast, i hans språk,
+  og foreslo inndelingen selv: 1) Skattekommisjonen (hva slags «kommisjon», hva den foreslo, hvilke skattehull den
+  ikke tetter), 2) Regjeringens forslag, 3) Hva mener partiene?, 4) Ofte stilte spørsmål.
+- **`content/sider/skattereform.md` (utkast).** Følger Gautes inndeling, med «Kort fortalt» og «Hvor står saken nå?»
+  øverst. Del 2 har en tabell med kolonnen «Regjeringen foreslår» som fylles ut den dagen meldingen kommer. Da bør
+  Del 2 flyttes over Del 1 (dras i Pages CMS), og tittel, ingress, «Kort fortalt» og beskrivelsen skrives om.
+- **Kilder og hva som er kontrollert:**
+  - Tallene fra NOU 2026: 9 (tabell 11.1 proveny, tabell 11.3 fordeling, tabell 6.2, kapittel 2, 5 og 6) er hentet
+    ved oppslag i nettutgaven på regjeringen.no. Tabell 11.3 er slått opp to ganger med samme svar, og summene i
+    tabell 11.1 går opp. Claude har ikke lest NOU-en i sin helhet. Skallet kan ikke lese regjeringen.no direkte.
+  - Lekkasjen (0,75 prosent, rabattene fjernes) er fra utdraget av Finansavisens sak 8. desember, som gjengir DN.
+    Selve artikkelen fikk Claude ikke åpnet. Det samme gjelder E24 og NRK-saken om de ti største formuene.
+  - **Partioversikten bygger på utdrag fra nyhetssaker i søk**, ikke på hele artikler. Sp, MDG, KrF og Venstre har
+    bare ett utsagn hver, fra juni 2026. Bør leses over før publisering. Hvilket parti hvert kommisjonsmedlem kom fra,
+    står ikke i NOU-en. Siden bruker derfor NRKs formulering «medlemmene fra SV og MDG» og «fra KrF og Venstre».
+  - Skatteutvalget (Torvik): oppnevnt 18. juni 2021, leverte 19. desember 2022 (regjeringen.no).
+- **Vurderinger skrevet i Gautes stemme, og hans å stå for:** «Dette var altså mer en slags forhandling før
+  forhandlingene, enn en utredning», «Legg merke til hva som ikke står der. Mandatet spør ikke om de rikeste betaler
+  for lite skatt», «Hva gjør kommisjonen med dette? Ikke så mye», og at holdingselskapene er hovedgrunnen til den
+  lave skatten på toppen (bygger på Grunnkurset og Ring, Seim og Zucman).
+- «Min kommentar» under hvert parti står tom. På utkastet vises en gul plass der. Tomme kommentarer vises ikke når
+  siden publiseres.
+- **Ny bryter på «Liste som kan åpnes»: «Lista har ikke kommentarer» (`utenKommentar`).** Da vises ikke den gule
+  plassen til kommentar på utkast. Brukt på «Ofte stilte spørsmål». Andre lister er uendret.
+- Kontrollert lokalt på 390 og 1440 punkter: bygg, `tsc` og `eslint` går, én h1, ingen sidelengs rulling,
+  nyhetsbrevet står nederst, siden er merket noindex.
+- **Videre plan (ikke gjort):** egne sider for «Hvem tjener på lavere formuesskatt?», «Hva er verdsettelsesrabatt?»,
+  myten «Norge er det eneste landet med formuesskatt», «Skattehullene reformen ikke tetter» (utkastene om
+  holdingselskaper og privat forbruk finnes) og «Hva mener partiene om skattereformen?». Sveits-siden er utkast.

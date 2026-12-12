@@ -430,7 +430,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
             <ul className={`max-w-[720px] ${kloss.tekst ? "mt-8" : ""}`}>
               {punkter.map((p, i) => {
                 // På et utkast vises plassen til kommentaren selv om den er tom, så den er lett å finne.
-                const tomKommentar = !p.kommentar && (ktx.utkastSide || DEMO);
+                const tomKommentar = !p.kommentar && !kloss.utenKommentar && (ktx.utkastSide || DEMO);
                 const kanApnes = Boolean(p.tekst || p.kommentar || tomKommentar);
                 const rad = (
                   <span className="flex items-start gap-3">
