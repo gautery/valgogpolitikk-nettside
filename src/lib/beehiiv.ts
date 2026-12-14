@@ -3,9 +3,25 @@
 //   BEEHIIV_API_KEY         – API-nøkkel fra Beehiiv (Settings → API)
 //   BEEHIIV_PUBLICATION_ID  – starter med «pub_», står på samme side i Beehiiv
 
+import { kildeFraHenvisning, type Besokskilde } from "@/lib/besokskilde";
+
+// Slik vises kilden i Beehiiv (abonnentlista og «Acquisition source»): «api: KILDE / SIDE»
+//   KILDE = hvor besøket kom fra: merket lenke (valgogpolitikk.no/ig → instagram), ellers nettstedet
+//           leseren kom fra (facebook, google …), ellers «direkte» (ingen henvisning, f.eks. skrevet inn
+//           eller åpnet fra en app som skjuler hvor trafikken kommer fra)
+//   SIDE  = siden leseren meldte seg på fra, f.eks. «myter/finland» eller «forside»
+// Hele nettadressen leseren kom fra lagres som «Referring site» på abonnenten.
+function sideNavn(sti?: string): string {
+  const s = (sti ?? "").replace(/^\/+|\/+$/g, "");
+  return s || "forside";
+}
+
 export async function subscribeToNewsletter(
-  email: string
+  email: string,
+  opphav: { side?: string; besok?: Besokskilde } = {}
 ): Promise<{ ok: boolean; error?: string; beehiiv?: number; ugyldigAdresse?: boolean }> {
+  const besok = opphav.besok ?? {};
+  const kilde = besok.utm_source || kildeFraHenvisning(besok.henvisning) || "direkte";
   const apiKey = process.env.BEEHIIV_API_KEY;
   const publicationId = process.env.BEEHIIV_PUBLICATION_ID;
 
@@ -25,8 +41,10 @@ export async function subscribeToNewsletter(
         email,
         reactivate_existing: false,
         send_welcome_email: true,
-        utm_source: "nettside",
-        referring_site: "valgogpolitikk",
+        utm_source: kilde,
+        utm_medium: besok.utm_medium || "nettside",
+        utm_campaign: sideNavn(opphav.side),
+        referring_site: besok.henvisning || "valgogpolitikk.no",
       }),
     }
   );

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { lesBesokskilde } from "@/lib/besokskilde";
 
 export default function NewsletterForm({
   tittel = "Nyhetsbrev",
@@ -22,7 +23,8 @@ export default function NewsletterForm({
       const res = await fetch("/api/newsletter", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email }),
+        // Siden leseren melder seg på fra, og hvor besøket kom fra, vises som kilde i Beehiiv.
+        body: JSON.stringify({ email, side: window.location.pathname, kilde: lesBesokskilde() }),
       });
       const data = await res.json();
       if (data.ok) {

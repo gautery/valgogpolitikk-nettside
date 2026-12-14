@@ -28,6 +28,11 @@ const nextConfig: NextConfig = {
     return [
       { source: "/budsjett", destination: "/statsbudsjett/partiene/avtalen", permanent: false },
       { source: "/kurs", destination: "/grunnkurs-i-ulikhet", permanent: false },
+      // Lenker til bioen på Instagram, TikTok og Facebook. Sender til forsiden med merking, så påmeldinger
+      // til nyhetsbrevet fra disse besøkene vises med riktig kilde i Beehiiv.
+      { source: "/ig", destination: "/?utm_source=instagram&utm_medium=bio", permanent: false },
+      { source: "/tt", destination: "/?utm_source=tiktok&utm_medium=bio", permanent: false },
+      { source: "/fb", destination: "/?utm_source=facebook&utm_medium=lenke", permanent: false },
     ];
   },
   async headers() {

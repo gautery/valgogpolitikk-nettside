@@ -2903,3 +2903,16 @@ alle 29 utkast er fortsatt utkast. Sidene er ikke åpnet i nettleser etter endri
 - Sider uten karusell: fagforeningsfradraget, fordelingsprofilen, de to sidene om hva velgerne mener om skatt på de
   rike, hva staten bruker penger på, hva slags kommisjon, distriktene, drivstoff, First House, strømkablene.
 - Forbehold: 65 innlegg er få. Tall for rekkevidde og likerklikk per innlegg finnes ikke i eksporten.
+
+## 14. desember 2026, ca. kl. 01.30: kilde for påmeldinger til nyhetsbrevet
+
+Gaute ville se hvor nye abonnenter kommer fra, ikke bare «nettside». Ligger i `master`.
+
+- `src/components/Besokskilde.tsx` (i rot-layouten) husker i sessionStorage, én gang per besøk, merking fra
+  lenken (`utm_source`, `utm_medium`, `utm_campaign`), nettstedet leseren kom fra og første side.
+- `NewsletterForm` sender dette og siden skjemaet står på til `/api/newsletter`, som sender det til Beehiiv
+  (`src/lib/beehiiv.ts`). I Beehiiv vises kilden som «api: KILDE / SIDE», f.eks. «api: facebook / myter/finland».
+  KILDE er lenkemerkingen, ellers nettstedet (kjente navn i `src/lib/besokskilde.ts`), ellers «direkte».
+- Korte adresser for bio-lenker: `/ig`, `/tt` og `/fb` sender til forsiden med merking (`next.config.ts`).
+  Navnene står i OPPTATT i `[side]/page.tsx`.
+- Gamle abonnenter beholder «nettside / (none)». Instagram og TikTok skjuler ofte henvisningen, derfor bio-lenkene.
