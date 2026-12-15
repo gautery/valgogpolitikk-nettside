@@ -2916,3 +2916,21 @@ Gaute ville se hvor nye abonnenter kommer fra, ikke bare «nettside». Ligger i 
 - Korte adresser for bio-lenker: `/ig`, `/tt` og `/fb` sender til forsiden med merking (`next.config.ts`).
   Navnene står i OPPTATT i `[side]/page.tsx`.
 - Gamle abonnenter beholder «nettside / (none)». Instagram og TikTok skjuler ofte henvisningen, derfor bio-lenkene.
+
+## 16. desember 2026 (natt): forslag til ny «Del 1» på `/frp` (gren `utkast/frp-del1`, **ikke** på `master`)
+
+- Gaute syns delen om FrPs alternative statsbudsjett er for tynn, siden det er et veldig viktig poeng.
+- Forslaget (i Gautes fil `content/sider/frp.md`, endret med eksakt teksterstatning):
+  - Overskrift: «FrP har lovet mye, mye mer enn de har dekning for» (hans egne ord fra karusellen 6. desember).
+    Innledning: «FrP skal være glad for at så få leser de alternative statsbudsjettene. For der ser en hva partiet
+    faktisk prioriterer.» (første setning er hans, fra kommentaren).
+  - Fire nøkkeltall, alle hentet fra sider som alt er kontrollert: 90 mrd. (løftetabellen i `kommentar-frp`),
+    11,5 av rundt 36 mrd. i formuesskatt, 18,1 av 19,8 mrd. i bompenger, 5 800 kr / Witzøe 71 millioner
+    (`frp-fordelingsprofil`).
+  - Lista under tallene har fire saker: kommentaren (ny tittel «Løfter for 90 milliarder mangler i FrPs eget
+    budsjett. Her er lista»), `frp-fordelingsprofil` (sto ikke i lista før), og `frp-distriktene` og
+    `frp-fagforeningsfradraget`, som er flyttet fra del 2 fordi begge handler om budsjettet. Del 2 har nå to saker.
+- Kode: nøkkeltall-klossen kan ha «Liten linje over overskriften» (`merke`) og «Innledning» (`tekst`), også i
+  Pages CMS. En saksliste uten overskrift og merke rett under nøkkeltall med samme bakgrunn henger sammen med dem
+  (regel i `fortsetter()`). Ingen andre sider bruker den kombinasjonen i dag, så ingenting annet endrer utseende.
+- Bygget går gjennom. Sett lokalt på 390 og 1280 punkter.

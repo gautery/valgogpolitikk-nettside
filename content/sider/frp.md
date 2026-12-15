@@ -27,16 +27,57 @@ seksjoner:
     bakgrunn: hvit
     type: tekst
   - merke: Del 1
-    overskrift: FrPs alternative statsbudsjett
+    overskrift: FrP har lovet mye, mye mer enn de har dekning for
     tekst: >-
-      Hva FrP lover velgerne, og hva partiet prioriterer når det selv setter opp
-      budsjettet.
-    saker:
-      - tittel: "Kommentar: FrP skuffer sine egne"
+      FrP skal være glad for at så få leser de alternative statsbudsjettene. For
+      der ser en hva partiet faktisk prioriterer.
+    tall:
+      - tall: 90 mrd.
+        tekst: >-
+          kroner i året i løfter fra partiprogrammet er ikke med i FrPs eget
+          budsjett for 2027.
+        kilde: Egen opptelling
+        lenke: /kommentar-frp#lofter
+      - tall: 11,5 mrd.
+        tekst: >-
+          kroner kutter FrP i formuesskatten, som partiet vil «avvikle». Skatten
+          gir rundt 36 milliarder i året.
+        kilde: FrPs alternative statsbudsjett 2027
+        lenke: https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf
+      - tall: 18,1 mrd.
+        tekst: >-
+          kroner i bompenger beholder FrP i eget budsjett. Det er de samme
+          bompengene som partiet kaller «landeveisrøveri».
+        kilde: FrPs alternative statsbudsjett 2027
+        lenke: https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf
+      - tall: 5 800 kr
+        tekst: >-
+          er den høyeste skattelettelsen i FrPs egen tabell. Formuesskattekuttet
+          er ikke med, og Witzøe alene ville fått 71 millioner.
+        kilde: FrPs alternative statsbudsjett 2027 og skattelistene
+        lenke: /frp-fordelingsprofil
+    bakgrunn: lys
+    type: nokkeltall
+  - saker:
+      - tittel: Løfter for 90 milliarder mangler i FrPs eget budsjett. Her er lista
         lenke: /kommentar-frp
         tekst: >-
-          Løfter for rundt 90 milliarder kroner i året er ikke med i FrPs eget
-          budsjett for 2027.
+          Kommentar: FrP skuffer sine egne. Formuesskatten, bompengene,
+          eiendomsskatten og pensjonistparene.
+      - lenke: /frp-fordelingsprofil
+        tekst: >-
+          Tabellen over hvem som får skattelette, stopper før formuesskatten. Her
+          er resten.
+      - tittel: FrP vil kutte milliarder i distriktene. Her er lista
+        lenke: /frp-distriktene
+        tekst: >-
+          3,2 milliarder mindre til bøndene, slutt på sletting av studielån og
+          kutt til fylkeskommunene.
+      - tittel: FrP vil gjøre det 1 969 kroner dyrere å være fagorganisert
+        lenke: /frp-fagforeningsfradraget
+        tekst: >-
+          Hele fagforeningsfradraget skal bort. Det står på én linje i partiets
+          budsjett.
     bakgrunn: lys
     type: saksliste
   - merke: Del 2
@@ -53,16 +94,6 @@ seksjoner:
         tekst: >-
           Ti forslag for en slankere stat. Fire av dem gir mer rapportering, og
           ingen sier hva som skal bort.
-      - tittel: FrP vil kutte milliarder i distriktene. Her er lista
-        lenke: /frp-distriktene
-        tekst: >-
-          3,2 milliarder mindre til bøndene, slutt på sletting av studielån og
-          kutt til fylkeskommunene.
-      - tittel: FrP vil gjøre det 1 969 kroner dyrere å være fagorganisert
-        lenke: /frp-fagforeningsfradraget
-        tekst: >-
-          Hele fagforeningsfradraget skal bort. Det står på én linje i partiets
-          budsjett.
     bakgrunn: hvit
     type: saksliste
   - merke: Del 3

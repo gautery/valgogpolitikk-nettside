@@ -987,9 +987,17 @@ components:
       - name: nokkeltall
         label: Nøkkeltall
         fields:
+          - name: merke
+            label: Liten linje over overskriften
+            description: F.eks. «Del 1». Kan stå tom.
+            type: string
           - name: overskrift
             label: Overskrift
             type: string
+          - name: tekst
+            label: Innledning
+            description: Kort tekst mellom overskriften og tallene. Kan stå tom.
+            type: rich-text
           - name: tall
             label: Tall
             description: Fire eller færre ser best ut.

@@ -54,7 +54,11 @@ export type Loftetabell = {
 
 export type Nokkeltall = {
   type: "nokkeltall";
+  /** Liten linje over overskriften, f.eks. «Del 1». */
+  merke?: string;
   overskrift?: string;
+  /** Kort innledning mellom overskriften og tallene. */
+  tekst?: string;
   tall?: { tall?: string; tekst?: string; kilde?: string; lenke?: string }[];
   bakgrunn?: Bakgrunn;
 };

@@ -294,7 +294,13 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
       if (tall.length === 0) return null;
       return (
         <Seksjon bakgrunn={kloss.bakgrunn}>
+          {kloss.merke && <p className="mb-3 text-[15px] font-semibold text-black">{kloss.merke}</p>}
           <Overskrift>{kloss.overskrift}</Overskrift>
+          {kloss.tekst && (
+            <div className="mb-10 max-w-[720px]">
+              <Markdown kilde={kloss.tekst} />
+            </div>
+          )}
           <dl className="grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
             {tall.map((n, i) => (
               <div key={i} className="border-t-2 border-text-primary pt-4">
@@ -468,7 +474,7 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
         );
       }
       return (
-        <Seksjon bakgrunn={kloss.bakgrunn}>
+        <Seksjon bakgrunn={kloss.bakgrunn} fortsetter={ktx.fortsetter}>
           {kloss.merke && <p className="mb-3 text-[15px] font-semibold text-black">{kloss.merke}</p>}
           <Overskrift>{kloss.overskrift}</Overskrift>
           {kloss.tekst && <Markdown kilde={kloss.tekst} />}
@@ -1694,6 +1700,8 @@ function fortsetter(forrige: Kloss | undefined, k: Kloss) {
   const lik = ("bakgrunn" in k ? k.bakgrunn ?? "hvit" : "") === (forrige.bakgrunn ?? "hvit");
   if (!lik) return false;
   if (k.type === "tabell" || k.type === "utdypingsliste") return !k.overskrift;
+  // En saksliste uten egen overskrift rett under nøkkeltall hører til de samme tallene (f.eks. «Del 1» på /frp).
+  if (k.type === "saksliste" && forrige.type === "nokkeltall") return !k.overskrift && !k.merke;
   return k.type === "tekst" && !k.overskrift && (forrige.type === "tabell" || forrige.type === "utdypingsliste");
 }
 
