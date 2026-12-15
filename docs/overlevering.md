@@ -2949,3 +2949,5 @@ Gaute ville se hvor nye abonnenter kommer fra, ikke bare «nettside». Ligger i 
   - Setningen «Lenger bak står det også at FrP vil kutte ordningen …» i «Én linje i budsjettet» er tatt bort, fordi
     den nye seksjonen dekker det. Bakgrunnene i de tre siste seksjonene er byttet så hvit og lys fortsatt veksler.
     Stortingsreferatet er lagt til i kildelista.
+- (00.55) Gaute la til slutten på siste setning i «Et smålig kutt»: «… være et lite nudge, som på sikt kan svekke
+  norske fagforeninger litt.»

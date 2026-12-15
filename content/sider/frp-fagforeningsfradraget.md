@@ -63,7 +63,7 @@ seksjoner:
 
     Som FrP [sa i Stortinget](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2025-2026/refs-202526-05-26/sak14), så er dette et prinsipielt spørsmål for dem. Fagforeninger skal visst ikke koste staten noe.
 
-    Oss andre kan jo tenke at de helst ser at folk melder seg ut av fagforeninger. Og at de tenker at i en periode der lønna går ned og en ikke er på jobb, så kan det å bli presentert med et valg om hva en skal gjøre med fagforeningskontingenten, være et lite nudge.
+    Oss andre kan jo tenke at de helst ser at folk melder seg ut av fagforeninger. Og at de tenker at i en periode der lønna går ned og en ikke er på jobb, så kan det å bli presentert med et valg om hva en skal gjøre med fagforeningskontingenten, være et lite nudge, som på sikt kan svekke norske fagforeninger litt.
 - type: tekst
   overskrift: Hvorfor det betyr noe
   bakgrunn: hvit
