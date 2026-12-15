@@ -2,7 +2,7 @@
 tittel: FrP vil gjøre det 1 969 kroner dyrere å være fagorganisert
 beskrivelse: FrP vil fjerne hele fagforeningsfradraget. Det står i partiets alternative statsbudsjett for 2027, uten begrunnelse. For et vanlig medlem betyr det inntil 1 969 kroner mer i skatt i året.
 utkast: true
-oppdatert: '2026-12-12'
+oppdatert: '2026-12-16'
 seksjoner:
 - type: toppfelt
   overlinje: 'FrP: standpunkter som er lite kjent'
@@ -34,7 +34,7 @@ seksjoner:
 
     I [FrPs alternative statsbudsjett for 2027](https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf) står det på side 62: «Fjerne fagforeningsfradrag». Beløpet er 2 250 millioner kroner. Det er penger som i dag blir igjen hos de fagorganiserte, og som FrP vil ta inn i statskassa.
 
-    Budsjettet gir ingen begrunnelse. Lenger bak står det også at FrP vil kutte ordningen med automatisk trekk av fagforeningskontingent.
+    Budsjettet gir ingen begrunnelse.
 - type: tekst
   overskrift: Dette er ikke nytt for FrP
   bakgrunn: lys
@@ -52,8 +52,21 @@ seksjoner:
 
     Samtidig kutter det samme budsjettet formuesskatten med 11,5 milliarder kroner. De 2,25 milliardene fra de fagorganiserte er med på å betale for det.
 - type: tekst
-  overskrift: Hvorfor det betyr noe
+  overskrift: Et smålig kutt
   bakgrunn: lys
+  tekst: |-
+    FrP foreslår også at Nav ikke skal legge til rette for automatisk trekk av fagforeningskontingenten din når du mottar penger fra Nav.
+
+    I praksis betyr dette at når du får sykepenger, foreldrepenger og så videre, så må du selv få en faktura fra fagforeningen og betale kontingenten.
+
+    Dette systemet er allerede oppe og går, og kuttet er på skarve [6 millioner kroner](https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf) (side 67). Det er altså ikke en stor innsparing.
+
+    Som FrP [sa i Stortinget](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2025-2026/refs-202526-05-26/sak14), så er dette et prinsipielt spørsmål for dem. Fagforeninger skal visst ikke koste staten noe.
+
+    Oss andre kan jo tenke at de helst ser at folk melder seg ut av fagforeninger. Og at de tenker at i en periode der lønna går ned og en ikke er på jobb, så kan det å bli presentert med et valg om hva en skal gjøre med fagforeningskontingenten, være et lite nudge.
+- type: tekst
+  overskrift: Hvorfor det betyr noe
+  bakgrunn: hvit
   tekst: |-
     [Rundt to millioner nordmenn](https://borsen.dagbladet.no/nyheter/freser-mot-forslag-alle-taper/81979761) er medlem i en fagforening. Fagforeningene forhandler frem lønna i store deler av arbeidslivet, også for dem som ikke er medlemmer. Fradraget er der for at flere skal ha råd til å være med.
 
@@ -72,14 +85,14 @@ seksjoner:
     Fjerner du fradraget, blir det dyrere å være organisert, og da er det grunn til å tro at færre blir det.
 - type: tekst
   overskrift: Oppsummert
-  bakgrunn: hvit
+  bakgrunn: lys
   tekst: |-
     FrP snakker gjerne om vanlige arbeidsfolk. I budsjettet vil partiet ta 2,25 milliarder kroner fra de av dem som er fagorganiserte, uten å skrive et ord om hvorfor.
 
     Det står ikke på valgplakatene.
 - type: kildeliste
   overskrift: Kilder
-  bakgrunn: lys
+  bakgrunn: hvit
   kilder:
   - navn: Alternativt statsbudsjett 2027
     utgiver: Fremskrittspartiet, november 2026
@@ -90,4 +103,7 @@ seksjoner:
   - navn: Innst. 4 L (2022–2023), om fradrag for fagforeningskontingent
     utgiver: Stortingets finanskomité
     lenke: https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2022-2023/inns-202223-004l/?m=2
+  - navn: Stortingets møte 26. mai 2026, sak 14 (trekk av fagforeningskontingent i ytelser fra Nav)
+    utgiver: Stortinget
+    lenke: https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2025-2026/refs-202526-05-26/sak14
 ---

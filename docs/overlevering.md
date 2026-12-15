@@ -2934,3 +2934,18 @@ Gaute ville se hvor nye abonnenter kommer fra, ikke bare «nettside». Ligger i 
   Pages CMS. En saksliste uten overskrift og merke rett under nøkkeltall med samme bakgrunn henger sammen med dem
   (regel i `fortsetter()`). Ingen andre sider bruker den kombinasjonen i dag, så ingenting annet endrer utseende.
 - Bygget går gjennom. Sett lokalt på 390 og 1280 punkter.
+
+## 16. desember 2026 (natt): ny del 1 på `/frp` lagt ut, og «Et smålig kutt» på `frp-fagforeningsfradraget`
+
+- Gaute godkjente forslaget til ny del 1 («gjennomfør gjerne»). Grenen `utkast/frp-del1` er flettet inn i `master`
+  og ligger ute. `/frp` er fortsatt utkast.
+- Ny seksjon «Et smålig kutt» på `frp-fagforeningsfradraget` (utkast), med Gautes egen tekst. Bare skrivefeil er
+  rettet («kontigent» → «kontingent», «pg» → «og», «også videre» → «og så videre»), og «de ikke er på jobb» er
+  blitt «en ikke er på jobb». «Oss andre kan jo tenke» og «nudge» står som han skrev.
+  - Kontrollert: FrPs alternative statsbudsjett 2027, s. 67: «Kutte ordningen med automatisk trekk av
+    fagforeningskontingent. −6 000 000». Ordningen gjelder trekk i ytelser fra Nav (sykepenger, foreldrepenger,
+    svangerskapspenger, pleie- og opplæringspenger, omsorgspenger), ikke lønnstrekk hos arbeidsgiver (Prop. 78 L
+    (2025–2026)). FrP i Stortinget 26. mai 2026, sak 14: «For Fremskrittspartiet er dette et prinsipielt spørsmål.»
+  - Setningen «Lenger bak står det også at FrP vil kutte ordningen …» i «Én linje i budsjettet» er tatt bort, fordi
+    den nye seksjonen dekker det. Bakgrunnene i de tre siste seksjonene er byttet så hvit og lys fortsatt veksler.
+    Stortingsreferatet er lagt til i kildelista.
