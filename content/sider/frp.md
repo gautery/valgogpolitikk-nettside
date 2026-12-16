@@ -10,9 +10,14 @@ seksjoner:
     tittel: Hva mener egentlig FrP?
     ingress: >-
       FrP er et parti med veldig mange løfter, og da blir det desto viktigere å
-      se på hva de faktisk prioriterer. Her samler vi sider som går igjennom hva
-      FrP prioriterer i sitt alternative statsbudsjett, hva de mener om saker de
-      ofte unngår å snakke om, og hva de faktisk gjorde da de satt i regjering.
+      se på hva de faktisk prioriterer.
+
+
+      Her samler vi sider som går igjennom hva FrP prioriterer i sitt
+      alternative statsbudsjett, hva de mener om saker de ofte unngår å snakke
+      om, og hva de faktisk gjorde da de satt i regjering.
+
+
       Tror de fleste vil finne noe de blir overrasket over på disse sidene.
     bokrygger: false
     konfetti: false
@@ -32,25 +37,25 @@ seksjoner:
       FrP skal være glad for at så få leser de alternative statsbudsjettene. For
       der ser en hva partiet faktisk prioriterer.
     tall:
-      - tall: 90 mrd.
+      - tall: "90\_mrd."
         tekst: >-
           kroner i året i løfter fra partiprogrammet er ikke med i FrPs eget
           budsjett for 2027.
         kilde: Egen opptelling
         lenke: /kommentar-frp#lofter
-      - tall: 11,5 mrd.
+      - tall: "11,5\_mrd."
         tekst: >-
           kroner kutter FrP i formuesskatten, som partiet vil «avvikle». Skatten
           gir rundt 36 milliarder i året.
         kilde: FrPs alternative statsbudsjett 2027
         lenke: https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf
-      - tall: 18,1 mrd.
+      - tall: "18,1\_mrd."
         tekst: >-
           kroner i bompenger beholder FrP i eget budsjett. Det er de samme
           bompengene som partiet kaller «landeveisrøveri».
         kilde: FrPs alternative statsbudsjett 2027
         lenke: https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf
-      - tall: 5 800 kr
+      - tall: "5\_800\_kr"
         tekst: >-
           er den høyeste skattelettelsen i FrPs egen tabell. Formuesskattekuttet
           er ikke med, og Witzøe alene ville fått 71 millioner.
@@ -66,8 +71,8 @@ seksjoner:
           eiendomsskatten og pensjonistparene.
       - lenke: /frp-fordelingsprofil
         tekst: >-
-          Tabellen over hvem som får skattelette, stopper før formuesskatten. Her
-          er resten.
+          Tabellen over hvem som får skattelette, stopper før formuesskatten.
+          Her er resten.
       - tittel: FrP vil kutte milliarder i distriktene. Her er lista
         lenke: /frp-distriktene
         tekst: >-
@@ -112,7 +117,9 @@ seksjoner:
           2014.
       - tittel: Jernbanereformen skulle spare milliarder. Slik gikk det
         lenke: /frp-jernbanereformen
-        tekst: FrPs samferdselsminister delte opp jernbanen. Staten betaler nå 14 prosent mer per passasjerkilometer.
+        tekst: >-
+          FrPs samferdselsminister delte opp jernbanen. Staten betaler nå 14
+          prosent mer per passasjerkilometer.
       - tittel: FrP lovet å fjerne eiendomsskatten. På boliger ble den doblet
         lenke: /frp-eiendomsskatt
         tekst: >-
