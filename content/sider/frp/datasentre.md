@@ -121,7 +121,7 @@ seksjoner:
 
       Alle som bruker strøm i Norge, betaler elavgift til staten. I 2016 var
       full sats 16 øre for hver kilowattime, men regjeringen som FrP satt i
-      endret det til 0,48 øre.
+      endret det til 0,48 øre for datasentre.
 
 
       Det var Siv Jensen som la frem forslaget, og
