@@ -3086,3 +3086,30 @@ Gamle → nye adresser:
 - **Kontrollert lokalt** med Playwright og Chrome: knappen setter og fjerner verdien, valget står etter ny lasting,
   og knappen virker med tastatur. `npx next build` og eslint går gjennom. Lokalt telles ingenting uansett
   (`data-domains`), så selve tellingen må kontrolleres på det ekte domenet.
+
+## 16. desember 2026 (ettermiddag): datasentersida etter Gautes redigering i CMS
+
+- Gaute har skrevet om ingress, kort fortalt, deler av del 1 og hele «Oppsummert» selv. **Språket hans skal ikke
+  endres. Flagg i stedet hvor han bør se på språket.** Skrivefeil er derfor ikke rettet (datsentre, heigjengen,
+  Istedet, Regjering, «i mot dem..»), bare meldt til ham.
+- **Husholdningssammenligningen for elavgiften er tatt ut** (72 kroner mot 2 400). Han ville ikke ha en
+  bedriftssammenligning heller. Nå står det at full sats var 16 øre og at store datasentre betalte 0,48 øre.
+  Bakgrunn: 0,48 øre er den samme reduserte satsen som industrien har, så sammenligningen med husstander var lett å
+  angripe. Datasentrene betalte full sats til og med 2015 (12,39 øre i 2014, rundt 14 øre i 2015).
+- **Bitcoin-delen** er satt sammen igjen etter hans oppskrift. Kontrollert: forslaget om full avgift for krypto kom
+  fra budsjettavtalen mellom H, FrP, V og KrF (Innst. 3 S (2018–2019) kap. 13.6, s. 51), saksordføreren sa i debatten
+  12. desember 2018 at et enstemmig storting sluttet seg til, og opphevingen i 2020 var regjeringens eget forslag i
+  revidert budsjett, som FrP var med på. Derfor står det «ble vedtaket reversert, i et budsjett regjeringen
+  forhandlet frem sammen med FrP», ikke at det skjedde i forhandlingene.
+- **44 prosent** av strømmen datasentrene brukte i 2025, gikk til kryptoutvinning (Nkom og NVE, desember 2026). Tallet
+  gjelder strømforbruk, ikke kapasitet.
+- **Siv Jensen:** ikke sitert i strategien, og ingen entusiastiske uttalelser om datasentre er funnet. Hun la frem
+  avgiftskuttet og forsvarte det nøkternt i 2018. Setningen er endret til «FrP uttalte seg entusiastisk».
+- **Jobber og verdiskaping:** «Hva skulle vi få igjen?» er kortet ned, og «De visste altså at det ga få jobber» er
+  tatt ut. Aluminium gir færre jobber per kilowattime enn datasentrene (Hydro Sunndal rundt 110 per TWh, operatørene
+  rundt 190, hele metallindustrien 370 ifølge Menon), og verdiskapingen per kilowattime er omtrent lik (SSB og Menon).
+- **Tatt ut:** tabellen med SSB-tall under grafen og tabellen «Slik stemte FrP i 2026» (tidslinja dekker det samme).
+- **Plassholdere fylt inn:** «over 20 terawattimer i året» (NVEs anslag for reservert kapasitet, 21,5 TWh, så
+  «søknader» ble til «reservert strøm») og «å slippe maskinskatten og raskere saksbehandling».
+- **Fortsatt åpent i Gautes egen tekst:** «brukte penger på lobbyister» mangler kilde, og «planen fantes» står tre
+  steder.

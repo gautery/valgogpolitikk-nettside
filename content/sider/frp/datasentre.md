@@ -30,8 +30,8 @@ seksjoner:
     type: toppfelt
   - tekst: >-
       - **Da de satt i regjering heiet de på flere datsentre.** Fra 2016 betalte
-      store datasentre 0,48 øre i elavgift per kilowattime. Vanlige folk betalte
-      rundt 16 øre.
+      store datasentre 0,48 øre i elavgift per kilowattime. Full sats var 16
+      øre.
 
       - **I opposisjon har de frem til veldig nylig forsvart
       datasenterbransjen.** FrP gikk mot å regulere datasentrene i 2024, i 2025
@@ -42,12 +42,12 @@ seksjoner:
       at det er klart hva de mener med det.
     type: kortfortalt
   - tall:
-      - tall: 72 kroner
+      - tall: 0,48 øre
         tekst: >-
-          ville en vanlig husstand betalt i elavgift i året med datasentrenes
-          sats. De betalte rundt 2 400 kroner.
-        kilde: "Eget regnestykke: 15 000 kilowattimer og satsene for 2016"
-        lenke: https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=73125
+          betalte store datasentre i elavgift per kilowattime fra 2016. Full
+          sats var 16 øre.
+        kilde: Finansdepartementet, avgiftssatser for 2016
+        lenke: https://www.regjeringen.no/no/tema/okonomi-og-budsjett/skatter-og-avgifter/avgiftssatser-2017/id2514838/
       - tall: Tilsvarende 220 000 husstander
         tekst: >-
           Så mye strøm brukte datasentrene i 2025 (3,3 terawattimer). I 2015
@@ -100,8 +100,10 @@ seksjoner:
       Nederland som viktige konkurrenter om å få datasentre.
 
 
-      For å skjønne hvordan Norge havnet opp med søknader om krafttilknytning
-      som utgjør ?? terrawatt i året, så må vi ti år tilbake i tid. Da satt FrP
+      For å skjønne hvordan Norge havnet opp med datasentre som har reservert
+      strøm tilsvarende [over 20 terawattimer i
+      året](https://www.nve.no/media/20262/metodenotat-framskriving-datasentre-2026.pdf),
+      så må vi ti år tilbake i tid. Da satt FrP
       i Regjering og jobbet med å forbedre vilkårene for datasenterbransjen.
     bakgrunn: hvit
     type: tekst
@@ -123,14 +125,9 @@ seksjoner:
       ## Først: nesten gratis elavgift
 
 
-      Alle som bruker strøm i Norge, betaler elavgift til staten. I 2016 betalte
-      en vanlig husstand rundt 16 øre for hver kilowattime. Fra samme år slapp
-      store datasentre unna med 0,48 øre.
-
-
-      For å gjøre det litt mer konkret: En husstand som bruker 15 000
-      kilowattimer i året, betalte rundt 2 400 kroner i elavgift. Med
-      datasentrenes sats hadde regningen blitt 72 kroner.
+      Alle som bruker strøm i Norge, betaler elavgift til staten. I 2016 var
+      full sats 16 øre for hver kilowattime. Fra samme år slapp store
+      datasentre unna med 0,48 øre.
 
 
       Det var Siv Jensen som la frem forslaget, og
@@ -192,7 +189,7 @@ seksjoner:
 
       FrP hadde da de tre statsrådene som betydde mest for bransjen: Siv Jensen
       styrte avgiftene, Ketil Solvik-Olsen styrte fiber og nett, og Terje
-      Søviknes styrte strømmen. Alle uttalte seg entusiastisk om mulighetene som
+      Søviknes styrte strømmen. FrP uttalte seg entusiastisk om mulighetene som
       flere datasentre i Norge kunne gi.
     bakgrunn: lys
     type: tekst
@@ -234,21 +231,13 @@ seksjoner:
       ## Hva skulle vi få igjen?
 
 
-      Regjeringen regnet selv med at et gigantisk datasenter bare gir rundt 225
-      faste årsverk når det er i drift.
-
-
-      Strategien sier også at et stort datasenter (over 100 megawatt) kan bruke
-      rundt 1 terawattime strøm i året. Det er like mye som over 65 000
-      husstander bruker.
+      Regjeringen regnet selv med at et gigantisk datasenter gir rundt 225
+      faste årsverk når det er i drift, og at det kan bruke rundt 1 terawattime
+      strøm i året (like mye som over 65 000 husstander).
 
 
       Og så står det rett ut at det ikke er opplagt at datasentre skaper mer
-      verdier enn annen industri som bruker mye strøm.
-
-
-      De visste altså at det ga få jobber og krevde enormt med strøm. De heia
-      likevel.
+      verdier enn annen industri som bruker mye strøm. De heia likevel.
 
 
       ## Rabatten gikk også til bitcoin
@@ -258,19 +247,28 @@ seksjoner:
       krypto.
 
 
-      FrP var skeptiske til å gjøre noe med dette, og sa i Stortinget at det
-      kunne bli vanskelig å gjøre unntak.
+      FrP var skeptiske til å gjøre noe med dette, og [sa i
+      Stortinget](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=73125)
+      at det kunne bli vanskelig å gjøre unntak.
 
 
-      to betale full avgift. Det skjedde aldri. Finansdepartementet sendte ikke
-      forslaget på høring før i mai 2019, og våren 2020 ble hele vedtaket
-      opphevet (i et budsjett regjeringen hadde forhandlet frem sammen med FrP,
-      som da hadde gått ut av regjering).
+      Stortinget vedtok likevel (etter en [budsjettavtale mellom Høyre, FrP,
+      Venstre og
+      KrF](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2018-2019/inns-201819-003s.pdf))
+      at de skulle betale full avgift (rundt 16 øre) fra 2019, men det ble aldri
+      gjennomført, og året etterpå ble vedtaket reversert, i et budsjett
+      regjeringen forhandlet frem sammen med FrP.
 
 
-      Rabatten ble stående helt til 2023, da regjeringen Støre fjernet den for
-      alle datasentre. Alle partiene i finanskomiteen var med på det, unntatt
-      FrP (de ville heller fjerne hele elavgiften i et halvt år).
+      Rabatten ble først fjernet av regjeringen Støre (Ap og Sp) i 2023. Alle
+      partiene i finanskomiteen var med på det, unntatt FrP (de ville heller
+      fjerne hele elavgiften i et halvt år).
+
+
+      I etterkant har det [kommet
+      frem](https://nkom.no/aktuelt/straumforbruk-til-utvinning-av-kryptovaluta-kartlagt)
+      at hele 44 prosent av strømmen datasentrene brukte i 2025, gikk til
+      utvinning av krypto.
     bakgrunn: lys
     type: tekst
   - overskrift: Så kom datasentrene
@@ -282,7 +280,8 @@ seksjoner:
 
 
       (Grafen under viser strømforbruket i hele næringen datasentrene tilhører,
-      fordi SSB ikke har egne tall for datasentrene.)
+      fordi [SSB](https://www.ssb.no/statbank/table/14489) ikke har egne tall
+      for datasentrene.)
     bakgrunn: hvit
     type: tekst
   - lenke: https://datawrapper.dwcdn.net/BnAm0/
@@ -293,33 +292,6 @@ seksjoner:
     bredde: normal
     bakgrunn: hvit
     type: datawrapper
-  - tabell: |-
-      År | Strømforbruk (TWh)
-      2012 | 0,75
-      2013 | 0,75
-      2014 | 0,75
-      2015 | 0,75
-      2016 | 0,75
-      * 2017 | 0,76
-      2018 | 1,19
-      2019 | 1,28
-      2020 | 1,23
-      2021 | 1,70
-      2022 | 2,03
-      2023 | 2,34
-      2024 | 2,97
-      * 2025 | 3,89
-    beskrivelse: >-
-      Strømforbruk i næringen informasjon og kommunikasjon i terawattimer for
-      hvert år fra 2012 til 2025.
-    lukket: false
-    note: >-
-      Næringen informasjon og kommunikasjon omfatter også telekom, IT-tjenester
-      og medier. SSB skiller ikke ut datasentrene alene. Kilde: [SSB, tabell
-      14489](https://www.ssb.no/statbank/table/14489).
-    bredde: normal
-    bakgrunn: hvit
-    type: tabell
   - tekst: >-
       Og det er bare begynnelsen. Et datasenter som vil bygge, må først
       reservere plass i strømnettet. Høsten 2020 var det reservert 169 megawatt
@@ -432,41 +404,6 @@ seksjoner:
       linje krystallklar: flest mulig datasentre, minst mulig regulering.
     bakgrunn: hvit
     type: tekst
-  - overskrift: Slik stemte FrP i 2026
-    tekst: >-
-      To ganger våren 2026 kunne Stortinget ha begynt å regulere datasentrene.
-      Begge gangene stemte FrP nei. I desember stemte de ja til det de hadde
-      sagt nei til i mars.
-    tabell: >-
-      Hva Stortinget stemte over | FrP | Hva det betydde
-
-      12. mars: Utrede konsesjon for datasentre | Nei | Falt 40–62. Ingen
-      utredning.
-
-      12. mars: Vurdere samfunnsnytten av datasentre og forby datasentre for
-      kryptovaluta | Ja | Vedtatt 97–2.
-
-      23. april: Utrede høyere elavgift for datasentre | Nei | Falt 15–87. Ingen
-      utredning.
-
-      11. desember: Forlik om å utrede konsesjon likevel | Ja | Vedtatt, ni
-      måneder etter at FrP stemte nei.
-    beskrivelse: >-
-      Hvordan FrP stemte i fire saker om datasentre i Stortinget i 2026, og hva
-      utfallet betydde.
-    lukket: false
-    note: >-
-      Kilder: Stortingets voteringer i [sak
-      105697](https://stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=105697)
-      og [sak
-      200022](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200022),
-      og Teknisk Ukeblad om
-      [forliket](https://www.tu.no/industri/datasenter-forlik-pa-stortinget-dette-ble-de-enige-om/7191426)
-      og
-      [vedtaket](https://www.tu.no/industri/datasentre-stortinget-med-lang-kravliste-til-regjeringen/7194003).
-    bredde: normal
-    bakgrunn: hvit
-    type: tabell
   - overskrift: Hele historien på ett brett
     tekst: >-
       Slik leser du tidslinja: I over ti år gjør FrP én ting, og det er å støtte
@@ -563,7 +500,8 @@ seksjoner:
 
       Dette er en velkjent historie fra FrP: legg merke til hvordan de lot seg
       lure av påstander fra bransjen. Bransjen sa at de trengte lavere
-      strømavgift, ?? og ??. Og FrP leverte på dette. Det ga bransjen enormt
+      strømavgift, å slippe maskinskatten og raskere saksbehandling. Og FrP
+      leverte på dette. Det ga bransjen enormt
       gode vilkår i Norge og har gjort at Norge har gått glipp av en del penger,
       som isteden har gått i lommene på de rike eierne av disse selskapene.
 
@@ -602,6 +540,15 @@ seksjoner:
       - navn: Svar på spørsmål om elavgift og kryptovaluta
         utgiver: Finansminister Siv Jensen til Stortinget, 10. september 2018
         lenke: https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=73125
+      - navn: Avgiftssatser 2017 (med satsene for 2016)
+        utgiver: Finansdepartementet, 6. oktober 2016
+        lenke: https://www.regjeringen.no/no/tema/okonomi-og-budsjett/skatter-og-avgifter/avgiftssatser-2017/id2514838/
+      - navn: Innst. 3 S (2018–2019) om skatter, avgifter og toll 2019, kapittel 13.6
+        utgiver: Stortingets finanskomité, 5. desember 2018
+        lenke: https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2018-2019/inns-201819-003s.pdf
+      - navn: Straumforbruk til utvinning av kryptovaluta kartlagt
+        utgiver: Nkom og NVE, desember 2026
+        lenke: https://nkom.no/aktuelt/straumforbruk-til-utvinning-av-kryptovaluta-kartlagt
       - navn: Norge som datasenternasjon (strategi)
         utgiver: Nærings- og fiskeridepartementet, februar 2018
         lenke: https://www.regjeringen.no/contentassets/6f1eda83c8f941418a5482b138466ea3/strategi-nfd-nett.pdf
