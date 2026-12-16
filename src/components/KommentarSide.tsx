@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Del from "@/components/Del";
+import Ingress from "@/components/Ingress";
 import Klosser, { Markdown } from "@/components/klosser/Klosser";
 import TavleSmakebit from "@/components/partibudsjett/TavleSmakebit";
 import {
@@ -186,11 +187,7 @@ export default function KommentarSide({
           <h1 className="max-w-[860px] font-display text-[38px] leading-[1.03] text-black sm:text-[54px] lg:text-[64px]">
             {tittel}
           </h1>
-          {topp.ingress && (
-            <p className="mt-6 max-w-[660px] text-[20px] leading-[1.5] text-black">
-              {topp.ingress}
-            </p>
-          )}
+          <Ingress tekst={topp.ingress} klasse="mt-6 max-w-[660px] text-[20px] leading-[1.5] text-black" />
           {topp.hoppTekst && topp.hoppLenke && (
             <Link
               href={topp.hoppLenke}

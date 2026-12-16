@@ -17,6 +17,7 @@ import { grafvalg, lesTabell, type Bakgrunn, type Kloss } from "@/lib/klosser";
 import { hentKildeoversikt } from "@/lib/kilder";
 import { hentAlleKaruseller, lesKarusell } from "@/lib/karuseller";
 import { AVTALE_LENKE, avsnitt, avtaleSaker, lesBudsjettavtalen } from "@/lib/budsjettavtalen";
+import Ingress from "@/components/Ingress";
 import TavleSmakebit from "@/components/partibudsjett/TavleSmakebit";
 import MdgSmakebit from "@/components/partibudsjett/MdgSmakebit";
 import { lesMdgBordet, mdgSaker, MDG_LENKE } from "@/lib/mdg-bordet";
@@ -223,11 +224,10 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
                     {kloss.tittel}
                   </h1>
                 )}
-                {kloss.ingress && (
-                  <p className={`mt-6 max-w-[520px] text-[18px] leading-[1.55] ${rosa ? "text-black" : "text-text-secondary"}`}>
-                    {kloss.ingress}
-                  </p>
-                )}
+                <Ingress
+                  tekst={kloss.ingress}
+                  klasse={`mt-6 max-w-[520px] text-[18px] leading-[1.55] ${rosa ? "text-black" : "text-text-secondary"}`}
+                />
                 <SistOppdatert dato={ktx.oppdatert} klasse={`mt-6 text-[15px] ${rosa ? "text-black" : "text-text-secondary"}`} />
                 {ktx.del && <Del tittel={ktx.del.tittel} lenke={ktx.del.lenke} sted="topp" klasse="mt-6" />}
               </div>
@@ -1653,7 +1653,7 @@ function Oversiktstopp({
           <header className="order-1 mb-4">
             {topp.overlinje && <p className="mb-1 text-[14px] font-semibold text-black">{topp.overlinje}</p>}
             {topp.tittel && <h1 className="font-display text-[24px] leading-[1.1] text-black sm:text-[28px]">{topp.tittel}</h1>}
-            {topp.ingress && <p className="mt-1 max-w-[620px] text-[16px] leading-[1.5] text-text-secondary">{topp.ingress}</p>}
+            <Ingress tekst={topp.ingress} klasse="mt-1 max-w-[620px] text-[16px] leading-[1.5] text-text-secondary" />
           </header>
           <div className="order-3 mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 md:order-2 md:mb-4 md:mt-0 md:self-end">
             <SistOppdatert dato={ktx.oppdatert} klasse="text-[14px] text-text-muted" />
@@ -1672,7 +1672,7 @@ function Oversiktstopp({
         <div>
           {topp.overlinje && <p className="mb-5 text-[15px] font-semibold text-black">{topp.overlinje}</p>}
           {topp.tittel && <h1 className="font-display text-[42px] leading-[1.02] text-black sm:text-[56px] lg:text-[60px]">{topp.tittel}</h1>}
-          {topp.ingress && <p className="mt-6 max-w-[520px] text-[18px] leading-[1.55] text-text-secondary">{topp.ingress}</p>}
+          <Ingress tekst={topp.ingress} klasse="mt-6 max-w-[520px] text-[18px] leading-[1.55] text-text-secondary" />
           <SistOppdatert dato={ktx.oppdatert} klasse="mt-6 text-[15px] text-text-secondary" />
           {ktx.del && <Del tittel={ktx.del.tittel} lenke={ktx.del.lenke} sted="topp" klasse="mt-6" />}
         </div>

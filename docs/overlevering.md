@@ -3139,3 +3139,20 @@ Gamle → nye adresser:
 - **Kildelista er nede i fire** (strategien, finansministerens brev, NVEs energibruksrapport og FrPs vedtak
   20. oktober). De sju andre kildene er flyttet inn som lenker i setningene de belegger (innstillingene fra 2022, 2024
   og 2025, de to voteringene i 2026, Teknisk Ukeblad om 11. desember og FrPs program). Ordlyden er ikke endret.
+
+## 16. desember 2026 (kl. 15): CMS-lagring overskrev fire endringer, og avsnitt i ingressen
+
+- **Hva som skjedde:** Gaute hadde datasentersida åpen i Pages CMS fra før 14.40 og lagret kl. 15.02. Pages CMS
+  lagrer hele fila slik den så ut da han åpnet den, så lagringen la tilbake versjonen fra 14.35 med hans nye
+  endringer oppå. Fire endringer fra meg forsvant (Spets' begrunnelse, skrivefeilene, «for datasentre», kort
+  kildeliste med lenker i teksten). De er flettet inn igjen med `git merge-file` (felles utgangspunkt `19f69c3`).
+  Der begge hadde endret samme setning, gjelder hans siste ordlyd.
+- **Regel fremover:** Etter at jeg har lagt ut en endring på en side, må han laste siden på nytt i Pages CMS før
+  han redigerer videre. Si det hver gang jeg har endret en side han jobber i.
+- **Hans endringer i den lagringen** (skal stå): nøkkeltallene og avsnittet «Stor vekst …» med grafen er tatt ut,
+  Martinussen-sitatet er ute, «uten et politisk vedtak» er lagt til, ny slutt på «Hva FrP selv sier», og avsnittet
+  «Jeg syns det er helt greit å skifte mening» er ute. Kildelista har nå tre kilder (NVE-rapporten brukes ikke lenger).
+- **Avsnitt i ingressen:** Ingressen i toppfeltet ble tegnet som ett avsnitt, så Enter to ganger i CMS syntes
+  ikke. Ny komponent `src/components/Ingress.tsx` deler teksten i avsnitt ved hvert linjeskift. Brukt i toppfeltet
+  og de to andre toppene i `Klosser.tsx`, `KommentarSide.tsx` og `KarusellSide.tsx`. Tekstfelt med markdown og
+  feltene som bruker `avsnitt()` hadde dette fra før.

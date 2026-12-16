@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import Ingress from "@/components/Ingress";
 import type { Karusell, Sikkerhet } from "@/lib/karuseller";
 import { hentKildeoversikt } from "@/lib/kilder";
 
@@ -73,7 +74,7 @@ export default async function KarusellSide({ k }: { k: Karusell }) {
           <div>
             <p className="mb-4 text-[15px] font-semibold text-black">Kildene bak karusellen</p>
             <h1 className="font-display text-[38px] leading-[1.04] sm:text-[50px]">{k.tittel}</h1>
-            <p className="mt-5 max-w-[540px] text-[18px] leading-[1.55] text-text-secondary">{k.ingress}</p>
+            <Ingress tekst={k.ingress} klasse="mt-5 max-w-[540px] text-[18px] leading-[1.55] text-text-secondary" />
             <p className="mt-5 text-[15px] text-text-muted">
               {k.slides.length} slides, {medTall} tall med kilde
             </p>
