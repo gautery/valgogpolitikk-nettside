@@ -121,7 +121,7 @@ seksjoner:
 
       Alle som bruker strøm i Norge, betaler elavgift til staten. I 2016 var
       full sats 16 øre for hver kilowattime, men regjeringen som FrP satt i
-      endret det til 0,48 øre.
+      endret det til 0,48 øre for store datasentre.
 
 
       Det var Siv Jensen som la frem forslaget, og
@@ -304,6 +304,14 @@ seksjoner:
     bakgrunn: lys
     type: sitat
   - tekst: >-
+      Spets
+      [sa](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2025-2026/refs-202526-03-05?m=8)
+      at en konsesjonsordning ville sende et signal om at nye næringer møter
+      mer byråkrati og usikkerhet i Norge, og at det kunne skremme bort
+      investeringer. Han mente også at dataene uansett må lagres et sted, og at
+      de havner i utlandet hvis det blir vanskelig å bygge datasentre her.
+
+
       Rødts Sofie Marhaug sa i den samme debatten at FrP later som de er et
       opposisjonsparti i kraftpolitikken, men at de likevel redder regjeringen
       når det gjelder. SVs Lars Haltbrekken påpekte noe av det samme, da han sa
@@ -335,10 +343,12 @@ seksjoner:
 
       FrP [sa
       nei](https://www.digi.no/datasenter/ingen-hastebehandling-i-stortinget-av-datasenterforslag/7180620)
-      2. november (de mente at Rødts forslag var for dårlig forberedt, og ville
-      ha en grundig behandling i komiteen). Rødt-leder Marie Sneve Martinussen
-      mente at FrP «bare har det i kjeften». En uke senere stanset Statnett
-      tildelingene selv.
+      2. november til å hastebehandle forslaget. Begrunnelsen var ikke at det
+      trengtes flere utredninger, men at forslaget var for dårlig utformet
+      (Stortingets lovsekretariat hadde ikke hjulpet til med det). FrP ville
+      heller at komiteen skulle behandle alle forslagene om datasentre samlet.
+      Rødt-leder Marie Sneve Martinussen mente at FrP «bare har det i kjeften».
+      En uke senere stanset Statnett tildelingene selv.
 
 
       Den 3. desember ble FrP med på et
@@ -478,50 +488,17 @@ seksjoner:
     type: tekst
   - overskrift: Kilder
     kilder:
+      - navn: Norge som datasenternasjon (strategi)
+        utgiver: Nærings- og fiskeridepartementet, februar 2018
+        lenke: https://www.regjeringen.no/contentassets/6f1eda83c8f941418a5482b138466ea3/strategi-nfd-nett.pdf
       - navn: >-
           Brev fra finansministeren om elavgift for datasentre, vedlegg til
           Innst. 183 S (2025–2026)
         utgiver: Finansdepartementet, 19. februar 2026
         lenke: https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2025-2026/inns-202526-183s-vedlegg.pdf
-      - navn: Svar på spørsmål om elavgift og kryptovaluta
-        utgiver: Finansminister Siv Jensen til Stortinget, 10. september 2018
-        lenke: https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=73125
-      - navn: Avgiftssatser 2017 (med satsene for 2016)
-        utgiver: Finansdepartementet, 6. oktober 2016
-        lenke: https://www.regjeringen.no/no/tema/okonomi-og-budsjett/skatter-og-avgifter/avgiftssatser-2017/id2514838/
-      - navn: >-
-          Innst. 3 S (2018–2019) om skatter, avgifter og toll 2019, kapittel
-          13.6
-        utgiver: Stortingets finanskomité, 5. desember 2018
-        lenke: https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2018-2019/inns-201819-003s.pdf
       - navn: Straumforbruk til utvinning av kryptovaluta kartlagt
         utgiver: Nkom og NVE, desember 2026
         lenke: https://nkom.no/aktuelt/straumforbruk-til-utvinning-av-kryptovaluta-kartlagt
-      - navn: Norge som datasenternasjon (strategi)
-        utgiver: Nærings- og fiskeridepartementet, februar 2018
-        lenke: https://www.regjeringen.no/contentassets/6f1eda83c8f941418a5482b138466ea3/strategi-nfd-nett.pdf
-      - navn: Vil gjøre Norge til verdens beste datasenterland
-        utgiver: Regjeringen Solberg, 2018
-        lenke: https://www.regjeringen.no/no/aktuelt/vil-gjore-norge-til-verdens-beste-datasenterland/id2590358/
-      - navn: "Maskinskatten blir fjernet: Et gjennombrudd for datasentrene"
-        utgiver: Teknisk Ukeblad
-        lenke: https://www.tu.no/artikler/maskinskatten-blir-fjernet-et-tiltrengt-gjennombrudd-for-datasentrene/412710
-      - navn: >-
-          «Facebook valgte Sverige, Google gikk for Finland og Apple satset på
-          Danmark»
-        utgiver: Kommentar fra Abelia i Teknisk Ukeblad
-        lenke: https://www.tu.no/artikler/facebook-valgte-sverige-google-gikk-for-finland-og-apple-satset-pa-danmark-hovedarsaken-er-maskinskatten/410834
-      - navn: Norske bitcoinutvinnere får lettelser i elavgiften
-        utgiver: Dagens Næringsliv, 30. juli 2018
-        lenke: https://www.dn.no/energi/kryptovaluta/gjermund-hagesater/skattedirektoratet/norske-bitcoinutvinnere-far-lettelser-i-elavgiften/2-1-378165
-      - navn: Innst. 238 S (2015–2016) om fiberkabler og grønne datasentre
-        utgiver: Stortingets energi- og miljøkomité
-        lenke: https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2015-2016/inns-201516-238/2/
-      - navn: >-
-          Innst. 189 S (2024–2025), for eksempelet med en husstand på 15 000
-          kilowattimer
-        utgiver: Stortinget
-        lenke: https://stortinget.no/globalassets/pdf/innstillinger/stortinget/2024-2025/inns-202425-189s.pdf
       - navn: Innst. 3 S (2022–2023) om skatter, avgifter og toll 2023
         utgiver: Stortingets finanskomité
         lenke: https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2022-2023/inns-202223-003s/?all=true
@@ -531,57 +508,21 @@ seksjoner:
       - navn: Innst. 280 S (2024–2025) om å få kontroll over datasenterindustrien
         utgiver: Stortingets energi- og miljøkomité, 6. mai 2025
         lenke: https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2024-2025/inns-202425-280s.pdf
-      - navn: Debatt om konsesjonsordning for datasentre
-        utgiver: Stortinget, 5. mars 2026
-        lenke: https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2025-2026/refs-202526-03-05?m=8
       - navn: "Voteringer: konsesjonsordning for datasentre"
         utgiver: Stortinget, 12. mars 2026
         lenke: https://stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=105697
-      - navn: Flertall for å kartlegge samfunnsnytten ved datasentre
-        utgiver: Altinget, 27. februar 2026
-        lenke: https://www.altinget.no/forsvar/artikkel/flertall-for-aa-kartlegge-samfunnsnytten-ved-datasentre
-      - navn: Debatt om økt elavgift for datasentre
-        utgiver: Stortinget, 21. april 2026
-        lenke: https://www.stortinget.no/stid/2025/si260421-10.html
-      - navn: Innst. 183 S (2025–2026) om å utrede økt elavgift for datasentre
-        utgiver: Stortingets finanskomité, 26. mars 2026
-        lenke: https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2025-2026/inns-202526-183s.pdf
       - navn: "Voteringer: økt elavgift for datasentre"
         utgiver: Stortinget, 23. april 2026
         lenke: https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200022
       - navn: FrP vil stille strengere krav til datasentre
         utgiver: Fremskrittspartiet, 20. oktober 2026
         lenke: https://www.frp.no/nyheter/frp-vil-stille-strengere-krav-til-datasentre-det-viktigste-ma-fa-strom-forst
-      - navn: FrP vil ha seriøs behandling av datasentre
-        utgiver: Fremskrittspartiet, 2. november 2026
-        lenke: https://www.frp.no/nyheter/frp-vil-ha-serios-behandling-av-datasentre
-      - navn: Ingen hastebehandling i Stortinget av datasenterforslag
-        utgiver: NTB i digi.no, 2. november 2026
-        lenke: https://www.digi.no/datasenter/ingen-hastebehandling-i-stortinget-av-datasenterforslag/7180620
-      - navn: Datasentre kan gi skyhøye strømpriser, advarer LO-forbund
-        utgiver: FriFagbevegelse, 25. november 2026
-        lenke: https://www.frifagbevegelse.no/nyheter/datasentre-kan-gi-skyhoye-strompriser-advarer-lo-forbund/2738162
-      - navn: FrP med på enighet om datasentre
-        utgiver: Fremskrittspartiet, 3. desember 2026
-        lenke: https://www.frp.no/nyheter/frp-med-pa-enighet-om-datasentre-vil-stille-strengere-krav
-      - navn: "Datasenter-forlik på Stortinget: Dette ble de enige om"
-        utgiver: Teknisk Ukeblad, 3. desember 2026
-        lenke: https://www.tu.no/industri/datasenter-forlik-pa-stortinget-dette-ble-de-enige-om/7191426
       - navn: "Datasentre: Stortinget med lang kravliste til regjeringen"
         utgiver: Teknisk Ukeblad, 12. desember 2026
         lenke: https://www.tu.no/industri/datasentre-stortinget-med-lang-kravliste-til-regjeringen/7194003
       - navn: Energibruksrapporten 2026
         utgiver: NVE, oktober 2026
         lenke: https://publikasjoner.nve.no/rapport/2026/rapport2026_39.pdf
-      - navn: Metode for framskriving av strømforbruk i datasentre
-        utgiver: NVE, 11. august 2026
-        lenke: https://www.nve.no/media/20262/metodenotat-framskriving-datasentre-2026.pdf
-      - navn: Ny rapport gir innsikt i datasentrenes faktiske strømforbruk
-        utgiver: Elhub, 21. september 2026
-        lenke: https://elhub.no/artikler/ny-rapport-gir-innsikt-i-datasentrenes-faktiske-stromforbruk
-      - navn: Forbruk av elektrisk kraft etter forbrukergruppe, tabell 14489
-        utgiver: SSB
-        lenke: https://www.ssb.no/statbank/table/14489
       - navn: Program 2025–2029, s. 78 og 84–86
         utgiver: Fremskrittspartiet
         lenke: https://www.frp.no/files/Program/2025/Program-2025-2029.pdf

@@ -3113,3 +3113,22 @@ Gamle → nye adresser:
   «søknader» ble til «reservert strøm») og «å slippe maskinskatten og raskere saksbehandling».
 - **Fortsatt åpent i Gautes egen tekst:** «brukte penger på lobbyister» mangler kilde, og «planen fantes» står tre
   steder.
+
+## 16. desember 2026 (sen ettermiddag): datasentersida, ny runde etter Gautes redigering
+
+- Gaute har endret tittelen til «FrP var heiagjengen bak flere datasenter i Norge», kuttet «Hva skulle vi få igjen?»,
+  avsnittene om reservert kapasitet og forbeholdene (at avgiftskuttet ikke forklarer alt, og at FrP ikke var alene).
+  Disse skal ikke settes inn igjen uten at han ber om det. Oppføringen på `/frp` har fortsatt den gamle tittelen.
+- **Spets:** Jeg holder direkte sitater korte (under 15 ord, ett per kilde). Begrunnelsen hans er derfor gjenfortalt
+  i et eget avsnitt under sitatet (feil signal, byråkrati og usikkerhet, investeringer, data lagres i utlandet).
+  Gaute kan selv lime inn hele ordlyden fra referatet.
+- **2. november:** FrPs begrunnelse (Wara til NTB og på frp.no) var at Stortingets lovsekretariat ikke hadde hjulpet
+  til med forslaget, og at alle forslagene burde behandles samlet i komiteen. Ikke krav om utredning. Forslaget
+  gikk til vanlig behandling med høring 24. november og debatt 11. desember, der FrP stemte mot stans (NTB i
+  Finansavisen 12. desember).
+- **Kildelista er kuttet fra 33 til 12.** Resten av kildene står som lenker i teksten der de brukes. Kilder som er
+  tatt ut og ikke lenger er lenket noe sted: DN om bitcoin (2018), Innst. 238 S (2015–2016), Innst. 189 S
+  (husstand på 15 000 kWh, grunnlaget for «220 000 husstander»), Elhub og FriFagbevegelse.
+- **Rettet faktafeil:** «endret det til 0,48 øre» fikk tillegget «for store datasentre».
+- **Meldt, ikke rettet:** skrivefeil og setninger som halter, og at «så stemte i mot» gjelder hastebehandlingen.
+  «De viser til at Finansdepartementet frarådet» er ikke belagt som noe FrP har vist til.
