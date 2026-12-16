@@ -3132,3 +3132,7 @@ Gamle → nye adresser:
 - **Rettet faktafeil:** «endret det til 0,48 øre» fikk tillegget «for store datasentre».
 - **Meldt, ikke rettet:** skrivefeil og setninger som halter, og at «så stemte i mot» gjelder hastebehandlingen.
   «De viser til at Finansdepartementet frarådet» er ikke belagt som noe FrP har vist til.
+- **Etter Gautes svar (14.47):** skrivefeilene er rettet, unntatt «i Regjering», som skal stå. Tittelen er nå «FrP
+  var heiagjengen bak flere datasentre i Norge», også på `/frp`. Setningen om Finansdepartementets råd er tatt ut.
+  «for store datasentre» er tatt ut igjen etter hans ønske (setningen «endret det til 0,48 øre»); jeg har meldt at
+  den kan leses som at satsen ble kuttet for alle, og foreslått «for datasentre».
