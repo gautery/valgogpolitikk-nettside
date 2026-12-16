@@ -29,9 +29,11 @@ seksjoner:
     farge: mork
     type: toppfelt
   - tekst: >-
-      - **Da de satt i regjering heiet de på flere datasentre.** Fra 2016
-      innførte blant andre FrP i regjering at store datasentre skulle betale
-      bare 0,48 øre i elavgift per kilowattime. Full sats var 16 øre.
+      - **Da de satt i regjering heiet de på flere datasentre.** FrP gjorde
+      flere grep for å gjøre det mer lønnsomt for datasenterbransjen å investere
+      i Norge. Blant annet reduserte de elavgiften, reduserte eiendomsskatten og
+      jobbet for kjappere saksbehandling. De lagde en egen strategi for hvordan
+      Norge kunne bli en datasenternasjon.
 
       - **I opposisjon har de frem til veldig nylig forsvart
       datasenterbransjen.** FrP gikk mot å regulere datasentrene i 2024, i 2025
@@ -235,9 +237,7 @@ seksjoner:
       utvinning av krypto.
     bakgrunn: lys
     type: tekst
-  - overskrift: >-
-      Del 2: FrP stemmer imot alt som kan bidra til å bremse veksten
-      (2020–2026)
+  - overskrift: "Del 2: FrP stemmer imot alt som kan bidra til å bremse veksten (2020–2026)"
     tekst: >-
       FrP gikk ut av regjering i januar 2020. Etter hvert som datasentrene ble
       flere, kom også forslagene om å få kontroll på dem. Det vanligste
@@ -258,9 +258,9 @@ seksjoner:
 
 
       **I mars 2026** ville til og med Høyre være med på å utrede en
-      konsesjonsordning, sammen med SV, Sp, Rødt og MDG. Men de trengte
-      stemmene til FrP, som stemte nei sammen med Ap, og forslaget [falt med 40
-      mot 62 stemmer](https://stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=105697).
+      konsesjonsordning, sammen med SV, Sp, Rødt og MDG. Men de trengte stemmene
+      til FrP, som stemte nei sammen med Ap, og forslaget [falt med 40 mot 62
+      stemmer](https://stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=105697).
 
 
       FrPs Rikard Spets forklarte hvorfor: det er visst for byråkratisk å få
@@ -275,8 +275,8 @@ seksjoner:
   - tekst: >-
       Spets
       [sa](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2025-2026/refs-202526-03-05?m=8)
-      at en konsesjonsordning ville sende et signal om at nye næringer møter
-      mer byråkrati og usikkerhet i Norge, og at det kunne skremme bort
+      at en konsesjonsordning ville sende et signal om at nye næringer møter mer
+      byråkrati og usikkerhet i Norge, og at det kunne skremme bort
       investeringer. Han mente også at dataene uansett må lagres et sted, og at
       de havner i utlandet hvis det blir vanskelig å bygge datasentre her.
 
@@ -288,8 +288,9 @@ seksjoner:
 
 
       **Måneden etter** [stemte FrP også
-      mot](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200022) å utrede høyere elavgift for
-      datasentre. Tom Staahle sa at FrP er mot særavgifter, og [kalte
+      mot](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200022)
+      å utrede høyere elavgift for datasentre. Tom Staahle sa at FrP er mot
+      særavgifter, og [kalte
       forslaget](https://www.stortinget.no/stid/2025/si260421-10.html) «lite
       annet enn en ny melkeku for staten».
     bakgrunn: lys
@@ -305,10 +306,10 @@ seksjoner:
       mot å utrede høyere elavgift.
 
 
-      Men igjen, da det ble lagt frem et konkret forslag, så stemte de imot: Rødt,
-      SV, Sp, MDG og KrF ville få Stortinget til å vedta en midlertidig stans i
-      nye datasentre. Da trengte de stemmene til enten FrP eller Høyre for å få
-      flertall.
+      Men igjen, da det ble lagt frem et konkret forslag, så stemte de imot:
+      Rødt, SV, Sp, MDG og KrF ville få Stortinget til å vedta en midlertidig
+      stans i nye datasentre. Da trengte de stemmene til enten FrP eller Høyre
+      for å få flertall.
 
 
       FrP [sa
@@ -328,9 +329,9 @@ seksjoner:
 
 
       Forliket ble [vedtatt 11.
-      desember](https://www.tu.no/industri/datasentre-stortinget-med-lang-kravliste-til-regjeringen/7194003). Rødt hadde også et forslag om å stanse
-      nye tilkoblinger, men her var FrP nok en gang på datasentrenes side, og
-      stemte det ned.
+      desember](https://www.tu.no/industri/datasentre-stortinget-med-lang-kravliste-til-regjeringen/7194003).
+      Rødt hadde også et forslag om å stanse nye tilkoblinger, men her var FrP
+      nok en gang på datasentrenes side, og stemte det ned.
 
 
       FrP har altså kjempet for datasentre i over et tiår. I det siste har de
@@ -408,11 +409,10 @@ seksjoner:
     type: tabell
   - overskrift: Hva FrP selv sier
     tekst: >-
-      FrP
-      [mener](https://www.frp.no/files/Program/2025/Program-2025-2029.pdf)
-      at datasentre er infrastruktur Norge trenger, på linje med vei
-      og strøm. Politiet og helsevesenet er avhengige av dem, og partiet vil at
-      norske data skal lagres i Norge. De sier også at de er mot særavgifter,
+      FrP [mener](https://www.frp.no/files/Program/2025/Program-2025-2029.pdf)
+      at datasentre er infrastruktur Norge trenger, på linje med vei og strøm.
+      Politiet og helsevesenet er avhengige av dem, og partiet vil at norske
+      data skal lagres i Norge. De sier også at de er mot særavgifter,
       tydeligvis også når det gjelder å beskytte norsk industri og husholdninger
       mot høyere strømpriser.
     bakgrunn: hvit
