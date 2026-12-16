@@ -3136,3 +3136,6 @@ Gamle → nye adresser:
   var heiagjengen bak flere datasentre i Norge», også på `/frp`. Setningen om Finansdepartementets råd er tatt ut.
   «for store datasentre» er tatt ut igjen etter hans ønske (setningen «endret det til 0,48 øre»); jeg har meldt at
   den kan leses som at satsen ble kuttet for alle, og foreslått «for datasentre».
+- **Kildelista er nede i fire** (strategien, finansministerens brev, NVEs energibruksrapport og FrPs vedtak
+  20. oktober). De sju andre kildene er flyttet inn som lenker i setningene de belegger (innstillingene fra 2022, 2024
+  og 2025, de to voteringene i 2026, Teknisk Ukeblad om 11. desember og FrPs program). Ordlyden er ikke endret.
