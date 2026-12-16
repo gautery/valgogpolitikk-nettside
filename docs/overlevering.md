@@ -3072,3 +3072,17 @@ Gamle → nye adresser:
   sett lokalt (ingen nettilgang i den nettleseren).
 - **Senere samme dag:** Gaute sa ja til å flytte saken på oversikten `/frp` fra del 2 til del 3 (etter strømkablene),
   med den nye tittelen. Del 2 har nå bare byråkratisiden.
+
+## 16. desember 2026: bryter for å holde egne besøk utenfor statistikken
+
+- Gaute ba om at hans egne besøk ikke skal registreres, fordi de gir støy i Umami når han jobber med siden.
+- **Ny side:** `/ikke-tell-meg` (`src/app/(site)/ikke-tell-meg/page.tsx` og `src/components/Statistikkvalg.tsx`). En knapp
+  setter eller fjerner `umami.disabled` i nettleserens localStorage, som er Umamis egen måte å utelate besøk på
+  (https://docs.umami.is/docs/exclude-my-own-visits). Siden har noindex, står ikke i nettstedskartet og er ikke lenket
+  fra noe sted.
+- **Valget gjelder per nettleser og enhet.** Det må gjøres på hver nettleser han bruker, også i nettleseren inne i
+  Instagram-appen. Private vinduer husker det ikke.
+- Umami-skriptet leser nøkkelen hver gang det skal sende noe, så valget virker uten at siden lastes på nytt.
+- **Kontrollert lokalt** med Playwright og Chrome: knappen setter og fjerner verdien, valget står etter ny lasting,
+  og knappen virker med tastatur. `npx next build` og eslint går gjennom. Lokalt telles ingenting uansett
+  (`data-domains`), så selve tellingen må kontrolleres på det ekte domenet.
