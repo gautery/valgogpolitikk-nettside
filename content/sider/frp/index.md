@@ -110,7 +110,7 @@ seksjoner:
         tekst: >-
           FrP advarte mot nye utenlandskabler i 2013 og ga konsesjon til dem i
           2014.
-      - tittel: FrP ville gjøre Norge til datasenternasjon. Slik gikk det
+      - tittel: FrP var heiagjengen bak flere datasentre i Norge
         lenke: /frp/datasentre
         tekst: >-
           Nesten gratis elavgift i regjering, og nei til regulering helt til

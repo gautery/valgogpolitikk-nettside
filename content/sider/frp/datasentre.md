@@ -1,5 +1,5 @@
 ---
-tittel: FrP var heiagjengen bak flere datasenter i Norge
+tittel: FrP var heiagjengen bak flere datasentre i Norge
 beskrivelse: >-
   Nå sier Sylvi Listhaug at det har vært «tut og kjør» med datasentre i Norge,
   og at ingen har hatt en plan. Men planen fantes, og det var regjeringen FrP
@@ -10,7 +10,7 @@ utkast: true
 oppdatert: 2026-12-16
 seksjoner:
   - overlinje: FrP i regjering 2013–2020
-    tittel: FrP var heiagjengen bak flere datasenter i Norge
+    tittel: FrP var heiagjengen bak flere datasentre i Norge
     ingress: >-
       Nå sier Sylvi Listhaug at det har vært «tut og kjør» med datasentre i
       Norge, og at ingen har hatt en plan. 
@@ -121,7 +121,7 @@ seksjoner:
 
       Alle som bruker strøm i Norge, betaler elavgift til staten. I 2016 var
       full sats 16 øre for hver kilowattime, men regjeringen som FrP satt i
-      endret det til 0,48 øre for store datasentre.
+      endret det til 0,48 øre.
 
 
       Det var Siv Jensen som la frem forslaget, og
@@ -214,7 +214,7 @@ seksjoner:
 
       Billig norsk strøm var altså det FrP ville selge inn til aktørene bak
       datasentrene. Og som de fleste vet, når det blir mer etterspørsel etter
-      noe, så stiger prisene og strømmen blir knapp, så stiger prisene.
+      noe, så stiger prisene og strømmen blir knapp.
 
 
       ## Rabatten gikk også til bitcoin
@@ -269,7 +269,7 @@ seksjoner:
     bakgrunn: hvit
     type: datawrapper
   - overskrift: >-
-      Del 2: FrP stemmer i mot alt som kan bidra til å bremse veksten
+      Del 2: FrP stemmer imot alt som kan bidra til å bremse veksten
       (2020–2026)
     tekst: >-
       FrP gikk ut av regjering i januar 2020. Etter hvert som datasentrene ble
@@ -281,22 +281,22 @@ seksjoner:
       FrP sa nei, gang på gang.
 
 
-      **Våren 2024** foreslo SV et konsesjonssystem; FrP stemte i mot.
+      **Våren 2024** foreslo SV et konsesjonssystem; FrP stemte imot.
 
 
       **Våren 2025** foreslo Rødt en midlertidig stans i nye datasentre, og å
-      utrede konsesjon; FrP stemte i mot.
+      utrede konsesjon; FrP stemte imot.
 
 
       **I mars 2026** ville til og med Høyre være med på å utrede en
-      konsesjonsordning, i sammen med SV, Sp, Rødt og MDG. Men de trengte
+      konsesjonsordning, sammen med SV, Sp, Rødt og MDG. Men de trengte
       stemmene til FrP, som stemte nei sammen med Ap, og forslaget falt med 40
       mot 62 stemmer.
 
 
       FrPs Rikard Spets forklarte hvorfor: det er visst for byråkratisk å få
       kontroll på strømmen vår, og dessuten var datasenterutbyggingen for
-      viktige.
+      viktig.
     bakgrunn: lys
     type: tekst
   - sitat: «De er selve motorrommet i den digitale økonomien.»
@@ -315,7 +315,7 @@ seksjoner:
       Rødts Sofie Marhaug sa i den samme debatten at FrP later som de er et
       opposisjonsparti i kraftpolitikken, men at de likevel redder regjeringen
       når det gjelder. SVs Lars Haltbrekken påpekte noe av det samme, da han sa
-      at FrP advarer mot kraftmangel, men liekvel ikke vil regulere datasenter.
+      at FrP advarer mot kraftmangel, men likevel ikke vil regulere datasenter.
 
 
       **Måneden etter** stemte FrP også mot å utrede høyere elavgift for
@@ -335,7 +335,7 @@ seksjoner:
       mot å utrede høyere elavgift.
 
 
-      Men igjen, da det ble lagt frem et konkret forslag, så stemte i mot: Rødt,
+      Men igjen, da det ble lagt frem et konkret forslag, så stemte de imot: Rødt,
       SV, Sp, MDG og KrF ville få Stortinget til å vedta en midlertidig stans i
       nye datasentre. Da trengte de stemmene til enten FrP eller Høyre for å få
       flertall.
@@ -440,17 +440,15 @@ seksjoner:
     tekst: >-
       FrP mener at datasentre er infrastruktur Norge trenger, på linje med vei
       og strøm. Politiet og helsevesenet er avhengige av dem, og partiet vil at
-      norske data skal lagres i Norge. De sier også at de er mot særavgifter, og
-      de viser til at Finansdepartementet i 2026 frarådet en egen, høyere
-      elavgift for datasentre.
+      norske data skal lagres i Norge. De sier også at de er mot særavgifter.
     bakgrunn: hvit
     type: tekst
   - overskrift: Oppsummert
     tekst: >-
-      FrP har vært den mest konsekvente heigjengen for datasentre. De har ikke
+      FrP har vært den mest konsekvente heiagjengen for datasentre. De har ikke
       tenkt på helheten i industripolitikken til Norge eller på hvordan dette
-      vil slå ut for husholdninger. Istedet har det vært en plan, som Listhaug
-      sier, var basert på "tut og kjør".
+      vil slå ut for husholdninger. I stedet har det vært en plan som, slik
+      Listhaug sier, var basert på "tut og kjør".
 
 
       Dette er en velkjent historie fra FrP: legg merke til hvordan de lot seg
@@ -470,7 +468,7 @@ seksjoner:
 
       Dette er ikke først og fremst historien om et parti som vingler. Det er
       historien om et parti som heia på datasentrene i over ti år, og som først
-      sier de har snudd når opinionen er helt tydelig i mot dem..
+      sier de har snudd når opinionen er helt tydelig imot dem.
 
 
       Jeg syns det er helt greit å skifte mening. Men da bør de jo si at de tok
