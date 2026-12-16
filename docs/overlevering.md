@@ -3063,11 +3063,12 @@ Gamle → nye adresser:
 - **Meninger lagt i Gautes munn** (han må stå for dem): overskriftene på de tre delene, innrammingen av tidslinja,
   «De visste altså at det ga få jobber … De heia likevel», «Så er det vingling? Ja, men bare helt på slutten» og hele
   «Oppsummert».
-- **Uavklart:** tittelen (alternativ: «Hva mener FrP om datasentre?», som er best for søk). Oversikten `/frp` har
-  fortsatt siden i del 2 med den gamle tittelen, mens overlinja på siden nå sier «FrP i regjering 2013–2020». Grafen
+- **Uavklart:** tittelen (alternativ: «Hva mener FrP om datasentre?», som er best for søk). Grafen
   `BnAm0` viser SSBs tall for hele IKT-næringen (3,9 TWh), mens teksten bruker NVEs tall for datasentre (3,3 TWh);
   en setning i parentes over grafen forklarer forskjellen. Holdt utenfor teksten: at daglig leder i Norsk
   Datasenterindustri var politisk rådgiver og statssekretær (FrP) for Solvik-Olsen 2013–2017.
 - **Kontrollert lokalt:** `npx next build` går gjennom. Siden er åpnet i Chrome med mobilbredde: overskrifter, lenker,
   bilder, sitater og begge tabellene vises riktig, og utkast-banneret og noindex står. Grafen fra Datawrapper er ikke
   sett lokalt (ingen nettilgang i den nettleseren).
+- **Senere samme dag:** Gaute sa ja til å flytte saken på oversikten `/frp` fra del 2 til del 3 (etter strømkablene),
+  med den nye tittelen. Del 2 har nå bare byråkratisiden.

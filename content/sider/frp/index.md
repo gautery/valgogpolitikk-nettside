@@ -89,11 +89,6 @@ seksjoner:
     overskrift: Standpunkter som er lite kjent
     tekst: Saker der FrPs standpunkt er mindre kjent, eller har endret seg.
     saker:
-      - tittel: Hva mener FrP om datasentre?
-        lenke: /frp/datasentre
-        tekst: >-
-          Lav elavgift i regjering, og nei til konsesjon og høyere avgift i
-          opposisjon.
       - tittel: Hva vil FrP gjøre med byråkratiet?
         lenke: /frp/byrakrati
         tekst: >-
@@ -115,6 +110,11 @@ seksjoner:
         tekst: >-
           FrP advarte mot nye utenlandskabler i 2013 og ga konsesjon til dem i
           2014.
+      - tittel: FrP ville gjøre Norge til datasenternasjon. Slik gikk det
+        lenke: /frp/datasentre
+        tekst: >-
+          Nesten gratis elavgift i regjering, og nei til regulering helt til
+          strømkøen var full.
       - tittel: Jernbanereformen skulle spare milliarder. Slik gikk det
         lenke: /frp/jernbanereformen
         tekst: >-
