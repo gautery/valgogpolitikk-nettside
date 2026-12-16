@@ -1,5 +1,5 @@
 ---
-tittel: FrP ville gjøre Norge til datasenternasjon. Slik gikk det
+tittel: FrP var heiagjengen bak flere datasenter i Norge
 beskrivelse: >-
   Nå sier Sylvi Listhaug at det har vært «tut og kjør» med datasentre i Norge,
   og at ingen har hatt en plan. Men planen fantes, og det var regjeringen FrP
@@ -10,7 +10,7 @@ utkast: true
 oppdatert: 2026-12-16
 seksjoner:
   - overlinje: FrP i regjering 2013–2020
-    tittel: FrP ville gjøre Norge til datasenternasjon. Slik gikk det
+    tittel: FrP var heiagjengen bak flere datasenter i Norge
     ingress: >-
       Nå sier Sylvi Listhaug at det har vært «tut og kjør» med datasentre i
       Norge, og at ingen har hatt en plan. 
@@ -29,9 +29,9 @@ seksjoner:
     farge: mork
     type: toppfelt
   - tekst: >-
-      - **Da de satt i regjering heiet de på flere datsentre.** Fra 2016 betalte
-      store datasentre 0,48 øre i elavgift per kilowattime. Full sats var 16
-      øre.
+      - **Da de satt i regjering heiet de på flere datasentre.** Fra 2016
+      innførte blant andre FrP i regjering at store datasentre skulle betale
+      bare 0,48 øre i elavgift per kilowattime. Full sats var 16 øre.
 
       - **I opposisjon har de frem til veldig nylig forsvart
       datasenterbransjen.** FrP gikk mot å regulere datasentrene i 2024, i 2025
@@ -44,16 +44,10 @@ seksjoner:
   - tall:
       - tall: 0,48 øre
         tekst: >-
-          betalte store datasentre i elavgift per kilowattime fra 2016. Full
-          sats var 16 øre.
+          betalte store datasentre i elavgift per kilowattime fra 2016 (mot full
+          sats på 16 øre)
         kilde: Finansdepartementet, avgiftssatser for 2016
         lenke: https://www.regjeringen.no/no/tema/okonomi-og-budsjett/skatter-og-avgifter/avgiftssatser-2017/id2514838/
-      - tall: Tilsvarende 220 000 husstander
-        tekst: >-
-          Så mye strøm brukte datasentrene i 2025 (3,3 terawattimer). I 2015
-          brukte de nesten ingenting.
-        kilde: NVE og eget regnestykke
-        lenke: https://publikasjoner.nve.no/rapport/2026/rapport2026_39.pdf
       - tall: "58\_prosent"
         tekst: av køen for å få strøm er datasentre.
         kilde: FrP, 20. oktober 2026
@@ -69,7 +63,7 @@ seksjoner:
       alle nye tildelinger til datasentre, inntil videre.
 
 
-      Noen uker før hadde FrP funnet ut at de ville ha strengere regler. På
+      Noen uker før hadde FrP funnet ut at også de ville ha strengere regler. På
       landsstyremøtet i oktober [vedtok
       de](https://www.frp.no/nyheter/frp-vil-stille-strengere-krav-til-datasentre-det-viktigste-ma-fa-strom-forst)
       at staten må ta kontroll, at det viktigste skal få strøm først, og at
@@ -103,8 +97,8 @@ seksjoner:
       For å skjønne hvordan Norge havnet opp med datasentre som har reservert
       strøm tilsvarende [over 20 terawattimer i
       året](https://www.nve.no/media/20262/metodenotat-framskriving-datasentre-2026.pdf),
-      så må vi ti år tilbake i tid. Da satt FrP
-      i Regjering og jobbet med å forbedre vilkårene for datasenterbransjen.
+      så må vi ti år tilbake i tid. Da satt FrP i Regjering og jobbet med å
+      forbedre vilkårene for datasenterbransjen.
     bakgrunn: hvit
     type: tekst
   - overskrift: "Del 1: FrP ruller ut den røde løperen (2015–2020)"
@@ -122,22 +116,17 @@ seksjoner:
       brukes til.
 
 
-      ## Først: nesten gratis elavgift
+      ## Først: nesten ingen elavgift
 
 
       Alle som bruker strøm i Norge, betaler elavgift til staten. I 2016 var
-      full sats 16 øre for hver kilowattime. Fra samme år slapp store
-      datasentre unna med 0,48 øre.
+      full sats 16 øre for hver kilowattime, men regjeringen som FrP satt i
+      endret det til 0,48 øre.
 
 
       Det var Siv Jensen som la frem forslaget, og
       [begrunnelsen](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=73125)
       var at Norge skulle bli attraktivt for store, internasjonale datasentre.
-
-
-      Men datasentrene som kom, ble ikke så store som regjeringen hadde ventet.
-      Løsningen? Å gi rabatten til de mindre datasentrene også. Fra 2017 ble
-      grensen senket fra 5 til 0,5 megawatt.
     bakgrunn: lys
     type: tekst
   - bilde: /bilder/frp/datasentre-strategi-elavgift.webp
@@ -155,7 +144,7 @@ seksjoner:
 
 
       Kommunene kunne kreve eiendomsskatt på maskiner og utstyr i industrien
-      (den såkalte maskinskatten). Et datasenter er fullt av dyrt utstyr, og
+      (den såkalte maskinskatten). Et datasenter har mye dyrt utstyr, og
       bransjen mente at denne skatten var det største hinderet som sto igjen
       etter at elavgiften var kuttet.
 
@@ -163,8 +152,8 @@ seksjoner:
       I statsbudsjettet for 2018 foreslo regjeringen å fjerne den, og bransjen
       [kalte det et
       gjennombrudd](https://www.tu.no/artikler/maskinskatten-blir-fjernet-et-tiltrengt-gjennombrudd-for-datasentrene/412710).
-      Regjeringen anslo selv at kommunene ville tape minst 1,2 milliarder kroner
-      (de ble lovet kompensasjon fra staten).
+      Regjeringen anslo selv at kommunene ville tape minst 1,2 milliarder
+      kroner.
     bakgrunn: lys
     type: tekst
   - bilde: /bilder/frp/datasentre-strategi-eiendomsskatt.webp
@@ -225,19 +214,7 @@ seksjoner:
 
       Billig norsk strøm var altså det FrP ville selge inn til aktørene bak
       datasentrene. Og som de fleste vet, når det blir mer etterspørsel etter
-      noe, så stiger prisene, og strømmen blir knapp.
-
-
-      ## Hva skulle vi få igjen?
-
-
-      Regjeringen regnet selv med at et gigantisk datasenter gir rundt 225
-      faste årsverk når det er i drift, og at det kan bruke rundt 1 terawattime
-      strøm i året (like mye som over 65 000 husstander).
-
-
-      Og så står det rett ut at det ikke er opplagt at datasentre skaper mer
-      verdier enn annen industri som bruker mye strøm. De heia likevel.
+      noe, så stiger prisene og strømmen blir knapp, så stiger prisene.
 
 
       ## Rabatten gikk også til bitcoin
@@ -261,8 +238,7 @@ seksjoner:
 
 
       Rabatten ble først fjernet av regjeringen Støre (Ap og Sp) i 2023. Alle
-      partiene i finanskomiteen var med på det, unntatt FrP (de ville heller
-      fjerne hele elavgiften i et halvt år).
+      partiene i finanskomiteen var med på det, unntatt FrP.
 
 
       I etterkant har det [kommet
@@ -271,12 +247,12 @@ seksjoner:
       utvinning av krypto.
     bakgrunn: lys
     type: tekst
-  - overskrift: Så kom datasentrene
+  - overskrift: Stor vekst i hvor mye strøm datasentre bruker
     tekst: >-
       I 2015 brukte norske datasentre nesten ikke strøm. Ti år senere brukte de
       3,3 terawattimer, viser [tall fra
-      NVE](https://publikasjoner.nve.no/rapport/2026/rapport2026_39.pdf). Det er
-      like mye strøm som rundt 220 000 husstander bruker på et år.
+      NVE](https://publikasjoner.nve.no/rapport/2026/rapport2026_39.pdf): det
+      tilsvarer hva rundt 220 000 husstander bruker på et år.
 
 
       (Grafen under viser strømforbruket i hele næringen datasentrene tilhører,
@@ -292,30 +268,9 @@ seksjoner:
     bredde: normal
     bakgrunn: hvit
     type: datawrapper
-  - tekst: >-
-      Og det er bare begynnelsen. Et datasenter som vil bygge, må først
-      reservere plass i strømnettet. Høsten 2020 var det reservert 169 megawatt
-      til nye datasentre. Høsten 2026 var det 4 217 megawatt, altså 25 ganger så
-      mye.
-
-
-      NVE har [regnet
-      med](https://www.nve.no/media/20262/metodenotat-framskriving-datasentre-2026.pdf)
-      at datasentrene vil bruke rundt 8 terawattimer i 2030, mer enn dobbelt så
-      mye som i dag.
-
-
-      Så skal det sies at avgiftskuttet ikke forklarer alt. Datasentre bygges
-      over hele verden nå, og NVE skriver at det er planlagte datasentre for
-      kunstig intelligens som står for mye av veksten de siste årene. Rabatten
-      ble også fjernet i 2023 uten at veksten stoppet.
-
-
-      Men FrP var med på å rulle ut den røde løperen, og de reklamerte med
-      billig norsk strøm. Hva gjorde de så da gjestene faktisk kom?
-    bakgrunn: hvit
-    type: tekst
-  - overskrift: "Del 2: FrP sier nei til alt som kan bremse (2020–2026)"
+  - overskrift: >-
+      Del 2: FrP stemmer i mot alt som kan bidra til å bremse veksten
+      (2020–2026)
     tekst: >-
       FrP gikk ut av regjering i januar 2020. Etter hvert som datasentrene ble
       flere, kom også forslagene om å få kontroll på dem. Det vanligste
@@ -326,25 +281,22 @@ seksjoner:
       FrP sa nei, gang på gang.
 
 
-      **Våren 2024** foreslo SV et konsesjonssystem. FrP
-      [mente](https://stortinget.no/globalassets/pdf/innstillinger/stortinget/2023-2024/inns-202324-383s.pdf)
-      at det var unødvendig. (De var riktignok med på å be om en utredning av
-      forbud mot kryptoutvinning, og på krav om at spillvarmen skal brukes.)
+      **Våren 2024** foreslo SV et konsesjonssystem; FrP stemte i mot.
 
 
       **Våren 2025** foreslo Rødt en midlertidig stans i nye datasentre, og å
-      utrede konsesjon. FrP var [med på å
-      avvise](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2024-2025/inns-202425-280s.pdf)
-      hele forslaget.
+      utrede konsesjon; FrP stemte i mot.
 
 
-      **I mars 2026** var det så vidt det ikke gikk. Høyre ville nå utrede
-      konsesjon, sammen med SV, Sp, Rødt og MDG. Det som manglet, var FrP. De
-      stemte nei sammen med Ap, og forslaget falt med 40 mot 62 stemmer.
+      **I mars 2026** ville til og med Høyre være med på å utrede en
+      konsesjonsordning, i sammen med SV, Sp, Rødt og MDG. Men de trengte
+      stemmene til FrP, som stemte nei sammen med Ap, og forslaget falt med 40
+      mot 62 stemmer.
 
 
-      FrPs Rikard Spets forklarte hvorfor: Konsesjon ville bety mer byråkrati,
-      og datasentrene var for viktige.
+      FrPs Rikard Spets forklarte hvorfor: det er visst for byråkratisk å få
+      kontroll på strømmen vår, og dessuten var datasenterutbyggingen for
+      viktige.
     bakgrunn: lys
     type: tekst
   - sitat: «De er selve motorrommet i den digitale økonomien.»
@@ -353,9 +305,9 @@ seksjoner:
     type: sitat
   - tekst: >-
       Rødts Sofie Marhaug sa i den samme debatten at FrP later som de er et
-      opposisjonsparti i kraftpolitikken, men at de reddet regjeringen. SVs Lars
-      Haltbrekken mente at FrP advarer mot kraftmangel, men ikke vil regulere
-      veksten i datasentre.
+      opposisjonsparti i kraftpolitikken, men at de likevel redder regjeringen
+      når det gjelder. SVs Lars Haltbrekken påpekte noe av det samme, da han sa
+      at FrP advarer mot kraftmangel, men liekvel ikke vil regulere datasenter.
 
 
       **Måneden etter** stemte FrP også mot å utrede høyere elavgift for
@@ -364,7 +316,9 @@ seksjoner:
       annet enn en ny melkeku for staten».
     bakgrunn: lys
     type: tekst
-  - overskrift: "Del 3: Køen blir full, og FrP snur (høsten 2026)"
+  - overskrift: >-
+      Del 3: Nå sier FrP plutselig at de har snudd, etter å ha kjempet for
+      datasentre med nebb og klør i mange år (høsten 2026)
     tekst: >-
       I oktober 2026 hadde FrP plutselig fått en ny datasenterpolitikk.
       Landsstyret vedtok at staten må ta kontroll, at datasentrene må betale for
@@ -373,9 +327,10 @@ seksjoner:
       mot å utrede høyere elavgift.
 
 
-      Men da det gjaldt, ville de ikke bremse. Rødt, SV, Sp, MDG og KrF ville få
-      Stortinget til å vedta en midlertidig stans i nye datasentre, og det
-      raskt. De trengte bare FrP eller Høyre for å få flertall.
+      Men igjen, da det ble lagt frem et konkret forslag, så stemte i mot: Rødt,
+      SV, Sp, MDG og KrF ville få Stortinget til å vedta en midlertidig stans i
+      nye datasentre. Da trengte de stemmene til enten FrP eller Høyre for å få
+      flertall.
 
 
       FrP [sa
@@ -389,60 +344,59 @@ seksjoner:
       Den 3. desember ble FrP med på et
       [forlik](https://www.frp.no/nyheter/frp-med-pa-enighet-om-datasentre-vil-stille-strengere-krav)
       med Ap, Høyre, Sp og KrF. Der ber Stortinget regjeringen om blant annet å
-      utrede en nasjonal konsesjonsordning. Altså nesten det samme som FrP
-      stemte ned ni måneder tidligere.
+      utrede en nasjonal konsesjonsordning, som er det samme som FrP stemte ned
+      noen måneder tidligere.
 
 
-      Forliket ble vedtatt 11. desember. Rødts forslag om å stanse nye
-      tilkoblinger ble stemt ned, og FrPs Tor Mikkel Wara
-      [sa](https://www.tu.no/industri/datasentre-stortinget-med-lang-kravliste-til-regjeringen/7194003)
-      at en stans ville koste 4 000 arbeidsfolk jobben. Han understreket også at
-      vedtaket ikke rammer datasentre som allerede har fått klarsignal.
+      Forliket ble vedtatt 11. desember. Rødt hadde også et forslag om å stanse
+      nye tilkoblinger, men her var FrP nok en gang på datasentrenes side, og
+      stemte det ned.
 
 
-      Så er det vingling? Ja, men bare helt på slutten. I over ti år var FrP sin
-      linje krystallklar: flest mulig datasentre, minst mulig regulering.
+      FrP har altså kjempet for datasentre i over et tiår. I det siste har de
+      begynt å vingle noe, men de stemmer fortsatt ikke for de forslagene som
+      ville gitt oss skikkelig kontroll over datasentrene.
     bakgrunn: hvit
     type: tekst
-  - overskrift: Hele historien på ett brett
-    tekst: >-
-      Slik leser du tidslinja: I over ti år gjør FrP én ting, og det er å støtte
-      datasentrene. Først med rabatter, så ved å si nei til regulering.
-      Vinglingen kommer helt på slutten, når strømkøen er full.
+  - overskrift: Tidslinje
+    tekst: ""
     tabell: >-
       Når | Hva FrP gjorde
 
+
       * 2015–2020 | I regjering: FrP legger til rette for datasentrene
 
-      2015 | Siv Jensen foreslår nesten gratis elavgift for store datasentre.
+      2015 | Siv Jensen foreslår nesten ingen elavgift for store datasentre.
 
-      2017 | Rabatten utvides til mindre datasentre. Regjeringen foreslår å
+      2017 | Rabatten utvides til mindre datasentre. Regjeringen foreslår også å
       fjerne maskinskatten.
 
-      2018 | Strategien «Norge som datasenternasjon». Rabatten viser seg å
-      gjelde bitcoin også.
+      2018 | Strategien «Norge som datasenternasjon». Rabatten i elavgiften
+      viser seg å gjelde bitcoin også.
 
       2019 | Stortinget har vedtatt full avgift for krypto, men
       Finansdepartementet gjennomfører det ikke.
+
 
       * 2020–2026 | I opposisjon: FrP sier nei til å regulere
 
       2020 | FrP er med på budsjettet som opphever vedtaket om full avgift for
       krypto.
 
-      2022 | Rabatten fjernes fra 2023. FrP er det eneste partiet i
+      2022 | Rabatten fjernes fra 2023, og FrP er det eneste partiet i
       finanskomiteen som ikke er med.
 
       2024 | Nei til konsesjon for datasentre.
 
       2025 | Nei til midlertidig stans, og nei til å utrede konsesjon.
 
-      Mars 2026 | Nei til å utrede konsesjon. Forslaget faller fordi FrP stemmer
+      Mars 2026 | Nei til å utrede konsesjon: forslaget faller fordi FrP stemmer
       sammen med Ap.
 
       April 2026 | Nei til å utrede høyere elavgift for datasentre.
 
-      * Høsten 2026 | FrP snur, men vil fortsatt ikke bremse
+
+      * Høsten 2026 | FrP sier at de har snudd, men sleper beina etter seg
 
       20. oktober | Landsstyret vil at staten skal ta kontroll, og vil utrede en
       egen elavgift for datasentre.
@@ -453,8 +407,8 @@ seksjoner:
 
       3. desember | Ja til et forlik om å utrede konsesjon.
 
-      11. desember | Forliket vedtas. FrP argumenterer mot Rødts forslag om
-      stans, som blir stemt ned.
+      11. desember | Forliket vedtas. FrP stemmer og argumenterer mot Rødts
+      forslag om stans, som blir stemt ned.
     beskrivelse: >-
       Tidslinje over hva FrP har gjort med datasentre fra 2015 til 2026, delt i
       tre perioder: i regjering, i opposisjon og høsten 2026.
@@ -477,17 +431,8 @@ seksjoner:
       FrP mener at datasentre er infrastruktur Norge trenger, på linje med vei
       og strøm. Politiet og helsevesenet er avhengige av dem, og partiet vil at
       norske data skal lagres i Norge. De sier også at de er mot særavgifter, og
-      Finansdepartementet
-      [frarådet](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2025-2026/inns-202526-183s-vedlegg.pdf)
-      i 2026 en egen, høyere elavgift for datasentre.
-
-
-      Det er også riktig at FrP ikke var alene. Da rabatten på elavgiften kom,
-      [var alle
-      partiene](https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2015-2016/inns-201516-238/2/)
-      i energi- og miljøkomiteen unntatt SV enige om at Norge skulle legge til
-      rette for datasentre. Ap har hatt regjeringsmakta siden 2021, og stemte
-      sammen med FrP mot konsesjon så sent som i mars 2026.
+      de viser til at Finansdepartementet i 2026 frarådet en egen, høyere
+      elavgift for datasentre.
     bakgrunn: hvit
     type: tekst
   - overskrift: Oppsummert
@@ -501,9 +446,9 @@ seksjoner:
       Dette er en velkjent historie fra FrP: legg merke til hvordan de lot seg
       lure av påstander fra bransjen. Bransjen sa at de trengte lavere
       strømavgift, å slippe maskinskatten og raskere saksbehandling. Og FrP
-      leverte på dette. Det ga bransjen enormt
-      gode vilkår i Norge og har gjort at Norge har gått glipp av en del penger,
-      som isteden har gått i lommene på de rike eierne av disse selskapene.
+      leverte på dette. Det ga bransjen enormt gode vilkår i Norge og har gjort
+      at Norge har gått glipp av en del penger, som isteden har gått i lommene
+      på de rike eierne av disse selskapene.
 
 
       Men se hva som skjedde etter at strømavgiften ble høyere på datasentre: de
@@ -518,7 +463,7 @@ seksjoner:
       sier de har snudd når opinionen er helt tydelig i mot dem..
 
 
-      Jeg syns det er helt greit å skifte mening. Men da bør en jo si at en tok
+      Jeg syns det er helt greit å skifte mening. Men da bør de jo si at de tok
       feil, og ikke late som om det var noen andre som rullet ut den røde
       løperen. Igjen så ser vi at FrP slipper utrolig billig unna i media.
 
@@ -527,7 +472,8 @@ seksjoner:
       datasenterbransjen? Når de bruker ni måneder på å bestemme seg for at vi i
       det hele tatt skal utrede et konsesjonssystem, og de snur etter mye press,
       så er det vel et godt eksempel på et parti som drar beina etter seg fordi
-      de egentlig mener noe annet.
+      de egentlig mener noe annet. De har heller ikke stemt for stans, som Rødt
+      foreslo.
     bakgrunn: lys
     type: tekst
   - overskrift: Kilder
@@ -543,7 +489,9 @@ seksjoner:
       - navn: Avgiftssatser 2017 (med satsene for 2016)
         utgiver: Finansdepartementet, 6. oktober 2016
         lenke: https://www.regjeringen.no/no/tema/okonomi-og-budsjett/skatter-og-avgifter/avgiftssatser-2017/id2514838/
-      - navn: Innst. 3 S (2018–2019) om skatter, avgifter og toll 2019, kapittel 13.6
+      - navn: >-
+          Innst. 3 S (2018–2019) om skatter, avgifter og toll 2019, kapittel
+          13.6
         utgiver: Stortingets finanskomité, 5. desember 2018
         lenke: https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2018-2019/inns-201819-003s.pdf
       - navn: Straumforbruk til utvinning av kryptovaluta kartlagt
