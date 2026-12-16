@@ -41,19 +41,6 @@ seksjoner:
       at opinionen var imot dem, og nå sier FrP at staten bør ta kontroll, uten
       at det er klart hva de mener med det.
     type: kortfortalt
-  - tall:
-      - tall: 0,48 øre
-        tekst: >-
-          betalte store datasentre i elavgift per kilowattime fra 2016 (mot full
-          sats på 16 øre)
-        kilde: Finansdepartementet, avgiftssatser for 2016
-        lenke: https://www.regjeringen.no/no/tema/okonomi-og-budsjett/skatter-og-avgifter/avgiftssatser-2017/id2514838/
-      - tall: "58\_prosent"
-        tekst: av køen for å få strøm er datasentre.
-        kilde: FrP, 20. oktober 2026
-        lenke: https://www.frp.no/nyheter/frp-vil-stille-strengere-krav-til-datasentre-det-viktigste-ma-fa-strom-forst
-    bakgrunn: lys
-    type: nokkeltall
   - overskrift: Hva FrP sier nå
     tekst: >-
       Høsten 2026 gikk det opp for mange hvor mye strøm datasentrene er i ferd
