@@ -2957,3 +2957,81 @@ Gaute ville se hvor nye abonnenter kommer fra, ikke bare «nettside». Ligger i 
 - Gaute ba om at «det om pensjonsranet» og «det om helseforetakene» tas bort fra FrP-oversikten «enn så lenge».
   Begge punktene er fjernet fra lista i del 3 i `content/sider/frp.md`. Siden `frp-pensjon` er ikke slettet og er
   fortsatt utkast; den lenkes bare ikke fra oversikten nå. «Helseforetakene» hadde ingen side.
+
+
+## 16. desember 2026: sidene lagt i mapper, adresser etter mønsteret gruppe/sak
+
+Gaute ville ha sidene i Pages CMS gruppert etter oversiktssiden de hører til, og ryddigere adresser. Han godkjente
+forslaget: mapper i CMS og adresser `/gruppe/sak`, der de gamle adressene sender videre.
+
+- **Filer:** `content/sider/<gruppe>/index.md` er oversiktssiden (adresse `/<gruppe>`), `content/sider/<gruppe>/<sak>.md`
+  er en sak (`/<gruppe>/<sak>`). Grupper: `frp`, `listhaug`, `myter`, `grunnkurs`, `skattereform` (alle med
+  `index.md`) og `kommentar` (ingen oversikt, så `/kommentar` gir 404). `om`, `hva-bruker-staten-penger-pa` og
+  `oker-andelen-ufore` ligger fortsatt øverst. Listhaug ble egen gruppe, ikke undermappe av FrP, så ingen adresse får
+  tre ledd. Flyttet med `git mv` (historikken følger med). Skript: `/home/claude/skript/flytt.py`.
+- **Ruter:** `src/app/(site)/[side]` (én del) og ny `src/app/(site)/[side]/[sak]` (to deler), begge med
+  delingsbilde. Visningen er flyttet til `src/components/Innholdsside.tsx` og delingsbildet til
+  `src/lib/innholdsbilde.tsx`, så begge rutene bruker samme kode. En «catch-all»-rute (`[...sti]`) gikk ikke:
+  Next tillater ikke `opengraph-image` under den.
+- **`src/lib/sider.ts`:** `lesSide` leser `x.md` eller `x/index.md`, `hentAlleSider` går gjennom mappene, ny
+  `slugFraLenke` (tåler `#`, `?`, full adresse). `tilknyttetSide` og `sideFraLenke` i Klosser godtar nå adresser med
+  skråstrek. Kommentaroppsettet gjelder også adresser som begynner på `kommentar/`.
+- **Videresending:** `FLYTTET` i `next.config.ts`, permanent (308). `/kurs` går nå til `/grunnkurs` (fortsatt 307).
+  Flyttes en side igjen, skal den gamle adressen legges til i `FLYTTET`.
+- **Lenker i innholdet:** 138 interne lenker i `content/` rettet til ny adresse (forsiden, oversiktene,
+  innstillinger.yml, lenker i teksten). Hardkodede adresser i koden: `utforsk`-klossen, 404-siden, nettstedskartet
+  (`grunnkurs/fullfort` holdes utenfor), kommentarer i koden.
+- **Pages CMS:** `view.layout: tree`, `node: index.md`, `foldersFirst: true`, og beskrivelsen forklarer at ny side
+  lages ved å åpne mappa og trykke «Ny side», med kort filnavn. Filnavn-feltet vises fortsatt når en side lages
+  (`field: create`). CMS-visningen er ikke testet i Pages CMS selv; den må sjekkes der.
+- **Kontrollert lokalt:** alle 46 gamle adresser gir 308 til en ny adresse som gir 200; alle 57 interne lenker på
+  alle sidene virker (eneste ikke-200 er `/budsjett`, som er en tilsiktet 307); nettstedskartet har bare nye
+  adresser; delingsbilde, lenke tilbake til oversikten, «Neste myte», kommentaroppsett og canonical virker.
+
+Gamle → nye adresser:
+  - `/frp-bompenger` → `/frp/bompenger`
+  - `/frp-byrakrati` → `/frp/byrakrati`
+  - `/frp-datasentre` → `/frp/datasentre`
+  - `/frp-distriktene` → `/frp/distriktene`
+  - `/frp-drivstoffavgifter` → `/frp/drivstoffavgifter`
+  - `/frp-eiendomsskatt` → `/frp/eiendomsskatt`
+  - `/frp-fagforeningsfradraget` → `/frp/fagforeningsfradraget`
+  - `/frp-fordelingsprofil` → `/frp/fordelingsprofil`
+  - `/frp-jernbanereformen` → `/frp/jernbanereformen`
+  - `/frp-pensjon` → `/frp/pensjon`
+  - `/frp-stromkabler` → `/frp/stromkabler`
+  - `/frp-altea` → `/listhaug/altea`
+  - `/frp-first-house` → `/listhaug/first-house`
+  - `/frp-solberg-om-listhaug` → `/listhaug/solberg-om-listhaug`
+  - `/700-000-utenfor-arbeidslivet` → `/myter/700-000-utenfor-arbeidslivet`
+  - `/betaler-de-rike-mer-skatt-i-norge-enn-i-sverige-og-usa` → `/myter/rike-betaler-mer-skatt-i-norge`
+  - `/er-finlands-statsbudsjett-halvparten-av-norges` → `/myter/finland-statsbudsjett`
+  - `/eser-staten-ut` → `/myter/eser-staten-ut`
+  - `/flyttet-milliardaerene-til-sveits-pa-grunn-av-formuesskatten` → `/myter/milliardaerer-til-sveits`
+  - `/hva-mener-hoyres-og-frps-velgere-om-skatt-pa-de-rike` → `/myter/hoyre-og-frp-velgere`
+  - `/progressiv-skatt-norge` → `/myter/progressiv-skatt`
+  - `/trickle-down-gir-skattekutt-for-de-rike-vekst` → `/myter/trickle-down`
+  - `/grunnkurs-i-ulikhet` → `/grunnkurs`
+  - `/inntektsfordelingen-i-norge` → `/grunnkurs/inntektsfordelingen`
+  - `/har-inntektsulikheten-okt` → `/grunnkurs/har-inntektsulikheten-okt`
+  - `/formuesfordelingen-i-norge` → `/grunnkurs/formuesfordelingen`
+  - `/har-formuesulikheten-okt` → `/grunnkurs/har-formuesulikheten-okt`
+  - `/hvor-mye-skatt-vil-nordmenn-at-de-rike-skal-betale` → `/grunnkurs/hva-mener-nordmenn`
+  - `/skatt-etter-inntekt-i-norge` → `/grunnkurs/skatt-etter-inntekt`
+  - `/skatt-pa-de-rike-i-andre-land` → `/grunnkurs/skatt-i-andre-land`
+  - `/hva-koster-lav-skatt-pa-de-rikeste` → `/grunnkurs/hva-koster-lav-skatt`
+  - `/grunnkurset-fullfort` → `/grunnkurs/fullfort`
+  - `/holdingselskap-og-utsatt-skatt` → `/grunnkurs/holdingselskap-og-utsatt-skatt`
+  - `/privat-forbruk-i-selskaper` → `/grunnkurs/privat-forbruk-i-selskaper`
+  - `/hva-er-fritaksmetoden` → `/skattereform/fritaksmetoden`
+  - `/hva-er-verdsettelsesrabatt` → `/skattereform/verdsettelsesrabatt`
+  - `/hva-foreslar-regjeringen-i-skattereformen` → `/skattereform/regjeringens-forslag`
+  - `/hva-mener-partiene-om-skattereformen` → `/skattereform/hva-mener-partiene`
+  - `/hva-var-skattekommisjonen` → `/skattereform/skattekommisjonen`
+  - `/hvem-tjener-pa-lavere-formuesskatt` → `/skattereform/hvem-tjener-pa-lavere-formuesskatt`
+  - `/skattehull-skattekommisjonen-ikke-tetter` → `/skattereform/skattehull`
+  - `/skattekommisjonens-forslag` → `/skattereform/skattekommisjonens-forslag`
+  - `/kommentar-budsjettavtalen` → `/kommentar/budsjettavtalen`
+  - `/kommentar-frp` → `/kommentar/frp-skuffer-sine-egne`
+  - `/kommentar-mdg` → `/kommentar/mdg`
+  - `/kommentar-mdg-enighet` → `/kommentar/mdg-enighet`

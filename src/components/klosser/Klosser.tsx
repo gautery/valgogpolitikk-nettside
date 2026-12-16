@@ -21,7 +21,7 @@ import TavleSmakebit from "@/components/partibudsjett/TavleSmakebit";
 import MdgSmakebit from "@/components/partibudsjett/MdgSmakebit";
 import { lesMdgBordet, mdgSaker, MDG_LENKE } from "@/lib/mdg-bordet";
 import { getAllPosts } from "@/lib/posts";
-import { erEkstern, lesInnstillinger, lesSide, tilknyttetSide, utenMerke } from "@/lib/sider";
+import { erEkstern, lesInnstillinger, lesSide, slugFraLenke, tilknyttetSide, utenMerke } from "@/lib/sider";
 import { hentAlleTema } from "@/lib/tema";
 import { hentAlleSkraablikk, lesSkraablikk } from "@/lib/skraablikk";
 import { DEMO, UTKAST } from "@/lib/utkast";
@@ -68,10 +68,10 @@ function langDato(dato?: string) {
   return Number.isNaN(d.getTime()) ? "" : d.toLocaleDateString("nb-NO", { day: "numeric", month: "long", year: "numeric" });
 }
 
-// «/grunnkurs-i-ulikhet» → siden i content/sider, hvis lenken går dit.
+// «/grunnkurs» eller «/frp/bompenger» → siden i content/sider, hvis lenken går dit.
 function sideFraLenke(lenke?: string) {
-  const slug = (lenke ?? "").trim().replace(/^\//, "").replace(/\/$/, "");
-  return slug && !slug.includes("/") ? lesSide(slug) : null;
+  const slug = slugFraLenke(lenke);
+  return slug && !erEkstern(lenke) ? lesSide(slug) : null;
 }
 
 const MND = ["jan", "feb", "mar", "apr", "mai", "jun", "jul", "aug", "sep", "okt", "nov", "des"];
@@ -1335,8 +1335,8 @@ async function EnKloss({ kloss, ktx }: { kloss: Kloss; ktx: KlossKontekst }) {
       const alle: Punkt[] = [
         { tittel: "Trappa til toppen", tekst: "Hvor står du i inntektstrappa, og hvor mye skatt betaler de på toppen?", href: "/trappa", utkast: UTKAST.trappa },
         { tittel: "Statsbudsjettet", tekst: "Hvor pengene kommer fra, og hva de går til.", href: "/statsbudsjett", utkast: UTKAST.statsbudsjett },
-        ...(lesSide("grunnkurs-i-ulikhet")
-          ? [{ tittel: "Grunnkurs i økonomisk ulikhet", tekst: "Åtte korte sider om ulikhet i Norge, steg for steg og med kilder.", href: "/grunnkurs-i-ulikhet", utkast: lesSide("grunnkurs-i-ulikhet")?.utkast }]
+        ...(lesSide("grunnkurs")
+          ? [{ tittel: "Grunnkurs i økonomisk ulikhet", tekst: "Åtte korte sider om ulikhet i Norge, steg for steg og med kilder.", href: "/grunnkurs", utkast: lesSide("grunnkurs")?.utkast }]
           : []),
         ...tema.map((t) => ({ tittel: t.tittel, tekst: t.ingress || "Alt om temaet, samlet på ett sted.", href: `/tema/${t.slug}`, utkast: t.utkast })),
         { tittel: "Nytt fra kildene", tekst: "Rapporter og tall fra SSB, regjeringen, Stortinget og andre.", href: "/kilder", utkast: UTKAST.kilder },

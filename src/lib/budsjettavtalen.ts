@@ -16,7 +16,7 @@ export type AvtaleInnhold = {
     bilde?: string;
     bildetekst?: string;
     fotokreditt?: string;
-    /** Lenke til en kommentar om avtalen, f.eks. /kommentar-budsjettavtalen. */
+    /** Lenke til en kommentar om avtalen, f.eks. /kommentar/budsjettavtalen. */
     kommentarLenke?: string;
     /** «Sist oppdatert» (ÅÅÅÅ-MM-DD). Vises under ingressen og sendes til søkemotorene. */
     oppdatert?: string | Date;

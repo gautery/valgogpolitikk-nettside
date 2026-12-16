@@ -30,7 +30,12 @@ content:
 
   - name: sider
     label: Sider
-    description: Egne sider bygd av byggeklosser, på adressen valgogpolitikk.no/<filnavn>.
+    description: >-
+      Sider bygd av byggeklosser. Sider som hører sammen, ligger i en mappe, og mappa er første del av adressen:
+      frp/bompenger.md blir valgogpolitikk.no/frp/bompenger. Oversiktssiden for en mappe heter index.md
+      (frp/index.md blir valgogpolitikk.no/frp). Ny side: åpne mappa den hører til og trykk «Ny side». Gi den
+      et kort filnavn med små bokstaver og bindestrek, f.eks. «bompenger». Filnavnet blir adressen og bør ikke
+      endres etter at siden er publisert.
     type: collection
     path: content/sider
     exclude: [.gitkeep]
@@ -41,6 +46,9 @@ content:
     view:
       primary: tittel
       fields: [tittel, utkast]
+      layout: tree
+      node: index.md
+      foldersFirst: true
     fields:
       - name: tittel
         label: Tittel

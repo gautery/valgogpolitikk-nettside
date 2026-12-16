@@ -10,7 +10,7 @@ import { ANDRE, REKKEFOLGE, TEMAER, type MdgSak } from "@/components/partibudsje
 export const MDG_LENKE = "/statsbudsjett/partiene/avtalen/mdg";
 
 export type MdgInnhold = {
-  /** kommentarLenke: lenke til en kommentar om MDG, f.eks. /kommentar-mdg. Tittelen hentes fra kommentarsiden. */
+  /** kommentarLenke: lenke til en kommentar om MDG, f.eks. /kommentar/mdg. Tittelen hentes fra kommentarsiden. */
   topp: { tittel: string; overlinje?: string; ingress: string; kommentarLenke?: string };
   /** nyttTekst: kort forklaring under overskriften «Nytt 7. desember» i tavla. */
   saker: { overskrift: string; nyttTekst?: string; liste: MdgSak[] };

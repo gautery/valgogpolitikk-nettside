@@ -4,8 +4,12 @@ import matter from "gray-matter";
 import type { Kloss } from "@/lib/klosser";
 import { datoFelt } from "@/lib/seo";
 
-// Sider bygd av byggeklosser. Forsiden ligger i content/forside.md,
-// andre sider i content/sider/<adresse>.md. Alt redigeres i Pages CMS.
+// Sider bygd av byggeklosser. Forsiden ligger i content/forside.md, andre sider i content/sider. Alt redigeres i
+// Pages CMS. Sider som hører sammen, ligger i en mappe, og mappa er første del av adressen:
+//   content/sider/om.md               → valgogpolitikk.no/om
+//   content/sider/frp/index.md        → valgogpolitikk.no/frp            (oversiktssiden for gruppa)
+//   content/sider/frp/bompenger.md    → valgogpolitikk.no/frp/bompenger
+// Gamle adresser fra før sidene ble lagt i mapper, sendes videre i next.config.ts (FLYTTET).
 
 const INNHOLD = path.join(process.cwd(), "content");
 
@@ -36,7 +40,7 @@ function lesFil(fil: string, slug: string): Side | null {
     beskrivelse: data.beskrivelse ?? "",
     utkast: data.utkast === true,
     oppdatert: datoFelt(data.oppdatert),
-    mal: data.mal === "kommentar" || slug.startsWith("kommentar-") ? "kommentar" : "",
+    mal: data.mal === "kommentar" || slug.startsWith("kommentar/") || slug.startsWith("kommentar-") ? "kommentar" : "",
     seksjoner: (data.seksjoner ?? []).filter((s: Kloss | null) => s && s.type),
   };
 }
@@ -55,18 +59,41 @@ export function lesForside(): Side {
   );
 }
 
+/** Gyldig adresse: små bokstaver, tall og bindestrek, eventuelt delt med skråstrek («frp/bompenger»). */
+function gyldigSlug(slug: string) {
+  return /^[a-z0-9æøå-]+(\/[a-z0-9æøå-]+)*$/.test(slug);
+}
+
+/** «frp/bompenger» → content/sider/frp/bompenger.md. «frp» → content/sider/frp.md eller content/sider/frp/index.md. */
 export function lesSide(slug: string): Side | null {
-  return lesFil(path.join(INNHOLD, "sider", `${slug}.md`), slug);
+  if (!gyldigSlug(slug)) return null;
+  const sider = path.join(INNHOLD, "sider");
+  return lesFil(path.join(sider, `${slug}.md`), slug) ?? lesFil(path.join(sider, slug, "index.md"), slug);
 }
 
 export function hentAlleSider(): Side[] {
   const dir = path.join(INNHOLD, "sider");
   if (!fs.existsSync(dir)) return [];
-  return fs
-    .readdirSync(dir)
-    .filter((f) => f.endsWith(".md"))
-    .map((f) => lesSide(f.replace(/\.md$/, "")))
-    .filter((s): s is Side => s !== null);
+  const slugs: string[] = [];
+  const gaa = (mappe: string, forran: string) => {
+    for (const f of fs.readdirSync(mappe, { withFileTypes: true })) {
+      if (f.isDirectory()) gaa(path.join(mappe, f.name), `${forran}${f.name}/`);
+      else if (f.name === "index.md" && forran) slugs.push(forran.slice(0, -1));
+      else if (f.name.endsWith(".md")) slugs.push(`${forran}${f.name.replace(/\.md$/, "")}`);
+    }
+  };
+  gaa(dir, "");
+  return slugs.map((s) => lesSide(s)).filter((s): s is Side => s !== null);
+}
+
+/** «/frp/bompenger#tall» eller «https://www.valgogpolitikk.no/frp/bompenger/» → «frp/bompenger». */
+export function slugFraLenke(lenke?: string) {
+  return (lenke ?? "")
+    .trim()
+    .replace(/^https?:\/\/(www\.)?valgogpolitikk\.no/, "")
+    .replace(/[#?].*$/, "")
+    .replace(/^\//, "")
+    .replace(/\/$/, "");
 }
 
 /** Linja over tittelen øverst på siden, f.eks. «Grunnkurs i økonomisk ulikhet, leksjon 1 av 8» eller «Kommentar, 29. november 2026». */
@@ -103,7 +130,7 @@ export type Sakrekke = { neste?: SakLenke; forrige?: SakLenke; oversikt: string 
 export function sakrekke(s: Side): Sakrekke | null {
   const forelder = forelderSide(s);
   if (!forelder) return null;
-  const slugFra = (lenke?: string) => (lenke ?? "").trim().replace(/^\//, "").replace(/\/$/, "");
+  const slugFra = slugFraLenke;
   const lister = forelder.seksjoner.flatMap((kloss) => {
     if (kloss.type !== "saksliste" || !kloss.nesteMerke?.trim()) return [];
     const saker = (kloss.saker ?? [])
@@ -168,12 +195,12 @@ export function lesInnstillinger(): Innstillinger {
 }
 
 /**
- * Siden en intern lenke peker på («/kommentar-budsjettavtalen»), med tittelen slik den står øverst på siden.
+ * Siden en intern lenke peker på («/kommentar/budsjettavtalen»), med tittelen slik den står øverst på siden.
  * Brukes der en sak lenker til en tilknyttet sak, så tittelen bare må endres ett sted.
  */
 export function tilknyttetSide(lenke?: string): { tittel: string; utkast: boolean } | null {
-  const slug = (lenke ?? "").trim().replace(/^\//, "").replace(/\/$/, "");
-  if (!slug || slug.includes("/")) return null;
+  const slug = slugFraLenke(lenke);
+  if (!slug || erEkstern(lenke)) return null;
   const side = lesSide(slug);
   if (!side) return null;
   const topp = side.seksjoner.find((k) => k.type === "toppfelt");

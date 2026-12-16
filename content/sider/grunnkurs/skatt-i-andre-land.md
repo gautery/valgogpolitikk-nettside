@@ -1,0 +1,84 @@
+---
+tittel: Betaler de rike mindre skatt i Norge enn i andre land?
+beskrivelse: Norge er et høyskatteland for vanlige folk. For milliardærene er Norge som USA.
+utkast: false
+oppdatert: "2026-11-29"
+seksjoner:
+  - type: toppfelt
+    overlinje: Grunnkurs i økonomisk ulikhet, leksjon 7 av 8
+    tittel: Betaler de rike mindre skatt i Norge enn i andre land?
+    ingress: Norge er et høyskatteland for vanlige folk, men de rikeste betaler like
+      lite som i Usa.
+    bokrygger: false
+    konfetti: false
+    farge: mork
+  - type: tekst
+    overskrift: Samme mønster i land etter land
+    tekst: >-
+      De siste årene har forskere i flere land gjort det samme regnestykket som
+      i Norge: De har koblet eierne til selskapene sine, regnet med all inntekt,
+      og sett hvor mye skatt de aller rikeste betaler.
+
+
+      Svaret er det samme overalt, og det er at de rike betaler veldig lave
+      skatter. Usa er det eneste landet der milliardærene ikke betaler betydelig
+      mindre enn befolkningen ellers, men der betaler alle ganske lav
+      skatteandel.
+    bakgrunn: hvit
+  - type: nokkeltall
+    overskrift: Samlet skatt for de aller rikeste
+    tall:
+      - tall: 22 %
+        tekst: i Norge, for de 0,0005 prosent med høyest inntekt (2018–2020).
+        kilde: Ring, Seim og Zucman (2026)
+      - tall: 24 %
+        tekst: i USA, for de 400 rikeste (2018–2020).
+        kilde: Balkir, Saez, Yagan og Zucman (2025)
+      - tall: 14 %
+        tekst: i Sverige, for de 0,0005 prosent med høyest inntekt (2018–2020).
+        kilde: Ring, Seim og Zucman (2026)
+    bakgrunn: hvit
+  - type: tekst
+    overskrift: Fra "folkhem" til "skatteparadis for de rike"?
+    tekst: >-
+      Sverige skiller seg ut som et lavskatteland for milliardærene, og ellers
+      er skatteandelen for de rikeste ganske lik mellom land.
+
+
+      Norge har formuesskatten, men den utgjør altså ikke noen særlig forskjell
+      i slike internasjonale sammenligninger.
+    graf: https://datawrapper.dwcdn.net/2obCo/
+    grafBeskrivelse: Liggende søylediagram med fem land. Samlet skatt for de aller
+      rikeste er 25 prosent i Frankrike, 24 i USA, 22 i Norge, 21 i Nederland og
+      14 i Sverige.
+    bakgrunn: lys
+  - type: tekst
+    overskrift: Hva koster det Norge å gi lavere skatt til de rikeste?
+    tekst: De aller rikeste betaler altså mye lavere andel skatt enn folk flest, i
+      Norge som i andre land. Hvor mye penger er det snakk om?
+    knapp: Gå til neste leksjon
+    knappLenke: /grunnkurs/hva-koster-lav-skatt
+    bakgrunn: lys
+  - type: tekst
+    overskrift: Kildene
+    tekst: |+
+      - **Norge og Sverige:** Marius Ring, David Seim og Gabriel Zucman (2026): «Personal Holding Companies, Tax Progressivity, and Inequality». NBER Working Paper 35534. [nber.org/papers/w35534](https://www.nber.org/papers/w35534).
+      - **USA:** Akcan Balkir, Emmanuel Saez, Danny Yagan og Gabriel Zucman (2025): «How Much Tax Do US Billionaires Pay?». NBER Working Paper 34170. [nber.org/papers/w34170](https://www.nber.org/papers/w34170).
+      - **Frankrike:** Laurent Bach, Antoine Bozio, Arthur Guillouzouic og Clément Malgouyres (2025): «Do Billionaires Pay Taxes?». [rfberlin.com](https://www.rfberlin.com/wp-content/uploads/2025/09/25070.pdf).
+      - **Nederland:** Arjan Bruil mfl. (2022): «Inequality and Redistribution in the Netherlands». CPB Discussion Paper 436. [cpb.nl](https://www.cpb.nl/sites/default/files/omnidownload/CPB-Discussion-Paper-436-Inequality-and-Redistribution-in-the-Netherlands.pdf).
+      - Gabriel Zucman (2026): foredrag ved London School of Economics, mai 2026. [Lysbildene](https://gabriel-zucman.eu/files/Zucman2026SlidesLSE.pdf).
+
+    bakgrunn: hvit
+  - type: tekst
+    overskrift: Videre i serien
+    tekst: >+
+      - Forrige: [Hvor mye skatt betaler vi faktisk i
+      Norge?](/grunnkurs/skatt-etter-inntekt)
+
+      - Neste: [Hva koster det at de rikeste betaler
+      mindre?](/grunnkurs/hva-koster-lav-skatt)
+
+      - [Alle leksjonene i Grunnkurs i økonomisk ulikhet](/grunnkurs)
+
+    bakgrunn: lys
+---

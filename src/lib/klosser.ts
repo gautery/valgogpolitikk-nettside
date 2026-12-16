@@ -384,7 +384,7 @@ export type Fremhevet = {
   type: "fremhevet";
   overskrift?: string;
   tekst?: string;
-  /** Siden overskriften lenker til, f.eks. /grunnkurs-i-ulikhet. */
+  /** Siden overskriften lenker til, f.eks. /grunnkurs. */
   lenke?: string;
   knapp?: string;
   knappLenke?: string;

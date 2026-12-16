@@ -15,7 +15,7 @@ const ADRESSE = "https://www.valgogpolitikk.no";
 
 // Sider som er publisert, men ikke er noe å lande på fra et søk. Quizen og feiringen etter kurset gir
 // bare mening for den som har lest leksjonene. Siden kan fortsatt finnes og åpnes, den løftes bare ikke fram.
-const UTENFOR_KARTET = new Set(["grunnkurset-fullfort"]);
+const UTENFOR_KARTET = new Set(["grunnkurs/fullfort"]);
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const karuseller = hentAlleKaruseller().filter((k) => !k.utkast);

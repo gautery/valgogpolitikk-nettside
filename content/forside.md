@@ -9,23 +9,23 @@ seksjoner:
   bildeKreditt: 'Foto: Juho Luomala / Unsplash'
   saker:
   - tittel: «De rike betaler mer skatt i Norge enn i andre land.»
-    lenke: /betaler-de-rike-mer-skatt-i-norge-enn-i-sverige-og-usa
+    lenke: /myter/rike-betaler-mer-skatt-i-norge
     tekst: Norge er et høyskatteland for vanlige folk. Men hvor havner milliardærene våre når vi sammenligner
       med USA og Sverige?
     bilde: /bilder/myter/monaco-havn.webp
     bildeFokus: hoyre
   - tittel: «Skattekutt for de rike gir mer vekst.»
-    lenke: /trickle-down-gir-skattekutt-for-de-rike-vekst
+    lenke: /myter/trickle-down
     tekst: Forskere har sjekket 30 store skattekutt for de rike, i 18 land over 50 år. Bare én ting økte,
       og det var ikke veksten.
     bilde: /bilder/myter/champagnetarn.webp
     bildeFokus: hoyre
   - tittel: «I Norge betaler de rikeste høyest andel skatt.»
-    lenke: /progressiv-skatt-norge
+    lenke: /myter/progressiv-skatt
     tekst: Skatten stiger med inntekten, helt opp til 56 prosent. Men se hva som skjer helt på toppen.
     bilde: /bilder/myter/pengesekk.webp
     bildeFokus: venstre
-  toppLenke: /er-finlands-statsbudsjett-halvparten-av-norges
+  toppLenke: /myter/finland-statsbudsjett
   knapp: Se alle mytene
   knappLenke: /myter
   bakgrunn: hvit
@@ -42,50 +42,50 @@ seksjoner:
   - Månedskort
   - Flyavgifter
   tilknyttetMerke: Kommentar
-  tilknyttetLenke: /kommentar-mdg
+  tilknyttetLenke: /kommentar/mdg
 - type: hovedsak
   tavle: budsjettavtalen
   kompakt: true
   tekst: Ap, Sp, SV, Rødt og MDG er enige. Se hva hvert parti fikk gjennom, sak for sak.
   tilknyttetMerke: Kommentar
-  tilknyttetLenke: /kommentar-budsjettavtalen
+  tilknyttetLenke: /kommentar/budsjettavtalen
 - type: banner
   merke: Kommentar
   tittel: 'Avtale mellom MDG og de andre: fornuftige men forsiktige grep for klima'
-  lenke: /kommentar-mdg-enighet
+  lenke: /kommentar/mdg-enighet
   farge: svart
 - type: banner
   merke: Kommentar
-  lenke: /kommentar-frp
+  lenke: /kommentar/frp-skuffer-sine-egne
   farge: frp
 - type: fremhevet
   overskrift: Grunnkurs i økonomisk ulikhet
   tekst: Åtte korte sider om ulikhet i Norge, basert på noen av de viktigste rapportene som har kommet
     ut om temaet de siste årene.
-  lenke: /grunnkurs-i-ulikhet
+  lenke: /grunnkurs
   knapp: Start med leksjon 1
-  knappLenke: /inntektsfordelingen-i-norge
+  knappLenke: /grunnkurs/inntektsfordelingen
   merknad: Hver leksjon tar bare noen få minutter.
   seAlle: Se alle åtte leksjonene
   lenker:
   - tekst: 'Del 1: Hvor stor er ulikheten?'
   - tekst: Hvordan er inntektene fordelt i Norge?
-    lenke: /inntektsfordelingen-i-norge
+    lenke: /grunnkurs/inntektsfordelingen
   - tekst: Har inntektsulikheten i Norge økt?
-    lenke: /har-inntektsulikheten-okt
+    lenke: /grunnkurs/har-inntektsulikheten-okt
   - tekst: Hvor skjevt er formuen fordelt i Norge?
-    lenke: /formuesfordelingen-i-norge
+    lenke: /grunnkurs/formuesfordelingen
   - tekst: Har formuesulikheten i Norge økt?
-    lenke: /har-formuesulikheten-okt
+    lenke: /grunnkurs/har-formuesulikheten-okt
   - tekst: 'Del 2: Hvor mye skatt betaler forskjellige grupper i Norge?'
   - tekst: Hvor mye skatt vil nordmenn at folk med forskjellige inntekter skal betale?
-    lenke: /hvor-mye-skatt-vil-nordmenn-at-de-rike-skal-betale
+    lenke: /grunnkurs/hva-mener-nordmenn
   - tekst: Hvor mye skatt betaler vi faktisk i Norge?
-    lenke: /skatt-etter-inntekt-i-norge
+    lenke: /grunnkurs/skatt-etter-inntekt
   - tekst: Betaler de rike mindre skatt i Norge enn i andre land?
-    lenke: /skatt-pa-de-rike-i-andre-land
+    lenke: /grunnkurs/skatt-i-andre-land
   - tekst: Hva koster det at de rikeste betaler mindre?
-    lenke: /hva-koster-lav-skatt-pa-de-rikeste
+    lenke: /grunnkurs/hva-koster-lav-skatt
 - type: karuseller
   overskrift: Karusellene
   bakgrunn: hvit

@@ -1,6 +1,6 @@
 meny:
   - tekst: Grunnkurs
-    lenke: /grunnkurs-i-ulikhet
+    lenke: /grunnkurs
   - tekst: Myter
     lenke: /myter
   - tekst: Om
@@ -15,7 +15,7 @@ bunntekst:
     - overskrift: Innhold
       lenker:
         - tekst: Grunnkurs i økonomisk ulikhet
-          lenke: /grunnkurs-i-ulikhet
+          lenke: /grunnkurs
         - tekst: Om
           lenke: /om
     - overskrift: Følg oss

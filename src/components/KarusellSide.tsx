@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { Karusell, Sikkerhet } from "@/lib/karuseller";
 import { hentKildeoversikt } from "@/lib/kilder";
 
-// Kildesiden for én karusell. Vises på valgogpolitikk.no/<adresse> via app/(site)/[side].
+// Kildesiden for én karusell. Vises på valgogpolitikk.no/<adresse> via app/(site)/[side] og [side]/[sak].
 
 const NIVA: Record<Sikkerhet, number> = {
   sikkert: 4,
