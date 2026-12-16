@@ -582,7 +582,7 @@ seksjoner:
 
       Jeg syns det er helt greit å skifte mening. Men da bør en jo si at en tok
       feil, og ikke late som om det var noen andre som rullet ut den røde
-      løperen. Igjen så ser vi at FrP slipper utrolig billig unna i media.?
+      løperen. Igjen så ser vi at FrP slipper utrolig billig unna i media.
 
 
       Og hvor dypt stikker egentlig disse ønskene om å gjøre noe med
