@@ -2951,3 +2951,9 @@ Gaute ville se hvor nye abonnenter kommer fra, ikke bare «nettside». Ligger i 
     Stortingsreferatet er lagt til i kildelista.
 - (00.55) Gaute la til slutten på siste setning i «Et smålig kutt»: «… være et lite nudge, som på sikt kan svekke
   norske fagforeninger litt.»
+
+## 16. desember 2026 (formiddag): pensjon og helseforetakene tatt ut av `/frp`
+
+- Gaute ba om at «det om pensjonsranet» og «det om helseforetakene» tas bort fra FrP-oversikten «enn så lenge».
+  Begge punktene er fjernet fra lista i del 3 i `content/sider/frp.md`. Siden `frp-pensjon` er ikke slettet og er
+  fortsatt utkast; den lenkes bare ikke fra oversikten nå. «Helseforetakene» hadde ingen side.

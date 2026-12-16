@@ -130,10 +130,6 @@ seksjoner:
         tekst: >-
           Etter seks år med FrPs finansminister var avgiftene høyere, ikke
           lavere.
-      - tittel: Helseforetakene
-      - tittel: FrP kaller det et pensjonsran. I regjering lot de det fortsette
-        lenke: /frp-pensjon
-        tekst: Seks trygdeoppgjør med FrP i regjering, alle med underregulering.
     bakgrunn: lys
     type: saksliste
 ---
