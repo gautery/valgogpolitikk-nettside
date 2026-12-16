@@ -3035,3 +3035,39 @@ Gamle → nye adresser:
   - `/kommentar-frp` → `/kommentar/frp-skuffer-sine-egne`
   - `/kommentar-mdg` → `/kommentar/mdg`
   - `/kommentar-mdg-enighet` → `/kommentar/mdg-enighet`
+
+## 16. desember 2026: datasentersida skrevet om, med ny vinkling
+
+- **Bestilt av Gaute:** dypdykk i FrPs historie med datasentre, og siden skrevet om i hans stemme med vinklingen at
+  FrP heia på bransjen da de satt i regjering. Etterpå ba han om mer historiefortelling, mindre teknisk språk og
+  tidslinjer som sier hva leseren ser på. Han sa «legg den inn».
+- **Siden:** `content/sider/frp/datasentre.md` (`/frp/datasentre`), fortsatt `utkast: true`. Ny tittel: «FrP ville gjøre
+  Norge til datasenternasjon. Slik gikk det». Bygd som tre deler (i regjering, i opposisjon, høsten 2026), en
+  voteringstabell og en tidslinje med tre uthevede perioderader. Hele teksten, med notater, ligger i Claude-dokumentet
+  «FrP og datasentre: ny tekst til sida» (https://claude.ai/artifact/6EWEadefVaiqGQzVnYqxaB).
+- **Fila lages av et skript** i Claudes arbeidsområde (`/home/claude/skript/lag_side.py`), ikke i repoet. Rediger heller
+  fila direkte eller i Pages CMS.
+- **Bilder:** fire utklipp fra strategien «Norge som datasenternasjon» (2018) i `public/bilder/frp/`: to tekstutklipp
+  (elavgift, eiendomsskatt) og to sitatklipp (Solvik-Olsen, Søviknes) der portrettene er skåret bort. Forsiden av
+  strategien er ikke brukt, fordi bildet av datahallen ser ut som et innkjøpt arkivbilde.
+- **Feil i forrige versjon som er rettet:** forslaget om å utrede høyere elavgift 23. april 2026 falt 15–87 (forslag 3 i
+  Innst. 183 S), ikke 20–82. Forliket ble lagt frem 3. desember og vedtatt 11. desember. Kryptovedtaket ble opphevet
+  våren 2020, etter at FrP gikk ut av regjering (FrP var budsjettpartner). Altinget-tallene (2,79 TWh, halve køen) er
+  byttet med NVE (3,3 TWh i 2025) og FrPs eget tall (58 prosent av køen).
+- **Claudes egne regnestykker**, alle med en husstand på 15 000 kWh i året: 2 400 kroner (× 16 øre), 72 kroner
+  (× 0,48 øre), 220 000 husstander (3,3 TWh), over 65 000 husstander (1 TWh), og «25 ganger» (4 217 MW / 169 MW).
+- **Ikke kontrollert godt nok:** overskriften på pressemeldingen fra 2018 (regjeringen.no lot seg ikke åpne). FrPs
+  merknad i Innst. 3 S (2022–2023), Martinussens sitat (NTB i digi.no) og Waras 4 000 jobber (TU) er lest gjennom
+  sammendrag. Abelia-kommentaren i TU er bare lest i ingressen. Hvordan FrP stemte over Rødts forslag 11. desember, er
+  ikke slått opp.
+- **Meninger lagt i Gautes munn** (han må stå for dem): overskriftene på de tre delene, innrammingen av tidslinja,
+  «De visste altså at det ga få jobber … De heia likevel», «Så er det vingling? Ja, men bare helt på slutten» og hele
+  «Oppsummert».
+- **Uavklart:** tittelen (alternativ: «Hva mener FrP om datasentre?», som er best for søk). Oversikten `/frp` har
+  fortsatt siden i del 2 med den gamle tittelen, mens overlinja på siden nå sier «FrP i regjering 2013–2020». Grafen
+  `BnAm0` viser SSBs tall for hele IKT-næringen (3,9 TWh), mens teksten bruker NVEs tall for datasentre (3,3 TWh);
+  en setning i parentes over grafen forklarer forskjellen. Holdt utenfor teksten: at daglig leder i Norsk
+  Datasenterindustri var politisk rådgiver og statssekretær (FrP) for Solvik-Olsen 2013–2017.
+- **Kontrollert lokalt:** `npx next build` går gjennom. Siden er åpnet i Chrome med mobilbredde: overskrifter, lenker,
+  bilder, sitater og begge tabellene vises riktig, og utkast-banneret og noindex står. Grafen fra Datawrapper er ikke
+  sett lokalt (ingen nettilgang i den nettleseren).
