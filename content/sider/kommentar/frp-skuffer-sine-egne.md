@@ -84,22 +84,23 @@ seksjoner:
       privatisering av NRK), og en del i kulturbudsjettet.
 
 
-      Faktisk så ser vi at de virkelig har skvist ut så mye kutt og ekstra
-      inntekter som de bare kan: budsjettet deres inneholder ca 4-5 milliarder i
-      engangsinntekter fra ekstraordinære utbytter og salg av blant annet Vy
-      buss og noen eiendommer, som utgjør rundt 4-5 milliarder for bare 2027. Og
-      en av de store satsingene de faktisk finner penger til, halvering i
-      matmomsen, er foreslått innført fra 1. april, noe som sparer FrP ca 4
-      milliarder sammenlignet med en helårseffekt av momskuttet.
+      Faktisk så syns jeg det ser ut som at de virkelig har skvist ut så mye
+      kutt og ekstra inntekter som de bare kan: budsjettet deres inneholder ca
+      4-5 milliarder i engangsinntekter fra salg og uttak fra statlige fond, og
+      salg av blant annet Vy buss og noen eiendommer. Og en av de store
+      satsingene de faktisk finner penger til, halvering i matmomsen, er
+      foreslått innført fra 1. april, noe som sparer FrP ca 4 milliarder
+      sammenlignet med en helårseffekt av momskuttet.
 
 
       I 2028 og utover måtte de da ha funnet andre måter å dekke dette inn på.
 
 
-      Med andre ord, FrP har ikke så mange andre plasser å hente penger, enn å
-      øke oljepengebruken. Men i motsetning til tidligere, så har de de senere
-      årene vektlagt at det kan bidra til å øke renten. Hvorvidt de vil snu
-      kappen nok en gang er selvfølgelig vanskelig å si.
+      Med andre ord, jeg greier ikke å se at FrP har ikke så mange andre plasser
+      å hente penger, enn å øke oljepengebruken. Men i motsetning til tidligere,
+      så har de den senere tiden vektlagt at økt offentlig pengebruk kan bidra
+      til økt rente. Hvorvidt de vil snu kappen nok en gang er selvfølgelig
+      vanskelig å si.
 
 
       I tillegg har FrP noen fantasier om at det er mulig å spare 100 – 150
@@ -126,7 +127,7 @@ seksjoner:
 
 
       Men her skiller FrP seg ut fra de andre. De har nemlig med en rekke
-      urealitiske kutt og inntekter i deres alternative statsbudsjett (kutt i
+      urealistiske kutt og inntekter i deres alternative statsbudsjett (kutt i
       NRK, mye av bistandskuttene i tillegg økt utbytte fra flere selskaper
       osv). Når de blir konfrontert med det, så argumenterer de med at deres
       alternative statsbudsjett ikke skal tolkes som gjennomførbart på ett år,
@@ -145,12 +146,12 @@ seksjoner:
       ### Partiet som ikke vil prioritere egne løfter
 
 
-      Til tross for at Norges største parti på målingene lover enorme tiltak
-      uten inndekning, så er det sjelden vi lenger hører så mye snakk om dette.
-      I min kjappe opptelling kom jeg altså til [minst 90 milliarder](#lofter) i
-      lovnader som ikke er finansiert i budsjettet, og som de ikke vil ha
-      inndekning for. Da har jeg ikke regnet med budsjettriksene deres, og
-      løfter de har gitt som er vanskelig å tallfeste.
+      Til tross for at Norges største parti ikke prioriterer sine egne løfter i
+      sitt eget alternative statsbudsjett, så er det sjelden vi hører så mye
+      snakk om dette. I min kjappe opptelling kom jeg altså til [minst 90
+      milliarder](#lofter) i lovnader som ikke er finansiert i budsjettet, og
+      som de ikke vil ha inndekning for. Da har jeg ikke regnet med
+      budsjettriksene deres, og løfter de har gitt som er vanskelig å tallfeste.
 
 
       Til sammenligning fikk Rødt, SV, MDG og Sp flyttet på litt over 10
