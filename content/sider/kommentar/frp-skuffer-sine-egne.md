@@ -136,9 +136,10 @@ seksjoner:
       skal finansieres for hele året så vil de trenge rundt 4 milliarder mer.
 
 
-      De har også noen ekstra engangsinntekter fra salg av blant annet Vy buss
-      og noen eiendommer, som utgjør rundt 4-5 milliarder for bare 2027. I 2028
-      og utover måtte de da ha funnet andre måter å dekke dette inn på.
+      De har også noen ekstra engangsinntekter fra ekstraordinære utbytter fra
+      selskaper staten eier og salg av blant annet Vy buss og noen eiendommer,
+      som utgjør rundt 4-5 milliarder for bare 2027. I 2028 og utover måtte de
+      da ha funnet andre måter å dekke dette inn på.
 
 
       ### Partiet som ikke vil prioritere egne løfter
