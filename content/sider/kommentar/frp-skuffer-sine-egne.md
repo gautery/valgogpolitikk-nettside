@@ -79,8 +79,8 @@ seksjoner:
 
       Det som bør bekymre alle som fortsatt håper på FrP, er at dette budsjettet
       allerede inneholder mesteparten av de store finansieringskildene/kuttene
-      som FrP har lovet: kutt i bistand til 0,7%, kutt til penger i innvandring
-      og integrering, halvparten av kuttet i NRK (ca 4mrd igjen å kutte, ved
+      som FrP har lovet: kutt i bistand, kutt til penger i innvandring og
+      integrering, halvparten av kuttet i NRK (ca 4mrd igjen å kutte, ved
       privatisering av NRK), og en del i kulturbudsjettet.
 
 
@@ -100,8 +100,8 @@ seksjoner:
 
 
       Selv om FrP får flere år på seg, så får de altså ikke uten videre mer
-      penger til å gjennomføre løftene sine, og det gjør deres alternative
-      statsbudsjett til veldig interessant lesning.
+      penger til å gjennomføre løftene sine, og det er en grunn til at
+      prioriteringene deres i deres alternative statsbudsjett bør tas på alvor.
 
 
       ### FrPs budsjett har allerede med en rekke urealistiske kutt
@@ -109,15 +109,16 @@ seksjoner:
 
       En innvending mot å bruke alternativt statsbudsjett på dette viset er at
       det er mange endringer som ikke kan skje fra ett år til det neste. De
-      fleste partier tar bare med kutt eller satsninger som faktisk er
+      fleste partier tar bare med kutt eller satsinger som faktisk er
       gjennomførbare i løpet av det neste året.
 
 
       Men her skiller FrP seg ut fra de andre. De har nemlig med en rekke
-      urealistiske kutt i deres alternative statsbudsjett, og når de blir
-      konfrontert med det, så argumenterer de med at deres alternative
-      statsbudsjett ikke skal tolkes som noe som kan skje på ett år, men heller
-      vise hva de prioriterer.
+      urealitiske kutt og inntekter i deres alternative statsbudsjett (kutt i
+      NRK, mye av bistandskuttene i tillegg økt utbytte flere selskaper osv).
+      Når de blir konfrontert med det, så argumenterer de med at deres
+      alternative statsbudsjett ikke skal tolkes som noe som kan skje på ett år,
+      men heller vise hva de prioriterer.
 
 
       Jeg bruker altså deres egen forståelse av hvordan vi bør lese deres
@@ -129,19 +130,14 @@ seksjoner:
       dokumentavgift, pensjonistpar osv, ikke blir prioritert av FrP.
 
 
-      Dette er til tross for at FrP også har noen andre regnskapsstriks opp i
-      ermet: for eksempel så er et av de dyreste løftene som de faktisk
-      prioriterer, å halvere matmomsen, foreslått innført fra 1. april 2027.
-      Budsjettet regner derfor bare med ni måneder: 11,9 milliarder. Når det
-      kommende år skal finansieres for hele året, koster kuttet rundt 15,9
-      milliarder, altså rundt 4 milliarder mer.
+      Dette er til tross for at FrP også har noen regnskapsstriks opp i ermet:
+      for eksempel så er et av de dyreste løftene som de faktisk prioriterer, å
+      halvere matmomsen, foreslått innført fra 1.april 2027. Når det kommende år
+      skal finansieres for hele året så vil de trenge rundt 4 milliarder mer.
 
 
-      De har også noen ekstra engangsinntekter, som utgjør nesten 5 milliarder
-      for bare 2027: salg av Vy Buss (1 mrd), uttak fra fondet Argentum (1 mrd),
-      salg av Siva-eiendommer (0,75 mrd), utbytte fra Bane NOR Eiendom
-      (0,75 mrd), tilbakeført kapital fra Nysnø og Investinor (0,73 mrd) og
-      ubrukte tapsavsetninger i Grønn industrifinansiering (0,62 mrd). I 2028
+      De har også noen ekstra engangsinntekter fra salg av blant annet Vy buss
+      og noen eiendommer, som utgjør rundt 4-5 milliarder for bare 2027. I 2028
       måtte de da ha funnet andre måter å dekke dette inn på.
 
 
@@ -157,7 +153,7 @@ seksjoner:
 
 
       Til sammenligning fikk Rødt, SV, MDG og Sp flyttet på litt over 10
-      milliarder i årets budsjettforhandlinger (pluss 7,3 milliarder i engangsutgifter,
+      milliarder i årets budsjettforhandlinger (pluss ?? i engangsutgifter,
       saldert på 26-budsjettet).
 
 
@@ -172,7 +168,7 @@ seksjoner:
       finansiert i partiets alternative statsbudsjett for 2027, og hva de koster
       i året. FrP har i tillegg en del mer uspesifikke tiltak som ville ha
       kostet penger om de skulle blitt gjennomført, men det er vanskelig å
-      tallfeste kostnaden, og derfor er de ikke med.
+      tallfeste kostanden, og derfor er de ikke med.
     rader:
       - navn: Resten av formuesskatten
         belop: ca. 25 mrd.
