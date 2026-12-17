@@ -104,7 +104,7 @@ seksjoner:
       statsbudsjett til veldig interessant lesning.
 
 
-      ### FrPs budsjett har allerede med en rekke urealistiske kut
+      ### FrPs budsjett har allerede med en rekke urealistiske kutt
 
 
       En innvending mot å bruke alternativt statsbudsjett på dette viset er at
@@ -130,15 +130,14 @@ seksjoner:
 
 
       Dette er til tross for at FrP også har noen andre regnskapsstriks opp i
-      ermet: for eksempel så er en av de dyreste løftene som de faktisk
-      prioriterer, å kutte matmomsen, bare satt med halvårseffekt i budsjettet
-      deres. De vil innføre det fra 1.juli 2027, men i fremtidige år så vil det
-      jo gjelde hele året, og da mangler de ytterligere ? milliarder for å
-      finansiere det.
+      ermet: for eksempel så er et av de dyreste løftene som de faktisk
+      prioriterer, å halvere matmomsen, foreslått innført fra 1.april 2027. Når
+      det kommende år skal finansieres for hele året så vil de trenge rundt 4
+      milliarder mer.
 
 
       De har også noen ekstra engangsinntekter fra salg av blant annet Vy buss
-      og noen eiendommer, som utgjør et par milliarder for bare 2027. I 2028
+      og noen eiendommer, som utgjør rundt 4-5 milliarder for bare 2027. I 2028
       måtte de da ha funnet andre måter å dekke dette inn på.
 
 
@@ -149,9 +148,13 @@ seksjoner:
       uten inndekning, så er det sjelden vi lenger hører så mye snakk om dette.
       I min kjappe opptelling kom jeg altså til [minst 90 milliarder](#lofter) i
       lovnader som ikke er finansiert i budsjettet, og som de ikke vil ha
-      inndekning for. Til sammenligning fikk Rødt, SV, MDG og Sp flyttet på litt
-      over 10 milliarder i årets budsjettforhandlinger (pluss ?? i
-      engangsutgifter, saldert på 26-budsjettet).
+      inndekning for. Da har jeg ikke regnet med budsjettriksene deres, og
+      løfter de har gitt som er vanskelig å tallfeste.
+
+
+      Til sammenligning fikk Rødt, SV, MDG og Sp flyttet på litt over 10
+      milliarder i årets budsjettforhandlinger (pluss ?? i engangsutgifter,
+      saldert på 26-budsjettet).
 
 
       Det er lett å være opposisjonsparti om du slipper unna med å bruke mange
