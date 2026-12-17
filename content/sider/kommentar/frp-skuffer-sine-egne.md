@@ -69,8 +69,8 @@ seksjoner:
       Da er det nesten rørende å se at Dagens Næringsliv ved Frithjof Jacobsen
       sier han måtte lese det alternative statsbudsjettet til FrP tre ganger før
       han trodde på det. Og til og med da, måtte han ta et par telefoner til
-      folk i FrP for å sjekke om det virkelig kunne være sant, at FrP knapt vil
-      kutte i formuesskatten. De hadde jo brukt så sterke ord tidligere, så
+      folk i FrP for å sjekke om det virkelig kunne være sant, at FrP vil kutte
+      så lite i formuesskatten. De hadde jo brukt så sterke ord tidligere, så
       hvordan kunne dette stemme?
 
 
