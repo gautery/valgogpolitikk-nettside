@@ -131,13 +131,17 @@ seksjoner:
 
       Dette er til tross for at FrP også har noen andre regnskapsstriks opp i
       ermet: for eksempel så er et av de dyreste løftene som de faktisk
-      prioriterer, å halvere matmomsen, foreslått innført fra 1.april 2027. Når
-      det kommende år skal finansieres for hele året så vil de trenge rundt 4
-      milliarder mer.
+      prioriterer, å halvere matmomsen, foreslått innført fra 1. april 2027.
+      Budsjettet regner derfor bare med ni måneder: 11,9 milliarder. Når det
+      kommende år skal finansieres for hele året, koster kuttet rundt 15,9
+      milliarder, altså rundt 4 milliarder mer.
 
 
-      De har også noen ekstra engangsinntekter fra salg av blant annet Vy buss
-      og noen eiendommer, som utgjør rundt 4-5 milliarder for bare 2027. I 2028
+      De har også noen ekstra engangsinntekter, som utgjør nesten 5 milliarder
+      for bare 2027: salg av Vy Buss (1 mrd), uttak fra fondet Argentum (1 mrd),
+      salg av Siva-eiendommer (0,75 mrd), utbytte fra Bane NOR Eiendom
+      (0,75 mrd), tilbakeført kapital fra Nysnø og Investinor (0,73 mrd) og
+      ubrukte tapsavsetninger i Grønn industrifinansiering (0,62 mrd). I 2028
       måtte de da ha funnet andre måter å dekke dette inn på.
 
 
@@ -153,7 +157,7 @@ seksjoner:
 
 
       Til sammenligning fikk Rødt, SV, MDG og Sp flyttet på litt over 10
-      milliarder i årets budsjettforhandlinger (pluss ?? i engangsutgifter,
+      milliarder i årets budsjettforhandlinger (pluss 7,3 milliarder i engangsutgifter,
       saldert på 26-budsjettet).
 
 
