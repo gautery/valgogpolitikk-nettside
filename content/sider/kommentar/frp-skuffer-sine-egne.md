@@ -115,9 +115,9 @@ seksjoner:
 
       Men her skiller FrP seg ut fra de andre. De har nemlig med en rekke
       urealitiske kutt og inntekter i deres alternative statsbudsjett (kutt i
-      NRK, mye av bistandskuttene i tillegg økt utbytte flere selskaper osv).
-      Når de blir konfrontert med det, så argumenterer de med at deres
-      alternative statsbudsjett ikke skal tolkes som noe som kan skje på ett år,
+      NRK, mye av bistandskuttene i tillegg økt utbytte fra flere selskaper
+      osv). Når de blir konfrontert med det, så argumenterer de med at deres
+      alternative statsbudsjett ikke skal tolkes som gjennomførbart på ett år,
       men heller vise hva de prioriterer.
 
 
@@ -153,8 +153,8 @@ seksjoner:
 
 
       Til sammenligning fikk Rødt, SV, MDG og Sp flyttet på litt over 10
-      milliarder i årets budsjettforhandlinger (pluss ?? i engangsutgifter,
-      saldert på 26-budsjettet).
+      milliarder i årets budsjettforhandlinger (pluss 7,3 milliarder i
+      engangsutgifter, saldert på 2026-budsjettet).
 
 
       Det er lett å være opposisjonsparti om du slipper unna med å bruke mange
