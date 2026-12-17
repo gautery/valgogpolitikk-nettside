@@ -77,7 +77,7 @@ seksjoner:
       ### FrP mangler inndekning, også på lengre sikt
 
 
-      Det som bør bekymre alle som fortsatt håper på FrP er at dette budsjettet
+      Det som bør bekymre alle som fortsatt håper på FrP, er at dette budsjettet
       allerede inneholder mesteparten av de store finansieringskildene/kuttene
       som FrP har lovet: kutt i bistand til 0,7%, kutt til penger i innvandring
       og integrering, halvparten av kuttet i NRK (ca 4mrd igjen å kutte, ved
