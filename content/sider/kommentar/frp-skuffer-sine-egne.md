@@ -114,7 +114,7 @@ seksjoner:
 
 
       Men her skiller FrP seg ut fra de andre. De har nemlig med en rekke
-      urealitiske kutt i deres alternative statsbudsjett, og når de blir
+      urealistiske kutt i deres alternative statsbudsjett, og når de blir
       konfrontert med det, så argumenterer de med at deres alternative
       statsbudsjett ikke skal tolkes som noe som kan skje på ett år, men heller
       vise hva de prioriterer.
@@ -172,7 +172,7 @@ seksjoner:
       finansiert i partiets alternative statsbudsjett for 2027, og hva de koster
       i året. FrP har i tillegg en del mer uspesifikke tiltak som ville ha
       kostet penger om de skulle blitt gjennomført, men det er vanskelig å
-      tallfeste kostanden, og derfor er de ikke med.
+      tallfeste kostnaden, og derfor er de ikke med.
     rader:
       - navn: Resten av formuesskatten
         belop: ca. 25 mrd.
