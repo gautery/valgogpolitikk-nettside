@@ -10,7 +10,7 @@ seksjoner:
   - overlinje: Kommentar, 06. desember 2026
     tittel: "Kommentar: FrP skuffer sine egne"
     ingress: >-
-      FrP skal være glad for at så få leser de alternative statsbudsjettene. FrP
+      FrP skal være glad for at så få leser de alternative statsbudsjettene. De
       har mange dyre løfter, som de ofte bruker hard retorikk rundt, men som
       ikke følges opp i deres alternative statsbudsjett. Jeg talte minst 90
       milliarder i løfter som de ikke følger opp i deres alternative
@@ -46,7 +46,7 @@ seksjoner:
     type: motstilling
   - tekst: >-
       Dette er bare to eksempler på at å lese FrP sitt alternative statsbudsjett
-      er veldig avslørende. FrP bruker ord som ganske direkte må kalles
+      er veldig avslørende. De bruker ord som ganske direkte må kalles
       ransretorikk om bompenger, men så ser vi at de likevel selv syns at det
       blir feil prioritering å slutte med det de selv kaller «landeveisrøveri».
 
