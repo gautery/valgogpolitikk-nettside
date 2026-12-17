@@ -121,7 +121,7 @@ seksjoner:
 
 
       En innvending mot å bruke alternativt statsbudsjett på dette viset er at
-      det er mange endringer som ikke kan skje fra ett år til det neste. De
+      det er mange endringer som ikke kan skje fra et år til det neste. De
       fleste partier tar bare med kutt eller satsinger som faktisk er
       gjennomførbare i løpet av det neste året.
 
@@ -143,7 +143,7 @@ seksjoner:
       dokumentavgift, pensjonistpar osv, ikke blir prioritert av FrP.
 
 
-      ### Partiet som ikke vil prioritere egne løfter
+      ### Hvor er den kritiske mediedekningen?
 
 
       Til tross for at Norges største parti ikke prioriterer sine egne løfter i
