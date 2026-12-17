@@ -53,8 +53,8 @@ seksjoner:
 
       Blant de løftene som FrP ikke prioriterer i deres eget alternative
       statsbudsjett, i tillegg til at de altså vil beholde ca 18 milliarder av
-      bompengene, så finner vi blant annet: mesteparten av formuesskatten (25
-      mrd), hele eiendomsskatten (18 mrd), dokumentavgiften (16 mrd), å fjerne
+      bompengene, finner vi blant annet: mesteparten av formuesskatten (25 mrd),
+      hele eiendomsskatten (18 mrd), dokumentavgiften (16 mrd), å fjerne
       avkorting for gifte og samboende pensjonistpar (6 mrd), fjerning av
       tollsatsene (3,5 mrd) og gratis ferjer (ca 2 mrd).
 
