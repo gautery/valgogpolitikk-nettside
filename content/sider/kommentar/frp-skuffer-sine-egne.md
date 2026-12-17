@@ -84,6 +84,18 @@ seksjoner:
       privatisering av NRK), og en del i kulturbudsjettet.
 
 
+      Faktisk så ser vi at de virkelig har skvist ut så mye kutt og ekstra
+      inntekter som de bare kan: budsjettet deres inneholder ca 4-5 milliarder i
+      engangsinntekter fra ekstraordinære utbytter og salg av blant annet Vy
+      buss og noen eiendommer, som utgjør rundt 4-5 milliarder for bare 2027. Og
+      en av de store satsingene de faktisk finner penger til, halvering i
+      matmomsen, er foreslått innført fra 1. april, noe som sparer FrP ca 4
+      milliarder sammenlignet med en helårseffekt av momskuttet.
+
+
+      I 2028 og utover måtte de da ha funnet andre måter å dekke dette inn på.
+
+
       Med andre ord, FrP har ikke så mange andre plasser å hente penger, enn å
       øke oljepengebruken. Men i motsetning til tidligere, så har de de senere
       årene vektlagt at det kan bidra til å øke renten. Hvorvidt de vil snu
@@ -128,18 +140,6 @@ seksjoner:
 
       Og da er det ikke til å komme utenom at bompenger, eiendomsskatt,
       dokumentavgift, pensjonistpar osv, ikke blir prioritert av FrP.
-
-
-      Dette er til tross for at FrP også har noen regnskapsstriks opp i ermet:
-      for eksempel så er et av de dyreste løftene som de faktisk prioriterer, å
-      halvere matmomsen, foreslått innført fra 1.april 2027. Når det kommende år
-      skal finansieres for hele året så vil de trenge rundt 4 milliarder mer.
-
-
-      De har også noen ekstra engangsinntekter fra ekstraordinære utbytter fra
-      selskaper staten eier og salg av blant annet Vy buss og noen eiendommer,
-      som utgjør rundt 4-5 milliarder for bare 2027. I 2028 og utover måtte de
-      da ha funnet andre måter å dekke dette inn på.
 
 
       ### Partiet som ikke vil prioritere egne løfter
