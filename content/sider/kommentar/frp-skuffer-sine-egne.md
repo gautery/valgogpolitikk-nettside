@@ -93,7 +93,8 @@ seksjoner:
       sammenlignet med en helårseffekt av momskuttet.
 
 
-      I 2028 og utover måtte de da ha funnet andre måter å dekke dette inn på.
+      I 2028 og utover måtte de da ha funnet andre måter å dekke disse snaue 10
+      milliardene inn på.
 
 
       Med andre ord, jeg greier ikke å se at FrP har ikke så mange andre plasser
