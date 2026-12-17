@@ -104,7 +104,7 @@ seksjoner:
       statsbudsjett til veldig interessant lesning.
 
 
-      ### FrPs budsjett har allerede med en rekke urealistiske kutt
+      ### FrPs budsjett har allerede med en rekke urealistiske kut
 
 
       En innvending mot å bruke alternativt statsbudsjett på dette viset er at
