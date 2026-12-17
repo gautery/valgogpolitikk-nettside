@@ -45,7 +45,7 @@ seksjoner:
       lavere barnehagepriser og gratis SFO.
 
 
-      Under 4 milliarder altså, om en er litt streng, i et statsbudsjett på
+      Under 4 milliarder altså, om jeg er litt streng, i et statsbudsjett på
       nesten 2300 milliarder. Er det virkelig den endringen velgerne til Rødt og
       SV stemte på?
 
