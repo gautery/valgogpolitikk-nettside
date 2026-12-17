@@ -1,20 +1,22 @@
 ---
 tittel: "Budsjettavtalen 2027: Er dette svaret på et rekordstort FrP?"
-beskrivelse: Sp, SV og Rødt fikk flyttet 10,8 milliarder i et budsjett på nesten 2300. Er det virkelig den endringen velgerne til Rødt og SV stemte på?
+beskrivelse: >-
+  Sp, SV og Rødt fikk flyttet 10,8 milliarder i et budsjett på nesten 2300. Er
+  det virkelig den endringen velgerne til Rødt og SV stemte på?
 utkast: false
+oppdatert: ""
 seksjoner:
-  - type: toppfelt
-    overlinje: Kommentar, 29. november 2026
+  - overlinje: Kommentar, 29. november 2026
     tittel: "Kommentar: Er dette svaret på et rekordstort FrP?"
     bokrygger: false
     konfetti: false
     farge: mork
-  - type: tekst
-    tekst: >-
-      Budsjettavtalen er kanskje en slags Rorschach-test: på den ene siden kan
-      en argumentere for at dette er et offensivt rødgrønt prosjekt; på den
-      andre siden kan det fremstå som et prosjekt som ikke gjør noe med de store
-      utfordringene mange, særlig unge, ser i samfunnet i dag.
+    type: toppfelt
+  - tekst: >-
+      Budsjettavtalen kan tolkes på to veldig forskjellige måter: på den ene
+      siden kan en argumentere for at dette er et offensivt rødgrønt prosjekt;
+      på den andre siden kan det fremstå som et prosjekt som ikke gjør noe med
+      de store utfordringene mange, særlig unge, ser i samfunnet i dag.
 
 
       Det er dilemmaet som de rødgrønne, og særlig Rødt og SV, står i.
@@ -94,4 +96,5 @@ seksjoner:
     knapp: Se avtalen sak for sak
     knappLenke: /statsbudsjett/partiene/avtalen
     bakgrunn: hvit
+    type: tekst
 ---
