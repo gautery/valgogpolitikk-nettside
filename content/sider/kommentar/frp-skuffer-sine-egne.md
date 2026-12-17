@@ -137,15 +137,21 @@ seksjoner:
       finansiere det.
 
 
+      De har også noen ekstra engangsinntekter fra salg av blant annet Vy buss
+      og noen eiendommer, som utgjør et par milliarder for bare 2027. I 2028
+      måtte de da ha funnet andre måter å dekke dette inn på.
+
+
       ### Partiet som ikke vil prioritere egne løfter
 
 
       Til tross for at Norges største parti på målingene lover enorme tiltak
       uten inndekning, så er det sjelden vi lenger hører så mye snakk om dette.
-      I min kjappe opptelling kom jeg altså til [cirka 90 milliarder](#lofter) i
+      I min kjappe opptelling kom jeg altså til [minst 90 milliarder](#lofter) i
       lovnader som ikke er finansiert i budsjettet, og som de ikke vil ha
-      inndekning for. Til sammenligning fikk Rødt, SV og Sp flyttet på litt over
-      10 milliarder i årets budsjettforhandlinger.
+      inndekning for. Til sammenligning fikk Rødt, SV, MDG og Sp flyttet på litt
+      over 10 milliarder i årets budsjettforhandlinger (pluss ?? i
+      engangsutgifter, saldert på 26-budsjettet).
 
 
       Det er lett å være opposisjonsparti om du slipper unna med å bruke mange
