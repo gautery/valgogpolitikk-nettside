@@ -1,6 +1,8 @@
 ---
 tittel: FrP skuffer sine egne
-beskrivelse: FrP har mange dyre løfter, men følger dem ikke opp i sitt alternative statsbudsjett. Se lista over løfter for 90 milliarder som mangler.
+beskrivelse: >-
+  FrP har mange dyre løfter, men følger dem ikke opp i sitt alternative
+  statsbudsjett. Se lista over løfter for 90 milliarder som mangler.
 utkast: false
 oppdatert: 2026-12-06
 mal: kommentar
@@ -10,14 +12,20 @@ seksjoner:
     ingress: >-
       FrP skal være glad for at så få leser de alternative statsbudsjettene. FrP
       har mange dyre løfter, som de bruker kraftig retorikk rundt, men som ikke
-      følges opp i deres alternative statsbudsjett. Dagens Næringslivs politiske
-      kommentator virker oppriktig overrasket, men dette har jo vært typisk for
-      FrP i mange år, også da de satt i regjering. Likevel slipper de billig
-      unna i media.
+      følges opp i deres alternative statsbudsjett. Jeg talte minst 90
+      milliarder i løfter som de ikke følger opp i deres alternative
+      statsbudsjett.
+
+
+      Dagens Næringslivs politiske kommentator virker oppriktig overrasket, men
+      dette har jo vært typisk for FrP i mange år, også da de satt i regjering.
+      Likevel slipper de billig unna i media.
     bokrygger: false
     konfetti: false
-    hoppTekst: Trykk her for å gå til FrPs løfter på 90 milliarder, som de ikke prioriterer i sitt eget budsjett.
-    hoppLenke: '#lofter'
+    hoppTekst: >-
+      Trykk her for å gå til FrPs løfter på 90 milliarder, som de ikke
+      prioriterer i sitt eget budsjett.
+    hoppLenke: "#lofter"
     farge: mork
     type: toppfelt
   - par:
@@ -25,20 +33,30 @@ seksjoner:
         lovetEtikett: FrP om formuesskatten i valgkampen og ellers
         lovet: «avvikle formuesskatten».
         budsjettEtikett: FrP i sitt eget alternative statsbudsjett
-        budsjett: de reduserer satsen med 0,2 prosentpoeng for folk med store formuer og 0,1
-          prosentpoeng for folk med mindre formuer.
+        budsjett: >-
+          de reduserer satsen med 0,2 prosentpoeng for folk med store formuer og
+          0,1 prosentpoeng for folk med mindre formuer.
       - navn: Bompengene
         lovetEtikett: FrP på sosiale medier
         lovet: «Bompenger er landeveisrøveri».
         budsjettEtikett: FrP i sitt eget alternative statsbudsjett
-        budsjett: de beholder mesteparten av bompengene, totalt 18,1 av 19,8 milliarder
+        budsjett: >-
+          de beholder mesteparten av bompengene, totalt 18,1 av 19,8 milliarder
           forventet i 2027.
     type: motstilling
   - tekst: >-
-      Dette er bare to eksempler på at å lese FrP sitt statsbudsjett er veldig
-      avslørende. FrP bruker ord som ganske direkte må kalles ransretorikk, men
-      så ser vi at de likevel selv syns at det blir feil prioritering å slutte
-      med det de selv kaller «landeveisrøveri».
+      Dette er bare to eksempler på at å lese FrP sitt alternative statsbudsjett
+      er veldig avslørende. FrP bruker ord som ganske direkte må kalles
+      ransretorikk om bompenger, men så ser vi at de likevel selv syns at det
+      blir feil prioritering å slutte med det de selv kaller «landeveisrøveri».
+
+
+      Blant de løftene som FrP ikke prioriterer i deres eget alternative
+      statsbudsjett, i tillegg til at de altså vil beholde ca 18 milliarder av
+      bompengene, så finner vi blant annet: mesteparten av formuesskatten (25
+      mrd), hele eiendomsskatten (18 mrd), dokumentavgiften (16 mrd), å fjerne
+      avkorting for gifte og samboende pensjonistpar (6 mrd), fjerning av
+      tollsatsene (3,5 mrd) og gratis ferjer (ca 2 mrd).
 
 
       Foreløpig har partiet vært ganske immune mot å bli holdt til ansvar for
@@ -56,6 +74,9 @@ seksjoner:
       hvordan kunne dette stemme?
 
 
+      ### FrP mangler inndekning, også på lengre sikt
+
+
       Det som bør bekymre alle som fortsatt håper på FrP er at dette budsjettet
       allerede inneholder mesteparten av de store finansieringskildene/kuttene
       som FrP har lovet: kutt i bistand til 0,7%, kutt til penger i innvandring
@@ -71,21 +92,59 @@ seksjoner:
 
       I tillegg har FrP noen fantasier om at det er mulig å spare 100 – 150
       milliarder i offentlig sektor, ironisk nok hovedsakelig gjennom økt
-      rapportering (altså byråkrati). Når Dagens Næringsliv spør dem om hva de
-      vil kutte, så nevner de bare en ting, og det er offentlige utvalg. De
-      koster totalt rundt 140 millioner i året, og til og med FrP mener nok at
-      noen utvalg er nødvendig. Så besparelsen er altså sannsynligvis på noen
-      titalls millioner i året. De greier med andre ord å identifisere godt
-      under 1 promille av laveste anslag for kuttene de håper på i offentlig
-      sektor.
+      rapportering (altså byråkrati). Dagens Næringsliv spør dem om det ikke
+      bare blir mer byråkrati av dette, og da svarer FrP at det "selvfølgelig
+      blir litt byråkratisk." Da de spør videre hva de vil kutte i, så greier
+      ikke FrP å nevne noe spesifikt, utover offentlige utvalg, som koster rundt
+      140 millioner i året. 
+
+
+      Selv om FrP får flere år på seg, så får de altså ikke uten videre mer
+      penger til å gjennomføre løftene sine, og derfor
+
+
+      ### FrPs budsjett har allerede med en rekke urealistiske kutt
+
+
+      En innvending mot å bruke alternativt statsbudsjett på dette viset er at
+      det er mange endringer som ikke kan skje fra et år til det neste. De
+      fleste partier tar bare med kutt eller satsninger som faktisk er
+      gjennomførbare i løpet av det neste året.
+
+
+      Men her skiller FrP seg ut fra de andre. De har nevnlig med en rekke
+      urealitiske kutt i deres alternative statsbudsjett, og når de blir
+      konfrontert med det, så argumenterer de med at deres alternative
+      statsbudsjett ikke skal tolkes som noe som kan skje på ett år, men heller
+      vise hva de prioriterer.
+
+
+      Jeg bruker altså deres egen forståelse av hvordan vi bør lese deres
+      alternative statsbudsjett når jeg ser på hva de faktisk greier å
+      prioritere i budsjettet.
+
+
+      Og da er det ikke til å komme utenom at bompenger, eiendomsskatt,
+      dokumentavgift, pensjonistpar osv, ikke blir prioritert av FrP.
+
+
+      Dette er til tross for at FrP også har noen andre regnskapsstriks opp i
+      ermet: for eksempel så er en av de dyreste løftene som de faktisk
+      prioriterer, å kutte matmomsen, bare satt med halvårseffekt i budsjettet
+      deres. De vil innføre det fra 1.juli 2027, men i fremtidige år så vil det
+      jo gjelde hele året, og da mangler de ytterligere ? milliarder for å
+      finansiere det.
+
+
+      ### Partiet som ikke vil prioritere egne løfter
 
 
       Til tross for at Norges største parti på målingene lover enorme tiltak
       uten inndekning, så er det sjelden vi lenger hører så mye snakk om dette.
-      I min kjappe opptelling kom jeg til [cirka 90 milliarder](#lofter) i lovnader som
-      ikke er finansiert i budsjettet, og som de ikke vil ha inndekning for. Til
-      sammenligning fikk Rødt, SV og Sp flyttet på litt over 10 milliarder i
-      årets budsjettforhandlinger.
+      I min kjappe opptelling kom jeg til [cirka 90 milliarder](#lofter) i
+      lovnader som ikke er finansiert i budsjettet, og som de ikke vil ha
+      inndekning for. Til sammenligning fikk Rødt, SV og Sp flyttet på litt over
+      10 milliarder i årets budsjettforhandlinger.
 
 
       Det er lett å være opposisjonsparti om du slipper unna med å bruke mange
@@ -114,7 +173,9 @@ seksjoner:
       - navn: Resten av bompengene
         belop: ca. 18 mrd.
         mrd: 18
-        programmet: «fjerne dagens bompengeinnkreving». Regjeringen venter 19,8 mrd. i bompenger i 2027.
+        programmet: >-
+          «fjerne dagens bompengeinnkreving». Regjeringen venter 19,8 mrd. i
+          bompenger i 2027.
         budsjettet: FrP kutter 1,7 mrd. totalt.
       - navn: Dokumentavgiften
         belop: 15,7 mrd.
@@ -124,7 +185,9 @@ seksjoner:
       - navn: Avkorting for gifte og samboende
         belop: ca. 6-7 mrd.
         mrd: 6.5
-        programmet: «fjerne avkortning av alderspensjon for gifte og samboende», og det samme for uføre.
+        programmet: >-
+          «fjerne avkortning av alderspensjon for gifte og samboende», og det
+          samme for uføre.
         budsjettet: Heller ikke nevnt i budsjettet.
       - navn: Tollsatsene
         belop: 3,5 mrd.
@@ -140,7 +203,9 @@ seksjoner:
         belop: ca. 1,8 mrd.
         mrd: 1.8
         programmet: «avvikle grunnrenteskatten» for havbruk.
-        budsjettet: Budsjettet setter den ned fra 25 til 15 prosent, og det koster 1,2 mrd.
+        budsjettet: >-
+          Budsjettet setter den ned fra 25 til 15 prosent, og det koster 1,2
+          mrd.
     sum: >-
       **Til sammen: rundt 90 milliarder kroner i året i løfter som ikke er
       finansiert i FrP sitt statsbudsjett.**
