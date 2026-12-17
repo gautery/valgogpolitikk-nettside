@@ -11,8 +11,8 @@ seksjoner:
     tittel: "Kommentar: FrP skuffer sine egne"
     ingress: >-
       FrP skal være glad for at så få leser de alternative statsbudsjettene. FrP
-      har mange dyre løfter, som de bruker kraftig retorikk rundt, men som ikke
-      følges opp i deres alternative statsbudsjett. Jeg talte minst 90
+      har mange dyre løfter, som de ofte bruker hard retorikk rundt, men som
+      ikke følges opp i deres alternative statsbudsjett. Jeg talte minst 90
       milliarder i løfter som de ikke følger opp i deres alternative
       statsbudsjett.
 
@@ -138,7 +138,7 @@ seksjoner:
 
       De har også noen ekstra engangsinntekter fra salg av blant annet Vy buss
       og noen eiendommer, som utgjør rundt 4-5 milliarder for bare 2027. I 2028
-      måtte de da ha funnet andre måter å dekke dette inn på.
+      og utover måtte de da ha funnet andre måter å dekke dette inn på.
 
 
       ### Partiet som ikke vil prioritere egne løfter
