@@ -91,28 +91,29 @@ seksjoner:
 
 
       I tillegg har FrP noen fantasier om at det er mulig å spare 100 – 150
-      milliarder i offentlig sektor, ironisk nok hovedsakelig gjennom økt
-      rapportering (altså byråkrati). Dagens Næringsliv spør dem om det ikke
-      bare blir mer byråkrati av dette, og da svarer FrP at det "selvfølgelig
-      blir litt byråkratisk." Da de spør videre hva de vil kutte i, så greier
-      ikke FrP å nevne noe spesifikt, utover offentlige utvalg, som koster rundt
-      140 millioner i året. 
+      milliarder i offentlig sektor, uten å kutte i tjenester, ironisk nok
+      hovedsakelig gjennom økt rapportering (altså byråkrati). Dagens Næringsliv
+      spør dem om det ikke bare blir mer byråkrati av dette, og da svarer FrP at
+      det "selvfølgelig blir litt byråkratisk." Da de spør videre hva de vil
+      kutte i, så greier ikke FrP å nevne noe spesifikt, utover offentlige
+      utvalg, som koster rundt 140 millioner i året. 
 
 
       Selv om FrP får flere år på seg, så får de altså ikke uten videre mer
-      penger til å gjennomføre løftene sine, og derfor
+      penger til å gjennomføre løftene sine, og det gjør deres alternative
+      statsbudsjett til veldig interessant lesning.
 
 
       ### FrPs budsjett har allerede med en rekke urealistiske kutt
 
 
       En innvending mot å bruke alternativt statsbudsjett på dette viset er at
-      det er mange endringer som ikke kan skje fra et år til det neste. De
+      det er mange endringer som ikke kan skje fra ett år til det neste. De
       fleste partier tar bare med kutt eller satsninger som faktisk er
       gjennomførbare i løpet av det neste året.
 
 
-      Men her skiller FrP seg ut fra de andre. De har nevnlig med en rekke
+      Men her skiller FrP seg ut fra de andre. De har nemlig med en rekke
       urealitiske kutt i deres alternative statsbudsjett, og når de blir
       konfrontert med det, så argumenterer de med at deres alternative
       statsbudsjett ikke skal tolkes som noe som kan skje på ett år, men heller
@@ -120,8 +121,8 @@ seksjoner:
 
 
       Jeg bruker altså deres egen forståelse av hvordan vi bør lese deres
-      alternative statsbudsjett når jeg ser på hva de faktisk greier å
-      prioritere i budsjettet.
+      alternative statsbudsjett når jeg ser på hva de faktisk prioriterer i
+      budsjettet.
 
 
       Og da er det ikke til å komme utenom at bompenger, eiendomsskatt,
@@ -141,7 +142,7 @@ seksjoner:
 
       Til tross for at Norges største parti på målingene lover enorme tiltak
       uten inndekning, så er det sjelden vi lenger hører så mye snakk om dette.
-      I min kjappe opptelling kom jeg til [cirka 90 milliarder](#lofter) i
+      I min kjappe opptelling kom jeg altså til [cirka 90 milliarder](#lofter) i
       lovnader som ikke er finansiert i budsjettet, og som de ikke vil ha
       inndekning for. Til sammenligning fikk Rødt, SV og Sp flyttet på litt over
       10 milliarder i årets budsjettforhandlinger.
